@@ -61,7 +61,9 @@ async function runPipeline(): Promise<void> {
   logInfo(`Pipeline finished in ${Math.round((Date.now() - pipelineStartedAtMs) / 1000)}s`);
 }
 
-runPipeline().catch((error: unknown) => {
-  logError(error instanceof Error ? error.message : String(error));
-  process.exitCode = 1;
-});
+runPipeline()
+  .then(() => process.exit(0))
+  .catch((error: unknown) => {
+    logError(error instanceof Error ? error.message : String(error));
+    process.exit(1);
+  });

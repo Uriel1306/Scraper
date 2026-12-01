@@ -2,6 +2,8 @@ import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 
 import {
   EXCLUDED_DOMAINS,
+  EXCLUDED_NAME_KEYWORDS,
+  MAX_QUERIES_PER_SLOT,
   MIN_RATING,
   MIN_USER_RATING_COUNT,
   OUTPUT_DIR,
@@ -13,6 +15,7 @@ import {
   PLACES_PAGE_SIZE,
   PLACES_REGION_CODE,
   PLACES_REQUEST_DELAY_MS,
+  PLACES_REQUEST_TIMEOUT_MS,
   PLACES_TEXT_SEARCH_ENDPOINT,
   SUB_NICHE_DEFINITIONS,
   TARGETS_FILE_PATH,
@@ -36,8 +39,6 @@ import {
   type VerticalCategory,
 } from './schema.js';
 
-/** Stop querying a sub-niche once the unclaimed candidate pool is this many times larger than what is missing. */
-const CANDIDATE_POOL_MULTIPLIER = 3;
 const TARGETS_BACKUP_FILE_PATH = TARGETS_FILE_PATH.replace(/\.json$/, '.backup.json');
 
 // ---------------------------------------------------------------------------
@@ -59,6 +60,11 @@ export function isExcludedDomain(normalizedDomain: string): boolean {
   return EXCLUDED_DOMAINS.some(
     (excludedDomain) => normalizedDomain === excludedDomain || normalizedDomain.endsWith(`.${excludedDomain}`),
   );
+}
+
+/** Stores and portals by business name ("מחסן עצים …", "פורטל …", "השוואת מחירים …"). */
+export function isNonServiceBusiness(businessName: string): boolean {
+  return EXCLUDED_NAME_KEYWORDS.some((excludedKeyword) => businessName.includes(excludedKeyword));
 }
 
 function hasQualifyingReputation(place: PlaceResult): boolean {
@@ -87,6 +93,7 @@ async function searchPlacesPage(
         'X-Goog-FieldMask': PLACES_FIELD_MASK,
       },
       body: JSON.stringify(requestPayload),
+      signal: AbortSignal.timeout(PLACES_REQUEST_TIMEOUT_MS),
     });
 
     if (response.ok) {
@@ -110,11 +117,18 @@ async function searchPlacesPage(
   throw new Error('API_ERROR: retry loop exhausted');
 }
 
-async function searchPlaces(apiKey: string, textQuery: string): Promise<PlaceResult[]> {
+interface PlacesSearchResult {
+  places: PlaceResult[];
+  /** Places API requests spent on this query (one per results page). */
+  requestCount: number;
+}
+
+async function searchPlaces(apiKey: string, textQuery: string, maxRequestCount: number): Promise<PlacesSearchResult> {
   const collectedPlaces: PlaceResult[] = [];
   let pageToken: string | undefined;
+  let requestCount = 0;
 
-  for (let pageIndex = 0; pageIndex < PLACES_MAX_PAGES_PER_QUERY; pageIndex++) {
+  for (let pageIndex = 0; pageIndex < Math.min(PLACES_MAX_PAGES_PER_QUERY, maxRequestCount); pageIndex++) {
     const requestPayload: PlacesSearchRequestPayload = {
       textQuery,
       languageCode: PLACES_LANGUAGE_CODE,
@@ -122,6 +136,7 @@ async function searchPlaces(apiKey: string, textQuery: string): Promise<PlaceRes
       pageSize: PLACES_PAGE_SIZE,
       ...(pageToken ? { pageToken } : {}),
     };
+    requestCount++;
     const searchResponse = await searchPlacesPage(apiKey, requestPayload);
     collectedPlaces.push(...(searchResponse.places ?? []));
 
@@ -129,7 +144,7 @@ async function searchPlaces(apiKey: string, textQuery: string): Promise<PlaceRes
     if (!pageToken) break;
     await delay(PLACES_NEXT_PAGE_DELAY_MS);
   }
-  return collectedPlaces;
+  return { places: collectedPlaces, requestCount };
 }
 
 // ---------------------------------------------------------------------------
@@ -211,6 +226,7 @@ function toBusinessTarget(
   collectedAt: string,
 ): BusinessTarget | null {
   if (!place.websiteUri || !hasQualifyingReputation(place)) return null;
+  if (isNonServiceBusiness(place.displayName?.text ?? '')) return null;
   const normalizedDomain = normalizeDomain(place.websiteUri);
   if (!normalizedDomain || isExcludedDomain(normalizedDomain)) return null;
 
@@ -239,9 +255,14 @@ async function collectSubNicheCandidates(
   const { category, definition, missingCount } = plan;
   const candidatesByDomain = new Map<string, BusinessTarget>();
 
+  // API quota guard: at most MAX_QUERIES_PER_SLOT requests per missing slot, never more.
+  let remainingRequestCount = missingCount * MAX_QUERIES_PER_SLOT;
+
   for (const searchQuery of buildSubNicheSearchQueries(definition)) {
+    if (remainingRequestCount <= 0) break;
     try {
-      const places = await searchPlaces(apiKey, searchQuery);
+      const { places, requestCount } = await searchPlaces(apiKey, searchQuery, remainingRequestCount);
+      remainingRequestCount -= requestCount;
       for (const place of places) {
         const candidate = toBusinessTarget(place, category, definition.subNiche, searchQuery, collectedAt);
         if (!candidate || claimedDomains.has(candidate.normalizedDomain)) continue;
@@ -250,13 +271,14 @@ async function collectSubNicheCandidates(
           candidatesByDomain.set(candidate.normalizedDomain, candidate);
         }
       }
-      logInfo(`[${category}/${definition.subNiche}] "${searchQuery}" → ${places.length} places, pool ${candidatesByDomain.size}`);
+      logInfo(`[${category}/${definition.subNiche}] "${searchQuery}" → ${places.length} places, pool ${candidatesByDomain.size}/${missingCount}, ${remainingRequestCount} request(s) left`);
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       if (message.startsWith('BLOCKED_ACCESS')) throw error; // bad key — abort everything
+      remainingRequestCount -= 1; // a failed attempt still counts against the budget, so it can never loop endlessly
       logError(`[${category}/${definition.subNiche}] "${searchQuery}" failed: ${message}`);
     }
-    if (candidatesByDomain.size >= missingCount * CANDIDATE_POOL_MULTIPLIER) break; // enough to rank; save API cost
+    if (candidatesByDomain.size >= missingCount) break; // quota can be filled — stop querying immediately
     await delay(PLACES_REQUEST_DELAY_MS);
   }
   return [...candidatesByDomain.values()];
@@ -344,8 +366,11 @@ export async function collectTargets(
 }
 
 if (isEntryModule(import.meta.url)) {
-  collectTargets().catch((error: unknown) => {
-    logError(error instanceof Error ? error.message : String(error));
-    process.exitCode = 1;
-  });
+  // Explicit exit: no keep-alive socket or timer may keep the process hanging after the work is done.
+  collectTargets()
+    .then(() => process.exit(0))
+    .catch((error: unknown) => {
+      logError(error instanceof Error ? error.message : String(error));
+      process.exit(1);
+    });
 }

@@ -2,15 +2,19 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 import {
+  ACCESSIBILITY_PANEL_CTA_TERMS,
   ACCESSIBILITY_TRIGGER_TERMS,
   ANALYSIS_FILE_NAME,
+  CART_INDICATOR_TERMS,
   COLOR_GROUPING_MAX_DISTANCE,
   FORM_SUBMIT_TEXTS,
+  MIN_CART_INDICATOR_COUNT,
   MIN_RELIABLE_SECTION_COUNT,
   NON_CONVERSION_CTA_TERMS,
   OUTPUT_DIR,
   REPORT_FILE_PATH,
   SCRAPE_LOG_FILE_PATH,
+  SERVICE_OVERRIDE_TERMS,
   SOCIAL_HOST_FRAGMENTS,
   SUB_NICHE_DEFINITIONS,
   SUMMARY_FILE_PATH,
@@ -107,6 +111,8 @@ interface BenchmarkSummary {
   generatedAt: string;
   siteCount: number;
   isBalancedBySubNiche: boolean;
+  /** Scraped sites left out as stores (Shopify / shopping-cart wording), as `category/domain`. */
+  excludedEcommerceSites: string[];
   scrapeStatusCounts: Record<string, number>;
   categories: CategorySummary[];
 }
@@ -243,7 +249,12 @@ function resolveCtaKind(cta: CallToAction): CtaKind {
 }
 
 /** Same noise rules as the scraper, so that analysis.json files from older runs are cleaned at report time too. */
+function isAccessibilityPanelCta(cta: CallToAction): boolean {
+  return ACCESSIBILITY_PANEL_CTA_TERMS.some((term) => cta.text.includes(term));
+}
+
 function isNoiseCta(cta: CallToAction): boolean {
+  if (isAccessibilityPanelCta(cta)) return true;
   const normalizedText = cta.text.toLowerCase();
   const href = (cta.href ?? '').toLowerCase();
   if (SOCIAL_HOST_FRAGMENTS.some((fragment) => href.includes(fragment))) return true;
@@ -442,11 +453,51 @@ async function readTargetDomains(): Promise<Set<string> | null> {
   }
 }
 
+/** Shopping-cart wording found in CTAs, floating elements or navigation links. */
+function findCartIndicators(analysis: SiteAnalysis): string[] {
+  const visibleTexts = [
+    ...analysis.callsToAction.map((cta) => cta.text),
+    ...analysis.floatingElements.map((element) => element.description),
+    ...analysis.navigation.internalLinks.map((link) => link.text),
+  ];
+  return CART_INDICATOR_TERMS.filter((term) => visibleTexts.some((text) => text.includes(term)));
+}
+
+/** Strong service intent (booking / quote wording) in headings, CTAs, navigation or floating elements. */
+function showsServiceIntent(analysis: SiteAnalysis): boolean {
+  if (analysis.callsToAction.some((cta) => cta.ctaKind === 'Booking' || cta.ctaKind === 'Quote')) return true;
+  const visibleTexts = [
+    ...(analysis.seo.h1 ? [analysis.seo.h1.text] : []),
+    ...analysis.seo.h2Texts,
+    ...analysis.seo.h3Texts,
+    ...analysis.callsToAction.map((cta) => cta.text),
+    ...analysis.floatingElements.map((element) => element.description),
+    ...analysis.navigation.internalLinks.map((link) => link.text),
+  ];
+  return SERVICE_OVERRIDE_TERMS.some((term) => visibleTexts.some((text) => text.includes(term)));
+}
+
+/**
+ * Stores are not local service businesses: Shopify sites, or sites showing shopping-cart wording
+ * (at least MIN_CART_INDICATOR_COUNT distinct phrases). A site with strong service intent is never excluded.
+ */
+function isEcommerceSite(analysis: SiteAnalysis): boolean {
+  if (showsServiceIntent(analysis)) return false;
+  return analysis.features.cmsPlatform === 'Shopify' || findCartIndicators(analysis).length >= MIN_CART_INDICATOR_COUNT;
+}
+
+interface SiteAnalysisSelection {
+  siteAnalyses: SiteAnalysis[];
+  /** Scraped sites left out because they are stores, as `category/domain`. */
+  excludedEcommerceSites: string[];
+}
+
 /**
  * Reads every analysis.json that belongs to a current target and whose latest scrape did not fail
- * (a timed-out scrape could leave a stale file behind in older runs).
+ * (a timed-out scrape could leave a stale file behind in older runs). E-commerce sites are filtered out.
  */
-async function readSiteAnalyses(scrapeLogEntries: ScrapeLogEntry[]): Promise<SiteAnalysis[]> {
+async function readSiteAnalyses(scrapeLogEntries: ScrapeLogEntry[]): Promise<SiteAnalysisSelection> {
+  const excludedEcommerceSites: string[] = [];
   const failedDomains = new Set(scrapeLogEntries.filter((entry) => entry.status === 'Failed').map((entry) => entry.normalizedDomain));
   const targetDomains = await readTargetDomains();
   const siteAnalyses: SiteAnalysis[] = [];
@@ -464,13 +515,17 @@ async function readSiteAnalyses(scrapeLogEntries: ScrapeLogEntry[]): Promise<Sit
         const normalizedDomain = parseResult.data.target.normalizedDomain;
         if (failedDomains.has(normalizedDomain)) continue;
         if (targetDomains && !targetDomains.has(normalizedDomain)) continue;
+        if (isEcommerceSite(parseResult.data)) {
+          excludedEcommerceSites.push(`${category}/${normalizedDomain}`);
+          continue;
+        }
         siteAnalyses.push(parseResult.data);
       } catch {
         // directory without analysis.json (failed scrape) — skip silently
       }
     }
   }
-  return siteAnalyses;
+  return { siteAnalyses, excludedEcommerceSites };
 }
 
 function summarizeScrapeStatuses(scrapeLogEntries: ScrapeLogEntry[]): Record<string, number> {
@@ -628,6 +683,7 @@ function renderReport(benchmarkSummary: BenchmarkSummary): string {
 - **Scrape status:** ${statusLine}
 - **Method:** Google Places (rating ≥ 4.5, ≥ 35 reviews) → Playwright mobile (390×844) DOM analysis + desktop (1440×900) capture.
 - **Sampling:** ${balanceNote}.
+- **Excluded as stores:** ${benchmarkSummary.excludedEcommerceSites.length > 0 ? benchmarkSummary.excludedEcommerceSites.join(', ') : 'none'} (Shopify or shopping-cart wording).
 
 ## Cross-category comparison
 
@@ -644,7 +700,7 @@ export async function generateReport(
   isBalancedBySubNiche: boolean = !process.argv.includes('--all-sites'),
 ): Promise<BenchmarkSummary> {
   const scrapeLogEntries = await readScrapeLog();
-  const siteAnalyses = await readSiteAnalyses(scrapeLogEntries);
+  const { siteAnalyses, excludedEcommerceSites } = await readSiteAnalyses(scrapeLogEntries);
   if (siteAnalyses.length === 0) {
     throw new Error(`NO_DATA: no ${ANALYSIS_FILE_NAME} files found under ${OUTPUT_DIR}. Run "npm run scrape" first.`);
   }
@@ -657,6 +713,7 @@ export async function generateReport(
     generatedAt: toIsoDate(),
     siteCount: categorySummaries.reduce((total, summary) => total + summary.siteCount, 0),
     isBalancedBySubNiche,
+    excludedEcommerceSites,
     scrapeStatusCounts: summarizeScrapeStatuses(scrapeLogEntries),
     categories: categorySummaries,
   };
@@ -668,8 +725,10 @@ export async function generateReport(
 }
 
 if (isEntryModule(import.meta.url)) {
-  generateReport().catch((error: unknown) => {
-    logError(error instanceof Error ? error.message : String(error));
-    process.exitCode = 1;
-  });
+  generateReport()
+    .then(() => process.exit(0))
+    .catch((error: unknown) => {
+      logError(error instanceof Error ? error.message : String(error));
+      process.exit(1);
+    });
 }

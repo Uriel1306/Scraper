@@ -71,7 +71,65 @@ export const EXCLUDED_DOMAINS: readonly string[] = [
   'linkedin.com',
   'twitter.com',
   'x.com',
+  // e-commerce stores and lead-generation portals: not single local service businesses
+  'pro.co.il',
+  'mizugi.co.il',
+  'getmoving.co.il',
+  'tovtoda.co.il',
+  'odemc.co.il',
+  'sdcosmeticsonline.com',
+  'lublinerltd.co.il',
+  'etzd.co.il',
+  'manicure-shop.co.il',
+  'zurdiy.com',
+  // importer / product catalog and a dead (expired) domain found while auditing the saved analyses
+  'azgerbi.com',
+  'keren-kor.com',
+  // timed out twice (2 attempts in each of 2 runs): replaced by another business
+  'nco.co.il',
+  // blocks automated browsers (HTTP 403), so it cannot be analyzed
+  'kolhovala.com',
 ];
+
+/** Business-name fragments of stores and portals; matching places are skipped before they become targets. */
+export const EXCLUDED_NAME_KEYWORDS: readonly string[] = [
+  'מחסן עצים',
+  'חנות',
+  'בשמים',
+  'פורטל',
+  'השוואת מחירים',
+  'ציוד ל',
+  'ריהוט',
+  'טמבוריה',
+];
+
+/** Hard timeout for every Places API request, so a stalled connection can never hang the collector. */
+export const PLACES_REQUEST_TIMEOUT_MS = 10_000;
+/** Places requests allowed per missing quota slot (a request is one results page of one text query). */
+export const MAX_QUERIES_PER_SLOT = 2;
+/** Upper bound for closing the shared browser at the end of a scrape run. */
+export const BROWSER_CLOSE_TIMEOUT_MS = 5_000;
+
+/** UI labels of accessibility-widget panels; never conversion CTAs. */
+export const ACCESSIBILITY_PANEL_CTA_TERMS: readonly string[] = [
+  'מסך מלא',
+  'מקשי קיצור',
+  'ניגודיות',
+  'הגדלת גופן',
+  'הקטנת גופן',
+  'איפוס',
+  'נגישות',
+];
+
+/** Shopping-cart wording: a site showing it is a store, not a local service business. */
+export const CART_INDICATOR_TERMS: readonly string[] = ['עגלת קניות', 'הוסיפי לסל', 'הוסף לסל', 'סל מוצרים', 'לכל המוצרים'];
+/** Distinct cart indicators (in CTAs, floating elements or navigation) that mark a site as a store. */
+export const MIN_CART_INDICATOR_COUNT = 2;
+/**
+ * Service-intent wording in headings, CTAs, navigation or floating elements. A site showing it is a service
+ * business (it merely sells a few products on the side) and is never excluded as a store.
+ */
+export const SERVICE_OVERRIDE_TERMS: readonly string[] = ['קביעת תור', 'הזמן תור', 'זימון תור', 'הצעת מחיר', 'מחירון טיפולים'];
 
 // ---------------------------------------------------------------------------
 // Categories & queries

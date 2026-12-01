@@ -12,6 +12,7 @@ import {
   ACCESSIBILITY_WIDGET_SIGNATURES,
   ANALYSIS_FILE_NAME,
   BOOKING_SIGNATURES,
+  BROWSER_CLOSE_TIMEOUT_MS,
   BROWSER_LOCALE,
   BROWSER_TIMEZONE_ID,
   CHAT_WIDGET_SELECTORS,
@@ -1752,6 +1753,7 @@ export async function scrapeTargets(options: ScrapeOptions = parseScrapeOptions(
     const previousEntry = logEntriesByDomain.get(target.normalizedDomain);
     const hasUsableAnalysis = (await doesFileExist(analysisPath)) && previousEntry?.status !== 'Failed';
     if (!options.shouldForceRescrape && hasUsableAnalysis) {
+      logInfo(`SKIPPED (already analyzed) ${target.category}/${target.normalizedDomain}`);
       if (!previousEntry) updateStatus(target, 'Completed', { errorMessage: 'skipped: analysis.json already exists (use --force)' });
       continue;
     }
@@ -1808,7 +1810,8 @@ export async function scrapeTargets(options: ScrapeOptions = parseScrapeOptions(
       ),
     );
   } finally {
-    await browser.close();
+    // Bounded close: a wedged browser must never keep the process alive (the caller exits explicitly afterwards).
+    await Promise.race([browser.close(), delay(BROWSER_CLOSE_TIMEOUT_MS)]).catch(() => undefined);
   }
 
   const logEntries = [...logEntriesByDomain.values()];
@@ -1819,8 +1822,10 @@ export async function scrapeTargets(options: ScrapeOptions = parseScrapeOptions(
 }
 
 if (isEntryModule(import.meta.url)) {
-  scrapeTargets().catch((error: unknown) => {
-    logError(error instanceof Error ? error.message : String(error));
-    process.exitCode = 1;
-  });
+  scrapeTargets()
+    .then(() => process.exit(0))
+    .catch((error: unknown) => {
+      logError(error instanceof Error ? error.message : String(error));
+      process.exit(1);
+    });
 }

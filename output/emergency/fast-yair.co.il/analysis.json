@@ -1,0 +1,668 @@
+{
+  "target": {
+    "placeId": "ChIJJcbOjhSzAhUR4tFU_xxdvl8",
+    "businessName": "יאיר המהיר- שירותי אינסטלציה",
+    "category": "emergency",
+    "subNiche": "plumbers",
+    "searchQuery": "אינסטלטור בתל אביב",
+    "websiteUri": "https://fast-yair.co.il/",
+    "normalizedDomain": "fast-yair.co.il",
+    "rating": 4.8,
+    "userRatingCount": 184,
+    "formattedAddress": "בר אילן 3, 2, בת ים, 5958103",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.fast-yair.co.il/",
+  "scrapedAt": "2026-12-01T13:23:17.443Z",
+  "scrapeDurationMs": 7530,
+  "seo": {
+    "title": "אינסטלטור בגוש דן והשפלה | יאיר המהיר – 26 שנות ניסיון",
+    "metaDescription": "יאיר יזרעאלסקי, אינסטלטור דור שני: איתור נזילות בלי שבירה מיותרת, פתיחת סתימות, ניאגרה סמויה ושורשים בביוב. 2 ניידות, הגעה תוך חצי שעה עד שעתיים.",
+    "h1": {
+      "text": "אינסטלטור בגוש דן והשפלה תקלה באינסטלציה? יאיר כבר בדרך.",
+      "fontSizePx": 34.3
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "במה אנחנו מטפלים",
+      "סיבות טובות להיעזר בנו",
+      "מה לקוחות כותבים",
+      "מה עושים עד שנגיע אליכם",
+      "מגיעים לכל גוש דן והשפלה",
+      "שאלות שחוזרות אלינו",
+      "תקלה עכשיו? דברו עם יאיר.",
+      "שירותים",
+      "אזורי שירות",
+      "מידע"
+    ],
+    "h3Texts": [
+      "פתיחת סתימות",
+      "איתור נזילות",
+      "תיקון ניאגרה סמויה",
+      "תיקון פיצוצי צנרת",
+      "צילום קווי ביוב",
+      "חיתוך שורשים בביוב",
+      "החלפת צנרת מים וביוב",
+      "התקנת כלים סניטריים",
+      "מגיעים מהר",
+      "מאתרים בלי לשבור סתם",
+      "מסבירים לפני שמתחילים",
+      "עבודה נקייה",
+      "מחיר הוגן",
+      "אחריות על העבודה",
+      "הצפה או פיצוץ צינור",
+      "נזילה מהתקרה או מהקיר",
+      "סתימה בכיור, באסלה או במקלחת",
+      "הניאגרה לא מפסיקה למלא",
+      "אין מים או שהלחץ חלש",
+      "השאירו פרטים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "Plumber",
+      "WebSite",
+      "FAQPage"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "אינסטלטור בגוש דן והשפלה תקלה באינסטלציה? יאיר כבר בדרך.",
+      "topOffsetPx": 107,
+      "heightPx": 688
+    },
+    {
+      "sectionType": "About",
+      "headingText": null,
+      "topOffsetPx": 795,
+      "heightPx": 330
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "במה אנחנו מטפלים",
+      "topOffsetPx": 1177,
+      "heightPx": 1681
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "סיבות טובות להיעזר בנו",
+      "topOffsetPx": 2858,
+      "heightPx": 3805
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מה עושים עד שנגיע אליכם",
+      "topOffsetPx": 6663,
+      "heightPx": 1126
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "מגיעים לכל גוש דן והשפלה",
+      "topOffsetPx": 7789,
+      "heightPx": 954
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות שחוזרות אלינו",
+      "topOffsetPx": 8742,
+      "heightPx": 1135
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "תקלה עכשיו? דברו עם יאיר.",
+      "topOffsetPx": 9877,
+      "heightPx": 1464
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "שירותים",
+      "topOffsetPx": 11342,
+      "heightPx": 1463
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "דלגו לתוכן הראשי",
+      "href": "https://www.fast-yair.co.il/#main",
+      "backgroundColor": "#43026f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "עצירת הטקסט הנע",
+      "href": null,
+      "backgroundColor": "#2a0845",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל הביקורות בגוגל",
+      "href": "https://share.google/svSielkQuLedryRdd",
+      "backgroundColor": null,
+      "textColor": "#43026f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הצפה או פיצוץ",
+      "href": null,
+      "backgroundColor": "#43026f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נזילה מהתקרה",
+      "href": null,
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "סתימה",
+      "href": null,
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניאגרה שלא מפסיקה",
+      "href": null,
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אין מים או לחץ חלש",
+      "href": null,
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שלחו ליאיר תמונה",
+      "href": "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%94%D7%A6%D7%A4%D7%94%20%2F%20%D7%A4%D7%99%D7%A6%D7%95%D7%A5%20%D7%A6%D7%99%D7%A0%D7%95%D7%A8.%20%D7%9E%D7%A6%D7%A8%D7%A3%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%3A",
+      "backgroundColor": "#25d366",
+      "textColor": "#06351b",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "בת ים",
+      "href": "https://www.fast-yair.co.il/areas/bat-yam/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תל אביב-יפו",
+      "href": "https://www.fast-yair.co.il/areas/tel-aviv/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חולון",
+      "href": "https://www.fast-yair.co.il/areas/holon/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ראשון לציון",
+      "href": "https://www.fast-yair.co.il/areas/rishon-lezion/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "רמת גן",
+      "href": "https://www.fast-yair.co.il/areas/ramat-gan/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גבעתיים",
+      "href": "https://www.fast-yair.co.il/areas/givatayim/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קריית אונו",
+      "href": "https://www.fast-yair.co.il/areas/kiryat-ono/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גני תקווה",
+      "href": "https://www.fast-yair.co.il/areas/ganei-tikva/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אור יהודה",
+      "href": "https://www.fast-yair.co.il/areas/or-yehuda/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "יהוד",
+      "href": "https://www.fast-yair.co.il/areas/yehud/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באר יעקב",
+      "href": "https://www.fast-yair.co.il/areas/beer-yaakov/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נס ציונה",
+      "href": "https://www.fast-yair.co.il/areas/ness-ziona/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "רחובות",
+      "href": "https://www.fast-yair.co.il/areas/rehovot/",
+      "backgroundColor": "#fbf9f6",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "התקשרו ונבדוק",
+      "href": "tel:054-930-3568",
+      "backgroundColor": null,
+      "textColor": "#43026f",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "התקשרו ליאיר",
+      "href": "tel:054-930-3568",
+      "backgroundColor": null,
+      "textColor": "#43026f",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "חייגו 054-930-3568",
+      "href": "tel:054-930-3568",
+      "backgroundColor": "#ff7a00",
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ ליאיר",
+      "href": "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%AA%D7%A7%D7%9C%D7%94.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%A9%D7%AA%D7%97%D7%96%D7%95%D7%A8%20%D7%90%D7%9C%D7%99%D7%99.",
+      "backgroundColor": "#25d366",
+      "textColor": "#06351b",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "שליחת הפרטים ליאיר",
+      "href": null,
+      "backgroundColor": "#43026f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "054-930-3568",
+      "href": "tel:054-930-3568",
+      "backgroundColor": null,
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ 052-859-2986",
+      "href": "https://wa.me/972528592986",
+      "backgroundColor": null,
+      "textColor": "#2a0845",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חייגו ליאיר",
+      "href": "tel:054-930-3568",
+      "backgroundColor": "#ff7a00",
+      "textColor": "#2a0845",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%AA%D7%A7%D7%9C%D7%94.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%A9%D7%AA%D7%97%D7%96%D7%95%D7%A8%20%D7%90%D7%9C%D7%99%D7%99.",
+      "backgroundColor": "#25d366",
+      "textColor": "#06351b",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "חייגו ליאיר וואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:054-930-3568",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0549303568",
+      "0528592986"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%AA%D7%A7%D7%9C%D7%94.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%A9%D7%AA%D7%97%D7%96%D7%95%D7%A8%20%D7%90%D7%9C%D7%99%D7%99.",
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8.%20%D7%9E%D7%A6%D7%A8%D7%A3%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%A9%D7%9C%20%D7%94%D7%AA%D7%A7%D7%9C%D7%94%3A",
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%94%D7%A6%D7%A4%D7%94%20%2F%20%D7%A4%D7%99%D7%A6%D7%95%D7%A5%20%D7%A6%D7%99%D7%A0%D7%95%D7%A8.%20%D7%9E%D7%A6%D7%A8%D7%A3%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%3A",
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A0%D7%96%D7%99%D7%9C%D7%94%20%D7%9E%D7%94%D7%AA%D7%A7%D7%A8%D7%94%20%2F%20%D7%9E%D7%94%D7%A7%D7%99%D7%A8.%20%D7%9E%D7%A6%D7%A8%D7%A3%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%3A",
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A1%D7%AA%D7%99%D7%9E%D7%94.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A2%D7%96%D7%A8%D7%94.",
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%94%D7%A0%D7%99%D7%90%D7%92%D7%A8%D7%94%20%D7%9C%D7%90%20%D7%9E%D7%A4%D7%A1%D7%99%D7%A7%D7%94%20%D7%9C%D7%9E%D7%9C%D7%90.%20%D7%9E%D7%A6%D7%A8%D7%A3%20%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%A9%D7%9C%20%D7%94%D7%9C%D7%97%D7%A6%D7%A0%D7%99%D7%9D%3A",
+      "https://wa.me/972528592986?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%90%D7%99%D7%A8%2C%20%D7%90%D7%99%D7%9F%20%D7%9C%D7%99%20%D7%9E%D7%99%D7%9D%20%2F%20%D7%99%D7%A9%20%D7%9C%D7%97%D7%A5%20%D7%9E%D7%99%D7%9D%20%D7%97%D7%9C%D7%A9.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A2%D7%96%D7%A8%D7%94.",
+      "https://wa.me/972528592986"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 8,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 5,
+        "fieldTypes": [
+          "text",
+          "text",
+          "tel",
+          "select",
+          "textarea"
+        ],
+        "placeholders": [
+          "אתר",
+          "שם",
+          "טלפון",
+          "עיר",
+          "מה קרה? (לא חובה)"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#fbf9f6",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#1f1530",
+    "primaryCtaBackgroundColor": "#ff7a00",
+    "headingFontFamilies": [
+      "Assistant",
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Rubik"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "שירותים",
+        "href": "https://www.fast-yair.co.il/#services",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://www.fast-yair.co.il/#areas",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.fast-yair.co.il/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "מדריכים",
+        "href": "https://www.fast-yair.co.il/guides/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.fast-yair.co.il/#contact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "פתיחת סתימות",
+        "href": "https://www.fast-yair.co.il/services/drain-unclogging/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "איתור נזילות",
+        "href": "https://www.fast-yair.co.il/services/leak-detection/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תיקון ניאגרה סמויה",
+        "href": "https://www.fast-yair.co.il/services/concealed-cistern-repair/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תיקון פיצוצי צנרת",
+        "href": "https://www.fast-yair.co.il/services/burst-pipe-repair/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "צילום קווי ביוב",
+        "href": "https://www.fast-yair.co.il/services/sewer-camera-inspection/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "חיתוך שורשים בביוב",
+        "href": "https://www.fast-yair.co.il/services/root-cutting/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "החלפת צנרת מים וביוב",
+        "href": "https://www.fast-yair.co.il/services/pipe-replacement/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "התקנת כלים סניטריים",
+        "href": "https://www.fast-yair.co.il/services/sanitary-installation/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תל אביב-יפו",
+        "href": "https://www.fast-yair.co.il/areas/tel-aviv/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "רמת גן",
+        "href": "https://www.fast-yair.co.il/areas/ramat-gan/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "גבעתיים",
+        "href": "https://www.fast-yair.co.il/areas/givatayim/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "ראשון לציון",
+        "href": "https://www.fast-yair.co.il/areas/rishon-lezion/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "חולון",
+        "href": "https://www.fast-yair.co.il/areas/holon/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "בת ים",
+        "href": "https://www.fast-yair.co.il/areas/bat-yam/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "באר יעקב",
+        "href": "https://www.fast-yair.co.il/areas/beer-yaakov/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "קריית אונו",
+        "href": "https://www.fast-yair.co.il/areas/kiryat-ono/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "גני תקווה",
+        "href": "https://www.fast-yair.co.il/areas/ganei-tikva/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "אור יהודה",
+        "href": "https://www.fast-yair.co.il/areas/or-yehuda/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "יהוד",
+        "href": "https://www.fast-yair.co.il/areas/yehud/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "רחובות",
+        "href": "https://www.fast-yair.co.il/areas/rehovot/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "נס ציונה",
+        "href": "https://www.fast-yair.co.il/areas/ness-ziona/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "אודות יאיר",
+        "href": "https://www.fast-yair.co.il/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://www.fast-yair.co.il/accessibility/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "תקנון האתר",
+        "href": "https://www.fast-yair.co.il/terms/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://www.fast-yair.co.il/privacy/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "אזורי שירות",
+      "אודות",
+      "צור קשר",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 34,
+    "slugs": [
+      "/",
+      "/about",
+      "/accessibility",
+      "/areas/bat-yam",
+      "/areas/beer-yaakov",
+      "/areas/ganei-tikva",
+      "/areas/givatayim",
+      "/areas/holon",
+      "/areas/kiryat-ono",
+      "/areas/ness-ziona",
+      "/areas/or-yehuda",
+      "/areas/ramat-gan",
+      "/areas/rehovot",
+      "/areas/rishon-lezion",
+      "/areas/tel-aviv",
+      "/areas/yehud",
+      "/guides",
+      "/guides/burst-pipe-shared-building",
+      "/guides/ceiling-leak-from-neighbor",
+      "/guides/drain-cleaning-chemicals",
+      "/guides/water-leak-refund",
+      "/privacy",
+      "/services/burst-pipe-repair",
+      "/services/concealed-cistern-repair",
+      "/services/concealed-cistern-repair/geberit",
+      "/services/concealed-cistern-repair/grohe",
+      "/services/concealed-cistern-repair/plasson",
+      "/services/drain-unclogging",
+      "/services/leak-detection",
+      "/services/pipe-replacement",
+      "/services/root-cutting",
+      "/services/sanitary-installation",
+      "/services/sewer-camera-inspection",
+      "/terms"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/fast-yair.co.il/mobile_fold.png",
+    "mobileFull": "emergency/fast-yair.co.il/mobile_full.png",
+    "desktopFold": "emergency/fast-yair.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 12873
+}

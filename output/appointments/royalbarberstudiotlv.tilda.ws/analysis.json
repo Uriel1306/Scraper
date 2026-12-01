@@ -1,0 +1,152 @@
+{
+  "target": {
+    "placeId": "ChIJdZa5yFFLHRURrFe1aY8cE0k",
+    "businessName": "Royal Barber Studio - רויאל מספרה",
+    "category": "appointments",
+    "subNiche": "barbers",
+    "searchQuery": "מספרת גברים בתל אביב",
+    "websiteUri": "http://royalbarberstudiotlv.tilda.ws/",
+    "normalizedDomain": "royalbarberstudiotlv.tilda.ws",
+    "rating": 5,
+    "userRatingCount": 833,
+    "formattedAddress": "שדרות מסריק 21, תל אביב-יפו, 6437516",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "http://royalbarberstudiotlv.tilda.ws/",
+  "scrapedAt": "2026-12-01T13:24:27.008Z",
+  "scrapeDurationMs": 5848,
+  "seo": {
+    "title": "Barbershop",
+    "metaDescription": "A homepage for a barber shop or beauty salon.",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 372
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 372,
+      "heightPx": 1786
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": null,
+      "topOffsetPx": 2260,
+      "heightPx": 1972
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 4769,
+      "heightPx": 2871
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "Book an appointment",
+      "href": "https://calmark.io/p/4jOXI?fbclid=PAAaY02f8DCaD84NPBCLdGO76lN2hnfo3i8-vDcdQVGh4v5idaFVYJa3X89iE_aem_AUnEECsxAcCahSWg62jYXa-YmoXGE3B-GfIENaaL1DAI99LedZ8zlJS6Z27rV6IfjgU",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "+972 50 456 0510",
+      "href": "tel:+972 50 456 0510",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Book an appointment",
+      "href": "https://calmark.io/p/4jOXI?fbclid=PAAabuF3BYNVcQ63b1aKCiFEUGY8YEBxaqDkhCdzvWq_B75DkmWuxquNVXxkM_aem_AUnrzdoT6xGbhPyRR9PF_WT-smzmDmrqZAECBTjm2B61RksxWIKsNI4AU8YYggGYd9U",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "Create a website",
+      "href": "https://tilda.cc/registration/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [],
+  "contacts": {
+    "phoneNumbers": [
+      "0504560510"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 2,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#fcfbf7",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#000000",
+    "headingFontFamilies": [],
+    "bodyFontFamilies": [
+      "Times New Roman",
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "Times New Roman",
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 1,
+    "slugs": [
+      "/"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/royalbarberstudiotlv.tilda.ws/mobile_fold.png",
+    "mobileFull": "appointments/royalbarberstudiotlv.tilda.ws/mobile_full.png",
+    "desktopFold": "appointments/royalbarberstudiotlv.tilda.ws/desktop_fold.png"
+  },
+  "pageHeightPx": 7730
+}

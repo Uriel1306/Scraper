@@ -1,0 +1,306 @@
+{
+  "target": {
+    "placeId": "ChIJq9HK5bxLHRURdSqYIoc88xA",
+    "businessName": "Adis place- עדי בוטיק קוסמטיקאית והסרת שיער בלייזר תל אביב",
+    "category": "appointments",
+    "subNiche": "cosmeticians",
+    "searchQuery": "קוסמטיקאית בתל אביב",
+    "websiteUri": "https://adisplace.co.il/",
+    "normalizedDomain": "adisplace.co.il",
+    "rating": 5,
+    "userRatingCount": 201,
+    "formattedAddress": "ארלוזורוב 62, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://adisplace.co.il/",
+  "scrapedAt": "2026-12-01T13:24:45.704Z",
+  "scrapeDurationMs": 11858,
+  "seo": {
+    "title": "עדי - בוטיק קוסמטיקה והסרת שיער - Adi's Place",
+    "metaDescription": "המקום לנשים, גברים וכל מי שרוצה למצוא רגע של שקט בתוך השגרה העמוסה. המקום לטיפולי – מניקור, לק ג'ל, הסרת שיער בלייזרוטיפולי פנים.",
+    "h1": {
+      "text": "Adi's Place",
+      "fontSizePx": 75
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "COSMETICS | LASER | NAILS",
+      "בוטיק קוסמטיקה ואסתטיקה בתל אביב",
+      "המטופלים שלי מספרים",
+      "שירותים שניתן לקבל בבוטיק",
+      "מוצרי BIOPEPTIX",
+      "למה דווקא אצלי?",
+      "מתוך האינסטגרם שלי",
+      "איך קובעים תור?"
+    ],
+    "h3Texts": [
+      "להיראות, להרגיש ולקבל את הכי טוב",
+      "הסרת שיער",
+      "מיצוק פנים",
+      "טיפולי פנים",
+      "סלון יופי",
+      "טיפוח הגבר",
+      "נעים להכיר, אני עדי",
+      "איכות",
+      "אמינות",
+      "שירות אישי",
+      "מקסימום פינוק"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "Adi's Place",
+      "topOffsetPx": 38,
+      "heightPx": 987
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נעים להכיר, אני עדי",
+      "topOffsetPx": 1085,
+      "heightPx": 1290
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "המטופלים שלי מספרים",
+      "topOffsetPx": 2375,
+      "heightPx": 804
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותים שניתן לקבל בבוטיק",
+      "topOffsetPx": 3219,
+      "heightPx": 80
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 3368,
+      "heightPx": 5260
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "למה דווקא אצלי?",
+      "topOffsetPx": 8709,
+      "heightPx": 1833
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מתוך האינסטגרם שלי",
+      "topOffsetPx": 10543,
+      "heightPx": 568
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "איך קובעים תור?",
+      "topOffsetPx": 11111,
+      "heightPx": 1209
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 12320,
+      "heightPx": 134
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "054-301-1103",
+      "href": "tel:0543011103",
+      "backgroundColor": null,
+      "textColor": "#ffc100",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "ארלוזרוב 62, תל אביב",
+      "href": "https://maps.app.goo.gl/qesBUNS91exVTakg6",
+      "backgroundColor": null,
+      "textColor": "#ffc100",
+      "isAboveTheFold": true,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "השירותים שלנו >>",
+      "href": "https://adisplace.co.il/#services",
+      "backgroundColor": "#f8c6bb",
+      "textColor": "#111111",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נשמע מעולה, בואי נדבר >>",
+      "href": "https://adisplace.co.il/#contact",
+      "backgroundColor": "#f8c6bb",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למידע נוסף >>",
+      "href": "https://adisplace.co.il/#contact",
+      "backgroundColor": "#f8c6bb",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למידע נוסף ויצירת קשר >>",
+      "href": "https://adisplace.co.il/#contact",
+      "backgroundColor": "#f8c6bb",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "054-301-1103",
+      "href": "tel:054-301-1103%20",
+      "backgroundColor": null,
+      "textColor": "#ffc100",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Google-plus-g",
+      "href": null,
+      "backgroundColor": "#f8c6bb",
+      "textColor": "#ffc100",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "צרו קשר",
+      "href": "tel:0543011103",
+      "backgroundColor": null,
+      "textColor": "#29293a",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [],
+  "contacts": {
+    "phoneNumbers": [
+      "0543011103"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972543011103%20",
+      "https://api.whatsapp.com/send?phone=+972543011103",
+      "https://api.whatsapp.com/send?phone=972543011103"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://maps.app.goo.gl/qesBUNS91exVTakg6"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 29,
+    "totalImageCount": 39,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "checkbox"
+        ],
+        "placeholders": [
+          "ישראלה ישראלי",
+          "05X-XXXXXXX",
+          "אני מאשר/ת כי קראתי והבנתי את תקנון ומדיניות הפרטיות של האתר, ואני מסכים/ה לשמירת הפרטים שמסרתי לצורך יצירת קשר, טיפול בפנייה, ושליחת מידע בהתאם לחוק."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#ffe8e3",
+    "primaryTextColor": "#111111",
+    "primaryCtaBackgroundColor": "#f8c6bb",
+    "headingFontFamilies": [
+      "Pixie Ring Regular",
+      "Open Sans",
+      "Open Sans Hebrew Condensed",
+      "levin"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans Hebrew Condensed",
+      "Assistant",
+      "arial",
+      "Open Sans"
+    ],
+    "fontFamilies": [
+      "Pixie Ring Regular",
+      "Open Sans",
+      "Open Sans Hebrew Condensed",
+      "levin",
+      "Assistant",
+      "arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דלג לתוכן ראשי",
+        "href": "https://adisplace.co.il/#ua_area_main",
+        "pageCategory": null
+      },
+      {
+        "text": "סליידים",
+        "href": "https://adisplace.co.il/#ua_area_region",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 12,
+    "slugs": [
+      "/",
+      "/thankyou",
+      "/negishut",
+      "/מדיניות-הפרטיות",
+      "/toda",
+      "/lp-laser-hair-removal",
+      "/hair_removal_vectus_intimic_areas_v4",
+      "/hair_removal_vectus_general_v4",
+      "/hair_removal_vectus_intimic_areas_v5",
+      "/hair_removal_vectus_general_v5",
+      "/hair_removal_vectus_general_v6",
+      "/hair_removal_vectus_oppositehair_v4"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/adisplace.co.il/mobile_fold.png",
+    "mobileFull": "appointments/adisplace.co.il/mobile_full.png",
+    "desktopFold": "appointments/adisplace.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 12454
+}

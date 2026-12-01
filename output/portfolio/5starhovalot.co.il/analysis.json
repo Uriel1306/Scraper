@@ -1,0 +1,607 @@
+{
+  "target": {
+    "placeId": "ChIJJTVuLb20AhUR_NdcrBM47zA",
+    "businessName": "הובלות 5 כוכבים, אריזה הובלה אחסנה ומנוף",
+    "category": "portfolio",
+    "subNiche": "moving-companies",
+    "searchQuery": "חברת הובלות בתל אביב",
+    "websiteUri": "https://www.5starhovalot.co.il/",
+    "normalizedDomain": "5starhovalot.co.il",
+    "rating": 4.9,
+    "userRatingCount": 242,
+    "formattedAddress": "יובל נאמן 11, תל אביב-יפו, 6967155",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.5starhovalot.co.il/",
+  "scrapedAt": "2026-12-01T13:26:34.207Z",
+  "scrapeDurationMs": 11863,
+  "seo": {
+    "title": "חברת הובלות 5 כוכבים 🛎️ | הובלת דירות, משרדים ושירותי מנוף",
+    "metaDescription": "חברת הובלות 5 כוכבים - ניסיון משנת 2007 בהובלת דירות ומשרדים, שירותי אריזה, מנוף ואחסון. ספק מורשה של משרד הביטחון. חייגו: 3175*",
+    "h1": {
+      "text": "הובלות 5 כוכבים – חברת הובלות דירות ומשרדים המובילה במרכז!",
+      "fontSizePx": 18
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "גופים מובילים סומכים על הובלות 5 כוכבים",
+      "הובלות 5 כוכבים – זמינים כל ימות השבוע, 08:00–20:00",
+      "מדריכים למעבר דירה: טיפ למובילים, אריזה, פירוק וביטוח",
+      "הכירו את הבעלים של הובלות 5 כוכבים",
+      "3 סיבות למה לבחור ב-5 כוכבים כחברת ההובלות שלכם:",
+      "כיצד לבחור חברת הובלות?",
+      "חברת הובלות 5 כוכבים – שירותי הובלה בישראל",
+      "ניסיון מאז 2007 במשימות הובלה מורכבות",
+      "איך נראה יום עבודה של סבל בהובלות 5 כוכבים?",
+      "למה חשוב לבחור חברת הובלות מומלצת?",
+      "חברת הובלות מומלצת – למה הניסיון שלנו הוא השקט הנפשי שלך?",
+      "שאלות נפוצות"
+    ],
+    "h3Texts": [
+      "כמה טיפ נותנים למובילים?",
+      "צ’ק ליסט למעבר דירה",
+      "אריזה והובלה",
+      "פירוק והרכבת רהיטים",
+      "ביטוח הובלה למעבר דירה",
+      "ותק וניסיון:",
+      "נציג מטעם חברת הובלות:",
+      "שאלות מומלצות לחברת הובלות:",
+      "פרטים אחרונים לקראת החלטה:",
+      "טיפ למובילים בסיום עבודה – כן או לא?",
+      "הלו”ז של סבל בחברת 5 כוכבים נראה בערך כך:",
+      "שעת סיום עבודה:",
+      "חברת הובלה עם טעם טוב:",
+      "השירותים שלנו",
+      "ניווט מהיר",
+      "שירותי הובלות",
+      "אזורי שירות מרכזיים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "MovingCompany",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "הובלות 5 כוכבים – חברת הובלות דירות ומשרדים המובילה במרכז!",
+      "topOffsetPx": 0,
+      "heightPx": 14756
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "שלח לי הצעת מחיר →",
+      "href": null,
+      "backgroundColor": "#3495c8",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "לצפייה במכתב ההמלצה המלא",
+      "href": "https://www.5starhovalot.co.il/wp-content/uploads/2020/03/hamlazot_electra.jpg",
+      "backgroundColor": "#ffffff",
+      "textColor": "#134da5",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לצפייה במכתב ההמלצה המלא",
+      "href": "https://www.5starhovalot.co.il/wp-content/uploads/2020/03/hamlazot_iryat_hulon_croped.jpg",
+      "backgroundColor": "#ffffff",
+      "textColor": "#134da5",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לצפייה במכתב ההמלצה המלא",
+      "href": "https://www.5starhovalot.co.il/wp-content/uploads/2020/03/hamlaza_misrad_habriut.jpg",
+      "backgroundColor": "#ffffff",
+      "textColor": "#134da5",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "3175*",
+      "href": "tel:*3175",
+      "backgroundColor": null,
+      "textColor": "#5f6368",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "חייגו אל הובלות חמישה כוכבים",
+      "href": "tel://*3175",
+      "backgroundColor": null,
+      "textColor": "#134da5",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel://*3175",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    },
+    {
+      "description": "div#ht-ctc-chat",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "*3175"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://maps.google.com/?cid=3526098690401687548"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [
+      "UserWay",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 23,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "date"
+        ],
+        "placeholders": [
+          "שם:",
+          "טלפון:",
+          "תאריך הובלה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      },
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email"
+        ],
+        "placeholders": [
+          "שם:",
+          "טלפון:",
+          "דוא\"ל"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#7a7a7a",
+    "primaryCtaBackgroundColor": "#3495c8",
+    "headingFontFamilies": [
+      "almoni-dl"
+    ],
+    "bodyFontFamilies": [
+      "almoni-dl",
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "almoni-dl",
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "תפריט",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://www.5starhovalot.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות משרדים",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%9E%D7%A9%D7%A8%D7%93%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי הובלות",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אריזה והובלה",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%94%D7%95%D7%91%D7%9C%D7%94-%D7%95%D7%90%D7%A8%D7%99%D7%96%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלת דירה",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%94%D7%95%D7%91%D7%9C%D7%AA-%D7%93%D7%99%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות מנוף",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%9E%D7%A0%D7%95%D7%A3/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות סטודנטים",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://www.5starhovalot.co.il/category/%d7%90%d7%96%d7%95%d7%a8%d7%99-%d7%a9%d7%99%d7%a8%d7%95%d7%aa/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "הובלות במרכז",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%9E%D7%A8%D7%9B%D7%96/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בחולון",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%97%D7%95%D7%9C%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בראשון לציון",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בכפר סבא",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%9B%D7%A4%D7%A8-%D7%A1%D7%91%D7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות ברחובות",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות ברמת גן",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%A8%D7%9E%D7%AA-%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות במודיעין",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בתל אביב",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בהרצליה",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בשרון",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%A9%D7%A8%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בנתניה",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%A0%D7%AA%D7%A0%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות באשדוד",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בחדרה",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%97%D7%93%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות בירושלים",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA-%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותים נוספים",
+        "href": "https://www.5starhovalot.co.il/#",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "פינוי דירה",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%93%D7%99%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אריזת דירה",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%90%D7%A8%D7%99%D7%96%D7%AA-%D7%93%D7%99%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אחסון תכולת דירה",
+        "href": "https://www.5starhovalot.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%94%d7%97%d7%91%d7%a8%d7%94/%d7%90%d7%97%d7%a1%d7%95%d7%9f-%d7%aa%d7%9b%d7%95%d7%9c%d7%aa-%d7%93%d7%99%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון אחרי שיפוץ",
+        "href": "https://www.5starhovalot.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%90%D7%97%D7%A8%D7%99-%D7%A9%D7%99%D7%A4%D7%95%D7%A5/",
+        "pageCategory": null
+      },
+      {
+        "text": "מידע שימושי",
+        "href": "https://www.5starhovalot.co.il/category/%d7%9e%d7%99%d7%93%d7%a2-%d7%a9%d7%99%d7%9e%d7%95%d7%a9%d7%99-%d7%95%d7%9e%d7%93%d7%a8%d7%99%d7%9b%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות 5 כוכבים",
+        "href": "https://www.5starhovalot.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "ממליצים",
+        "href": "https://www.5starhovalot.co.il/%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA-%D7%A2%D7%9C%D7%99%D7%A0%D7%95/",
+        "pageCategory": "אודות"
+      }
+    ],
+    "pageCategories": [
+      "אזורי שירות",
+      "שירותים",
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 131,
+    "slugs": [
+      "/כיצד-לבצע-הובלת-משרד-בקלות-וביעילות",
+      "/כיצד-להימנע-מהברזות-של-חברות-הובלה",
+      "/אריזה-הובלה-ופריקה-חבילת-הכל-כלול",
+      "/כיצד-לבחור-חברת-הובלות",
+      "/מהו-ביטוח-הובלות",
+      "/באילו-חודשים-מומלץ-להזמין-הובלה",
+      "/הובלות-מנוף-איך-זה-עובד",
+      "/כמה-עולה-שירותי-פירוק-והרכבה-של-רהיטים",
+      "/איך-להתארגן-לקראת-מעבר-לחול",
+      "/מתי-כדאי-לבצע-אחסון-תכולת-דירה",
+      "/מתי-כדאי-להשתמש-במנוף-הרמה",
+      "/דגשים-להובלת-רהיטים-בהתאמה-אישית",
+      "/דברים-יקרי-ערך-באחסון-תכולת-דירה",
+      "/איך-לבחור-שירות-אחסון-תכולת-דירה",
+      "/הובלות-בפרדס-חנה",
+      "/הובלות-בשפלה",
+      "/הובלות-בראש-העין",
+      "/הובלות-בנשר",
+      "/הובלות-בנצרת-עילית",
+      "/הובלות-בנס-ציונה",
+      "/הובלות-בלוד",
+      "/הובלות-בפתח-תקווה",
+      "/החשיבות-של-בחירת-מוביל-טוב-במעבר-דירה",
+      "/אזורים-נוספים",
+      "/הובלות-בגדרה",
+      "/הובלות-בגן-יבנה",
+      "/הובלות-בכפר-יונה",
+      "/מנוף-להעברת-דירה",
+      "/הובלת-תכולת-דירות-באופן-אחראי",
+      "/לקראת-הקיץ-10-טיפים-למעבר-דירה-קל-ונעים",
+      "/הובלות-דירה-בצורה-הנוחה-ביותר",
+      "/מתי-כדאי-להזמין-שירות-אריזה-והובלה",
+      "/שילוח-בינלאומי-טיפים-להובלה-מעבר-לים",
+      "/טעויות-נפוצות-בהובלה-ודרכי-התמודדות",
+      "/הובלות-של-משרדים-וציוד-יקר-ערך",
+      "/הובלת-משרדים-ברמת-חמישה-כוכבים",
+      "/הובלת-משרד-מחיר",
+      "/אריזה-לפני-הובלה-לקוח-מרוצה",
+      "/טעויות-נפוצות-במעבר-דירה",
+      "/פינוי-דירה-תל-אביב",
+      "/כמה-טיפ-להשאיר-למובילים",
+      "/צק-ליסט-למעבר-דירה",
+      "/כיצד-לארוז-דירה-המדריך",
+      "/שירותי-אחסנה-במרכז",
+      "/שירותי-הובלה-כולל-מנוף-הרמה-תל-אביב",
+      "/מהו-המחיר-להובלות-מנוף",
+      "/איך-למצוא-מחיר-זול-להובלות",
+      "/temporary-storage",
+      "/אחסון-תכולת-דירה-מחיר",
+      "/packaging-company-for-moving-house",
+      "/storage-units-for-rent",
+      "/long-term-storage-service-is-a-perfect-solution",
+      "/storage-services-in-the-center",
+      "/הובלות-בגבעתיים",
+      "/עוברים-דירה-זמן-טוב-לנקות-את-הריהוט",
+      "/המדריך-המלא-לאריזת-דירה-טיפים-מקצועיי",
+      "/שמירת-חפצים-פתרון-מושלם-בתקופות-מעבר",
+      "/מתי-כדאי-לבצע-הובלת-משרד-ואיך",
+      "/במי-לבטוח-כשמעבירים-משרד",
+      "/כיצד-מעבירים-משרד-בלי-לפגוע-בעבודה-השו",
+      "/apartment-packaging",
+      "/הובלות-בראשון-לציון",
+      "/הובלות-ברחובות",
+      "/הובלות-ברמת-גן",
+      "/הובלות-בהרצליה",
+      "/ייקח-לך-10-דקות-לכל-היותר-כדי-להתחיל-בשי",
+      "/מדריך-אריזת-דירה-או-משרד-בדרך-הנוחה-והק",
+      "/איך-מוצאים-חברת-הובלה-מומלצת",
+      "/איך-לארוז-נכון-למעבר-דירה",
+      "/הובלות-בכפר-סבא",
+      "/הובלות-בחולון",
+      "/הובלות-ברמלה",
+      "/הובלה-של-הרגע-האחרון",
+      "/הובלה-עשה-זאת-בעצמך",
+      "/הובלת-דירות-בצורה-בטוחה",
+      "/הובלות-בתל-אביב",
+      "/הובלות-בשרון",
+      "/הובלות-בנתניה",
+      "/הובלות-במודיעין",
+      "/הובלות-בירושלים",
+      "/הובלות-בחדרה",
+      "/הובלות-באשדוד",
+      "/הובלות-במרכז",
+      "/",
+      "/שירותי-החברה/הובלות-מנוף/מנוף-הרמה-לגובה-צור-קשר",
+      "/הובלות-משרדים/הובלות-משרדים-בדרום",
+      "/שירותי-החברה/ניקיון-אחרי-שיפוץ",
+      "/שירותי-החברה/הובלת-רהיטים/עבודות-נגרות",
+      "/מגוון-שירותי-הובלות-החל-מ-300-שח-הובלות-ח/פריקה-וטעינת-מכולות",
+      "/שירותי-החברה/הובלת-דירה",
+      "/שירותי-החברה/הובלה-ואריזה/אריזה-והובלה-בתל-אביב",
+      "/שירותי-החברה/הובלת-דירה/איך-קובעים-מחיר-הובלת-דירה",
+      "/הצהרת-נגישות",
+      "/הובלות-משרדים/הובלות-משרדים-במרכז",
+      "/הובלות-משרדים/הובלות-משרדים-בתל-אביב",
+      "/הובלות-משרדים/הובלות-משרדים-ברמת-גן",
+      "/הובלות-משרדים/הובלות-משרדים-בפתח-תקווה",
+      "/הובלות-משרדים/הובלות-משרדים-ברמלה",
+      "/הובלות-משרדים/הובלות-משרדים-במרכז/הובלות-משרדים-ברחובות",
+      "/הובלות-משרדים/הובלות-משרדים-בשרון",
+      "/המלצות-עלינו",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז",
+      "/שירותי-החברה/פינוי-דירה",
+      "/הובלות-משרדים",
+      "/שירותי-החברה/הובלות-מנוף",
+      "/מחירון-הובלות",
+      "/צור-קשר",
+      "/שירותי-החברה/הובלה-ואריזה",
+      "/שירותי-החברה/אחסון-תכולת-דירה",
+      "/שירותי-החברה",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-בראשון-לציון",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-ברמלה",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-ברמת-גן",
+      "/מגוון-שירותי-הובלות-החל-מ-300-שח-הובלות-ח/הובלה-ואריזה/אריזה-והובלה-באשקלון",
+      "/מגוון-שירותי-הובלות-החל-מ-300-שח-הובלות-ח/הובלה-ואריזה/אריזה-והובלה-בירושלים",
+      "/הובלות-משרדים/הובלות-משרדים-באשדוד",
+      "/הובלות-משרדים/הובלות-משרדים-בנתניה",
+      "/הובלות-משרדים/הובלות-משרדים-באשקלון",
+      "/הובלות-משרדים/הובלות-משרדים-בירושלים",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-ביבנה",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-באשקלון",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-בתל-אביב",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-ברחובות",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-בנתניה",
+      "/שירותי-החברה/הובלת-דירה/הובלת-דירה-במרכז/הובלת-דירה-בפתח-תקווה",
+      "/שירותי-החברה/הובלות-סטודנטים",
+      "/מגוון-שירותי-הובלות-החל-מ-300-שח-הובלות-ח/הובלת-רהיטים",
+      "/אודות",
+      "/שירותי-החברה/אריזת-דירה",
+      "/category/אזורי-הובלה-נוספים",
+      "/category/מידע-שימושי-ומדריכים"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/5starhovalot.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/5starhovalot.co.il/mobile_full.png",
+    "desktopFold": "portfolio/5starhovalot.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 14756
+}

@@ -1,0 +1,2 @@
+2026-12-01T13:23:28.790Z | emergency/termo.co.il | TIMEOUT_ERROR | attempts=2 | page.goto: Timeout 15000ms exceeded.
+2026-12-01T13:25:06.070Z | appointments/mayleebeauty.co.il | UNKNOWN_ERROR | attempts=1 | page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot

@@ -1,0 +1,197 @@
+{
+  "target": {
+    "placeId": "ChIJDW4zkgNLHRURcOxAZ1L0Ams",
+    "businessName": "מכון יופי וטיפוח במרכז תל אביב | סלון מניקור פדיקור לציפורניים | לק ג'ל",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בתל אביב",
+    "websiteUri": "https://emi-lee-beauty-salon.com/",
+    "normalizedDomain": "emi-lee-beauty-salon.com",
+    "rating": 4.6,
+    "userRatingCount": 125,
+    "formattedAddress": "פינת, Frug St 18, Tel Aviv-Yafo, 6341718",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://emi-lee-beauty-salon.com/",
+  "scrapedAt": "2026-12-01T13:25:02.214Z",
+  "scrapeDurationMs": 8255,
+  "seo": {
+    "title": "מניקור ולק ג'ל בתל אביב | EMI LEE Beauty Salon",
+    "metaDescription": "מניקור תל אביב, פדיקור תל אביב, לק ג'ל תל אביב, בניית ציפורניים תל אביב, סלון ציפורניים תל אביב",
+    "h1": {
+      "text": "מניקור, פדיקור ולק ג׳ל בתל אביב | EMI LEE BEAUTY SALON",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "מניקור, פדיקור ובניית ציפורניים בג'ל בתל אביב"
+    ],
+    "h3Texts": [
+      "מניקור מקצועי בתל אביב",
+      "פדיקור מקצועי בתל אביב",
+      "בניית ציפורניים ועיצוב בג'ל",
+      "הסרת שיער בלייזר בתל אביב",
+      "Our works"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "BeautySalon"
+    ],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "מניקור, פדיקור ולק ג׳ל בתל אביב | EMI LEE BEAUTY SALON",
+      "topOffsetPx": 64,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 908,
+      "heightPx": 2836
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 3744,
+      "heightPx": 454
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 4198,
+      "heightPx": 307
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "להתקשר עכשיו",
+      "href": "tel:+972534809229",
+      "backgroundColor": "#1a73e8",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "דברי איתי בוואטסאפ",
+      "href": "https://wa.me/972534809229",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Open messengers list",
+      "href": null,
+      "backgroundColor": "#fad934",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להתקשר",
+      "href": "tel:+972534809229",
+      "backgroundColor": "#1a73e8",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "להתקשר עכשיו",
+      "href": "tel:0534809229",
+      "backgroundColor": null,
+      "textColor": "#1f5bff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "זמינה בוואטסאפ",
+      "href": "https://wa.me/972534809229",
+      "backgroundColor": null,
+      "textColor": "#25d366",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:972534809229",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0534809229"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972534809229?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8",
+      "https://wa.me/972534809229"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 1,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#fff2ed",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#1a73e8",
+    "headingFontFamilies": [
+      "Open Sans"
+    ],
+    "bodyFontFamilies": [
+      "Times New Roman",
+      "Open Sans"
+    ],
+    "fontFamilies": [
+      "Open Sans",
+      "Times New Roman"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 1,
+    "slugs": [
+      "/"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/emi-lee-beauty-salon.com/mobile_fold.png",
+    "mobileFull": "appointments/emi-lee-beauty-salon.com/mobile_full.png",
+    "desktopFold": "appointments/emi-lee-beauty-salon.com/desktop_fold.png"
+  },
+  "pageHeightPx": 4505
+}

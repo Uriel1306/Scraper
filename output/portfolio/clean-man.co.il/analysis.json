@@ -1,0 +1,443 @@
+{
+  "target": {
+    "placeId": "ChIJVWu0rg67HRURhcu6SX7ebXo",
+    "businessName": "קלין מן - ניקוי ספות מקצועי בחיפה והצפון",
+    "category": "portfolio",
+    "subNiche": "cleaning-companies",
+    "searchQuery": "חברת ניקיון בחיפה",
+    "websiteUri": "http://www.clean-man.co.il/",
+    "normalizedDomain": "clean-man.co.il",
+    "rating": 5,
+    "userRatingCount": 145,
+    "formattedAddress": "ניסנבוים 12, חיפה",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://clean-man.co.il/",
+  "scrapedAt": "2026-12-01T12:33:52.636Z",
+  "scrapeDurationMs": 8116,
+  "seo": {
+    "title": "קלין מן - ניקוי ספות מקצועי בחיפה והצפון",
+    "metaDescription": "An optimized, high-conversion landing page and service management platform for professional upholstery and rug cleaning services, designed to maximize Google Ads performance and customer bookings.",
+    "h1": {
+      "text": "ניקוי ספות מקצועי עד הבית",
+      "fontSizePx": 33.6
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "כך נראית תוצאה אחרי ניקוי מקצועי",
+      "מה אנחנו מנקים?",
+      "איך מזמינים ניקוי ספה?",
+      "למה לקוחות בוחרים ב־Clean Man?",
+      "המלצות לקוחות על ניקוי ספות",
+      "שאלות ותשובות",
+      "מוכנים לספה נקייה באמת?",
+      "העדפת שנחזור אליך בטלפון?"
+    ],
+    "h3Texts": [
+      "ניקוי ספות",
+      "ניקוי מזרנים",
+      "כורסאות וכיסאות",
+      "שלחו תמונה של הספה",
+      "מקבלים הצעת מחיר",
+      "קובעים מועד נוח",
+      "נהנים מספה נקייה ורעננה",
+      "ניסיון של שנים",
+      "ציוד הזרקה־יניקה מקצועי",
+      "חומרים מקצועיים ומאושרים",
+      "תוצאה לפני הכול",
+      "הגעה מהירה ובזמן",
+      "שירות בגובה העיניים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness",
+      "WebSite",
+      "Organization",
+      "FAQPage"
+    ],
+    "htmlLang": "he",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "ניקוי ספות מקצועי עד הבית",
+      "topOffsetPx": 0,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 844,
+      "heightPx": 5220
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "הגעה מהירה ובזמן",
+      "topOffsetPx": 6806,
+      "heightPx": 204
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירות בגובה העיניים",
+      "topOffsetPx": 7034,
+      "heightPx": 204
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "המלצות לקוחות על ניקוי ספות",
+      "topOffsetPx": 7317,
+      "heightPx": 877
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות ותשובות",
+      "topOffsetPx": 8194,
+      "heightPx": 930
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מוכנים לספה נקייה באמת?",
+      "topOffsetPx": 9124,
+      "heightPx": 728
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "העדפת שנחזור אליך בטלפון?",
+      "topOffsetPx": 9852,
+      "heightPx": 890
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 10742,
+      "heightPx": 450
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "שלחו תמונה - להצעת מחיר",
+      "href": "https://wa.me/972544997609?text=%D7%94%D7%99%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A0%D7%99%D7%A7%D7%95%D7%99%20%D7%A1%D7%A4%D7%94",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "התקשרו עכשיו",
+      "href": "tel:0544997609",
+      "backgroundColor": "#001f3f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "תמונה קודמת",
+      "href": null,
+      "backgroundColor": "#f1f5f9",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 1",
+      "href": null,
+      "backgroundColor": "#388e3c",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 2",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 3",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 4",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 5",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 6",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה 7",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תמונה הבאה",
+      "href": null,
+      "backgroundColor": "#f1f5f9",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שלחו תמונה בוואטסאפ",
+      "href": "https://wa.me/972544997609?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%91%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A0%D7%99%D7%A7%D7%95%D7%99%20%D7%A1%D7%A4%D7%94",
+      "backgroundColor": "#2e7d32",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "שלחו תמונה להצעת מחיר",
+      "href": "https://wa.me/972544997609?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%91%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A0%D7%99%D7%A7%D7%95%D7%99%20%D7%A1%D7%A4%D7%94",
+      "backgroundColor": null,
+      "textColor": "#2e7d32",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "ביקורת קודמת",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ביקורת 1",
+      "href": null,
+      "backgroundColor": "#002d5b",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ביקורת 2",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ביקורת 3",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ביקורת 4",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ביקורת 5",
+      "href": null,
+      "backgroundColor": "#cbd5e1",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ביקורת הבאה",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#0a0a0a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "📸 שלחו תמונה לוואטסאפ",
+      "href": "https://wa.me/972544997609?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%91%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A0%D7%99%D7%A7%D7%95%D7%99%20%D7%A1%D7%A4%D7%94",
+      "backgroundColor": "#2e7d32",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "054-499-7609",
+      "href": "tel:0544997609",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שלח ונחזור אליך",
+      "href": null,
+      "backgroundColor": "#4caf50",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972544997609",
+      "backgroundColor": null,
+      "textColor": "#cbd5e1",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דלג לתוכן הראשי",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://clean-man.co.il/#main-content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0544997609"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972544997609?text=%D7%94%D7%99%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A0%D7%99%D7%A7%D7%95%D7%99%20%D7%A1%D7%A4%D7%94",
+      "https://wa.me/972544997609?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%91%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A0%D7%99%D7%A7%D7%95%D7%99%20%D7%A1%D7%A4%D7%94",
+      "https://wa.me/972544997609"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 11,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "select"
+        ],
+        "placeholders": [
+          "לדוגמה: דנה לוי",
+          "050-1234567",
+          "מועד נוח לחזרה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#475569",
+    "primaryCtaBackgroundColor": "#cbd5e1",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "תוצאות",
+        "href": "https://clean-man.co.il/#before-after",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותים",
+        "href": "https://clean-man.co.il/#services",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "למה אנחנו",
+        "href": "https://clean-man.co.il/#why-us",
+        "pageCategory": null
+      },
+      {
+        "text": "שאלות",
+        "href": "https://clean-man.co.il/#faq",
+        "pageCategory": "שאלות נפוצות"
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "שאלות נפוצות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 8,
+    "slugs": [
+      "/",
+      "/ניקוי-ספות-חיפה",
+      "/ניקוי-ספות-קריות",
+      "/ניקוי-מזרנים",
+      "/ניקוי-ספות-בד",
+      "/Terms",
+      "/Privacy",
+      "/Accessibility"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/clean-man.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/clean-man.co.il/mobile_full.png",
+    "desktopFold": "portfolio/clean-man.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 11192
+}

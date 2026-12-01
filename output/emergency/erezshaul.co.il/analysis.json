@@ -1,0 +1,478 @@
+{
+  "target": {
+    "placeId": "ChIJMa8gD1FLHRURiYxRTIc2dys",
+    "businessName": "ארז שאול איתור נזילות אינסטלטור בתל אביב|כל שרותי האינסטלציה",
+    "category": "emergency",
+    "subNiche": "plumbers",
+    "searchQuery": "אינסטלטור בתל אביב",
+    "websiteUri": "https://erezshaul.co.il/",
+    "normalizedDomain": "erezshaul.co.il",
+    "rating": 5,
+    "userRatingCount": 776,
+    "formattedAddress": "הרצל 5, אזור",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://erezshaul.co.il/",
+  "scrapedAt": "2026-12-01T13:23:10.776Z",
+  "scrapeDurationMs": 12615,
+  "seo": {
+    "title": "איתור נזילות ארז שאול אינסטלטור חייגו 1700-550-905",
+    "metaDescription": "איתור נזילות ארז שאול אינסטלטור מומחה 100% הצלחה ציוד טכנולוגי מתקדם מצלמה תרמית מצלמת קווי ביוב מד לחות וחיישן גז איתור נזילות שרות מקצועי",
+    "h1": {
+      "text": "איתור נזילות",
+      "fontSizePx": 36
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "איתור ע\"י מכשור הייטק מתקדם",
+      "אינסטלטור",
+      "אינסטלציה",
+      "בדק בית",
+      "עוד מתחומי המומחיות שלנו",
+      "הכשרה מקצועית",
+      "המלצות",
+      "סרטונים מהשטח",
+      "אני בדרך אליכם לפתור כל בעיה!"
+    ],
+    "h3Texts": [
+      "כתבו עלי בערוץ רשת 13"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Person",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "איתור נזילות",
+      "topOffsetPx": 392,
+      "heightPx": 622
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 918,
+      "heightPx": 2380
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "עוד מתחומי המומחיות שלנו",
+      "topOffsetPx": 3198,
+      "heightPx": 3528
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "כתבו עלי בערוץ רשת 13",
+      "topOffsetPx": 6727,
+      "heightPx": 2197
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "אני בדרך אליכם לפתור כל בעיה!",
+      "topOffsetPx": 8923,
+      "heightPx": 512
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "1-700-550-905",
+      "href": "tel:1700550905",
+      "backgroundColor": null,
+      "textColor": "#cd2653",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972508634455",
+      "backgroundColor": "#00c118",
+      "textColor": "#69727d",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "להזמנת תיקונים 24/6!",
+      "href": "tel:1700550905",
+      "backgroundColor": "#c00000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa/footer/%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa-%d7%9e%d7%99%d7%9d%f0%9f%92%a7/",
+      "backgroundColor": "#c00000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%90%d7%a8%d7%96-%d7%a9%d7%90%d7%95%d7%9c-%d7%9b%d7%9c-%d7%a2%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%94%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%a6/",
+      "backgroundColor": "#c00000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%a6%d7%99%d7%94/",
+      "backgroundColor": "#c00000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://erezshaul.co.il/%d7%91%d7%93%d7%a7-%d7%91%d7%99%d7%aa/",
+      "backgroundColor": "#c00000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכתבה המלאה בערוץ 13 כנסו",
+      "href": "https://13tv.co.il/item/special/recommended/economy/qt8gl-902807385/",
+      "backgroundColor": "#c00000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "צרו קשר",
+      "href": "https://wa.me/972508634455?text=",
+      "backgroundColor": null,
+      "textColor": "#cd2653",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "לחץ \"ALT+A\" בכדי לפתוח \\ לסגור את תפריט הנגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "1700550905"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972508634455",
+      "https://wa.me/972508634455?text="
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [
+      "Sogo"
+    ],
+    "galleryImageCount": 17,
+    "totalImageCount": 23,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#0f1f63",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#c00000",
+    "headingFontFamilies": [
+      "Arial",
+      "Roboto"
+    ],
+    "bodyFontFamilies": [
+      "Arial Hebrew",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Arial",
+      "Roboto",
+      "Arial Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ראשי",
+        "href": "https://erezshaul.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "איתור נזילות מים",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa-%d7%9e%d7%99%d7%9d/footer/%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa-%d7%9e%d7%99%d7%9d%f0%9f%92%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "מצלמה טרמית",
+        "href": "https://erezshaul.co.il/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%98%d7%a8%d7%9e%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "צילום קווי ביוב",
+        "href": "https://erezshaul.co.il/%d7%a6%d7%99%d7%9c%d7%95%d7%9d-%d7%a7%d7%95%d7%95%d7%99-%d7%91%d7%99%d7%95%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדק בית",
+        "href": "https://erezshaul.co.il/%d7%91%d7%93%d7%a7-%d7%91%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%90%d7%a8%d7%96-%d7%a9%d7%90%d7%95%d7%9c-%d7%9b%d7%9c-%d7%a2%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%94%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%a6/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "אינסטלציה",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%a6%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימות",
+        "href": "https://erezshaul.co.il/%d7%a4%d7%aa%d7%99%d7%97%d7%aa-%d7%a1%d7%aa%d7%99%d7%9e%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור 24 שעות",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-24-%d7%a9%d7%a2%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "דודי שמש",
+        "href": "https://erezshaul.co.il/%d7%93%d7%95%d7%93%d7%99-%d7%a9%d7%9e%d7%a9/",
+        "pageCategory": null
+      },
+      {
+        "text": "ביובית",
+        "href": "https://erezshaul.co.il/%d7%91%d7%99%d7%95%d7%91%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "שיפוץ חדרי אמבטיה",
+        "href": "https://erezshaul.co.il/%d7%a9%d7%99%d7%a4%d7%95%d7%a5-%d7%97%d7%93%d7%a8%d7%99-%d7%90%d7%9e%d7%91%d7%98%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "כלים סניטריים",
+        "href": "https://erezshaul.co.il/%d7%9b%d7%9c%d7%99%d7%9d-%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי שרות",
+        "href": "https://erezshaul.co.il/%d7%90%d7%96%d7%95%d7%a8%d7%99-%d7%a9%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בתל אביב",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בחולון",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%97%d7%95%d7%9c%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בבת ים",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%91%d7%aa-%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בראשון לציון",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%9c%d7%a6%d7%99%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בגבעתיים",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%92%d7%91%d7%a2%d7%aa%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בהרצליה",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%94%d7%a8%d7%a6%d7%9c%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בירושלים",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור במודיעין",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%9e%d7%95%d7%93%d7%99%d7%a2%d7%99%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור ברמלה",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a8%d7%9e%d7%9c%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור ברחובות",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a8%d7%97%d7%95%d7%91%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור באשדוד",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%90%d7%a9%d7%93%d7%95%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור ביבנה",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%99%d7%91%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בפתח תקווה",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a4%d7%aa%d7%97-%d7%aa%d7%a7%d7%95%d7%95%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בנתניה",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a0%d7%aa%d7%a0%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור בכפר סבא",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%9b%d7%a4%d7%a8-%d7%a1%d7%91%d7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור ברמת השרון",
+        "href": "https://erezshaul.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a8%d7%9e%d7%aa-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://erezshaul.co.il/%d7%90%d7%a8%d7%96-%d7%a9%d7%90%d7%95%d7%9c-%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://erezshaul.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://erezshaul.co.il/#",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "איתור נזילות מים",
+        "href": "https://erezshaul.co.il/2022/03/22/%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa-%d7%9e%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "המדריך לבדק בית",
+        "href": "https://erezshaul.co.il/2022/03/24/%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%91%d7%93%d7%a7-%d7%91%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "צילום קווי ביוב",
+        "href": "https://erezshaul.co.il/2022/06/06/%d7%a6%d7%99%d7%9c%d7%95%d7%9d-%d7%a7%d7%95%d7%95%d7%99-%d7%91%d7%99%d7%95%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור מוסמך",
+        "href": "https://erezshaul.co.il/2022/06/06/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%9e%d7%95%d7%a1%d7%9e%d7%9a/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור מומלץ במודיעין",
+        "href": "https://erezshaul.co.il/2022/09/19/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%9e%d7%95%d7%9e%d7%9c%d7%a5-%d7%91%d7%9e%d7%95%d7%93%d7%a2%d7%99%d7%9f/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "גלריה",
+      "אודות",
+      "צור קשר",
+      "בלוג"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 43,
+    "slugs": [
+      "/2022/03/24/המדריך-לבדק-בית",
+      "/2022/06/06/צילום-קווי-ביוב",
+      "/2022/06/06/אינסטלטור-מוסמך",
+      "/2022/03/22/איתור-נזילות-מים",
+      "/2022/09/19/אינסטלטור-מומלץ-במודעין",
+      "/",
+      "/testimonials",
+      "/איתור-נזילות-מים/footer",
+      "/פתיחת-סתימות",
+      "/דודי-שמש",
+      "/ביובית",
+      "/אזורי-שרות",
+      "/מאמרים",
+      "/אינסטלטור-24-שעות",
+      "/כלים-סניטריים",
+      "/צור-קשר",
+      "/אינסטלטור-באשדוד",
+      "/אינסטלטור-בבת-ים",
+      "/אינסטלטור-בגבעתיים",
+      "/אינסטלטור-בהרצליה",
+      "/אינסטלטור-בחולון",
+      "/אינסטלטור-ביבנה",
+      "/אינסטלטור-בירושלים",
+      "/אינסטלטור-בכפר-סבא",
+      "/אינסטלטור-בנתניה",
+      "/אינסטלטור-בראשון-לציון",
+      "/אינסטלטור-ברחובות",
+      "/אינסטלטור-ברמלה",
+      "/אינסטלטור-ברמת-השרון",
+      "/אינסטלטור-ברעננה",
+      "/שיפוץ-חדרי-אמבטיה",
+      "/אינסטלטור-בפתח-תקווה",
+      "/אינסטלטור-בתל-אביב",
+      "/אינסטלציה",
+      "/איתור-נזילות-מים/footer/איתור-נזילות-מים💧",
+      "/מצלמה-טרמית",
+      "/צילום-קווי-ביוב",
+      "/בדק-בית",
+      "/ארז-שאול-אינסטלטור",
+      "/אינסטלטור-במודיעין",
+      "/אינסטלטור-ארז-שאול-כל-עבודות-האינסטלצ",
+      "/category/uncategorized",
+      "/author/tomyadigital"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/erezshaul.co.il/mobile_fold.png",
+    "mobileFull": "emergency/erezshaul.co.il/mobile_full.png",
+    "desktopFold": "emergency/erezshaul.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 9435
+}

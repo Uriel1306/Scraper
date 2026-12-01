@@ -1,0 +1,578 @@
+{
+  "target": {
+    "placeId": "ChIJwcIMNmO1AhUROso3nkMHNwk",
+    "businessName": "סקרינמש - ייצור, תיקון והתקנת כל סוגי תריסים, רשתות לחלונות, וחלונות אלומיניום",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בירושלים",
+    "websiteUri": "https://www.screenmesh.co.il/",
+    "normalizedDomain": "screenmesh.co.il",
+    "rating": 5,
+    "userRatingCount": 197,
+    "formattedAddress": "אהוד קינמון 3, בת ים",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://www.screenmesh.co.il/",
+  "scrapedAt": "2026-12-01T12:33:35.980Z",
+  "scrapeDurationMs": 7915,
+  "seo": {
+    "title": "רשתות לחלונות באיכות גבוה, שירותי התקנת רשתות יתושים לכל הבית",
+    "metaDescription": "רשתות לחלונות, התקנת רשתות נגד יתושים לכל הבית במחירים אטרקטיביים במיוחד, לקבלת הצעה לא מחייבת, כנסו לאתר וצרו איתנו קשר כבר עכשיו",
+    "h1": {
+      "text": "רשתות נגד יתושים",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "איכות, אמינות ותוצאות מובטחות!",
+      "רשתות לחלונות מחירים",
+      "הלקוחות אומרים עלי",
+      "סוגי רשתות",
+      "רשתות לבית",
+      "רשתות לחלונות – הפתרון הטבעי נגד יתושים",
+      "רשתות לבית נגד יתושים וחרקים",
+      "עקיצות יתושים – מטרד שעלול להפוך לסכנה",
+      "רשת או תכשירים כימיים?",
+      "התקנת רשתות לחלונות – מתי ולמה?",
+      "סוגי רשתות לחלונות",
+      "חומרים – מה הרשת עשויה?",
+      "רשת לדלתות – ומה עושים כשיש בעיה בסגירה?",
+      "התקנה עצמית או מקצועית?",
+      "לסיכום"
+    ],
+    "h3Texts": [
+      "מאמרים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "Product",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "רשתות נגד יתושים",
+      "topOffsetPx": 186,
+      "heightPx": 280
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 466,
+      "heightPx": 168
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "רשתות לחלונות מחירים",
+      "topOffsetPx": 794,
+      "heightPx": 403
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "הלקוחות אומרים עלי",
+      "topOffsetPx": 1227,
+      "heightPx": 590
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "סוגי רשתות",
+      "topOffsetPx": 1817,
+      "heightPx": 7930
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": null,
+      "topOffsetPx": 9961,
+      "heightPx": 360
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מאמרים",
+      "topOffsetPx": 10434,
+      "heightPx": 1688
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 12122,
+      "heightPx": 997
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "אנדריי- 0532310433",
+      "href": "tel:0532310433",
+      "backgroundColor": null,
+      "textColor": "#194f17",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "קבלת הצעת מחיר",
+      "href": "https://wa.me/972532310433",
+      "backgroundColor": "#194f17",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972532310433",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:0532310433",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0532310433"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972532310433"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "maps.google.com"
+    ],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 95,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#61ce70",
+    "primaryTextColor": "#194f17",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Assistant"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסט",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסט",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפור",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוהה",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכה",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיר",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישורים",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריא",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס",
+        "href": "https://www.screenmesh.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות",
+        "href": "https://www.screenmesh.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון רשתות",
+        "href": "https://www.screenmesh.co.il/%d7%aa%d7%99%d7%a7%d7%95%d7%9f-%d7%a8%d7%a9%d7%aa%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת גלילה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%92%d7%9c%d7%99%d7%9c%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת לחלון הזזה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%9f-%d7%94%d7%96%d7%96%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת אקורדיון",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%90%d7%a7%d7%95%d7%a8%d7%93%d7%99%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "דלת רשת",
+        "href": "https://www.screenmesh.co.il/%d7%93%d7%9c%d7%aa-%d7%a8%d7%a9%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת עמידה לחיות מחמד",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%9c%d7%97%d7%99%d7%95%d7%aa-%d7%9e%d7%97%d7%9e%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת נשלפת",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a0%d7%a9%d7%9c%d7%a4%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת קבועה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a7%d7%91%d7%95%d7%a2/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת שקופה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a9%d7%a7%d7%95%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "חלונות אלומיניום",
+        "href": "https://www.screenmesh.co.il/%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "תריסי אלומיניום",
+        "href": "https://www.screenmesh.co.il/%d7%aa%d7%a8%d7%99%d7%a1%d7%99-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון תריסים",
+        "href": "https://www.screenmesh.co.il/%d7%aa%d7%99%d7%a7%d7%95%d7%9f-%d7%aa%d7%a8%d7%99%d7%a1%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "עבודות שלנו",
+        "href": "https://www.screenmesh.co.il/%d7%91%d7%9c%d7%95%d7%92/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.screenmesh.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "איכות, אמינות ותוצאות מובטחות!",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-0",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות מחירים",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-1",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "הלקוחות אומרים עלי",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-2",
+        "pageCategory": null
+      },
+      {
+        "text": "סוגי רשתות",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-3",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לבית",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-4",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות – הפתרון הטבעי נגד יתושים",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-5",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לבית נגד יתושים וחרקים",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-6",
+        "pageCategory": null
+      },
+      {
+        "text": "עקיצות יתושים – מטרד שעלול להפוך לסכנה",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-7",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת או תכשירים כימיים?",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-8",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת רשתות לחלונות – מתי ולמה?",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-9",
+        "pageCategory": null
+      },
+      {
+        "text": "סוגי רשתות לחלונות",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-10",
+        "pageCategory": null
+      },
+      {
+        "text": "חומרים – מה הרשת עשויה?",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-11",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת לדלתות – ומה עושים כשיש בעיה בסגירה?",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-12",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנה עצמית או מקצועית?",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-13",
+        "pageCategory": null
+      },
+      {
+        "text": "לסיכום",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-14",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://www.screenmesh.co.il/#elementor-toc__heading-anchor-15",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "רשתות לחלונות בחיפה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%91%d7%97%d7%99%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות בעיר תל אביב",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a0%d7%92%d7%93-%d7%99%d7%aa%d7%95%d7%a9%d7%99%d7%9d-%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות הרצליה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%94%d7%a8%d7%a6%d7%9c%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות כפר סבא",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%9b%d7%a4%d7%a8-%d7%a1%d7%91%d7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות חולון",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%9c%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות נתניה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%a0%d7%aa%d7%a0%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות פתח תיקווה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%a4%d7%aa%d7%97-%d7%aa%d7%99%d7%a7%d7%95%d7%95%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות רמת גן",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%a8%d7%9e%d7%aa-%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשת נגד יתושים ראשון לציון",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a0%d7%92%d7%93-%d7%99%d7%aa%d7%95%d7%a9%d7%99%d7%9d-%d7%a8%d7%90%d7%a9%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות הוד השרון",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%94%d7%95%d7%93-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות לחלונות רעננה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%a8%d7%a2%d7%a0%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קבוע",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a7%d7%91%d7%95%d7%a2/",
+        "pageCategory": null
+      },
+      {
+        "text": "נשלפת",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%a0%d7%a9%d7%9c%d7%a4%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "לחלון הזזה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%9c%d7%97%d7%9c%d7%95%d7%9f-%d7%94%d7%96%d7%96%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://www.screenmesh.co.il/%d7%9e%d7%90%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "רשת לויטרינה",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%9c%d7%95%d7%99%d7%98%d7%a8%d7%99%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אמידה לחיות מחמד",
+        "href": "https://www.screenmesh.co.il/%d7%a8%d7%a9%d7%aa-%d7%9c%d7%97%d7%99%d7%95%d7%aa-%d7%9e%d7%97%d7%9e%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://www.screenmesh.co.il/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.screenmesh.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      }
+    ],
+    "pageCategories": [
+      "גלריה",
+      "צור קשר",
+      "מחירון",
+      "בלוג",
+      "נגישות",
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 56,
+    "slugs": [
+      "/סכנת-יתושים",
+      "/מיני-יתושים-בעולם",
+      "/יתושים",
+      "/מחלות-המועברות-מיתושים",
+      "/למה-צריכים-יתושים",
+      "/הטיגריס-האסייתי",
+      "/יתוש-מסוג-קולקס",
+      "/יתוש-ישראלי",
+      "/היתרונות-הבריאותיים-של-התקנת-רשתות-נג",
+      "/מדריך-מקיף-לבחירת-רשתות-לחלונות-לפי-סו",
+      "/בחירת-רשתות-לחלונות",
+      "/חדשנות-בעולם-הרשתות",
+      "/רשתות-נגד-יתושים-לחלונות-ממד",
+      "/כיצד-לנקות-ולתחזק-רשתות-יתושים",
+      "/היתרונות-של-חלונות-אלומיניום-לבתים-מו",
+      "/איך-לבחור-חלונות-אלומיניום-המתאימים-ל",
+      "/תחזוקה-וניקוי-של-חלונות-אלומיניום",
+      "/תריסי-אלומיניום-עמידות-ובטיחות",
+      "/יתרונות-תריסי-גלילה-לבית-המודרני",
+      "/איך-לבחור-תריסים-לחלונות-הבית",
+      "/זכוכית-לחלונות-אלומיניום",
+      "/טעויות-בבחירת-חלונות",
+      "/עיצוב-חלונות-אלומיניום",
+      "/השוואת-חלונות-אלומיניום",
+      "/תיקון-תריס-לבד",
+      "/",
+      "/צור-קשר",
+      "/thank-you",
+      "/מדיניות-פרטיות",
+      "/רשת-לויטרינה",
+      "/רשתות-לחלונות-פתח-תיקווה",
+      "/רשתות-לחלונות-נתניה",
+      "/רשתות-לחלונות-רמת-גן",
+      "/רשת-נגד-יתושים-ראשון",
+      "/רשתות-לחלונות-חולון",
+      "/רשתות-לחלונות-הרצליה",
+      "/רשתות-לחלונות-כפר-סבא",
+      "/רשתות-לחלונות-הוד-השרון",
+      "/רשתות-לחלונות-רעננה",
+      "/מאמרים",
+      "/אודות",
+      "/רשת-אקורדיון",
+      "/רשת-לחלון-הזזה",
+      "/תיקון-רשתות",
+      "/רשת-גלילה",
+      "/דלת-רשת",
+      "/רשת-נשלפת",
+      "/רשת-שקופה",
+      "/רשת-קבוע",
+      "/רשת-לחיות-מחמד",
+      "/בלוג",
+      "/חלונות-אלומיניום",
+      "/תיקון-תריסים",
+      "/תריסי-אלומיניום",
+      "/רשת-נגד-יתושים-תל-אביב",
+      "/רשתות-לחלונות-בחיפה"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/screenmesh.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/screenmesh.co.il/mobile_full.png",
+    "desktopFold": "portfolio/screenmesh.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 13119
+}

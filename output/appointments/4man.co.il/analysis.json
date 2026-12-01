@@ -1,0 +1,359 @@
+{
+  "target": {
+    "placeId": "ChIJP1WkuoFMHRUR-nnb9cIf-jQ",
+    "businessName": "4Man - מכון יופי וטיפוח לגבר בתל אביב",
+    "category": "appointments",
+    "subNiche": "cosmeticians",
+    "searchQuery": "קוסמטיקאית בתל אביב",
+    "websiteUri": "http://4man.co.il/",
+    "normalizedDomain": "4man.co.il",
+    "rating": 4.9,
+    "userRatingCount": 236,
+    "formattedAddress": "ריינס 18, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.4man.co.il/",
+  "scrapedAt": "2026-12-01T13:24:43.893Z",
+  "scrapeDurationMs": 11257,
+  "seo": {
+    "title": "4man - קוסמטיקה רפואית לגברים בלבד, הסרת שיער בלייזר\\שעווה וטיפול פנים לגבר",
+    "metaDescription": "מכון יופי לגברים המציע מגוון של טיפולים לגברים בתל אביב: שעווה לגברים, הסרת שיער בלייזר, מוצרי טיפוח לגבר, טיפול פנים לגבר, קוסמטיקה ועוד - לגברים בלבד.",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "4MAN",
+      "צור קשר",
+      "לא ראית תוצאות אחרי הטיפול הראשון? תקבל את כספך בחזרה!",
+      "בקליניקה 4MAN התוצאות מדברות בעד עצמן. אם לא תראה שיפור כבר לאחר הטיפול הראשון, תקבל החזר כספי.",
+      "קבע פגישת ייעוץ עכשיו"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness",
+      "WebSite"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "4MAN",
+      "topOffsetPx": 74,
+      "heightPx": 420
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 494,
+      "heightPx": 2195
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "צור קשר",
+      "topOffsetPx": 2689,
+      "heightPx": 529
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "לא ראית תוצאות אחרי הטיפול הראשון? תקבל את כספך בחזרה!",
+      "topOffsetPx": 3218,
+      "heightPx": 875
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 4093,
+      "heightPx": 974
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "WhatsApp",
+      "href": "https://wa.me/972503800066",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "אקווריום בקליניקה",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חדר טיפולים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פינת המתנה",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "עמדת שטיפה",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ויטו קופר",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חדר טיפולים עם תריסים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מיטת טיפולים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שלח וואסטאפ",
+      "href": "https://wa.me/972503800066",
+      "backgroundColor": "#fed100",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "שלח וואטסאפ",
+      "href": "https://wa.me/972503800066",
+      "backgroundColor": "#fed100",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "לדלג לתוכן הראשי 4MAN.",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://www.4man.co.il/#content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "G 4.9 ★★★★★ 80 REVIEWS",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.4man.co.il/recommendations",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [],
+    "whatsappLinks": [
+      "https://wa.me/972503800066"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "maps.google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 18,
+    "totalImageCount": 24,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#000000",
+    "cardSurfaceColor": "#111111",
+    "primaryTextColor": "#ffffff",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Rubik"
+    ],
+    "fontFamilies": [
+      "Rubik"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "לדלג לתוכן הראשי",
+        "href": "https://www.4man.co.il/#content",
+        "pageCategory": null
+      },
+      {
+        "text": "4MAN.",
+        "href": "https://www.4man.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשי",
+        "href": "https://www.4man.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.4man.co.il/about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "טיפולים",
+        "href": "https://www.4man.co.il/treatments",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים לגבר",
+        "href": "https://www.4man.co.il/facial-treatments-for-men",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בכל השיטות",
+        "href": "https://www.4man.co.il/hair-removal-methods",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת קעקועים",
+        "href": "https://www.4man.co.il/treatments/tattoo-removal",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפים ומידע",
+        "href": "https://www.4man.co.il/articles",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.4man.co.il/contact-us",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "בלוג",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 71,
+    "slugs": [
+      "/facial-treatments-for-men/skin-peeling-treatment",
+      "/about",
+      "/facial-treatments-for-men/pre-wedding-facial-for-men",
+      "/facial-treatments-for-men/pigmentation-treatment",
+      "/facial-treatments-for-men/aesthetic-treatments-for-religious-men",
+      "/hair-removal-methods/intimate",
+      "/facial-treatments-for-men/wrinkle-elimination",
+      "/",
+      "/facial-treatments-for-men/mesotherapy",
+      "/privacy-policy",
+      "/terms-and-conditions",
+      "/inquiry-services-page",
+      "/facial-treatments-for-men/laser-acne-treatment",
+      "/hair-removal-methods/pricing",
+      "/facial-treatments-for-men/faq-facial-treatments-for-men",
+      "/hair-removal-methods",
+      "/treatments/tattoo-removal",
+      "/facial-treatments-for-men/skin-rejuvenation-for-men",
+      "/treatments/eyebrows-hair-removal-for-men",
+      "/hair-removal-methods/all-methods-for-buttocks-hair-removal",
+      "/accessibility",
+      "/recommendations",
+      "/hair-removal-methods/laser-beard-shaping",
+      "/hair-removal-methods/laser-hair-removal",
+      "/facial-treatments-for-men",
+      "/treatments",
+      "/articles",
+      "/contact-us",
+      "/hair-removal-methods/wax-for-men",
+      "/profile/info43978/profile",
+      "/profile/analyst40868/profile",
+      "/profile/erez18010338144/profile",
+      "/articles/page/2",
+      "/post/acne-treatment-for-men-causes-and-solutions",
+      "/post/benefits-of-a-facial-for-men",
+      "/post/best-season-for-laser-hair-removal",
+      "/post/body-areas-for-mens-waxing",
+      "/post/body-wax-for-religious-men",
+      "/post/candela-gentlemax-pro-plus-for-men",
+      "/post/candela-laser-hairthinning-for-men",
+      "/post/choose-medical-skincare-wisely",
+      "/post/daily-skincare-routine-for-men",
+      "/post/everything-you-need-know-facial-care",
+      "/post/face-hair-removal-for-men",
+      "/post/facial-care-for-active-men",
+      "/post/facial-care-for-religious-men",
+      "/post/facial",
+      "/post/guide-to-laser-hair-removal-devices-and-methods",
+      "/post/how-long-does-waxing-last-for-men-and-what-affects-it",
+      "/post/how-to-prepare-for-mens-waxing",
+      "/post/laser-for-men-with-dark-or-sensitive-skin",
+      "/post/laser-hair-removal-for-men",
+      "/post/laser-hair-removal-for-sensitive-skin",
+      "/post/laser-hair-removal-info",
+      "/post/laser-hair-removal-or-thinning-out",
+      "/post/laser-treatments-for-religious-men",
+      "/post/men-face-treatments",
+      "/post/men-facial-treatments-recommended",
+      "/post/mens-back-chest-and-shoulder-laser-hair-removal",
+      "/post/mens-intimate-laser-hair-removal-guide",
+      "/post/mens-intimate-laser-hair-removal",
+      "/post/mens-intimate-waxing-guide",
+      "/post/mens-laser-hair-removal-arms-and-hands",
+      "/post/mens-waxing-for-athletes",
+      "/post/pigmentation-and-acne-scar-treatment",
+      "/post/pre-wedding-laser",
+      "/post/professional-facial-treatment-for-men",
+      "/post/professional-laser-hair-removal",
+      "/post/professional-waxing-vs-home",
+      "/post/waxing-over-tattoos-for-men",
+      "/post/לא-תמיד-לייזר-הוא-הפתרון-היחיד-לפעמים-השילוב-הוא-הסוד"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/4man.co.il/mobile_fold.png",
+    "mobileFull": "appointments/4man.co.il/mobile_full.png",
+    "desktopFold": "appointments/4man.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 5067
+}

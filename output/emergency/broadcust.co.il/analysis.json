@@ -1,0 +1,255 @@
+{
+  "target": {
+    "placeId": "ChIJGXikFqXXAhURD2zqYHspLT0",
+    "businessName": "א.חשמל חשמלאי מוסמך בירושלים והסביבה",
+    "category": "emergency",
+    "subNiche": "electricians",
+    "searchQuery": "חשמלאי בירושלים",
+    "websiteUri": "https://broadcust.co.il/business/A.hashmal",
+    "normalizedDomain": "broadcust.co.il",
+    "rating": 5,
+    "userRatingCount": 95,
+    "formattedAddress": "הגיא 23, ירושלים",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://broadcust.co.il/business/A.hashmal",
+  "scrapedAt": "2026-12-01T13:24:01.608Z",
+  "scrapeDurationMs": 9111,
+  "seo": {
+    "title": "א. חשמל - הנדסת חשמל ומעליות",
+    "metaDescription": "א. חשמל מאז 2011, עם סיום לימודיי כחשמלאי מוסמך, אני מוביל את העסק שלי מתוך מחויבות לאיכות, אמינות ושירות אישי. לאורך השנים הרחבתי את הידע וההכשרה שלי -",
+    "h1": {
+      "text": "א. חשמל - הנדסת חשמל ומעליות",
+      "fontSizePx": 32
+    },
+    "h1Count": 2,
+    "h2Texts": [
+      "עבודות החשמל כולל בדיקות ואישורים - אחזקת מעליות Empty heading",
+      "עבודות החשמל כולל בדיקות ואישורים - אחזקת מעליות",
+      "א. חשמל",
+      "הצהרת נגישות",
+      "מדיניות פרטיות"
+    ],
+    "h3Texts": [
+      "רמת הנגישות באתר",
+      "הדרך בה ביצענו את ההתאמות",
+      "ההתאמות שביצענו באתר",
+      "החרגות בנגישות",
+      "יצירת קשר ופניות",
+      "כללי",
+      "איסוף מידע",
+      "מטרות השימוש במידע",
+      "Cookies",
+      "שיתוף מידע עם צדדים שלישיים",
+      "זכויות המשתמש",
+      "יצירת קשר"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebSite"
+    ],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "א. חשמל - הנדסת חשמל ומעליות",
+      "topOffsetPx": 69,
+      "heightPx": 392
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 461,
+      "heightPx": 238
+    },
+    {
+      "sectionType": "About",
+      "headingText": "א. חשמל",
+      "topOffsetPx": 716,
+      "heightPx": 3280
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 3976,
+      "heightPx": 405
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 4396,
+      "heightPx": 376
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 4821,
+      "heightPx": 278
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 5139,
+      "heightPx": 320
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 5459,
+      "heightPx": 96
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "השאירו פרטים ואחזור אליכם!",
+      "href": null,
+      "backgroundColor": "#be9b58",
+      "textColor": "#333333",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לחצו כאן ליצירת קשר",
+      "href": "https://api.whatsapp.com/send?phone=97235661525&text=%D7%94%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%94%D7%A2%D7%A1%D7%A7%D7%99",
+      "backgroundColor": null,
+      "textColor": "#167ffc",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "פתחו חשבון בחינם בברודקאסט",
+      "href": "https://broadcust.co.il/?utm_source=broadcust&utm_medium=organic&utm_campaign=bpage_display",
+      "backgroundColor": null,
+      "textColor": "#167ffc",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפתיחת חשבון בחינם",
+      "href": "https://broadcust.co.il/?utm_source=broadcust&utm_medium=organic&utm_campaign=bpage_display",
+      "backgroundColor": null,
+      "textColor": "#167ffc",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "section",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.facebook.com/107646482144204",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "השאירו פרטים ואחזור אליכם!",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "האתר העסקי כרגע בבנייה האם אתם בעלי האתר? מעוניינים להבין מדוע מוצג חלון זה? צרו",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://api.whatsapp.com/send?phone=97235661525&text=%D7%94%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%94%D7%A2%D7%A1%D7%A7%D7%99",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "נוצר תוך 10 שניות עם ברודקאסט לפתיחת חשבון בחינם",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://broadcust.co.il/?utm_source=broadcust&utm_medium=organic&utm_campaign=bpage_display",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0535553203"
+    ],
+    "whatsappLinks": [
+      "whatsapp://send?phone=+972535553203&text=%D7%94%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D",
+      "whatsapp://send?phone=0528549758",
+      "https://api.whatsapp.com/send?phone=97235661525&text=%D7%94%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%94%D7%A2%D7%A1%D7%A7%D7%99"
+    ],
+    "emailLinks": [
+      "haimasfi@gmail.com",
+      "ran@broadcust.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "consentcdn.cookiebot.com"
+    ],
+    "accessibilityWidgets": [
+      "UserWay"
+    ],
+    "galleryImageCount": 54,
+    "totalImageCount": 84,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#666666",
+    "primaryCtaBackgroundColor": "#be9b58",
+    "headingFontFamilies": [
+      "Heebo",
+      "Open Sans Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans Hebrew",
+      "Heebo",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "Open Sans Hebrew",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "emergency/broadcust.co.il/mobile_fold.png",
+    "mobileFull": "emergency/broadcust.co.il/mobile_full.png",
+    "desktopFold": "emergency/broadcust.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 5555
+}

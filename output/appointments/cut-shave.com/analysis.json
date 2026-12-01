@@ -1,0 +1,332 @@
+{
+  "target": {
+    "placeId": "ChIJVc7ZP4pLHRUR7A9taMwawTc",
+    "businessName": "Barber Shop - Cut and Shave",
+    "category": "appointments",
+    "subNiche": "barbers",
+    "searchQuery": "מספרת גברים בתל אביב",
+    "websiteUri": "https://cut-shave.com/",
+    "normalizedDomain": "cut-shave.com",
+    "rating": 4.8,
+    "userRatingCount": 1166,
+    "formattedAddress": "דיזנגוף 229, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://cut-shave.com/",
+  "scrapedAt": "2026-12-01T13:24:32.632Z",
+  "scrapeDurationMs": 14081,
+  "seo": {
+    "title": "קאט אנד שייב | מספרה מקצועית לגברים בתל אביב",
+    "metaDescription": "קאט אנד שייב – מספרה מקצועית לגברים בתל אביב. תספורות מדויקות, גילוח קלאסי ועיצוב זקן מקצועי. קנו מוצרי שיער מקצועיים אונליין.",
+    "h1": {
+      "text": "ברוכים הבאים לקאט & שייב",
+      "fontSizePx": 39
+    },
+    "h1Count": 3,
+    "h2Texts": [
+      "א׳-ד׳: 10:00-20:00 ה׳: 09:00-20:00 ו׳: 08:00-14:00",
+      "דיזנגוף 229, תל אביב",
+      "03-5375553",
+      "הצוות",
+      "ABOUT",
+      "קצת עלינו",
+      "המוצרים שלנו",
+      "קצת אווירה",
+      "המחירון",
+      "מחירי צוות",
+      "מחירי מאסטר",
+      "מחירי פרימיום"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "Organization",
+      "WebSite",
+      "ImageObject",
+      "WebPage",
+      "Person",
+      "Article"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "ברוכים הבאים לקאט & שייב",
+      "topOffsetPx": 0,
+      "heightPx": 760
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "א׳-ד׳: 10:00-20:00 ה׳: 09:00-20:00 ו׳: 08:00-14:00",
+      "topOffsetPx": 760,
+      "heightPx": 552
+    },
+    {
+      "sectionType": "About",
+      "headingText": "ABOUT",
+      "topOffsetPx": 1311,
+      "heightPx": 1055
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "המוצרים שלנו",
+      "topOffsetPx": 2366,
+      "heightPx": 992
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "מחירי צוות",
+      "topOffsetPx": 3430,
+      "heightPx": 1485
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 5012,
+      "heightPx": 582
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "הזמן תור כבר איתך",
+      "href": "https://schedule.easybizy.net/barbershop",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "דיזנגוף 229, תל אביב",
+      "href": "https://goo.gl/maps/NixL2huq9y4HPVau8?coh=178573&entry=tt",
+      "backgroundColor": null,
+      "textColor": "#e4e4e4",
+      "isAboveTheFold": true,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "03-5375553",
+      "href": "tel:035375553",
+      "backgroundColor": null,
+      "textColor": "#e4e4e4",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://kavanu.co/barbershop-cutshave-2/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://schedule.easybizy.net/barbershop",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://api.whatsapp.com/send?phone=972585375553",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "ESC סגירה ביטול הבהובים Shift+B מונוכרום Shift+C ספיה Shift+D ניגודיות גבוהה Shi",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.enable.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#enable-toast",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "035375553"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972585375553"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://goo.gl/maps/NixL2huq9y4HPVau8?coh=178573&entry=tt"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [
+      "Enable",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 136,
+    "totalImageCount": 136,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#252525",
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Noto Sans Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Noto Sans Hebrew",
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Noto Sans Hebrew",
+      "-apple-system",
+      "Open Sans Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ראשי",
+        "href": "https://cut-shave.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "עלינו",
+        "href": "https://cut-shave.com/%d7%a2%d7%9c%d7%99%d7%a0%d7%95/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "מועדון לקוחות",
+        "href": "https://cut-shave.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרים",
+        "href": "https://cut-shave.com/shop/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירון",
+        "href": "https://cut-shave.com/#prices",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://cut-shave.com/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "0",
+        "href": "https://cut-shave.com/cart/",
+        "pageCategory": null
+      },
+      {
+        "text": ".st0{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;}",
+        "href": "https://cut-shave.com/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijg1MSIsInRvZ2dsZSI6ZmFsc2V9",
+        "pageCategory": null
+      },
+      {
+        "text": "₪0 0 עגלת קניות",
+        "href": "https://cut-shave.com/#",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "מחירון",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 50,
+    "slugs": [
+      "/",
+      "/עלינו",
+      "/צור-קשר",
+      "/test2",
+      "/test",
+      "/privacy-policy",
+      "/קורסים",
+      "/הצהרת-נגישות",
+      "/cart",
+      "/checkout",
+      "/מועדון-לקוחות",
+      "/shop",
+      "/my-account",
+      "/sample-page",
+      "/product/ווקס-מדויק-לעיצוב-שיער-מבריק-ועוצמתי-ל",
+      "/product/שייפר-לעיצוב-השיער-והזקן",
+      "/product/קרם-לעיצוב-שיער-וזקן-במראה-סמי-מט-חצי-מ",
+      "/product/אבקת-נפח-דיפוט-בעלת-אחיזה-רכה-בגימור-מט",
+      "/product/שמפו-לזקן-דיפוט-מועשר-בלחות-ומנקה-ביסו",
+      "/product/פומייד-תכלת-אחיזה-חזקה-ברק-גבוה",
+      "/product/פומייד-אדום-אחיזה-בינונית-ברק-גבוה",
+      "/product/ספריי-מקשיח",
+      "/product/שמפו-למניעת-קשקשים-ולאיזון-שומן-הקרקפ",
+      "/product/פומייד-כחול-לעיצוב-השיער-אחיזה-גמישה",
+      "/product/פומייד-לבן-חיימר-מט-אחיזה-בינונית",
+      "/product/פומייד-כסוף-אחיזה-אקסטרה-חזקה",
+      "/product/אבקת-נפח-טקסטורה-15-גרם",
+      "/product/קרם-טיפוח-אחיזה-קלילה-100-מ״ל",
+      "/product/משחת-באלם-לעיצוב-הזקן-100-מ״ל",
+      "/product/משחה-דיפוט",
+      "/product/קרם-חימר-לשיער-דיפוט",
+      "/product/ספריי-נפח-לשיער",
+      "/product/ווקס-לשיער",
+      "/product/קרם-דיפוט-לעיצוב-שיער-מתולתל",
+      "/product/ספריי-טוניק-טיפוח-355-מל",
+      "/product/פומייד-אפור-אחיזה-מרבית-ללא-ברק",
+      "/product/וקס-עיצוב-שפם-35-גרם",
+      "/product/קרם-תלתלים-400-מ״ל",
+      "/product/קופסת-מארז",
+      "/product/שמפו-לשיער-מקמאסטר",
+      "/product/ספריי-טוניק-reuzel-ה״גולשים״-355-מ״ל",
+      "/product/רוזל-מרענן-זקן",
+      "/product/קרם-פייבר-100-מ״ל",
+      "/product/ספריי-מלח-150-מל",
+      "/product/קרם-לשיער-מקמאסטר",
+      "/product/קרם-סיבי-אחיזה-בינונית-גמישה-100-מ״ל",
+      "/product/שמן-לזקן-מקמאסטר-30-מ״ל",
+      "/product/שמפו-לזקן-מקמאסטר-150-מ״ל",
+      "/product/קרם-לזקן-מקמאסטר-150-מ״ל",
+      "/product/קרם-לחות-קוויאר-400-מ״ל"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/cut-shave.com/mobile_fold.png",
+    "mobileFull": "appointments/cut-shave.com/mobile_full.png",
+    "desktopFold": "appointments/cut-shave.com/desktop_fold.png"
+  },
+  "pageHeightPx": 5782
+}

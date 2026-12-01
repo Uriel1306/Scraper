@@ -1,0 +1,1732 @@
+{
+  "target": {
+    "placeId": "ChIJ3YTraxtLHRURDb41AE-kW1c",
+    "businessName": "גילי הדברות | חברת הדברות 10+ שנות ניסיון צוות מדבירים מוסמכים ומקצועיים בפריסה ארצית",
+    "category": "emergency",
+    "subNiche": "pest-control",
+    "searchQuery": "מדביר בתל אביב",
+    "websiteUri": "http://www.gili-hadbarot.co.il/",
+    "normalizedDomain": "gili-hadbarot.co.il",
+    "rating": 5,
+    "userRatingCount": 324,
+    "formattedAddress": "מסילת ישרים 55, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.gili-hadbarot.co.il/",
+  "scrapedAt": "2026-12-01T13:24:25.586Z",
+  "scrapeDurationMs": 14769,
+  "seo": {
+    "title": "גילי הדברות | חברת הדברה – מדבירים מוסמכים בפריסה ארצית",
+    "metaDescription": "גילי הדברות – חברת הדברה עם 15+ שנות ניסיון ✔️ הדברת ג׳וקים, עכברים, טרמיטים ופשפשים ✔️ חומרים ללא ריח ✔️ אחריות בכתב עד שנה ✔️ הדברה החל מ-199 ₪. ☎ 055-2114747",
+    "h1": {
+      "text": "חברת הדברה מקצועית גילי הדברות צוות מדבירים מוסמכים בפריסה ארצית",
+      "fontSizePx": 31.2
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "הדברת כל סוגי המזיקים פתרונות מקצועיים וירוקים",
+      "לקוחות ממליצים בגוגל עסקים שלנו",
+      "שירותי הדברה וריסוס מותאם לצורך שלך",
+      "גילי הדברות לא מתפשרים על הדברה ירוקה, יסודית ומקצועית",
+      "אודות גילי הדברות",
+      "מחירון הדברות ומחשבון עדכני ל-2026",
+      "מהשטח – סרטונים ככה זה נראה אצלנו בעבודה",
+      "מהטיקטוק שלנו",
+      "כתבו עלינו בתקשורת",
+      "מדריכים אחרונים מהבלוג",
+      "אזורי שירות",
+      "שירותי הדברות – כל מה שצריך לדעת",
+      "יש מזיק בבית או בעסק?",
+      "כלי נגישות"
+    ],
+    "h3Texts": [
+      "15+ שנות ניסיון מוכח",
+      "הדברה ירוקה בלבד",
+      "זמן הגעה עד שעה",
+      "מחירים הזולים בארץ",
+      "אחריות בכתב עד שנה",
+      "רישיון ממשרד הסביבה",
+      "למה דווקא גילי הדברות?",
+      "סוג המזיקים",
+      "גודל השטח המודבר",
+      "מורכבות ההדברה",
+      "נגישות המקום",
+      "אצלנו תיהנו משקיפות מלאה",
+      "עקיצת נמלת אש",
+      "נמלים מעופפות עם כנפיים",
+      "נמלים באוכל של כלב או חתול",
+      "שירותי הדברה",
+      "אזורי שירות",
+      "מידע"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness",
+      "HomeAndConstructionBusiness",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "חברת הדברה מקצועית גילי הדברות צוות מדבירים מוסמכים בפריסה ארצית",
+      "topOffsetPx": 67,
+      "heightPx": 1388
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 1455,
+      "heightPx": 283
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "הדברת כל סוגי המזיקים פתרונות מקצועיים וירוקים",
+      "topOffsetPx": 1738,
+      "heightPx": 2424
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "לקוחות ממליצים בגוגל עסקים שלנו",
+      "topOffsetPx": 4162,
+      "heightPx": 1622
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותי הדברה וריסוס מותאם לצורך שלך",
+      "topOffsetPx": 5783,
+      "heightPx": 634
+    },
+    {
+      "sectionType": "About",
+      "headingText": "גילי הדברות לא מתפשרים על הדברה ירוקה, יסודית ומקצועית",
+      "topOffsetPx": 6417,
+      "heightPx": 2455
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "מחירון הדברות ומחשבון עדכני ל-2026",
+      "topOffsetPx": 8872,
+      "heightPx": 1297
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מהשטח – סרטונים ככה זה נראה אצלנו בעבודה",
+      "topOffsetPx": 10169,
+      "heightPx": 1128
+    },
+    {
+      "sectionType": "About",
+      "headingText": "כתבו עלינו בתקשורת",
+      "topOffsetPx": 11297,
+      "heightPx": 416
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מדריכים אחרונים מהבלוג",
+      "topOffsetPx": 11713,
+      "heightPx": 1469
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "אזורי שירות",
+      "topOffsetPx": 13182,
+      "heightPx": 1203
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שירותי הדברות – כל מה שצריך לדעת",
+      "topOffsetPx": 14385,
+      "heightPx": 979
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "יש מזיק בבית או בעסק?",
+      "topOffsetPx": 15363,
+      "heightPx": 1159
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "שירותי הדברה",
+      "topOffsetPx": 16522,
+      "heightPx": 2222
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "חייגו 055-2114747",
+      "href": "tel:+972552114747",
+      "backgroundColor": "#2e7d32",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "חזרו אליי עכשיו",
+      "href": null,
+      "backgroundColor": "#ffff00",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לקבלת מחיר זול והוגן",
+      "href": "https://wa.me/972529568696?text=%D7%94%D7%99%D7%99%20%D7%92%D7%99%D7%9C%D7%99%20%D7%94%D7%93%D7%91%D7%A8%D7%95%D7%AA%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8",
+      "backgroundColor": "#25d366",
+      "textColor": "#0b1a12",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "055-2114747",
+      "href": "tel:+972552114747",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "הדברה ירוקה ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%99%D7%A8%D7%95%D7%A7%D7%94/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת ג'וקים (תיקנים) ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%92%D7%95%D7%A7%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוכד עכברים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%9C%D7%95%D7%9B%D7%93-%D7%A2%D7%9B%D7%91%D7%A8%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת פשפש מיטה ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A9%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%98%D7%94/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת פרעושים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A8%D7%A2%D7%95%D7%A9%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוכד נחשים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%9C%D7%95%D7%9B%D7%93-%D7%A0%D7%97%D7%A9%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת נמלים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%9E%D7%9C%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת נמלי אש ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%9E%D7%9C%D7%99-%D7%90%D7%A9/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הרחקת יונים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת טרמיטים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת חרקי מזון ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%A8%D7%A7%D7%99-%D7%9E%D7%96%D7%95%D7%9F/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פינוי פגרים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%A4%D7%92%D7%A8%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת רימות ותולעים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A8%D7%99%D7%9E%D7%95%D7%AA-%D7%95%D7%AA%D7%95%D7%9C%D7%A2%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת נדל ארסי ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%93%D7%9C-%D7%90%D7%A8%D7%A1%D7%99/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת יתושים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%99%D7%AA%D7%95%D7%A9%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת זבובים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%96%D7%91%D7%95%D7%91%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוכד חולדות ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%95%D7%9C%D7%93%D7%95%D7%AA/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת דג הכסף ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%93%D7%92-%D7%94%D7%9B%D7%A1%D7%A3/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת עכבישים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%9B%D7%91%D7%99%D7%A9%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה לצרעות ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A2%D7%95%D7%AA/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה לעשבים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%9C%D7%A2%D7%A9%D7%91%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרציוני יונים ←",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%9B%D7%99%D7%A0%D7%99-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+      "backgroundColor": "#eef7ef",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "כל הביקורות בגוגל ←",
+      "href": "https://search.google.com/local/reviews?placeid=ChIJ3YTraxtLHRURDb41AE-kW1c",
+      "backgroundColor": "#2e7d32",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גילי הדברות ב-Google Maps",
+      "href": "https://www.google.com/maps/place/?q=place_id:ChIJ3YTraxtLHRURDb41AE-kW1c",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "מחירון הדברה המלא",
+      "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%94%D7%93%D7%91%D7%A8%D7%94/",
+      "backgroundColor": null,
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למחשבון המחיר",
+      "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%97%D7%A9%D7%91%D7%95%D7%9F-%D7%9E%D7%97%D7%99%D7%A8-%D7%94%D7%93%D7%91%D7%A8%D7%94/",
+      "backgroundColor": "#2e7d32",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכתבה המלאה ←",
+      "href": "https://www.ynet.co.il/article/skj5xwhkbx",
+      "backgroundColor": null,
+      "textColor": "#14501f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכתבה המלאה ←",
+      "href": "https://timeout.co.il/ppost/%d7%9c%d7%90-%d7%a8%d7%a7-%d7%96%d7%91%d7%a0%d7%92-%d7%95%d7%92%d7%9e%d7%a8%d7%a0%d7%95-%d7%94%d7%9e%d7%94%d7%a4%d7%9b%d7%94-%d7%94%d7%99%d7%a8%d7%95%d7%a7%d7%94-%d7%a9%d7%9e%d7%a9%d7%a0%d7%94/",
+      "backgroundColor": null,
+      "textColor": "#14501f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכתבה המלאה ←",
+      "href": "https://www.maariv.co.il/economy/consumerism/article-1170236",
+      "backgroundColor": null,
+      "textColor": "#14501f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכתבה המלאה ←",
+      "href": "https://www.israelhayom.co.il/mumlazim/article/17137817",
+      "backgroundColor": null,
+      "textColor": "#14501f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בתל אביב",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה ברמת גן",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%9E%D7%AA-%D7%92%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בגבעתיים",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%92%D7%91%D7%A2%D7%AA%D7%99%D7%99%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בבני ברק",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%A0%D7%99-%D7%91%D7%A8%D7%A7/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בחולון",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%97%D7%95%D7%9C%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בבת ים",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%AA-%D7%99%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בראשון לציון",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה ברחובות",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בנס ציונה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A0%D7%A1-%D7%A6%D7%99%D7%95%D7%A0%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בהרצליה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה ברעננה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%A2%D7%A0%D7%A0%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בכפר סבא",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9B%D7%A4%D7%A8-%D7%A1%D7%91%D7%90/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בהוד השרון",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%94%D7%95%D7%93-%D7%94%D7%A9%D7%A8%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בנתניה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A0%D7%AA%D7%A0%D7%99%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בראש העין",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה במודיעין",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בלוד",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9C%D7%95%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה ברמלה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה ביבנה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%99%D7%91%D7%A0%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בקריית אונו",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA-%D7%90%D7%95%D7%A0%D7%95/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה באור יהודה",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%95%D7%A8-%D7%99%D7%94%D7%95%D7%93%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה ביהוד מונוסון",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%99%D7%94%D7%95%D7%93-%D7%9E%D7%95%D7%A0%D7%95%D7%A1%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בגבעת שמואל",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%92%D7%91%D7%A2%D7%AA-%D7%A9%D7%9E%D7%95%D7%90%D7%9C/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה באלעד",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%9C%D7%A2%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בירושלים",
+      "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברה בבית שמש",
+      "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%99%D7%AA-%D7%A9%D7%9E%D7%A9/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f2218",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "גילי הדברות – דף הבית",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://www.gili-hadbarot.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "יצירת קשר מהירה",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972529568696?text=%D7%94%D7%99%D7%99%20%D7%92%D7%99%D7%9C%D7%99%20%D7%94%D7%93%D7%91%D7%A8%D7%95%D7%AA%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    },
+    {
+      "description": "תפריט נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0552114747"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972529568696?text=%D7%94%D7%99%D7%99%20%D7%92%D7%99%D7%9C%D7%99%20%D7%94%D7%93%D7%91%D7%A8%D7%95%D7%AA%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://www.google.com/maps/place/?q=place_id:ChIJ3YTraxtLHRURDb41AE-kW1c"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "WordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "tiktok.com"
+    ],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 23,
+    "totalImageCount": 68,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "text",
+          "tel",
+          "checkbox"
+        ],
+        "placeholders": [
+          "אל תמלאו",
+          "איך קוראים לך?",
+          "050-0000000",
+          "אני מאשר/ת שגילי הדברות תיצור איתי קשר בנוגע לפנייה, בהתאם למדיניות הפרטיות."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      },
+      {
+        "fieldCount": 6,
+        "fieldTypes": [
+          "text",
+          "text",
+          "tel",
+          "select",
+          "text",
+          "checkbox"
+        ],
+        "placeholders": [
+          "אל תמלאו",
+          "איך קוראים לך?",
+          "050-0000000",
+          "במה נוכל לעזור? ג׳וקים / תיקנים עכברים חולדות פשפש המיטה טרמיטים נמלים פרעושים / קרציות צרעות / דבורים יונים פינוי פגר / ריח רע ריסוס כללי לבית הדברה לעסק אחר",
+          "לדוגמה: תל אביב",
+          "אני מאשר/ת שגילי הדברות תיצור איתי קשר בנוגע לפנייה, בהתאם למדיניות הפרטיות."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#eef7ef",
+    "primaryTextColor": "#17221b",
+    "primaryCtaBackgroundColor": "#eef7ef",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "גילי הדברות – דף הבית",
+        "href": "https://www.gili-hadbarot.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "מזיקים בבית",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%9E%D7%96%D7%99%D7%A7%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "ג׳וקים ותיקנים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%92%D7%95%D7%A7%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תיקן גרמני",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%9F-%D7%92%D7%A8%D7%9E%D7%A0%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תיקן אמריקאי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%9F-%D7%90%D7%9E%D7%A8%D7%99%D7%A7%D7%90%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תיקן מזרחי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%AA%D7%99%D7%A7%D7%9F-%D7%9E%D7%96%D7%A8%D7%97%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ג'וקים קטנים בארונות מטבח",
+        "href": "https://www.gili-hadbarot.co.il/%D7%92%D7%95%D7%A7%D7%99%D7%9D-%D7%A7%D7%98%D7%A0%D7%99%D7%9D-%D7%91%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%9E%D7%98%D7%91%D7%97/",
+        "pageCategory": null
+      },
+      {
+        "text": "ג'וקים במזגן",
+        "href": "https://www.gili-hadbarot.co.il/%D7%92%D7%95%D7%A7%D7%99%D7%9D-%D7%91%D7%9E%D7%96%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה בביוב",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%99%D7%95%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "עכברים וחולדות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%93%D7%91%D7%99%D7%A8-%D7%9E%D7%9B%D7%A8%D7%A1%D7%9E%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת עכברים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%9B%D7%91%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת חולדות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%95%D7%9C%D7%93%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "לוכד עכברים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9C%D7%95%D7%9B%D7%93-%D7%A2%D7%9B%D7%91%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "עכברים בקירות גבס",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A2%D7%9B%D7%91%D7%A8%D7%99%D7%9D-%D7%91%D7%A7%D7%99%D7%A8%D7%95%D7%AA-%D7%92%D7%91%D7%A1/",
+        "pageCategory": null
+      },
+      {
+        "text": "חולדות בגג רעפים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%97%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%91%D7%92%D7%92-%D7%A8%D7%A2%D7%A4%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "מכת עכברים בבית או בחצר",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%9B%D7%AA-%D7%A2%D7%9B%D7%91%D7%A8%D7%99%D7%9D-%D7%91%D7%91%D7%99%D7%AA-%D7%90%D7%95-%D7%91%D7%97%D7%A6%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "טרמיטים ומזיקי עץ",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדק בית לאיתור טרמיטים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%91%D7%93%D7%A7-%D7%91%D7%99%D7%AA-%D7%9C%D7%90%D7%99%D7%AA%D7%95%D7%A8-%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת טרמיטים ללא קידוח",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D-%D7%9C%D7%9C%D7%90-%D7%A7%D7%99%D7%93%D7%95%D7%97/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת טרמיטים במשקוף",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D-%D7%91%D7%9E%D7%A9%D7%A7%D7%95%D7%A3/",
+        "pageCategory": null
+      },
+      {
+        "text": "טרמיטים בפרקטים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D-%D7%91%D7%A4%D7%A8%D7%A7%D7%98%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול מונע בטרמיטים לפני בנייה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%95%D7%A0%D7%A2-%D7%91%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D-%D7%9C%D7%A4%D7%A0%D7%99-%D7%91%D7%A0%D7%99%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תולעי עץ",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%AA%D7%95%D7%9C%D7%A2%D7%99-%D7%A2%D7%A5/",
+        "pageCategory": null
+      },
+      {
+        "text": "פשפשים, פרעושים וקרציות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A9%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%98%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת פשפשים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A9%D7%A4%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת פשפשים במזרון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A9%D7%A4%D7%A9%D7%99%D7%9D-%D7%91%D7%9E%D7%96%D7%A8%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "פשפשים בספה ובסלון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%A9%D7%A4%D7%A9%D7%99%D7%9D-%D7%91%D7%A1%D7%A4%D7%94-%D7%95%D7%91%D7%A1%D7%9C%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת פרעושים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A8%D7%A2%D7%95%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת קרציות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A7%D7%A8%D7%A6%D7%99%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "נמלים ונמלת האש",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%9E%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת נמלי אש",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%9E%D7%9C%D7%99-%D7%90%D7%A9/",
+        "pageCategory": null
+      },
+      {
+        "text": "נמלי אש במיטה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A0%D7%9E%D7%9C%D7%99-%D7%90%D7%A9-%D7%91%D7%9E%D7%99%D7%98%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת נמלים במטבח",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%9E%D7%9C%D7%99%D7%9D-%D7%91%D7%9E%D7%98%D7%91%D7%97/",
+        "pageCategory": null
+      },
+      {
+        "text": "נמלים קטנות על השיש במטבח",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A0%D7%9E%D7%9C%D7%99%D7%9D-%D7%A7%D7%98%D7%A0%D7%95%D7%AA-%D7%A2%D7%9C-%D7%94%D7%A9%D7%99%D7%A9-%D7%91%D7%9E%D7%98%D7%91%D7%97/",
+        "pageCategory": null
+      },
+      {
+        "text": "חרקי מזון ומזווה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%A9-%D7%94%D7%9E%D7%96%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת עש הבית",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%A9-%D7%94%D7%91%D7%99%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת חיפושית הקמח",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%99%D7%A4%D7%95%D7%A9%D7%99%D7%AA-%D7%94%D7%A7%D7%9E%D7%97/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת חדקונית האורז",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%93%D7%A7%D7%95%D7%A0%D7%99%D7%AA-%D7%94%D7%90%D7%95%D7%A8%D7%96/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת נובר הלחם",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%95%D7%91%D7%A8-%D7%94%D7%9C%D7%97%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "יתושים, זבובים וצרעות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%99%D7%AA%D7%95%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת יתוש הטיגריס האסייתי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%99%D7%AA%D7%95%D7%A9-%D7%94%D7%98%D7%99%D7%92%D7%A8%D7%99%D7%A1-%D7%94%D7%90%D7%A1%D7%99%D7%99%D7%AA%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת זבובים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%96%D7%91%D7%95%D7%91%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת ברחשים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%91%D7%A8%D7%97%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת זבובונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%96%D7%91%D7%95%D7%91%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת צרעות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A2%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת דבורים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%93%D7%91%D7%95%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "ריסוס ושיטות הדברה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A8%D7%99%D7%A1%D7%95%D7%A1/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה ירוקה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%99%D7%A8%D7%95%D7%A7%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לא רעילה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%90-%D7%A8%D7%A2%D7%99%D7%9C%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה וריסוס לבית",
+        "href": "https://www.gili-hadbarot.co.il/pest-control-and-home-spraying-professional-service-with-aftercare/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מדביר מורשה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%93%D7%91%D7%99%D7%A8-%D7%9E%D7%95%D7%A8%D7%A9%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה בשבתות ובחגים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A9%D7%91%D7%AA%D7%95%D7%AA-%D7%95%D7%91%D7%97%D7%92%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "גינה, נחשים ופגרים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%95%D7%A8%D7%99%D7%A1%D7%95%D7%A1-%D7%9C%D7%92%D7%99%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מזיקי גינה ועצים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%95%D7%A8%D7%99%D7%A1%D7%95%D7%A1-%D7%9C%D7%92%D7%99%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת חדקונית הדקל האדומה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%93%D7%A7%D7%95%D7%A0%D7%99%D7%AA-%D7%94%D7%93%D7%A7%D7%9C-%D7%94%D7%90%D7%93%D7%95%D7%9E%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תהלוכן האורן",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%AA%D7%94%D7%9C%D7%95%D7%9B%D7%9F-%D7%94%D7%90%D7%95%D7%A8%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת טוואי הברוש",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%98%D7%95%D7%95%D7%90%D7%99-%D7%94%D7%91%D7%A8%D7%95%D7%A9/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת ערצב הגינה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%A8%D7%A6%D7%91-%D7%94%D7%92%D7%99%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת חלזונות וחשופיות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%97%D7%9C%D7%96%D7%95%D7%A0%D7%95%D7%AA-%D7%95%D7%97%D7%A9%D7%95%D7%A4%D7%99%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לחולד בגינה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%97%D7%95%D7%9C%D7%93-%D7%91%D7%92%D7%99%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "נחשים, עקרבים ועכבישים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9C%D7%95%D7%9B%D7%93-%D7%A0%D7%97%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת נחשים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%A0%D7%97%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת עקרבים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%A7%D7%A8%D7%91%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת נדל ארסי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%93%D7%9C-%D7%90%D7%A8%D7%A1%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת עכבישים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%9B%D7%91%D7%99%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת רב רגל שחור",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A8%D7%91-%D7%A8%D7%92%D7%9C-%D7%A9%D7%97%D7%95%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי פגרים וקבורה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%A4%D7%92%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "קבורת כלב",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A7%D7%91%D7%95%D7%A8%D7%AA-%D7%9B%D7%9C%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "איתור פגרים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%99%D7%AA%D7%95%D7%A8-%D7%A4%D7%92%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "איתור עכבר מת בקירות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%99%D7%AA%D7%95%D7%A8-%D7%A2%D7%9B%D7%91%D7%A8-%D7%9E%D7%AA-%D7%91%D7%A7%D7%99%D7%A8%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי חולדה או עכבר מת",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%97%D7%95%D7%9C%D7%93%D7%94-%D7%90%D7%95-%D7%A2%D7%9B%D7%91%D7%A8-%D7%9E%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי חתול מת",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%97%D7%AA%D7%95%D7%9C-%D7%9E%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי כלב מת",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%9B%D7%9C%D7%91-%D7%9E%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי יונה מתה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%99%D7%95%D7%A0%D7%94-%D7%9E%D7%AA%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "יונים וציפורים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת רשת נגד יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA-%D7%A8%D7%A9%D7%AA-%D7%A0%D7%92%D7%93-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "דוקרנים נגד יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA-%D7%93%D7%95%D7%A7%D7%A8%D7%A0%D7%99%D7%9D-%D7%A0%D7%92%D7%93-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת יונים ממסתור כביסה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%9E%D7%9E%D7%A1%D7%AA%D7%95%D7%A8-%D7%9B%D7%91%D7%99%D7%A1%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת יונים מפאנלים סולאריים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%9E%D7%A4%D7%90%D7%A0%D7%9C%D7%99%D7%9D-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי מסתור כביסה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%9E%D7%A1%D7%AA%D7%95%D7%A8-%D7%9B%D7%91%D7%99%D7%A1%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי קן יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%A7%D7%9F-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתרונות נוספים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%9C%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת יונים אלקטרונית",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "פס חשמלי נגד יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%A1-%D7%97%D7%A9%D7%9E%D7%9C%D7%99-%D7%A0%D7%92%D7%93-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "חוט רטט להרחקת יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%97%D7%95%D7%98-%D7%A8%D7%98%D7%98-%D7%9C%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת יונים בלייזר",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D-%D7%91%D7%9C%D7%99%D7%99%D7%96%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי צואת יונים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%A6%D7%95%D7%90%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת סנוניות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%A1%D7%A0%D7%95%D7%A0%D7%99%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת מיינות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%9E%D7%99%D7%99%D7%A0%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת עורבים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%A2%D7%95%D7%A8%D7%91%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת דררות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%93%D7%A8%D7%A8%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "עסקים ונכסים",
+        "href": "https://www.gili-hadbarot.co.il/pest-control-for-businesses/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לעסקים",
+        "href": "https://www.gili-hadbarot.co.il/pest-control-for-businesses/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למסעדות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%A1%D7%A2%D7%93%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה חודשית לעסקים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%97%D7%95%D7%93%D7%A9%D7%99%D7%AA-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיק הדברה לעסק",
+        "href": "https://www.gili-hadbarot.co.il/%D7%AA%D7%99%D7%A7-%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%A2%D7%A1%D7%A7/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למשרדים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%A9%D7%A8%D7%93%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לחנויות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%97%D7%A0%D7%95%D7%99%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למפעלים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת מחסנים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%9E%D7%97%D7%A1%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוסדות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לבית אבות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%91%D7%99%D7%AA-%D7%90%D7%91%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לגן ילדים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%92%D7%9F-%D7%99%D7%9C%D7%93%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה בבית חולים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%99%D7%AA-%D7%97%D7%95%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למאפייה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה באיוד בגז",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%99%D7%95%D7%93-%D7%91%D7%92%D7%96/",
+        "pageCategory": null
+      },
+      {
+        "text": "בניינים משותפים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%9E%D7%A9%D7%95%D7%AA%D7%A3/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לוועדי בניינים",
+        "href": "https://www.gili-hadbarot.co.il/pest-control-for-building-committees/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לבנייני מגורים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%91%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה בחדר אשפה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%97%D7%93%D7%A8-%D7%90%D7%A9%D7%A4%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למקלט",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%A7%D7%9C%D7%98/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה בחדר מדרגות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%97%D7%93%D7%A8-%D7%9E%D7%93%D7%A8%D7%92%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "בתים ודירות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%93%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%91%D7%AA%D7%99%D7%9D-%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לדירה שכורה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%93%D7%99%D7%A8%D7%94-%D7%A9%D7%9B%D7%95%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לפני מעבר דירה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%A4%D7%A0%D7%99-%D7%9E%D7%A2%D7%91%D7%A8-%D7%93%D7%99%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לפני אירוע",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%A4%D7%A0%D7%99-%D7%90%D7%99%D7%A8%D7%95%D7%A2/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה בגג רעפים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%92%D7%92-%D7%A8%D7%A2%D7%A4%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לדשא סינטטי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%93%D7%A9%D7%90-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "תל אביב",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת גן",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%9E%D7%AA-%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "גבעתיים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%92%D7%91%D7%A2%D7%AA%D7%99%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "בני ברק",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%A0%D7%99-%D7%91%D7%A8%D7%A7/",
+        "pageCategory": null
+      },
+      {
+        "text": "חולון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%97%D7%95%D7%9C%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "בת ים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%AA-%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתח תיקווה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשון לציון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "רחובות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "נס ציונה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A0%D7%A1-%D7%A6%D7%99%D7%95%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרצליה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "רעננה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%A2%D7%A0%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר סבא",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9B%D7%A4%D7%A8-%D7%A1%D7%91%D7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "הוד השרון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%94%D7%95%D7%93-%D7%94%D7%A9%D7%A8%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת שרון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%9E%D7%AA-%D7%A9%D7%A8%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "נתניה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A0%D7%AA%D7%A0%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "ראש העין",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "מודיעין",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "לוד",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9C%D7%95%D7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "רמלה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "יבנה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%99%D7%91%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריית אונו",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA-%D7%90%D7%95%D7%A0%D7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "אור יהודה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%95%D7%A8-%D7%99%D7%94%D7%95%D7%93%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "יהוד מונוסון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%99%D7%94%D7%95%D7%93-%D7%9E%D7%95%D7%A0%D7%95%D7%A1%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "גבעת שמואל",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%92%D7%91%D7%A2%D7%AA-%D7%A9%D7%9E%D7%95%D7%90%D7%9C/",
+        "pageCategory": null
+      },
+      {
+        "text": "אלעד",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%9C%D7%A2%D7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "ירושלים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "בית שמש",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%99%D7%AA-%D7%A9%D7%9E%D7%A9/",
+        "pageCategory": null
+      },
+      {
+        "text": "אשדוד",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "אשקלון",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%97%D7%99%D7%A4%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "באר שבע",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2/",
+        "pageCategory": null
+      },
+      {
+        "text": "חדרה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%97%D7%93%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריית גת",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA-%D7%92%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "עפולה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A2%D7%A4%D7%95%D7%9C%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "נהריה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A0%D7%94%D7%A8%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "כרמיאל",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%9B%D7%A8%D7%9E%D7%99%D7%90%D7%9C/",
+        "pageCategory": null
+      },
+      {
+        "text": "טבריה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%98%D7%91%D7%A8%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריית אתא",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA-%D7%90%D7%AA%D7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "נוף הגליל",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A0%D7%95%D7%A3-%D7%94%D7%92%D7%9C%D7%99%D7%9C/",
+        "pageCategory": null
+      },
+      {
+        "text": "אילת",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%90%D7%99%D7%9C%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "רהט",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%91%D7%A8%D7%94%D7%98/",
+        "pageCategory": null
+      },
+      {
+        "text": "כל אזורי השירות ←",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחשבון מחיר",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%97%D7%A9%D7%91%D7%95%D7%9F-%D7%9E%D7%97%D7%99%D7%A8-%D7%94%D7%93%D7%91%D7%A8%D7%94/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%90%D7%9E%D7%A8%D7%99%D7%9D/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "מידע",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.gili-hadbarot.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "מחירון הדברה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%94%D7%93%D7%91%D7%A8%D7%94/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "הנחיות להכנת הדירה לקראת הדברה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%94%D7%9B%D7%A0%D7%AA-%D7%94%D7%93%D7%99%D7%A8%D7%94-%D7%9C%D7%A7%D7%A8%D7%90%D7%AA-%D7%94%D7%93%D7%91%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הנחיות לאחר הדברה",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%90%D7%97%D7%A8-%D7%94%D7%93%D7%91%D7%A8%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תיקנים: מתי להזמין מדביר ומתי טיפול ביתי מספיק?",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%AA%D7%99-%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F-%D7%9E%D7%93%D7%91%D7%99%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "דף הבית",
+        "href": "https://www.gili-hadbarot.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "ג׳וקים ותיקנים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%92%D7%95%D7%A7%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "עכברים וחולדות – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9E%D7%93%D7%91%D7%99%D7%A8-%D7%9E%D7%9B%D7%A8%D7%A1%D7%9E%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "טרמיטים ומזיקי עץ – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%98%D7%A8%D7%9E%D7%99%D7%98%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "פשפשים, פרעושים וקרציות – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A4%D7%A9%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%98%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "נמלים ונמלת האש – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A0%D7%9E%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "חרקי מזון ומזווה – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%A2%D7%A9-%D7%94%D7%9E%D7%96%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "יתושים, זבובים וצרעות – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%99%D7%AA%D7%95%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "ריסוס ושיטות הדברה – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A8%D7%99%D7%A1%D7%95%D7%A1/",
+        "pageCategory": null
+      },
+      {
+        "text": "מזיקי גינה ועצים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%95%D7%A8%D7%99%D7%A1%D7%95%D7%A1-%D7%9C%D7%92%D7%99%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "נחשים, עקרבים ועכבישים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%9C%D7%95%D7%9B%D7%93-%D7%A0%D7%97%D7%A9%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי פגרים וקבורה – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%A4%D7%92%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרחקת יונים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתרונות נוספים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%9C%D7%94%D7%A8%D7%97%D7%A7%D7%AA-%D7%99%D7%95%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לעסקים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/pest-control-for-businesses/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוסדות – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "בניינים משותפים – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%AA-%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%9E%D7%A9%D7%95%D7%AA%D7%A3/",
+        "pageCategory": null
+      },
+      {
+        "text": "בתים ודירות – ראשי",
+        "href": "https://www.gili-hadbarot.co.il/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%93%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%91%D7%AA%D7%99%D7%9D-%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "אזורי שירות",
+      "מחירון",
+      "בלוג",
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "emergency/gili-hadbarot.co.il/mobile_fold.png",
+    "mobileFull": "emergency/gili-hadbarot.co.il/mobile_full.png",
+    "desktopFold": "emergency/gili-hadbarot.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 18744
+}

@@ -1,0 +1,486 @@
+[
+  {
+    "normalizedDomain": "erezshaul.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:10.782Z",
+    "durationMs": 12621,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "maor-sos.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:09.909Z",
+    "durationMs": 11748,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "termo.co.il",
+    "category": "emergency",
+    "status": "Failed",
+    "loggedAt": "2026-12-01T13:23:28.790Z",
+    "errorCode": "TIMEOUT_ERROR",
+    "errorMessage": "page.goto: Timeout 15000ms exceeded.",
+    "durationMs": 30629,
+    "attemptCount": 2
+  },
+  {
+    "normalizedDomain": "fast-yair.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:17.446Z",
+    "durationMs": 7533,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "24locks.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:25.681Z",
+    "durationMs": 14897,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "topmanulan.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:27.304Z",
+    "durationMs": 9857,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "matanolive.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:30.892Z",
+    "durationMs": 5210,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "car-keys.org",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:39.258Z",
+    "durationMs": 11952,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "amkoron.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:32.396Z",
+    "durationMs": 3602,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "yadhakor.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:44.779Z",
+    "durationMs": 13886,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "ronikor.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:49.303Z",
+    "durationMs": 16906,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "mizugavir.com",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:52.481Z",
+    "durationMs": 13222,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "car-vip.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:23:52.973Z",
+    "durationMs": 8192,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "edenmazganim.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:01.040Z",
+    "durationMs": 11736,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "broadcust.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:01.609Z",
+    "durationMs": 9112,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "kfir.ux8.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:02.208Z",
+    "durationMs": 9227,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cobra1.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:10.815Z",
+    "durationMs": 9772,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "gurhadbarot.com",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:11.578Z",
+    "durationMs": 9962,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "perfect-hadbarot.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:18.547Z",
+    "durationMs": 16336,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "gili-hadbarot.co.il",
+    "category": "emergency",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:25.593Z",
+    "durationMs": 14776,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "mentortlv.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:21.137Z",
+    "durationMs": 9537,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cut-shave.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:32.634Z",
+    "durationMs": 14083,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "royalbarberstudiotlv.tilda.ws",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:27.009Z",
+    "durationMs": 5849,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "masperanyc.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:35.459Z",
+    "durationMs": 9865,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "calmark.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:33.843Z",
+    "durationMs": 6832,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "4man.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:43.894Z",
+    "durationMs": 11258,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "adisplace.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:45.716Z",
+    "durationMs": 11870,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "yullia.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:46.941Z",
+    "durationMs": 11481,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "sharoomba.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:48.608Z",
+    "durationMs": 4712,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "hopa.tech",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:51.751Z",
+    "durationMs": 6024,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "salontlv.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:56.394Z",
+    "durationMs": 9451,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "ezbz.me",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:24:53.957Z",
+    "durationMs": 5348,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "anotherplanet.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:02.974Z",
+    "durationMs": 11221,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "emi-lee-beauty-salon.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:02.222Z",
+    "durationMs": 8263,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "eclatshop.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:08.091Z",
+    "durationMs": 11696,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "shirnakache.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:15.544Z",
+    "durationMs": 13320,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "mayleebeauty.co.il",
+    "category": "appointments",
+    "status": "Failed",
+    "loggedAt": "2026-12-01T13:25:06.070Z",
+    "errorCode": "UNKNOWN_ERROR",
+    "errorMessage": "page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot",
+    "durationMs": 3093,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:14.446Z",
+    "durationMs": 8359,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "femme-clinic.co.il",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:20.673Z",
+    "durationMs": 12580,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cosmetologytelaviv.com",
+    "category": "appointments",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:26.148Z",
+    "durationMs": 11667,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "navi.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:24.751Z",
+    "durationMs": 9202,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "dekor-etz.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:29.549Z",
+    "durationMs": 8864,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "viladi.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:32.886Z",
+    "durationMs": 8133,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "wood-fantasy.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:42.051Z",
+    "durationMs": 15901,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "a-lior.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:41.536Z",
+    "durationMs": 11984,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "hagaigroup.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:40.016Z",
+    "durationMs": 7128,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "shaked-awnings.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:56.784Z",
+    "durationMs": 16766,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "stb.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:57.249Z",
+    "durationMs": 15712,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "gotlieb.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:52.363Z",
+    "durationMs": 10308,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "skyroof.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:25:59.734Z",
+    "durationMs": 7368,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cleansofa.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:08.226Z",
+    "durationMs": 11440,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cln.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:04.241Z",
+    "durationMs": 6982,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cleanew.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:05.488Z",
+    "durationMs": 5753,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "extra-clean.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:11.537Z",
+    "durationMs": 7294,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "cleaningservice.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:20.210Z",
+    "durationMs": 14717,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "snirgo.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:22.342Z",
+    "durationMs": 14109,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "moving-mipo-lesham.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:18.947Z",
+    "durationMs": 7408,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "hovalotnet.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:25.560Z",
+    "durationMs": 6612,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "meitavmoving.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:33.125Z",
+    "durationMs": 12914,
+    "attemptCount": 1
+  },
+  {
+    "normalizedDomain": "5starhovalot.co.il",
+    "category": "portfolio",
+    "status": "Completed",
+    "loggedAt": "2026-12-01T13:26:34.209Z",
+    "durationMs": 11865,
+    "attemptCount": 1
+  }
+]

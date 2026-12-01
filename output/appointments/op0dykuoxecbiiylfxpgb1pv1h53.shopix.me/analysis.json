@@ -1,0 +1,302 @@
+{
+  "target": {
+    "placeId": "ChIJw7jGfXlLHRUR04L5RjjYnVA",
+    "businessName": "עמית ביוטי סידור גבות מקצועי",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "http://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/",
+    "normalizedDomain": "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+    "rating": 5,
+    "userRatingCount": 123,
+    "formattedAddress": "בן גוריון 259 רמת גן, גבעתיים, 52313",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/",
+  "scrapedAt": "2026-12-01T13:25:14.444Z",
+  "scrapeDurationMs": 8357,
+  "seo": {
+    "title": "עמית מזרחי מומחית בעיצוב גבות",
+    "metaDescription": "אני עמית מזרחי, בעלת קליניקה לעיצוב גבות ברמת גן. עולם היופי והקוסמטיקה תמיד היה חלק בלתי נפרד ממני, ובשלב מסוים היה לי ברור שהמקום שלי הוא בתחום הגבות – המקום שבו שינוי קטן יכול ליצור הבדל גדול במראה ובביטחון העצמי. אני מאמינה שדיוק בפרטים הקטנים הוא מה שעושה את כל ההבדל. הרגע שבו לקוחה מגיעה אליי לא שלמה עם הגבות שלה ויוצאת מחויכת, בטוחה ומאושרת – הוא הסיפוק הכי גדול שלי. בקליניקה שלי כל אחת מקבלת יחס אישי, הקשבה אמיתית ותוצאה טבעית שמרגישה בדיוק היא.",
+    "h1": {
+      "text": "עמית מזרחי מומחית בעיצוב גבות",
+      "fontSizePx": 48
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "קצת עליי",
+      "שירותים מובילים",
+      "הנמכרים ביותר",
+      "קטלוג האתר",
+      "דיוק שמדגיש את היופי שלך",
+      "אולי יעניין אותך...",
+      "אודות עמית מזרחי מומחית בעיצוב גבות",
+      "לפרטים נוספים - צרו קשר"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "עמית מזרחי מומחית בעיצוב גבות",
+      "topOffsetPx": 81,
+      "heightPx": 321
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "קצת עליי",
+      "topOffsetPx": 418,
+      "heightPx": 665
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותים מובילים",
+      "topOffsetPx": 1115,
+      "heightPx": 484
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "הנמכרים ביותר",
+      "topOffsetPx": 1631,
+      "heightPx": 2120
+    },
+    {
+      "sectionType": "About",
+      "headingText": "אודות עמית מזרחי מומחית בעיצוב גבות",
+      "topOffsetPx": 3880,
+      "heightPx": 350
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "לפרטים נוספים - צרו קשר",
+      "topOffsetPx": 4262,
+      "heightPx": 177
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 4440,
+      "heightPx": 683
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "WhatsApp floating button",
+      "href": "https://api.whatsapp.com/send?phone=972509414399",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "amitwebs",
+      "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מעבר ל-WhatsApp",
+      "href": "https://api.whatsapp.com/send?phone=972509414399",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "טוש מיקרו לגבות צפייה",
+      "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/category/-Onvp9DLByIZhiiTYGZ1/product/-OnvpsnzGlqXj2mF75si",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ג׳ל לגבות גבריני צפייה",
+      "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/category/-Onvp9DLByIZhiiTYGZ1/product/-Onvq9FF2ILPZMJ55_ka",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שמן קיק לגבות צפייה",
+      "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/category/-Onvp9DLByIZhiiTYGZ1/product/-OnvqQZQuCNrpjGjcFnV",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מעבר לקישור",
+      "href": "https://api.whatsapp.com/send?phone=972509414399",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "+972509414399",
+      "href": "tel:+972509414399",
+      "backgroundColor": null,
+      "textColor": "#90caf9",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "amitmizrahi1507@gmail.com",
+      "href": "mailto:amitmizrahi1507@gmail.com",
+      "backgroundColor": null,
+      "textColor": "#90caf9",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "Instagram",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Whatsapp",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "WhatsApp floating button",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://api.whatsapp.com/send?phone=972509414399",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "header",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0509414399"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972509414399"
+    ],
+    "emailLinks": [
+      "amitmizrahi1507@gmail.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 9,
+    "totalImageCount": 18,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f3f4f6",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "Assistant",
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "אודות",
+        "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "שירותי העסק",
+        "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/category/-Onl9DfoMIhp5DTKBqGY",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרים",
+        "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/category/-Onvp72Lm6oiq2St2Eyg",
+        "pageCategory": null
+      },
+      {
+        "text": "בלוג ומאמרים",
+        "href": "https://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/category/-Onl9DfpWgcQbAfDVgdG",
+        "pageCategory": "בלוג"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "בלוג"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 15,
+    "slugs": [
+      "/",
+      "/info",
+      "/category/-Onl9DfoMIhp5DTKBqGY",
+      "/category/-Onl9DfpWgcQbAfDVgdG",
+      "/category/-Onvp72Lm6oiq2St2Eyg",
+      "/category/-Onl9DfpWgcQbAfDVgdG/product/-Onl9E32_I-rB3dCo9Ly",
+      "/category/-Onvp72Lm6oiq2St2Eyg/product/-Onvq9FF2ILPZMJ55_ka",
+      "/category/-Onl9DfpWgcQbAfDVgdG/product/-Onl9E32_I-rB3dCo9M-",
+      "/category/-Onvp72Lm6oiq2St2Eyg/product/-OnvpsnzGlqXj2mF75si",
+      "/category/-Onl9DfoMIhp5DTKBqGY/product/-Onl9Dm3r_lGw7vcuejW",
+      "/category/-Onl9DfpWgcQbAfDVgdG/product/-Onl9E32_I-rB3dCo9Lz",
+      "/category/-Onl9DfoMIhp5DTKBqGY/product/-Onl9Dm4TaIU_ybErnG2",
+      "/category/-Onl9DfoMIhp5DTKBqGY/product/-Onl9Dm3r_lGw7vcuejV",
+      "/category/-Onl9DfoMIhp5DTKBqGY/product/-Onl9Dm4TaIU_ybErnG3",
+      "/category/-Onvp72Lm6oiq2St2Eyg/product/-OnvqQZQuCNrpjGjcFnV"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/mobile_fold.png",
+    "mobileFull": "appointments/op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/mobile_full.png",
+    "desktopFold": "appointments/op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/desktop_fold.png"
+  },
+  "pageHeightPx": 5123
+}

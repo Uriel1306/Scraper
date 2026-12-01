@@ -1,0 +1,1618 @@
+{
+  "target": {
+    "placeId": "ChIJETQYvsVLHRURvRsP2DMVVnI",
+    "businessName": "מיטב הובלות",
+    "category": "portfolio",
+    "subNiche": "moving-companies",
+    "searchQuery": "חברת הובלות בתל אביב",
+    "websiteUri": "https://meitavmoving.co.il/",
+    "normalizedDomain": "meitavmoving.co.il",
+    "rating": 5,
+    "userRatingCount": 244,
+    "formattedAddress": "יחזקאל שטרייכמן 6, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://meitavmoving.co.il/",
+  "scrapedAt": "2026-12-01T13:26:33.119Z",
+  "scrapeDurationMs": 12908,
+  "seo": {
+    "title": "הובלות דירות ומשרדים בתל אביב והמרכז | מיטב הובלות – משה אומידי",
+    "metaDescription": "מיטב הובלות: הובלת דירות ומשרדים בתל אביב והמרכז מאז 2012. עיטוף יסודי, פירוק והרכבה, מנוף, וביטוח ואחריות מלאה על הריהוט. 5 כוכבים בגוגל. 052-8525454",
+    "h1": {
+      "text": "מיטב הובלות – הובלת דירות ומשרדים בתל אביב והמרכז",
+      "fontSizePx": 15
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "ככה זה נראה אצלנו ביום ההובלה",
+      "אל תסמכו עלינו. תסמכו עליהם.",
+      "3 הדברים שמדירים שינה מכל מי שעובר דירה – ואיך אנחנו מבטלים אותם",
+      "נעים להכיר, אני משה.",
+      "ככה נראה עיטוף מקצועי",
+      "צי משאיות ממותגות – מוכן לכל גודל של הובלה",
+      "כל מה שצריך להובלה – תחת קורת גג אחת",
+      "איך זה עובד? 3 צעדים פשוטים",
+      "אנשי מקצוע שאנחנו ממליצים עליהם",
+      "אנחנו לא מוכרים רק הובלה. אנחנו מוכרים שקט נפשי.",
+      "הובלות בכל ערי המרכז",
+      "כל מה שרציתם לשאול",
+      "כל מה שצריך לדעת לפני מעבר דירה",
+      "המשאיות שלנו מובילות גם את מה שבאמת חשוב",
+      "התאריך שלכם מתקרב? בואו נשריין אותו."
+    ],
+    "h3Texts": [
+      "עיטוף מלא + ביטוח ואחריות",
+      "מגיעים בשעה שנקבעה",
+      "מחיר ברור מראש",
+      "סרטונים מההובלות שלנו",
+      "הובלת דירה",
+      "הובלת משרדים",
+      "פירוק והרכבה ע״י נגר",
+      "שירותי אריזה",
+      "שירותי מנוף",
+      "ביטוח ואחריות",
+      "שולחים הודעה",
+      "מקבלים הצעת מחיר",
+      "יום ההובלה",
+      "🎨 מאיר אומידי",
+      "🧽 שי אלפסי",
+      "🪟 ארן",
+      "הובלת משרדים ועסקים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "BreadcrumbList",
+      "Organization",
+      "WebPage",
+      "WebSite",
+      "MovingCompany",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "מיטב הובלות – הובלת דירות ומשרדים בתל אביב והמרכז",
+      "topOffsetPx": 133,
+      "heightPx": 781
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 914,
+      "heightPx": 226
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "ככה זה נראה אצלנו ביום ההובלה",
+      "topOffsetPx": 1139,
+      "heightPx": 617
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "אל תסמכו עלינו. תסמכו עליהם.",
+      "topOffsetPx": 1756,
+      "heightPx": 1379
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "3 הדברים שמדירים שינה מכל מי שעובר דירה – ואיך אנחנו מבטלים אותם",
+      "topOffsetPx": 3136,
+      "heightPx": 2447
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "ככה נראה עיטוף מקצועי",
+      "topOffsetPx": 5583,
+      "heightPx": 1817
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "צי משאיות ממותגות – מוכן לכל גודל של הובלה",
+      "topOffsetPx": 7400,
+      "heightPx": 2502
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "אנשי מקצוע שאנחנו ממליצים עליהם",
+      "topOffsetPx": 9902,
+      "heightPx": 1037
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "אנחנו לא מוכרים רק הובלה. אנחנו מוכרים שקט נפשי.",
+      "topOffsetPx": 10939,
+      "heightPx": 637
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "הובלות בכל ערי המרכז",
+      "topOffsetPx": 11576,
+      "heightPx": 1737
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "כל מה שרציתם לשאול",
+      "topOffsetPx": 13313,
+      "heightPx": 788
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "כל מה שצריך לדעת לפני מעבר דירה",
+      "topOffsetPx": 14102,
+      "heightPx": 2486
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "המשאיות שלנו מובילות גם את מה שבאמת חשוב",
+      "topOffsetPx": 16587,
+      "heightPx": 760
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": null,
+      "topOffsetPx": 17347,
+      "heightPx": 353
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "התאריך שלכם מתקרב? בואו נשריין אותו.",
+      "topOffsetPx": 17700,
+      "heightPx": 460
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 18160,
+      "heightPx": 2261
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "הצעת מחיר בוואטסאפ",
+      "href": "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%D7%9C%D7%90%D7%9F%3A%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "052-8525454",
+      "href": "tel:+972528525454",
+      "backgroundColor": "#14243b",
+      "textColor": "#f7f3ec",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "מידרג · 9.85 (1,446 דירוגים)",
+      "href": "https://www.midrag.co.il/SpCard/Sp/16434?sectorId=1&listId=1",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "דברו איתי בוואטסאפ",
+      "href": "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%D7%9C%D7%90%D7%9F%3A%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "בדקו זמינות לתאריך שלכם",
+      "href": "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%D7%9C%D7%90%D7%9F%3A%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "backgroundColor": "#14243b",
+      "textColor": "#c9ae7c",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "לוואטסאפ של מאיר",
+      "href": "https://meitavmoving.co.il/meir/",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוואטסאפ של שי",
+      "href": "https://meitavmoving.co.il/shai/",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוואטסאפ של ארן",
+      "href": "https://meitavmoving.co.il/eran/",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בתל אביב",
+      "href": "https://meitavmoving.co.il/hovalot-tel-aviv/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ברמת גן",
+      "href": "https://meitavmoving.co.il/hovalot-ramat-gan/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בגבעתיים",
+      "href": "https://meitavmoving.co.il/hovalot-givatayim/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בבני ברק",
+      "href": "https://meitavmoving.co.il/hovalot-bnei-brak/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בגבעת שמואל",
+      "href": "https://meitavmoving.co.il/hovalot-givat-shmuel/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בפתח תקווה",
+      "href": "https://meitavmoving.co.il/hovalot-petah-tikva/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בקריית אונו",
+      "href": "https://meitavmoving.co.il/hovalot-kiryat-ono/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ביהוד",
+      "href": "https://meitavmoving.co.il/hovalot-yehud/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות באור יהודה",
+      "href": "https://meitavmoving.co.il/hovalot-or-yehuda/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בגני תקווה",
+      "href": "https://meitavmoving.co.il/hovalot-ganei-tikva/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בראשון לציון",
+      "href": "https://meitavmoving.co.il/hovalot-rishon-lezion/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בחולון",
+      "href": "https://meitavmoving.co.il/hovalot-holon/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בהרצליה",
+      "href": "https://meitavmoving.co.il/hovalot-herzliya/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בכפר שמריהו",
+      "href": "https://meitavmoving.co.il/hovalot-kfar-shmaryahu/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בנתניה",
+      "href": "https://meitavmoving.co.il/hovalot-netanya/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בראש העין",
+      "href": "https://meitavmoving.co.il/hovalot-rosh-haayin/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בהוד השרון",
+      "href": "https://meitavmoving.co.il/hovalot-hod-hasharon/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בכפר סבא",
+      "href": "https://meitavmoving.co.il/hovalot-kfar-saba/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ברעננה",
+      "href": "https://meitavmoving.co.il/hovalot-raanana/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ברמת השרון",
+      "href": "https://meitavmoving.co.il/hovalot-ramat-hasharon/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות במודיעין",
+      "href": "https://meitavmoving.co.il/hovalot-modiin/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ברחובות",
+      "href": "https://meitavmoving.co.il/hovalot-rehovot/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בנס ציונה",
+      "href": "https://meitavmoving.co.il/hovalot-ness-ziona/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בבת ים",
+      "href": "https://meitavmoving.co.il/hovalot-bat-yam/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בלוד",
+      "href": "https://meitavmoving.co.il/hovalot-lod/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ברמלה",
+      "href": "https://meitavmoving.co.il/hovalot-ramla/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות ביבנה",
+      "href": "https://meitavmoving.co.il/hovalot-yavne/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בשוהם",
+      "href": "https://meitavmoving.co.il/hovalot-shoham/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בבאר יעקב",
+      "href": "https://meitavmoving.co.il/hovalot-beer-yaakov/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות באזור",
+      "href": "https://meitavmoving.co.il/hovalot-azor/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות בסביון",
+      "href": "https://meitavmoving.co.il/hovalot-savyon/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות באבן יהודה",
+      "href": "https://meitavmoving.co.il/hovalot-even-yehuda/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בתל אביב",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-tel-aviv/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים ברמת גן",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-ramat-gan/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בגבעתיים",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-givatayim/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בבני ברק",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-bnei-brak/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בגבעת שמואל",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-givat-shmuel/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים באור יהודה",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-or-yehuda/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בראש העין",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-rosh-haayin/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בראשון לציון",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-rishon-lezion/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלת משרדים בנתניה",
+      "href": "https://meitavmoving.co.il/hovalat-misradim-netanya/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הובלות למלונות",
+      "href": "https://meitavmoving.co.il/hovalot-lemalonot/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#14243b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוואטסאפ – הצעת מחיר",
+      "href": "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%D7%9C%D7%90%D7%9F%3A%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "📍 ניווט אלינו ב-Google Maps",
+      "href": "https://www.google.com/maps?cid=8238795880733285309",
+      "backgroundColor": null,
+      "textColor": "#d8e1ec",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "🧮 מחיר",
+      "href": "https://meitavmoving.co.il/machshevon-hovalot/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#002650",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%D7%9C%D7%90%D7%9F%3A%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "🎥 סרטון",
+      "href": "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%0A%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%0A%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%0A%D7%9C%D7%90%D7%9F%3A%20%0A%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "backgroundColor": null,
+      "textColor": "#f7f3ec",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חיוג",
+      "href": "tel:+972528525454",
+      "backgroundColor": "#f7f3ec",
+      "textColor": "#14243b",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "💬 שאל את המוביל",
+      "href": null,
+      "backgroundColor": "#14243b",
+      "textColor": "#f7f3ec",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "הצהרת נגישות בטל נגישות פרופיל ADHD פרופיל מוגבלות קוגניטיבית קורא מסך ניווט במק",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "mailto:stringofical@gmail.com",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "מיטב הובלות ☰ 052-8525454",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://meitavmoving.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "🧮 מחיר וואטסאפ 🎥 סרטון חיוג",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://meitavmoving.co.il/machshevon-hovalot/",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    },
+    {
+      "description": "Open/close WP Accessibility Helper sidebar",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "💬 שאל את המוביל",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0528525454"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%D7%9C%D7%90%D7%9F%3A%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20",
+      "https://wa.me/972528525454?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%99%D7%98%D7%91%20%D7%94%D7%95%D7%91%D7%9C%D7%95%D7%AA%20%F0%9F%91%8B%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8.%0A%D7%90%D7%A0%D7%99%20%D7%A9%D7%95%D7%9C%D7%97%2F%D7%AA%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%A7%D7%A6%D7%A8%20%28%D7%93%D7%A7%D7%94-%D7%A9%D7%AA%D7%99%D7%99%D7%9D%29%20%D7%A9%D7%91%D7%95%20%D7%90%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%A8%2F%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%94%D7%97%D7%93%D7%A8%D7%99%D7%9D%20%D7%95%D7%90%D7%95%D7%9E%D7%A8%2F%D7%AA%20%D7%9E%D7%94%20%D7%A2%D7%95%D7%91%D7%A8%20%D7%95%D7%9E%D7%94%20%D7%9C%D7%90.%20%D7%90%D7%99%D7%9F%20%D7%A6%D7%95%D7%A8%D7%9A%20%D7%9C%D7%A4%D7%AA%D7%95%D7%97%20%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA.%0A%D7%9E%D7%90%D7%99%D7%A4%D7%94%3A%20%0A%D7%9C%D7%90%D7%9F%3A%20%0A%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A9%D7%95%D7%A2%D7%A8%3A%20"
+    ],
+    "emailLinks": [
+      "stringofical@gmail.com"
+    ],
+    "navigationLinks": [
+      "https://www.google.com/maps?cid=8238795880733285309"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 24,
+    "totalImageCount": 30,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#5a6475",
+    "primaryCtaBackgroundColor": "#14243b",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Assistant",
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "-apple-system",
+      "Assistant"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "מיטב הובלות",
+        "href": "https://meitavmoving.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלת משרדים",
+        "href": "https://meitavmoving.co.il/hovalat-misradim/",
+        "pageCategory": null
+      },
+      {
+        "text": "פירוק והרכבה",
+        "href": "https://meitavmoving.co.il/piruk-vehaskava/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי אריזה",
+        "href": "https://meitavmoving.co.il/shirutei-arizah/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלה עם מנוף",
+        "href": "https://meitavmoving.co.il/hovala-im-manof/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלה בלי מעלית",
+        "href": "https://meitavmoving.co.il/hovala-bli-maalit/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות למלונות",
+        "href": "https://meitavmoving.co.il/hovalot-lemalonot/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלה לדירה מקבלן",
+        "href": "https://meitavmoving.co.il/hovala-ledira-mikablan/",
+        "pageCategory": null
+      },
+      {
+        "text": "מעבר לדיור מוגן",
+        "href": "https://meitavmoving.co.il/maavar-ledior-mugan/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלה לעולים חדשים",
+        "href": "https://meitavmoving.co.il/hovala-leolim-chadashim/",
+        "pageCategory": null
+      },
+      {
+        "text": "תל אביב",
+        "href": "https://meitavmoving.co.il/hovalot-tel-aviv/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתח תקווה",
+        "href": "https://meitavmoving.co.il/hovalot-petah-tikva/",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת גן",
+        "href": "https://meitavmoving.co.il/hovalot-ramat-gan/",
+        "pageCategory": null
+      },
+      {
+        "text": "גבעתיים",
+        "href": "https://meitavmoving.co.il/hovalot-givatayim/",
+        "pageCategory": null
+      },
+      {
+        "text": "בני ברק",
+        "href": "https://meitavmoving.co.il/hovalot-bnei-brak/",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשון לציון",
+        "href": "https://meitavmoving.co.il/hovalot-rishon-lezion/",
+        "pageCategory": null
+      },
+      {
+        "text": "חולון",
+        "href": "https://meitavmoving.co.il/hovalot-holon/",
+        "pageCategory": null
+      },
+      {
+        "text": "הרצליה",
+        "href": "https://meitavmoving.co.il/hovalot-herzliya/",
+        "pageCategory": null
+      },
+      {
+        "text": "נתניה",
+        "href": "https://meitavmoving.co.il/hovalot-netanya/",
+        "pageCategory": null
+      },
+      {
+        "text": "גבעת שמואל",
+        "href": "https://meitavmoving.co.il/hovalot-givat-shmuel/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריית אונו",
+        "href": "https://meitavmoving.co.il/hovalot-kiryat-ono/",
+        "pageCategory": null
+      },
+      {
+        "text": "יהוד",
+        "href": "https://meitavmoving.co.il/hovalot-yehud/",
+        "pageCategory": null
+      },
+      {
+        "text": "אור יהודה",
+        "href": "https://meitavmoving.co.il/hovalot-or-yehuda/",
+        "pageCategory": null
+      },
+      {
+        "text": "גני תקווה",
+        "href": "https://meitavmoving.co.il/hovalot-ganei-tikva/",
+        "pageCategory": null
+      },
+      {
+        "text": "ראש העין",
+        "href": "https://meitavmoving.co.il/hovalot-rosh-haayin/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר שמריהו",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-shmaryahu/",
+        "pageCategory": null
+      },
+      {
+        "text": "בת ים",
+        "href": "https://meitavmoving.co.il/hovalot-bat-yam/",
+        "pageCategory": null
+      },
+      {
+        "text": "רעננה",
+        "href": "https://meitavmoving.co.il/hovalot-raanana/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר סבא",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-saba/",
+        "pageCategory": null
+      },
+      {
+        "text": "הוד השרון",
+        "href": "https://meitavmoving.co.il/hovalot-hod-hasharon/",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת השרון",
+        "href": "https://meitavmoving.co.il/hovalot-ramat-hasharon/",
+        "pageCategory": null
+      },
+      {
+        "text": "מודיעין",
+        "href": "https://meitavmoving.co.il/hovalot-modiin/",
+        "pageCategory": null
+      },
+      {
+        "text": "רחובות",
+        "href": "https://meitavmoving.co.il/hovalot-rehovot/",
+        "pageCategory": null
+      },
+      {
+        "text": "נס ציונה",
+        "href": "https://meitavmoving.co.il/hovalot-ness-ziona/",
+        "pageCategory": null
+      },
+      {
+        "text": "אבן יהודה",
+        "href": "https://meitavmoving.co.il/hovalot-even-yehuda/",
+        "pageCategory": null
+      },
+      {
+        "text": "אבני חן (קייזר), מודיעין",
+        "href": "https://meitavmoving.co.il/hovalot-modiin-avnei-hen/",
+        "pageCategory": null
+      },
+      {
+        "text": "אורנית",
+        "href": "https://meitavmoving.co.il/hovalot-oranit/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזור",
+        "href": "https://meitavmoving.co.il/hovalot-azor/",
+        "pageCategory": null
+      },
+      {
+        "text": "אחיסמך וגני איילון בלוד",
+        "href": "https://meitavmoving.co.il/hovalot-lod-achisamach/",
+        "pageCategory": null
+      },
+      {
+        "text": "אלעד",
+        "href": "https://meitavmoving.co.il/hovalot-elad/",
+        "pageCategory": null
+      },
+      {
+        "text": "אלפי מנשה",
+        "href": "https://meitavmoving.co.il/hovalot-alfei-menashe/",
+        "pageCategory": null
+      },
+      {
+        "text": "אלקנה",
+        "href": "https://meitavmoving.co.il/hovalot-elkana/",
+        "pageCategory": null
+      },
+      {
+        "text": "אריאל",
+        "href": "https://meitavmoving.co.il/hovalot-ariel/",
+        "pageCategory": null
+      },
+      {
+        "text": "באר יעקב",
+        "href": "https://meitavmoving.co.il/hovalot-beer-yaakov/",
+        "pageCategory": null
+      },
+      {
+        "text": "בית אריה",
+        "href": "https://meitavmoving.co.il/hovalot-beit-aryeh/",
+        "pageCategory": null
+      },
+      {
+        "text": "בית דגן",
+        "href": "https://meitavmoving.co.il/hovalot-beit-dagan/",
+        "pageCategory": null
+      },
+      {
+        "text": "בני עטרות",
+        "href": "https://meitavmoving.co.il/hovalot-bnei-atarot/",
+        "pageCategory": null
+      },
+      {
+        "text": "בני עי״ש",
+        "href": "https://meitavmoving.co.il/hovalot-bnei-ayish/",
+        "pageCategory": null
+      },
+      {
+        "text": "ברקן",
+        "href": "https://meitavmoving.co.il/hovalot-barkan/",
+        "pageCategory": null
+      },
+      {
+        "text": "גבעת השלושה",
+        "href": "https://meitavmoving.co.il/hovalot-givat-hashlosha/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרה",
+        "href": "https://meitavmoving.co.il/hovalot-gedera/",
+        "pageCategory": null
+      },
+      {
+        "text": "גן חיים",
+        "href": "https://meitavmoving.co.il/hovalot-gan-haim/",
+        "pageCategory": null
+      },
+      {
+        "text": "גן יבנה",
+        "href": "https://meitavmoving.co.il/hovalot-gan-yavne/",
+        "pageCategory": null
+      },
+      {
+        "text": "גן רווה",
+        "href": "https://meitavmoving.co.il/hovalot-gan-raveh/",
+        "pageCategory": null
+      },
+      {
+        "text": "גני אביב בלוד",
+        "href": "https://meitavmoving.co.il/hovalot-lod-ganei-aviv/",
+        "pageCategory": null
+      },
+      {
+        "text": "גנתון",
+        "href": "https://meitavmoving.co.il/hovalot-ginaton/",
+        "pageCategory": null
+      },
+      {
+        "text": "דרום השרון",
+        "href": "https://meitavmoving.co.il/hovalot-drom-hasharon/",
+        "pageCategory": null
+      },
+      {
+        "text": "חבל מודיעין",
+        "href": "https://meitavmoving.co.il/hovalot-hevel-modiin/",
+        "pageCategory": null
+      },
+      {
+        "text": "חוף השרון",
+        "href": "https://meitavmoving.co.il/hovalot-hof-hasharon/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמונאים",
+        "href": "https://meitavmoving.co.il/hovalot-hashmonaim/",
+        "pageCategory": null
+      },
+      {
+        "text": "יבנה",
+        "href": "https://meitavmoving.co.il/hovalot-yavne/",
+        "pageCategory": null
+      },
+      {
+        "text": "יקיר",
+        "href": "https://meitavmoving.co.il/hovalot-yakir/",
+        "pageCategory": null
+      },
+      {
+        "text": "ירקונה",
+        "href": "https://meitavmoving.co.il/hovalot-yarkona/",
+        "pageCategory": null
+      },
+      {
+        "text": "כוכב יאיר",
+        "href": "https://meitavmoving.co.il/hovalot-kochav-yair/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר האורנים",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-haoranim/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר חב״ד",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-chabad/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר טרומן",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-truman/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר יונה",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-yona/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר מל״ל",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-malal/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר מעש",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-maas/",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר סירקין",
+        "href": "https://meitavmoving.co.il/hovalot-kfar-sirkin/",
+        "pageCategory": null
+      },
+      {
+        "text": "לב השרון",
+        "href": "https://meitavmoving.co.il/hovalot-lev-hasharon/",
+        "pageCategory": null
+      },
+      {
+        "text": "לוד",
+        "href": "https://meitavmoving.co.il/hovalot-lod/",
+        "pageCategory": null
+      },
+      {
+        "text": "לפיד",
+        "href": "https://meitavmoving.co.il/hovalot-lapid/",
+        "pageCategory": null
+      },
+      {
+        "text": "מודיעין עילית",
+        "href": "https://meitavmoving.co.il/hovalot-modiin-illit/",
+        "pageCategory": null
+      },
+      {
+        "text": "מועצה אזורית ברנר",
+        "href": "https://meitavmoving.co.il/hovalot-brenner/",
+        "pageCategory": null
+      },
+      {
+        "text": "מועצה אזורית גזר",
+        "href": "https://meitavmoving.co.il/hovalot-gezer/",
+        "pageCategory": null
+      },
+      {
+        "text": "מורשת, מודיעין",
+        "href": "https://meitavmoving.co.il/hovalot-modiin-moreshet/",
+        "pageCategory": null
+      },
+      {
+        "text": "מזור",
+        "href": "https://meitavmoving.co.il/hovalot-mazor/",
+        "pageCategory": null
+      },
+      {
+        "text": "מזכרת בתיה",
+        "href": "https://meitavmoving.co.il/hovalot-mazkeret-batya/",
+        "pageCategory": null
+      },
+      {
+        "text": "מעלה שומרון",
+        "href": "https://meitavmoving.co.il/hovalot-maale-shomron/",
+        "pageCategory": null
+      },
+      {
+        "text": "מרכז",
+        "href": "https://meitavmoving.co.il/hovalot-merkaz/",
+        "pageCategory": null
+      },
+      {
+        "text": "מתן",
+        "href": "https://meitavmoving.co.il/hovalot-matan/",
+        "pageCategory": null
+      },
+      {
+        "text": "נווה ירק",
+        "href": "https://meitavmoving.co.il/hovalot-neve-yarak/",
+        "pageCategory": null
+      },
+      {
+        "text": "נופי בן שמן בלוד",
+        "href": "https://meitavmoving.co.il/hovalot-lod-nofei-ben-shemen/",
+        "pageCategory": null
+      },
+      {
+        "text": "נופים",
+        "href": "https://meitavmoving.co.il/hovalot-nofim/",
+        "pageCategory": null
+      },
+      {
+        "text": "נחלים",
+        "href": "https://meitavmoving.co.il/hovalot-nehalim/",
+        "pageCategory": null
+      },
+      {
+        "text": "נירית",
+        "href": "https://meitavmoving.co.il/hovalot-nirit/",
+        "pageCategory": null
+      },
+      {
+        "text": "סביון",
+        "href": "https://meitavmoving.co.il/hovalot-savyon/",
+        "pageCategory": null
+      },
+      {
+        "text": "סלעית",
+        "href": "https://meitavmoving.co.il/hovalot-salit/",
+        "pageCategory": null
+      },
+      {
+        "text": "עלי זהב",
+        "href": "https://meitavmoving.co.il/hovalot-alei-zahav/",
+        "pageCategory": null
+      },
+      {
+        "text": "עמנואל",
+        "href": "https://meitavmoving.co.il/hovalot-immanuel/",
+        "pageCategory": null
+      },
+      {
+        "text": "עמק חפר",
+        "href": "https://meitavmoving.co.il/hovalot-emek-hefer/",
+        "pageCategory": null
+      },
+      {
+        "text": "עץ אפרים",
+        "href": "https://meitavmoving.co.il/hovalot-etz-efraim/",
+        "pageCategory": null
+      },
+      {
+        "text": "פדואל",
+        "href": "https://meitavmoving.co.il/hovalot-peduel/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרדסיה",
+        "href": "https://meitavmoving.co.il/hovalot-pardesiya/",
+        "pageCategory": null
+      },
+      {
+        "text": "צופים",
+        "href": "https://meitavmoving.co.il/hovalot-tzofim/",
+        "pageCategory": null
+      },
+      {
+        "text": "צופית",
+        "href": "https://meitavmoving.co.il/hovalot-tzofit/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור יצחק",
+        "href": "https://meitavmoving.co.il/hovalot-tzur-yitzhak/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור משה",
+        "href": "https://meitavmoving.co.il/hovalot-tzur-moshe/",
+        "pageCategory": null
+      },
+      {
+        "text": "קדומים",
+        "href": "https://meitavmoving.co.il/hovalot-kedumim/",
+        "pageCategory": null
+      },
+      {
+        "text": "קדימה",
+        "href": "https://meitavmoving.co.il/hovalot-kadima-tzoran/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריית עקרון",
+        "href": "https://meitavmoving.co.il/hovalot-kiryat-ekron/",
+        "pageCategory": null
+      },
+      {
+        "text": "קרית נטפים",
+        "href": "https://meitavmoving.co.il/hovalot-kiryat-netafim/",
+        "pageCategory": null
+      },
+      {
+        "text": "קרני שומרון",
+        "href": "https://meitavmoving.co.il/hovalot-karnei-shomron/",
+        "pageCategory": null
+      },
+      {
+        "text": "רבבה",
+        "href": "https://meitavmoving.co.il/hovalot-revava/",
+        "pageCategory": null
+      },
+      {
+        "text": "רובע הבינלאומי בלוד",
+        "href": "https://meitavmoving.co.il/hovalot-lod-harova-habeinleumi/",
+        "pageCategory": null
+      },
+      {
+        "text": "רמלה",
+        "href": "https://meitavmoving.co.il/hovalot-ramla/",
+        "pageCategory": null
+      },
+      {
+        "text": "שדות דן (עמק לוד)",
+        "href": "https://meitavmoving.co.il/hovalot-sdot-dan/",
+        "pageCategory": null
+      },
+      {
+        "text": "שוהם",
+        "href": "https://meitavmoving.co.il/hovalot-shoham/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכונת הציפורים, מודיעין",
+        "href": "https://meitavmoving.co.il/hovalot-modiin-hatziporim/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערי תקווה",
+        "href": "https://meitavmoving.co.il/hovalot-shaarei-tikva/",
+        "pageCategory": null
+      },
+      {
+        "text": "תל מונד",
+        "href": "https://meitavmoving.co.il/hovalot-tel-mond/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירים",
+        "href": "https://meitavmoving.co.il/mechir-hovalat-dira/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "מחשבון",
+        "href": "https://meitavmoving.co.il/machshevon-hovalot/",
+        "pageCategory": null
+      },
+      {
+        "text": "ביקורות",
+        "href": "https://meitavmoving.co.il/hamlatzot/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "מדריכים",
+        "href": "https://meitavmoving.co.il/madrichim/",
+        "pageCategory": null
+      },
+      {
+        "text": "🧮 מחשבון הובלות – מחיר תוך דקה",
+        "href": "https://meitavmoving.co.il/machshevon-hovalot/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "כמה עולה הובלת דירה?",
+        "href": "https://meitavmoving.co.il/mechir-hovalat-dira/",
+        "pageCategory": null
+      },
+      {
+        "text": "ביקורות והמלצות",
+        "href": "https://meitavmoving.co.il/hamlatzot/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "הובלות אחרונות",
+        "href": "https://meitavmoving.co.il/hovalot-acharonot/",
+        "pageCategory": null
+      },
+      {
+        "text": "שאלות ותשובות",
+        "href": "https://meitavmoving.co.il/shealot-netsuot/",
+        "pageCategory": "שאלות נפוצות"
+      }
+    ],
+    "pageCategories": [
+      "מחירון",
+      "המלצות",
+      "שאלות נפוצות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 258,
+    "slugs": [
+      "/hovalat-bayit-prati-sharon",
+      "/maavar-dira-lemoshav",
+      "/maavar-dira-yafo",
+      "/how-long-does-moving-take",
+      "/address-change-after-moving",
+      "/hovala-tel-aviv-ramat-gan",
+      "/office-packing-guide",
+      "/how-to-pack-apartment",
+      "/moving-with-crane",
+      "/moving-with-pets",
+      "/moving-to-samaria",
+      "/moving-price",
+      "/choose-moving-company",
+      "/moving-checklist",
+      "/moving-day-nightmares",
+      "/hovala-migdal-tel-aviv",
+      "/before-moving-15-things",
+      "/best-time-to-move",
+      "/moving-in-winter",
+      "/moving-with-kids",
+      "/furniture-wrapping",
+      "/packing-fragile-items",
+      "/week-before-moving",
+      "/how-to-pack-kitchen",
+      "/",
+      "/hovalot-modiin-moreshet",
+      "/hovalot-modiin-avnei-hen",
+      "/hovalot-modiin-hatziporim",
+      "/hovala-merishon-letziyon-letel-aviv",
+      "/hovala-megivatayim-letel-aviv",
+      "/hovalot-givatayim",
+      "/hovala-meramat-gan-letel-aviv",
+      "/hovalot-lod-achisamach",
+      "/hovalot-lod-ganei-aviv",
+      "/hovalot-lod-nofei-ben-shemen",
+      "/hovalot-lod-harova-habeinleumi",
+      "/hovalot-mazor",
+      "/hovalot-kfar-maas",
+      "/מיטב-הובלות-לכל-רחבי-הארץ",
+      "/הצהרת-נגישות",
+      "/hovalot-givat-shmuel",
+      "/hovalat-dira",
+      "/shirutei-hovala",
+      "/hovalat-bayit-prati",
+      "/hovalot-drom-hasharon",
+      "/hovalot-kfar-truman",
+      "/hovalot-kfar-malal",
+      "/hovalot-gan-haim",
+      "/hovalot-nirit",
+      "/hovalot-tel-aviv",
+      "/hovalot-bnei-brak",
+      "/hovala-mepetah-tikva-letel-aviv",
+      "/hovalot-ramat-gan",
+      "/hovalot-petah-tikva",
+      "/hovala-meramat-gan-lepetah-tikva",
+      "/hovalot-beit-aryeh",
+      "/hovalot-tzur-yitzhak",
+      "/hovalot-yarkona",
+      "/hovalot-alfei-menashe",
+      "/hovalot-kochav-yair",
+      "/hovalot-matan",
+      "/hovala-meholon-letel-aviv",
+      "/hovalot-rishon-lezion",
+      "/hovalot-neve-yarak",
+      "/hovalot-tzofit",
+      "/hovalot-etz-efraim",
+      "/hovalot-holon",
+      "/hovalot-ganei-tikva",
+      "/hovalot-kfar-yona",
+      "/hovalot-tel-mond",
+      "/hovalot-lev-hasharon",
+      "/hovalot-tzur-moshe",
+      "/hovalat-misradim-givat-shmuel",
+      "/hovalat-misradim-givatayim",
+      "/hovalat-misradim-bnei-brak",
+      "/hovalat-misradim-ramat-gan",
+      "/hovalot-nehalim",
+      "/hovalat-misradim-tel-aviv",
+      "/hovala-mebnei-brak-letel-aviv",
+      "/hovalot-bnei-atarot",
+      "/hovalot-hevel-modiin",
+      "/hovalot-ginaton",
+      "/hovalot-elad",
+      "/hovalot-rosh-haayin",
+      "/hovalot-kfar-sirkin",
+      "/hovalot-givat-hashlosha",
+      "/hovalot-pardesiya",
+      "/piruk-vehaskava",
+      "/hovalot-hashmonaim",
+      "/hovalot-kadima-tzoran",
+      "/hovalot-yehud",
+      "/hovalot-netanya",
+      "/hovala-metel-aviv-lenetanya",
+      "/hovalot-barkan",
+      "/movilim",
+      "/hovalot-kiryat-ono",
+      "/hovalot-lapid",
+      "/hovalot-kfar-haoranim",
+      "/hovalot-modiin-illit",
+      "/hovalot-gezer",
+      "/hovalat-misradim",
+      "/machshevon-hovalot",
+      "/hovalot-elkana",
+      "/masait-hovala",
+      "/hovalot-mazkeret-batya",
+      "/hovalot-gan-yavne",
+      "/hovalot-gedera",
+      "/hovalot-beit-dagan",
+      "/hovalot-sdot-dan",
+      "/hovalot-kfar-chabad",
+      "/hovalot-bnei-ayish",
+      "/hovalot-herzliya",
+      "/medbekot-lekartonim",
+      "/shirutei-arizah",
+      "/kartonim-lemaavar-dira",
+      "/hovalot-brenner",
+      "/hovalot-immanuel",
+      "/hovalot-merkaz",
+      "/hovalot-kedumim",
+      "/hovalot-karnei-shomron",
+      "/hovalot-ariel",
+      "/hovalot-or-yehuda",
+      "/hovalot-shaarei-tikva",
+      "/hovalot-gan-raveh",
+      "/hovalot-emek-hefer",
+      "/hovala-im-manof",
+      "/hovalot-nofim",
+      "/hovalot-maale-shomron",
+      "/hovala-mehayom-lehayom",
+      "/hamovil-bitel",
+      "/hovalot-kfar-shmaryahu",
+      "/hovalot-hof-hasharon",
+      "/hovalat-misradim-or-yehuda",
+      "/hovalat-misradim-rosh-haayin",
+      "/hovalat-misradim-rishon-lezion",
+      "/hovalat-misradim-netanya",
+      "/hovalot-lemalonot",
+      "/hovala-bli-maalit",
+      "/hovalot-oranit",
+      "/hovalot-tzofim",
+      "/hovalot-alei-zahav",
+      "/hovalot-peduel",
+      "/hovalot-yakir",
+      "/hovalot-revava",
+      "/hovalot-salit",
+      "/hovalot-kiryat-netafim",
+      "/hovalot-kiryat-ekron",
+      "/mediniyut-pratiyut",
+      "/hovala-ledira-mikablan",
+      "/maavar-ledior-mugan",
+      "/hovala-leolim-chadashim",
+      "/maavar-dira-bakayitz",
+      "/maavar-dira-lifnei-hachagim",
+      "/hashvaat-hatzaot-mechir-hovala",
+      "/tnai-sherut",
+      "/sfira-leachor-lemaavar",
+      "/madrichim",
+      "/taktziv-maavar-dira",
+      "/lo-nimtsa",
+      "/hovalot-modiin",
+      "/hovalot-lod",
+      "/mechir-hovalat-dira",
+      "/hovalot-acharonot",
+      "/hovalot-hod-hasharon",
+      "/hovalot-kfar-saba",
+      "/hovalot-bat-yam",
+      "/hovalot-even-yehuda",
+      "/hovalot-shoham",
+      "/hovalot-savyon",
+      "/hovalat-misradim-herzliya",
+      "/hovalot-beer-yaakov",
+      "/hovalot-yavne",
+      "/hovalot-rehovot",
+      "/hovalot-ramla",
+      "/odot",
+      "/hamlatzot",
+      "/hovalot-ness-ziona",
+      "/ru-kalkulyator-pereezda",
+      "/fr-calculateur-demenagement",
+      "/en-moving-calculator",
+      "/galeria",
+      "/reshimat-mesimot",
+      "/hovalot-azor",
+      "/hovalot-ramat-hasharon",
+      "/hovalot-raanana",
+      "/hovala-zola",
+      "/shealot-netsuot",
+      "/sapakim-mumlatzim",
+      "/fr-demenagement-givatayim",
+      "/fr-demenagement-rishon-lezion",
+      "/fr-demenagement-bnei-brak",
+      "/fr-demenagement-holon",
+      "/fr-demenagement-netanya",
+      "/fr-demenagement-herzliya",
+      "/fr-demenagement-givat-shmuel",
+      "/fr-demenagement-kiryat-ono",
+      "/fr-demenagement-or-yehuda",
+      "/fr-demenagement-yehud",
+      "/fr-demenagement-ganei-tikva",
+      "/fr-demenagement-rosh-haayin",
+      "/fr-demenagement-kfar-shmaryahu",
+      "/hatzharat-negishut",
+      "/hahitchayvut",
+      "/tikra-lanu",
+      "/kama-ole-lehovil-mekarer",
+      "/kama-ole-lehovil-aron",
+      "/kama-ole-lehovil-mechonat-kvisa",
+      "/kama-ole-lehovil-sapa",
+      "/kama-ole-lehovil-mita",
+      "/kama-ole-lehovil-televizia",
+      "/kama-ole-lehovil-shulchan-ochel",
+      "/kama-ole-lehovil-machshirei-kosher",
+      "/hovala-bakayitz",
+      "/hovala-lifnei-hachagim",
+      "/chaver-mevi-chaver",
+      "/bituach-veachrayut",
+      "/shituf-peula",
+      "/hovalat-misradim-holon",
+      "/hovalat-misradim-petah-tikva",
+      "/en-movers-israel",
+      "/en-movers-petah-tikva",
+      "/en-movers-tel-aviv",
+      "/en-movers-ramat-gan",
+      "/en-movers-bnei-brak",
+      "/en-movers-givatayim",
+      "/en-movers-rishon-lezion",
+      "/en-movers-herzliya",
+      "/en-movers-holon",
+      "/en-movers-netanya",
+      "/en-movers-kiryat-ono",
+      "/en-movers-givat-shmuel",
+      "/en-movers-yehud",
+      "/en-movers-ganei-tikva",
+      "/en-movers-or-yehuda",
+      "/en-movers-rosh-haayin",
+      "/en-movers-kfar-shmaryahu",
+      "/ru-pereezd-tel-aviv",
+      "/ru-pereezd-izrail",
+      "/ru-pereezd-petah-tikva",
+      "/ru-pereezd-givatayim",
+      "/ru-pereezd-ramat-gan",
+      "/ru-pereezd-bnei-brak",
+      "/ru-pereezd-rishon-lezion",
+      "/ru-pereezd-herzliya",
+      "/ru-pereezd-holon",
+      "/ru-pereezd-givat-shmuel",
+      "/ru-pereezd-netanya",
+      "/ru-pereezd-kiryat-ono",
+      "/ru-pereezd-or-yehuda",
+      "/ru-pereezd-yehud",
+      "/ru-pereezd-ganei-tikva",
+      "/ru-pereezd-rosh-haayin",
+      "/ru-pereezd-kfar-shmaryahu",
+      "/fr-demenagement-israel",
+      "/fr-demenagement-tel-aviv",
+      "/fr-demenagement-ramat-gan",
+      "/fr-demenagement-petah-tikva",
+      "/category/madrichim-lehovala"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/meitavmoving.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/meitavmoving.co.il/mobile_full.png",
+    "desktopFold": "portfolio/meitavmoving.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 20421
+}

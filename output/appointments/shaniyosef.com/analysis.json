@@ -1,0 +1,227 @@
+{
+  "target": {
+    "placeId": "ChIJISWoT9Y3HRURMaqSmAh55NM",
+    "businessName": "שני יוסף אמנית גבות",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "http://www.shaniyosef.com/",
+    "normalizedDomain": "shaniyosef.com",
+    "rating": 5,
+    "userRatingCount": 168,
+    "formattedAddress": "הרב שלום שבזי 140, ראש העין",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://shaniyosef.com/",
+  "scrapedAt": "2026-12-01T12:32:57.375Z",
+  "scrapeDurationMs": 13523,
+  "seo": {
+    "title": "שני יוסף - דף הבית",
+    "metaDescription": "יופי זה להיות הגירסה נטובה ביותר של עצמך מבפנים ומבחוץ",
+    "h1": {
+      "text": "גבות בכוחן לשנות ולדבר בעד עצמן",
+      "fontSizePx": 31
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "הגבות שלי",
+      "הגבות שלך התשוקה שלי",
+      "הקליניקה שלי",
+      "הבית שלך",
+      "♿ הצהרת נגישות"
+    ],
+    "h3Texts": [
+      "Slide title",
+      "מחויבות לנגישות",
+      "שיפורי נגישות הזמינים באתר זה",
+      "תמיכה בדפדפנים וטכנולוגיות מסייעות",
+      "מסגרת טכנית",
+      "תוכן צד שלישי",
+      "שיפורים מתמשכים ומשוב"
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "Slide title",
+      "topOffsetPx": 75,
+      "heightPx": 530
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "Slide title",
+      "topOffsetPx": 605,
+      "heightPx": 1109
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "גבות בכוחן לשנות ולדבר בעד עצמן",
+      "topOffsetPx": 1745,
+      "heightPx": 2323
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 4085,
+      "heightPx": 245
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "wp-phone",
+      "href": "tel:0537878123",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://shaniyosef.com/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "♿",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0537878123",
+      "0545554677"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972537878123"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "UserWay"
+    ],
+    "galleryImageCount": 20,
+    "totalImageCount": 23,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 6,
+        "fieldTypes": [
+          "select",
+          "range",
+          "range",
+          "range",
+          "range",
+          "range"
+        ],
+        "placeholders": [
+          "תרגום העמוד",
+          "צבע",
+          "גודל גופן",
+          "ריווח בין שורות",
+          "ריווח בין מילים",
+          "ריווח אותיות"
+        ],
+        "isLeadForm": false,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#eeeeee",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Assistant",
+      "Source Sans Pro"
+    ],
+    "bodyFontFamilies": [
+      "Source Sans Pro",
+      "Assistant",
+      "system-ui"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Source Sans Pro",
+      "system-ui"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ראשי",
+        "href": "https://shaniyosef.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://shaniyosef.com/about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "טיפולים",
+        "href": "https://shaniyosef.com/services",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "חנות",
+        "href": "https://shaniyosef.com/store",
+        "pageCategory": null
+      },
+      {
+        "text": "שאלות ותשובות",
+        "href": "https://shaniyosef.com/contact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "צרי קשר",
+        "href": "https://shaniyosef.com/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שירותים",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "appointments/shaniyosef.com/mobile_fold.png",
+    "mobileFull": "appointments/shaniyosef.com/mobile_full.png",
+    "desktopFold": "appointments/shaniyosef.com/desktop_fold.png"
+  },
+  "pageHeightPx": 4330
+}

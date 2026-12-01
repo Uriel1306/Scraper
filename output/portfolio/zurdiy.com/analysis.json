@@ -1,0 +1,298 @@
+{
+  "target": {
+    "placeId": "ChIJ6dG9j4FMHRURNAmwRN6uVho",
+    "businessName": "צור עשה זאת בעצמך",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "https://www.zurdiy.com/",
+    "normalizedDomain": "zurdiy.com",
+    "rating": 4.5,
+    "userRatingCount": 219,
+    "formattedAddress": "שינקין 16, תל אביב-יפו, 65231",
+    "collectedAt": "2026-12-01T13:06:08.424Z"
+  },
+  "finalUrl": "https://zurdiy.com/",
+  "scrapedAt": "2026-12-01T13:07:11.067Z",
+  "scrapeDurationMs": 13303,
+  "seo": {
+    "title": "טמבוריה בתל אביב | צור עשה זאת בעצמך – שינקין 16 | חיתוך עץ לפי מידה",
+    "metaDescription": "טמבוריה בתל אביב בשינקין 16 – צור עשה זאת בעצמך. מעל 40 שנות ותק, צבעי טמבור, חומרי בניה, נגרות, חיתוך עץ לפי מידה ואינסטלציה. דירוג 9.2/10, 258 ביקורות. פתוח א'–ה' 07:00–17:00.",
+    "h1": {
+      "text": "\"צור\" עשה זאת בעצמך",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "עסק משפחתי שעומד לרשותכם מעל 40 שנה",
+      "כל מה שצריך לבית ולסדנה",
+      "משלוחים והובלות לתל אביב, רמת גן וגבעתיים",
+      "ניסיון, איכות ויחס אישי",
+      "דירוג ממוצע של 9.2 מתוך 10",
+      "בואו לבקר אותנו בשינקין"
+    ],
+    "h3Texts": [
+      "נגרות קלה וחיתוך עץ לפי מידה",
+      "כלי עבודה",
+      "חומרי בניה ואיטום",
+      "צבעים ואביזרי צביעה",
+      "חומרי ניקוי, תחזוקה והדברה",
+      "מנעולים, מפתחות ושלטים",
+      "אינסטלציה וסניטריה",
+      "חומרי חשמל ותאורה",
+      "פלטות עץ ופרופילים",
+      "הזמנות טלפוניות, משלוחים והובלות",
+      "דוגלים בשיטת \"עשה זאת בעצמך\"",
+      "מעל 40 שנות ותק",
+      "עבודה מקצועית ואיכותית",
+      "התאמה אישית מלאה",
+      "שירות משפחתי וחם",
+      "שעות פתיחה"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "HardwareStore",
+      "FAQPage"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "\"צור\" עשה זאת בעצמך",
+      "topOffsetPx": 121,
+      "heightPx": 432
+    },
+    {
+      "sectionType": "About",
+      "headingText": "עסק משפחתי שעומד לרשותכם מעל 40 שנה",
+      "topOffsetPx": 553,
+      "heightPx": 398
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "כל מה שצריך לבית ולסדנה",
+      "topOffsetPx": 951,
+      "heightPx": 1303
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "הזמנות טלפוניות, משלוחים והובלות",
+      "topOffsetPx": 2254,
+      "heightPx": 904
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "משלוחים והובלות לתל אביב, רמת גן וגבעתיים",
+      "topOffsetPx": 3158,
+      "heightPx": 562
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ניסיון, איכות ויחס אישי",
+      "topOffsetPx": 3720,
+      "heightPx": 476
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "דירוג ממוצע של 9.2 מתוך 10",
+      "topOffsetPx": 4196,
+      "heightPx": 464
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "בואו לבקר אותנו בשינקין",
+      "topOffsetPx": 4660,
+      "heightPx": 924
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 5584,
+      "heightPx": 513
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "התקשרו",
+      "href": "tel:035282857",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972526610705",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "נווט במפה",
+      "href": "https://www.google.com/maps/dir/?api=1&destination=%D7%A9%D7%99%D7%A0%D7%A7%D7%99%D7%9F%2016%2C%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20%D7%99%D7%A4%D7%95",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": true,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "אימייל",
+      "href": "mailto:zurdiy1978@gmail.com",
+      "backgroundColor": "#ffffff",
+      "textColor": null,
+      "isAboveTheFold": true,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "להזמנה טלפונית: 03-5282857",
+      "href": "tel:035282857",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "הזמנה בוואטסאפ",
+      "href": "https://wa.me/972526610705",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "03-5282857",
+      "href": "tel:035282857",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "zurdiy1978@gmail.com",
+      "href": "mailto:zurdiy1978@gmail.com",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "header",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "tel:035282857",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "035282857"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972526610705"
+    ],
+    "emailLinks": [
+      "zurdiy1978@gmail.com"
+    ],
+    "navigationLinks": [
+      "https://www.google.com/maps/dir/?api=1&destination=%D7%A9%D7%99%D7%A0%D7%A7%D7%99%D7%9F%2016%2C%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20%D7%99%D7%A4%D7%95"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 3,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": null,
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Rubik",
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "בית",
+        "href": "https://zurdiy.com/#home",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://zurdiy.com/#about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "שירותים",
+        "href": "https://zurdiy.com/#services",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "משלוחים",
+        "href": "https://zurdiy.com/#delivery",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://zurdiy.com/#areas",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://zurdiy.com/#contact",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שירותים",
+      "אזורי שירות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 1,
+    "slugs": [
+      "/"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/zurdiy.com/mobile_fold.png",
+    "mobileFull": "portfolio/zurdiy.com/mobile_full.png",
+    "desktopFold": "portfolio/zurdiy.com/desktop_fold.png"
+  },
+  "pageHeightPx": 6097
+}

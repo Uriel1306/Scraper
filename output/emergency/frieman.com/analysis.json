@@ -1,0 +1,100 @@
+{
+  "target": {
+    "placeId": "ChIJQTmc9AO7HRURxl5JRa_HM6c",
+    "businessName": "פריימן שווק קרור בע\"מ",
+    "category": "emergency",
+    "subNiche": "ac-technicians",
+    "searchQuery": "טכנאי מזגנים בחיפה",
+    "websiteUri": "http://www.frieman.com/",
+    "normalizedDomain": "frieman.com",
+    "rating": 4.7,
+    "userRatingCount": 285,
+    "formattedAddress": "יקותיאל בהרב 7, חיפה",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "http://www.frieman.com/",
+  "scrapedAt": "2026-12-01T12:30:42.492Z",
+  "scrapeDurationMs": 4814,
+  "seo": {
+    "title": "frieman.com",
+    "metaDescription": null,
+    "h1": {
+      "text": "frieman.com",
+      "fontSizePx": 32
+    },
+    "h1Count": 1,
+    "h2Texts": [],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "frieman.com",
+      "topOffsetPx": 8,
+      "heightPx": 2104
+    }
+  ],
+  "callsToAction": [],
+  "floatingElements": [],
+  "contacts": {
+    "phoneNumbers": [],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 0,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Times New Roman"
+    ],
+    "bodyFontFamilies": [
+      "Times New Roman"
+    ],
+    "fontFamilies": [
+      "Times New Roman"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "emergency/frieman.com/mobile_fold.png",
+    "mobileFull": "emergency/frieman.com/mobile_full.png",
+    "desktopFold": "emergency/frieman.com/desktop_fold.png"
+  },
+  "pageHeightPx": 2120
+}

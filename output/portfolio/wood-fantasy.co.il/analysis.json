@@ -1,0 +1,245 @@
+{
+  "target": {
+    "placeId": "ChIJ92XmanZLHRURS4IqGs7qt4M",
+    "businessName": "פנטזיות בעץ",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "http://www.wood-fantasy.co.il/",
+    "normalizedDomain": "wood-fantasy.co.il",
+    "rating": 4.8,
+    "userRatingCount": 55,
+    "formattedAddress": "Ben Avigdor St، Ben Avigdor St 16, Tel Aviv-Yafo, 6721840",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://wood-fantasy.co.il/",
+  "scrapedAt": "2026-12-01T13:25:42.048Z",
+  "scrapeDurationMs": 15898,
+  "seo": {
+    "title": "פנטזיות בעץ | נגריה ובית ספר לנגרות",
+    "metaDescription": null,
+    "h1": {
+      "text": "קורס נגרות מקצועי",
+      "fontSizePx": 18
+    },
+    "h1Count": 6,
+    "h2Texts": [
+      "נגרות למתחילים"
+    ],
+    "h3Texts": [
+      "קורסי נגרות ועץ",
+      "סדנאות לקבוצות, ארגונים ופרטיים"
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "מגוון קורסים וסדנאות בנגרות, עבודה בעץ ועיצוב",
+      "topOffsetPx": 0,
+      "heightPx": 4550
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "Phone",
+      "href": "tel:0586389996",
+      "backgroundColor": null,
+      "textColor": "#4692a7",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://wood-fantasy.co.il/#",
+      "backgroundColor": null,
+      "textColor": "#4692a7",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Open chaty",
+      "href": null,
+      "backgroundColor": "#a886cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0586389996",
+      "0723957661"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com",
+      "google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 7,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email",
+          "textarea"
+        ],
+        "placeholders": [
+          "* השם שלך",
+          "* טלפון",
+          "* האימייל שלך",
+          "ההודעה שלך"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#eef1f2",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#7a7a7a",
+    "primaryCtaBackgroundColor": "#a886cd",
+    "headingFontFamilies": [
+      "Lato",
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo",
+      "Segoe UI"
+    ],
+    "fontFamilies": [
+      "Lato",
+      "Heebo",
+      "Segoe UI"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "קורסים",
+        "href": "https://wood-fantasy.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "קורס נגרות למתחילים",
+        "href": "https://wood-fantasy.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%99%d7%a1%d7%95%d7%93%d7%95%d7%aa-%d7%94%d7%a0%d7%92%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "קורס נגרות מקצועי",
+        "href": "https://wood-fantasy.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%a0%d7%92%d7%a8%d7%95%d7%aa-%d7%9e%d7%a7%d7%a6%d7%95%d7%a2%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "קורס חריטה אמנותית בעץ",
+        "href": "https://wood-fantasy.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%97%d7%a8%d7%99%d7%98%d7%94-%d7%91%d7%a2%d7%a5/",
+        "pageCategory": null
+      },
+      {
+        "text": "סדנאות",
+        "href": "https://wood-fantasy.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "סדנת עץ ונגרות",
+        "href": "https://wood-fantasy.co.il/%d7%a1%d7%93%d7%a0%d7%aa-%d7%a2%d7%a5-%d7%95%d7%a0%d7%92%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סדנת נגרות זוגית",
+        "href": "https://wood-fantasy.co.il/%d7%a1%d7%93%d7%a0%d7%aa-%d7%a0%d7%92%d7%a8%d7%95%d7%aa-%d7%96%d7%95%d7%92%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://wood-fantasy.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://wood-fantasy.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8-1/",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 28,
+    "slugs": [
+      "/כללי/קורס-ייסוד-הנגרות",
+      "/כללי/קורס-חריטה-בעץ",
+      "/כללי/קורס-נגרות-מקצועית",
+      "/כללי/נגרות-למתחילים",
+      "/כללי/5-טיפים-שיעשו-לנגרים-חיים-קלים-בעבודה-עם",
+      "/בלוג",
+      "/שגיאה-404-1",
+      "/צור-קשר-1",
+      "/שאלות-נפוצות",
+      "/שגיאה-404-2",
+      "/אודות",
+      "/",
+      "/קורס-יסודות-הנגרות",
+      "/קורס-חריטה-בעץ",
+      "/קורס-נגרות-מקצועי",
+      "/סדנת-נגרות-זוגית",
+      "/סדנת-עץ-ונגרות",
+      "/thank-you",
+      "/סדנת-נגרות-זוגית-מתנה-לזוג-שאני-נתתי-ל",
+      "/סדנת-עץ-ונגרות-מכינים-מוצרים-יפים-בשעו",
+      "/סדנת-עץ-ונגרות-מכינים-מוצרים-יפים-בשעו-2",
+      "/gallery/גלריה",
+      "/category/כללי",
+      "/category/קורס-יסודות-הנגרות",
+      "/category/קורס-חריטה-בעץ",
+      "/category/קורס-נגרות-מקצועי",
+      "/author/or",
+      "/author/woodfantasy"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/wood-fantasy.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/wood-fantasy.co.il/mobile_full.png",
+    "desktopFold": "portfolio/wood-fantasy.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 4550
+}

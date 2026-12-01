@@ -1,0 +1,765 @@
+{
+  "target": {
+    "placeId": "ChIJbbdcbfVLHRURUZGcYhwQ08k",
+    "businessName": "yullia Yirmeyahu - מומחים בהסרת שיער בלייזר | הזרקות | טיפול פנים | מניקור | פדיקור רפואי",
+    "category": "appointments",
+    "subNiche": "cosmeticians",
+    "searchQuery": "קוסמטיקאית בתל אביב",
+    "websiteUri": "https://yullia.com/branches/yermiyahu-branch/",
+    "normalizedDomain": "yullia.com",
+    "rating": 4.8,
+    "userRatingCount": 241,
+    "formattedAddress": "ירמיהו 24 פינת, בן יהודה, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://yullia.com/branches/yermiyahu-branch/",
+  "scrapedAt": "2026-12-01T13:24:46.938Z",
+  "scrapeDurationMs": 11478,
+  "seo": {
+    "title": "yullia - בואו להנות ממגוון טיפולי טיפוח ויופי בסניף ירמיהו",
+    "metaDescription": "yullia היא רשת מכוני היופי והספא האורבנית המובילה בישראל. בואו להנות ממגוון טיפולי קוסמטיקה בהתאמה אישית בסניף ירמיהו תל אביב ביניהם: מניקור, פדיקור ועוד.",
+    "h1": {
+      "text": "סניף yullia ירמיהו, תל אביב",
+      "fontSizePx": 18
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "ירמיהו 24, תל אביב-יפו"
+    ],
+    "h3Texts": [
+      "הטיפולים המוצעים בסניף זה:",
+      "טיפולים לגברים",
+      "טיפולים לילדים ונוער",
+      "טיפולים לנשים",
+      "צרו קשר",
+      "סניפים נוספים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "סניף yullia ירמיהו, תל אביב",
+      "topOffsetPx": 0,
+      "heightPx": 7469
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "סניפים",
+      "href": "https://yullia.com/branches/",
+      "backgroundColor": "#ee1d23",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "054-2952932",
+      "href": "tel:054-2952932",
+      "backgroundColor": null,
+      "textColor": "#626262",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972542952932&text=%D7%A9%D7%9C%D7%95%D7%9D,%20%D7%90%D7%A0%D7%99%20%D7%A4%D7%95%D7%A0%D7%94%20%D7%90%D7%9C%D7%99%D7%9B%D7%9D%20%D7%90%D7%97%D7%A8%D7%99%20%D7%A9%D7%92%D7%9C%D7%A9%D7%AA%D7%99%20%D7%91%D7%90%D7%AA%D7%A8",
+      "backgroundColor": null,
+      "textColor": "#626262",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Get to סניף yullia ירמיהו, תל אביב",
+      "href": "https://waze.com/ul?ll=32.09463,34.77583&navigate=yes",
+      "backgroundColor": null,
+      "textColor": "#ee1d23",
+      "isAboveTheFold": true,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "החלפה של מצב תצוגה למסך מלא",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מקשי קיצור",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נתוני מפה",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אנחנו כאן בשבילך ב-WhatsApp",
+      "href": "https://wa.me/972546669968",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": "https://yullia.com/gift-cards/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "span#9986D822-6D0A-413D-9602-BEA94B85BD01",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "אנחנו כאן בשבילך ב",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0542952932",
+      "0529120902"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972542952932&text=%D7%A9%D7%9C%D7%95%D7%9D,%20%D7%90%D7%A0%D7%99%20%D7%A4%D7%95%D7%A0%D7%94%20%D7%90%D7%9C%D7%99%D7%9B%D7%9D%20%D7%90%D7%97%D7%A8%D7%99%20%D7%A9%D7%92%D7%9C%D7%A9%D7%AA%D7%99%20%D7%91%D7%90%D7%AA%D7%A8",
+      "https://wa.me/972546669968"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://waze.com/ul?ll=32.09463,34.77583&navigate=yes",
+      "https://maps.google.com/maps?ll=32.09465,34.775744&z=16&t=m&hl=iw&gl=IL&mapclient=apiv3",
+      "https://www.google.com/maps/@32.09465,34.775744,16z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [
+      "EqualWeb"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 97,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#fcfcfc",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#626262",
+    "primaryCtaBackgroundColor": "#ee1d23",
+    "headingFontFamilies": [
+      "Lora",
+      "Raleway"
+    ],
+    "bodyFontFamilies": [
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "Lora",
+      "Raleway",
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "0",
+        "href": "https://yullia.com/%d7%a2%d7%92%d7%9c%d7%aa-%d7%a7%d7%a0%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סניפים",
+        "href": "https://yullia.com/branches/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://yullia.com/about-yullia/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "גברים",
+        "href": "https://yullia.com/branches/yermiyahu-branch/#",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולים לגברים",
+        "href": "https://yullia.com/treatment-type/beauty-menu-for-men/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר לגברים",
+        "href": "https://yullia.com/treatments/laser-shr-men/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול ב 6 ידיים – פתרון טיפולי ובריאותי לגבר המודרני, במפגש אחד",
+        "href": "https://yullia.com/treatments/6-hands-treatment-for-men/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים לגברים",
+        "href": "https://yullia.com/treatments/facial-treatments-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי אנטי-אייג’ינג לגברים",
+        "href": "https://yullia.com/treatments/anti-aging-treatments-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "Geneo 3-in-1 Super Facial Treatment לגברים",
+        "href": "https://yullia.com/treatments/geneo-3-in-1-super-facial-treatment-%d7%9c%d7%92%d7%91%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "פדיקור לגברים",
+        "href": "https://yullia.com/treatments/pedicure-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור לגברים",
+        "href": "https://yullia.com/treatments/manicure-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור פדיקור משולב לגברים",
+        "href": "https://yullia.com/treatments/manicure-pedicure-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בשעווה לגברים",
+        "href": "https://yullia.com/treatments/hair-removal-waxing-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצרת היקפים לגברים",
+        "href": "https://yullia.com/treatments/accent-prime-facebody-contouring-men-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "הגברים של yullia – מועדון חברים",
+        "href": "https://yullia.com/yullias-men/",
+        "pageCategory": null
+      },
+      {
+        "text": "נשים",
+        "href": "https://yullia.com/branches/yermiyahu-branch/#",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולים לנשים",
+        "href": "https://yullia.com/treatment-type/%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%9c%d7%a0%d7%a9%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר לנשים",
+        "href": "https://yullia.com/treatments/laser-shr-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול ב 6 ידיים – שגרת טיפוח שלמה לנשים, במפגש אחד",
+        "href": "https://yullia.com/treatments/6-hands-treatment-for-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים לנשים",
+        "href": "https://yullia.com/treatments/yullia-facial-treatments/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי אנטי-אייג’ינג לנשים",
+        "href": "https://yullia.com/treatments/anti-aging/",
+        "pageCategory": null
+      },
+      {
+        "text": "Geneo 3-in-1 Super Facial Treatment לנשים",
+        "href": "https://yullia.com/treatments/oxygeneo-3-in-1-super-facial-treatment-%d7%9c%d7%a0%d7%a9%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצרת היקפים לנשים",
+        "href": "https://yullia.com/treatments/accent-prime-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוב חורים באוזניים לנשים",
+        "href": "https://yullia.com/treatments/ear-piercing/",
+        "pageCategory": null
+      },
+      {
+        "text": "פדיקור לנשים",
+        "href": "https://yullia.com/treatments/yullia-pedicure/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור & מניקור לק ג’ל לנשים",
+        "href": "https://yullia.com/treatments/yullia-manicure/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור פדיקור משולב לנשים",
+        "href": "https://yullia.com/treatments/manicure-pedicure-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור קבוע לנשים",
+        "href": "https://yullia.com/treatments/permanent-makeup/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בשעווה לנשים",
+        "href": "https://yullia.com/treatments/yullia-waxing/",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב גבות בחוט לנשים",
+        "href": "https://yullia.com/treatments/eyelash-eyebrow-shaping-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור כלה וערב לנשים",
+        "href": "https://yullia.com/treatments/bride-evening-mu/",
+        "pageCategory": null
+      },
+      {
+        "text": "שיזוף בעמידה לנשים",
+        "href": "https://yullia.com/?post_type=treatment&p=2017",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי חורף לנשים",
+        "href": "https://yullia.com/treatments/winter-care-for-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "הנשים של yullia – מועדון חברים",
+        "href": "https://yullia.com/yullias-women/",
+        "pageCategory": null
+      },
+      {
+        "text": "צעירים",
+        "href": "https://yullia.com/branches/yermiyahu-branch/#",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולים לילדים ונוער",
+        "href": "https://yullia.com/treatment-type/beauty-menu-for-teens/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר לילדים ונוער",
+        "href": "https://yullia.com/treatments/laser-hair-removal-teens/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוב חורים באוזניים לילדים ונוער",
+        "href": "https://yullia.com/treatments/ear-piercing-teens/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים לילדים ונוער",
+        "href": "https://yullia.com/treatments/%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99-%d7%a4%d7%a0%d7%99%d7%9d-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-%d7%95%d7%a0%d7%95%d7%a2%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "פדיקור לילדים ונוער",
+        "href": "https://yullia.com/treatments/pedicure-teens-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור & מניקור לק ג’ל לילדים ונוער",
+        "href": "https://yullia.com/treatments/manicure-teens-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור פדיקור לילדים ונוער",
+        "href": "https://yullia.com/treatments/manicure-pedicure-teens-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב גבות בחוט לילדים ונוער",
+        "href": "https://yullia.com/treatments/eyelash-and-eyebrow-shaping-teens-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בשעווה לילדים ונוער",
+        "href": "https://yullia.com/treatments/hair-removal-waxing-teens-he/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצעירים של yullia – מועדון חברים",
+        "href": "https://yullia.com/yullias-young/",
+        "pageCategory": null
+      },
+      {
+        "text": "Gift Cards",
+        "href": "https://yullia.com/gift-cards/",
+        "pageCategory": null
+      },
+      {
+        "text": "Proven",
+        "href": "https://yullia.com/proven-ilia/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 531,
+    "slugs": [
+      "/blog",
+      "/שנה-חדשה-זאת-ממש-מתנה",
+      "/מבצע-החורף",
+      "/טיפים-ועצות-לניקוי-נכון-של-עור-הפנים",
+      "/דור-העתיד-של-הקוסמטיקה",
+      "/en/gift-cards",
+      "/en/pampering-foot-massage",
+      "/טיפים-לטיפוח-אופנתי-של-כף-היד-וכף-הרגל",
+      "/מרכז-שיווק-קוסמטיקה",
+      "/קולקציית-חורף-2013-מבית-dior",
+      "/מתנה-לאנשים-אהובים",
+      "/טיפים-לגברים-מטופחים",
+      "/ארגז-הכלים-הנשי",
+      "/כשהשראה-וטיפוח-נפגשים",
+      "/en/hair-removal-treatment",
+      "/ru/лечение-удаление-волос",
+      "/fr/cheveux-traitement-delimination",
+      "/איפור-קבוע-לעיניים-אמנות-הגשמת-החלומו",
+      "/ru/лечит-и-подарки-на-новый-год-yullia",
+      "/מה-זה-פילינג-עמוק",
+      "/גם-לירושלמיות-מגיע-להתפנק",
+      "/שתי-כפות-ארבע-שיטות-לאישה-דצמבר-2013",
+      "/סלבס-אצל-יוליה",
+      "/יוליה-אהובתי",
+      "/מראש-עד-רגל",
+      "/רשת-יוליה-5-6-13-ישראל-היום",
+      "/יוליה-שוב-בידיעות-אחרונות",
+      "/יוליה-יועצת-לאישה",
+      "/יוליה-בעיתון-האינטרנטי-הידוע-סטייליס",
+      "/יוליה-פיין-סטייליש-2",
+      "/רוזה-סניינסקי-מאוהבת-ביוליה-2",
+      "/יוליה-באינסטגרם-של-יאנה-חייטוביץ-2",
+      "/קורין-אברהם-מתפנקת-רק-אצל-יוליה-2",
+      "/יהודה-לוי-הולך-ליוליה",
+      "/טיפולי-פנים-של-יוליה-בגרוסלם-פוסט",
+      "/yullia-שוק-הפשפשים-בבלוג-של-דאנרה-וולט",
+      "/yullia-באתר-של-סלונה",
+      "/5-טיפים-שיגרמו-לעור-הפנים-שלך-להראות-צע",
+      "/טיפוח-בגיל-השלישי",
+      "/טיפולי-פנים-לגברים-ולנשים",
+      "/הסרת-שיער-כל-השיטות-להסרת-שיער",
+      "/yullia-ב-go-style",
+      "/סניף-חדש-לרשת-המובילה-yullia",
+      "/yullia-ב-עיתון-הארץ",
+      "/yullia-ב-סלונה",
+      "/מתוך-הבלוג-israel-makeup",
+      "/מתוך-הבלוג-makeup-fashion",
+      "/פדיקור-מושלם-ב-yullia",
+      "/רשת-הטיפוח-yullia-מגיעה-לשוק-הפשפשים",
+      "/שני-טיפולים-מהירים-לעונת-האירועים",
+      "/יום-האישה-מתנות-בבקשה",
+      "/dont-get-cold-feer",
+      "/לאקי-דיי",
+      "/מרימות-לך",
+      "/איזו-מתנה-הכי-מתאימה-לכל-אחד-מבני-המשפח",
+      "/יוליה-הרשת-גדלה-ומבטיחה",
+      "/יוליה-פיית-הידיים",
+      "/פתיחת-סניף-חדש-בשכונת-צהלה-בתל-אביב",
+      "/סגנון-חיים-אלפא-נייל",
+      "/יוליה-בעיתון-the-marker",
+      "/yullia-in-hila-ochiens-instagram",
+      "/יוליה-במקומון-זמן-צפון-השרון",
+      "/למה-כדאי-לעשות-הסרת-שיער-ברזילאית",
+      "/שיזוף-בהתזה",
+      "/יוליה-במדור-הצרכנות-של-גרוסלם-פוסט",
+      "/רשת-יוליה-באתר-תל-אביבי",
+      "/מגוון-סוגים-של-טיפולי-פנים",
+      "/הסרת-שיער-יופי-גברי-בישראל-2015",
+      "/תור-הזהב-טיים-אווט",
+      "/מראה-מניקור-ייחודי-ברשת-יוליה",
+      "/הקוסמטיקאיות-הטובות-בתל-אביב",
+      "/ru/люди-необычных-профессий",
+      "/ru/технологии-на-службе-у-красоты",
+      "/ru/как-сделать-из-жены-золото",
+      "/ru/секрет-красоты-клеопатры",
+      "/סימפוניה-בשש-ידיים",
+      "/איפור-קבוע-בשפתיים-המדריך-להחלמה",
+      "/en/permanent-lip-makeup-healing-process",
+      "/ru/перманентный-макияж-губ-процесс-зажи",
+      "/face-hair-removal",
+      "/gift-cards",
+      "/בחירת-מכון-להסרת-שיער",
+      "/en/ear-piercing-post-procedure-care",
+      "/טיפול-פנים-אנטי-אייגינג",
+      "/כתבה-על-יוליה-מחן-דגן",
+      "/כתבה-על-יוליה-בחידושי-טיפוח",
+      "/כתבה-מעניינת-על-הכנת-העור-לחורף",
+      "/כתבה-על-טיפול-פנים-2",
+      "/איפור-קבוע",
+      "/השירות-האירופי-בישראל",
+      "/לאישה",
+      "/הקוראת-בציפורניים",
+      "/בואו-נשפוך-קצת-אור-על-העור",
+      "/yullia-ב-מגזין-וסטי",
+      "/יוליה-רעננה-בגרוסלם-פוסט",
+      "/יוליה-בעיתון-האינטרנטי-המפורסם-ויטרי-2",
+      "/יוליה-בעיתון-האינטרנטי-של-תלאביבינט",
+      "/קריאת-כיוון-טרנדים-לקראת-החורף",
+      "/מתוך-ויטרינה-יוליה-ספא-מתרחבת",
+      "/רעיונות-למתנות-ופינוקים-לאישה",
+      "/טיפולי-פינוק-לנשים",
+      "/עיצוב-ציפורניים-בגל-לכלות",
+      "/מחיר-משתלם",
+      "/הסרת-שיער-בלייזר",
+      "/טיפולי-הסרת-שיער-בלייזר-ברשת-yullia",
+      "/רשת-yullia-בעיתון-לאשה-05-04-2015",
+      "/איפור-קבוע-בהריון-מה-מותר-ומה-אסור",
+      "/טיפולי-ספא-רומנטיקה-והרמוניה",
+      "/פדיקור-מניקור-למה-אצלנו",
+      "/פינוקים-לחגים",
+      "/כפכפים-מעוצבים-של-yullia",
+      "/10-טיפים-של-יופי-לאביב",
+      "/חשיבות-הפינוק-העצמי-למען-זוגיות-בריאה",
+      "/תדמית-אישית-מקדמת",
+      "/פדיקור-וחשיבות-טיפוח-כף-הרגל",
+      "/מדוע-טיפולי-מניקור-ופדיקור-כל-כך-חשובי",
+      "/כמה-זמן-אורך-טיפול-פדיקור-ומניקור",
+      "/en/permanent-makeup-during-pregnancy-what-is-allowed-and-what-is-not",
+      "/רשת-הטיפוח-המובילה-בישראל-מציעה-לראשו",
+      "/en/fighting-the-heat-yullia-in-the-jerusalem-post",
+      "/ru/уход-за-кожей-лица-как-подобрать-подхо",
+      "/השירות-הייחודי-לרשת-yullia-taxi-in-the-city",
+      "/יוליה-גל-נותנת-עצות-בריאות-בנושא-מניקו",
+      "/יוליה-אקספרס-חשיפה-תקשורתית-כתבו-על",
+      "/ru/yullia-gal-interview",
+      "/yullia-presents-yonka-ארומתרפיה-והפיטותרפיה",
+      "/ציפורניים-מתוקתקות-והעיר-הגדולה-כתבה",
+      "/רשת-yullia-משיקה-מראה-מניקור-ייחודי-לקראת-יו",
+      "/7-טיפים-לשמירת-בריאות-הציפורן-שחשוב-לל",
+      "/en/your-daughters-first-earrings-more-than-jewelry",
+      "/מעברים-מדריך-טיפוח-לפי-עשורים-ובהתא",
+      "/7-things-to-know-before-laser-hair-removal",
+      "/מניקור-רוסי",
+      "/ראיון-של-יוליה-גל-עם-ענת-לב-אדלר-בכותבת",
+      "/יוליה-באתר-של-העיתונאית-הדתייה-נעמי-גו",
+      "/ru/первые-сережки-вашей-дочки-больше-ч",
+      "/מרכז-הזמנות-ארצי-למוצרי-טיפוח-ואסתטיק",
+      "/כל-הנוצץ-זהב-צבעו-האולטימטיבי-של-הקיץ",
+      "/טפחי-את-הגבר-שלך-טיפולים-מפנקים-ומטפחי",
+      "/en/hair-removal-in-intimate-areas-for-men-most-recommended-methods-for-best-results",
+      "/en/facial-skincare-how-to-choose-a-proper-regimen",
+      "/פתיחת-סניף-חדש-בשוק-הפשפשים",
+      "/ru/красота-дорогого-стоит-сколько-зараб",
+      "/טבלתי-כף-רגל-בפראפין-כתבה-בלאשה-על-עוד",
+      "/נלחמה-בציפורניים-יוליה-גל-ניקתה-בתים-ב",
+      "/ברמות-של-כלה-המקומות-הכי-שווים-של-איפור",
+      "/ru/зимние-радости-три-лучшие-косметичес",
+      "/כיצד-קרם-ידיים-יכול-לעזור-לאחר-טיפול-מנ",
+      "/אסתי-גינזבורג-הולכת-לטיפול-ציפורניים",
+      "/איך-לשמור-על-עור-בריא-וצעיר-באמצעות-טיפ",
+      "/ru/удаление-волос-в-интимных-зонах-у-мужч",
+      "/פינוקים-ומתנות-לראש-השנה-שובר-מתנה-לרש",
+      "/הסרת-שיער-לגברים-באזורים-אינטימיים-הש",
+      "/יוליה-גל-בישראל-היום-כך-תאמצי-את-הלוק-ה",
+      "/ru/люди-необычных-профессий-интервью-с-в",
+      "/ru/секрет-красоты-клеопатры-процедура-с",
+      "/הסרת-שיער-בלייזר-בפנים-איך-לעשות-את-זה-נ",
+      "/yullia-באייס",
+      "/איזה-צבע-נינט-טייב-מתפנקת-אצל-yullia",
+      "/פדיקור-מניקור-פינוק-לנשים-עסוקות",
+      "/הכנות-לקראת-החתונה",
+      "/טיפולי-פנים-לגברים",
+      "/נינט-טייב-ויובל-שרף-מתפנקות-ברשת-יוליה",
+      "/יוליה-בעיתון-הארץ",
+      "/יוליה-ברשת-המקומונים-הד-העיר",
+      "/פרסום-מהבלוג-של-אירה-סימונוב",
+      "/אסתי-גינזבורג-באה-ליוליה-ספא",
+      "/להזמנת-טיפולי-פדיקור-מניקור-הוט-קוטור-1",
+      "/en/laser-hair-removal-for-your-face-how-to-do-it-right-and-avoid-scars",
+      "/ru/лазерная-эпиляция-лица-как-избежать",
+      "/בניית-ציפורניים-לנערות-מתי-מתחילים",
+      "/בניית-ציפורניים-לכוססות-האם-זה-באמת-יכ",
+      "/בניית-ציפורניים-חומרים-מה-באמת-צריך",
+      "/אירועי-בוטיק-ב-yullia",
+      "/בניית-ציפורניים-באקריל",
+      "/בניית-ציפורניים-בירושלים",
+      "/מתי-כדאי-לעשות-בניית-ציפורניים",
+      "/ירושלים-הופכת-לעיר-בילויים-לא-רק-קודש-2",
+      "/נועצת-ציפורניים",
+      "/מה-הציפורניים-שלך-אומרות-עליך",
+      "/בניית-ציפורניים-בגל",
+      "/בניית-ציפורנים-בגל",
+      "/ru/nail-building",
+      "/ru/мезотерапия-без-инъекций-алмазный-пи",
+      "/ru/перманентный-макияж-при-беременност",
+      "/ru/ear-piercing-post-procedure-care",
+      "/הנה-באה-השמש-השמש-היא-מקור-חיים-חיוני-ל",
+      "/חורים-באוזניים-לילדות-איך-לעשות-את-זה-נ",
+      "/הסרת-שיער-בפנים-המדריך-המלא-לנשים",
+      "/הסרת-שיער-בלייזר-לגברים-אצל-yullia",
+      "/למה-פדיקור-הוא-הרבה-יותר-מטיפול-יופי",
+      "/הסרת-שיער-בלייזר-לגברים-ונשים-אצל-yullia",
+      "/פדיקור-לנשים-טיפול-מקצועי-ברשת-yullia",
+      "/פדיקור-לגברים-בסניפי-yullia-הדרך-לשמור-על-ט",
+      "/החשיבות-של-טיפוח-אישי-יותר-מסתם-מראה-חי",
+      "/אולגה-ינושקובסקיה-הסרת-שיער-בלייזר-yullia",
+      "/הסרת-שיער-לגברים-באזורים-אינטימיים-פת",
+      "/bikini-laser-hair-removal",
+      "/הסרת-שיער-בלייזר-shr",
+      "/הסרת-שיער-בלייזר-ברגליים",
+      "/הסרת-שיער-בלייזר-לגברים",
+      "/laser-hair-removal-for-children-and-adolescents",
+      "/שוברים-סטריאוטיפים-גם-גברים-עושים-הסר",
+      "/עשה-ואל-תעשה-לפני-טיפול-הסרת-שיער-בלייז",
+      "/תחזוקה-וטיפול-לפני-ולאחר-טיפולי-הסרת-ש",
+      "/חדשנות-בתחום-הסרת-שיער-בלייזר-המדע-מאח",
+      "/מיתוסים-ועובדות-על-הסרת-שיער-בלייזר-בש",
+      "/הסרת-שיער-בלייזר-אצל-ילדים-היתרונות-של",
+      "/פריצת-דרך-עבור-אנשים-כהי-עור-הסרת-שיער",
+      "/הסרת-שיער-בלייזר-לנשים-בגיל-השלישי",
+      "/איך-לתכנן-טיפולי-הסרת-שיער-בלייזר-לפני",
+      "/הסרת-שיער-בלייזר-באזורים-רגישים-קטנים",
+      "/הסוף-לשיער-גב-וכתפיים-אצל-גברים-הסרת-שי",
+      "/הסרת-שיער-בלייזר-לגברים-למה-הם-בוחרים-ב",
+      "/הסרת-שיער-בלייזר-לגברים-סוד-הזקן-המעוצ",
+      "/טיפולי-הסרת-שיער",
+      "/טכנולוגיית-הלייזר-הסרת-שיער-קעקועים-כ",
+      "/הילדה-מבקשת-להסיר-שיער-מאיזה-גיל-ולמה-כ",
+      "/מניקור-ופדיקור-ב-yullia-כשהאסתטיקה-פוגשת",
+      "/9859",
+      "/הסרת-שיער-בלייזר-yullia-הפתרון-הקבוע-לנשים",
+      "/הסרת-שיער-בלייזר-בתל-אביב-סניף-yullia-בקני",
+      "/הסרת-שיער-בלייזר-בהרצליה-טיפולים-מת",
+      "/הסרת-שיער-בלייזר-בסניפי-yullia",
+      "/טיפול-פנים-מקצועי-ב-yullia-עור-פנים-בריא-זו",
+      "/מניקור-פדיקור-ולק-גל-yullia-טיפוח-מקצועי-ב",
+      "/פדיקור-רפואי-ב-yullia-לא-רק-יופי-גם-בריאות",
+      "/aq-shr-laser-hair-removal",
+      "/wp-content/uploads/2025/11/יוליה-גל-נחישות-והתמדה-שהובילה-ל-20-סניפים-ברחבי-הארץ.pdf",
+      "/ניקוב-חורים-באוזניים-yullia-בטיחות-וסטיי",
+      "/מניקור-לק-גל-ופדיקור-רפואי-השילוב-ה",
+      "/the-freedom-of-laser-hair-removal",
+      "/רשת-yullia-בעיתון-הצרכנות",
+      "/הסרת-שיער-בלייזר-המדריך-המקצועי-לטי",
+      "/5-things-you-did-not-know-about-laser-hair-removal-for-women",
+      "/ear-piercing-post-procedure-care",
+      "/יתרונות-בניית-ציפורניים-כנגד-מניקור-ע",
+      "/laser-hair-removal-for-men-the-complete-guide",
+      "/סוגי-טיפול-פנים-להתאים-לך-את-הטיפול-הנכ",
+      "/הגבר-הישראלי-החדש-טיפולים-אסתטיים-לגב",
+      "/ru/21-век-технологии-на-службе-у-красоты-вс",
+      "/ru/клиентский-сервис-нового-поколения-у",
+      "/laser-hair-removal-smooth-skin",
+      "/ear-piercing-how-to-do-it-right",
+      "/",
+      "/fr/yullia-tv",
+      "/gifts",
+      "/yullia-gift-card-sale",
+      "/דף-תשלום",
+      "/דף-תודה-לתשלום",
+      "/en/cart",
+      "/en/checkout",
+      "/en/my-account",
+      "/עגלת-קניות",
+      "/תשלום",
+      "/החשבון-שלי",
+      "/page_laserman_winter",
+      "/en/thank-you-for-your-purchase",
+      "/laser-2",
+      "/laser3",
+      "/nespresso",
+      "/laser_man",
+      "/ru/yullia-gift-card-sale",
+      "/ru/вакансии",
+      "/ru/yullias-young",
+      "/en/yullias-men",
+      "/laser-women",
+      "/ru/branches",
+      "/yullias-men",
+      "/yullias-women",
+      "/terms",
+      "/yullias-friends",
+      "/yullia-tv",
+      "/laser-men",
+      "/laser",
+      "/yullias-young",
+      "/ru/подарочная-карта",
+      "/work-with-us",
+      "/ru/yullias-men",
+      "/ru/yullias-women",
+      "/ru/вакансии-2",
+      "/about-yullia",
+      "/yullia-direct",
+      "/branches",
+      "/en",
+      "/ru/about-yullia",
+      "/ru/связаться-с-юлией-галь",
+      "/page_laserwomen_winter",
+      "/ru/franchising",
+      "/fr",
+      "/ru/yullias-friends",
+      "/proven-ilia",
+      "/ru",
+      "/en/about-yullia",
+      "/ru/blog",
+      "/ru/yullia-tv",
+      "/ru/thankyoupage",
+      "/ru/events",
+      "/ru/gifts",
+      "/en/branches"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/yullia.com/mobile_fold.png",
+    "mobileFull": "appointments/yullia.com/mobile_full.png",
+    "desktopFold": "appointments/yullia.com/desktop_fold.png"
+  },
+  "pageHeightPx": 7469
+}

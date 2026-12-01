@@ -1,0 +1,264 @@
+{
+  "target": {
+    "placeId": "ChIJoU2OByFKHRURp866CUBd9zQ",
+    "businessName": "נגריית אחוות ליאור",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "http://www.a-lior.co.il/",
+    "normalizedDomain": "a-lior.co.il",
+    "rating": 4.8,
+    "userRatingCount": 38,
+    "formattedAddress": "הירקון 41, בני ברק, 5136210",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "http://www.a-lior.co.il/",
+  "scrapedAt": "2026-12-01T13:25:41.533Z",
+  "scrapeDurationMs": 11982,
+  "seo": {
+    "title": "עבודות עץ - נגריית אחוות ליאור",
+    "metaDescription": "נגריית אחוות ליאור עוסקת מזה למעלה מ-45 שנה בביצוע מגוון עבודות נגרות, שיפוץ ובנייה עבור לקוחות פרטיים, מוסדות, בתי עסק ואדריכלים מובילים בכל רחבי הארץ",
+    "h1": {
+      "text": "נגריית אחוות ליאור – המומחים לעבודות ולרהיטי עץ",
+      "fontSizePx": 28
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "נגריית אחוות ליאור עובדת עם כל החברות המובילות בתחום הפירזול והנגרות:"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 127,
+      "heightPx": 470
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "נגריית אחוות ליאור – המומחים לעבודות ולרהיטי עץ",
+      "topOffsetPx": 597,
+      "heightPx": 1205
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נגריית אחוות ליאור עובדת עם כל החברות המובילות בתחום הפירזול והנגרות:",
+      "topOffsetPx": 1672,
+      "heightPx": 930
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 2617,
+      "heightPx": 74
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 2691,
+      "heightPx": 60
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 2751,
+      "heightPx": 553
+    }
+  ],
+  "callsToAction": [],
+  "floatingElements": [
+    {
+      "description": "נגריית אחוות ליאור נווטו חיפוש צרו קשר התקשרו",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "http://www.a-lior.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "כפתור רכיב נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "כפתור רכיב נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0507667740"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "facebook.com"
+    ],
+    "accessibilityWidgets": [
+      "EqualWeb"
+    ],
+    "galleryImageCount": 6,
+    "totalImageCount": 39,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Open Sans Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "נגריית אחוות ליאור",
+        "href": "http://www.a-lior.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "עמוד הבית",
+        "href": "http://www.a-lior.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "http://www.a-lior.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "גלריית הדמיות",
+        "href": "http://www.a-lior.co.il/%D7%92%D7%9C%D7%A8%D7%99%D7%99%D7%AA-%D7%94%D7%93%D7%9E%D7%99%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "צרו קשר",
+        "href": "http://www.a-lior.co.il/%D7%A6%D7%A8%D7%95-%D7%A7%D7%A9%D7%A8",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "מטבחים מודרניים",
+        "href": "http://www.a-lior.co.il/%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D-%D7%9E%D7%95%D7%93%D7%A8%D7%A0%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב מטבחים עתיקים",
+        "href": "http://www.a-lior.co.il/%D7%A2%D7%99%D7%A6%D7%95%D7%91-%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D-%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב ארונות קיר",
+        "href": "http://www.a-lior.co.il/%D7%A2%D7%99%D7%A6%D7%95%D7%91-%D7%90%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%A7%D7%99%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב חדרי שינה וילדים",
+        "href": "http://www.a-lior.co.il/%D7%A2%D7%99%D7%A6%D7%95%D7%91-%D7%97%D7%93%D7%A8%D7%99-%D7%A9%D7%99%D7%A0%D7%94-%D7%95%D7%99%D7%9C%D7%93%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב חדרי אמבטיה",
+        "href": "http://www.a-lior.co.il/%D7%A2%D7%99%D7%A6%D7%95%D7%91-%D7%97%D7%93%D7%A8%D7%99-%D7%90%D7%9E%D7%91%D7%98%D7%99%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב וריהוט למוסדות",
+        "href": "http://www.a-lior.co.il/%D7%A2%D7%99%D7%A6%D7%95%D7%91-%D7%95%D7%A8%D7%99%D7%94%D7%95%D7%98-%D7%9C%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרים נלווים (פרזול משלים)",
+        "href": "http://www.a-lior.co.il/%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D-%D7%A0%D7%9C%D7%95%D7%95%D7%99%D7%9D-%D7%A4%D7%A8%D7%96%D7%95%D7%9C-%D7%9E%D7%A9%D7%9C%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "יחידות מוכנות למכירה",
+        "href": "http://www.a-lior.co.il/%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-%D7%9E%D7%95%D7%9B%D7%A0%D7%95%D7%AA-%D7%9C%D7%9E%D7%9B%D7%99%D7%A8%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "עבודות נגרות שונות",
+        "href": "http://www.a-lior.co.il/%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA-%D7%A0%D7%92%D7%A8%D7%95%D7%AA-%D7%A9%D7%95%D7%A0%D7%95%D7%AA",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "חיפוש",
+        "href": "http://www.a-lior.co.il/%D7%97%D7%A4%D7%A9-%D7%91%D7%90%D7%AA%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "התקשרו",
+        "href": "http://www.a-lior.co.il/#",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "צור קשר",
+      "גלריה"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 15,
+    "slugs": [
+      "/צרו-קשר",
+      "/גלריית-הדמיות",
+      "/עיצוב-מטבחים-עתיקים",
+      "/scenario2535.html",
+      "/עבודות-נגרות-שונות",
+      "/עיצוב-חדרי-שינה-וילדים",
+      "/",
+      "/עיצוב-ארונות-קיר",
+      "/אודותינו",
+      "/מטבחים-מודרניים",
+      "/יחידות-מוכנות-למכירה",
+      "/עיצוב-וריהוט-למוסדות",
+      "/עיצוב-חדרי-אמבטיה",
+      "/מוצרים-נלווים-פרזול-משלים",
+      "/חפש-באתר"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/a-lior.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/a-lior.co.il/mobile_full.png",
+    "desktopFold": "portfolio/a-lior.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 3304
+}

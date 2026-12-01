@@ -1,0 +1,154 @@
+{
+  "target": {
+    "placeId": "ChIJt2YzqMQpAxURjlNwkTuRhLY",
+    "businessName": "הרהיט מבית קן דרור",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בירושלים",
+    "websiteUri": "http://www.harahit.co.il/",
+    "normalizedDomain": "harahit.co.il",
+    "rating": 4.9,
+    "userRatingCount": 204,
+    "formattedAddress": "שבטי ישראל 45, ירושלים",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://www.harahit.co.il/",
+  "scrapedAt": "2026-12-01T12:33:24.947Z",
+  "scrapeDurationMs": 22003,
+  "seo": {
+    "title": "ריהוט עתיק – ויטרינות עתיקות - הרהיט - מבית קן דרור",
+    "metaDescription": "הרהיט מבית קן דרור ריהוט עתיק מעץ מלא, שידת קונסולות, טואלט איפור, שידות נוי, שידת קומודה, סקרטר,מראות מעץ מלא מעוצבות,ריהוט עתיק, רהיטים עתיקים",
+    "h1": {
+      "text": "ריהוט עתיק ,רהיטים עתיקים בירושלים",
+      "fontSizePx": 18
+    },
+    "h1Count": 1,
+    "h2Texts": [],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 3,
+      "heightPx": 166
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "ריהוט עתיק ,רהיטים עתיקים בירושלים",
+      "topOffsetPx": 214,
+      "heightPx": 3165
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "לחצו כאן ליצירת קשר",
+      "href": "tel:0507616364",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "קונסולות",
+      "href": "tel:0507616364",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Go to whatsapp",
+      "href": "https://wa.me/972507616364",
+      "backgroundColor": "#4dc247",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "Go to whatsapp",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972507616364",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0507616364",
+      "025820739"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972507616364"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "facebook.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 105,
+    "totalImageCount": 110,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#fff2d7",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "arial"
+    ],
+    "bodyFontFamilies": [
+      "tahoma",
+      "Helvetica",
+      "arial"
+    ],
+    "fontFamilies": [
+      "arial",
+      "tahoma",
+      "Helvetica"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 2,
+    "slugs": [
+      "/index.php",
+      "/"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/harahit.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/harahit.co.il/mobile_full.png",
+    "desktopFold": "portfolio/harahit.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 3401
+}

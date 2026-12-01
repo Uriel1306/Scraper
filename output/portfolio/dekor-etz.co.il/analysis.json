@@ -1,0 +1,533 @@
+{
+  "target": {
+    "placeId": "ChIJaarxJqBMHRURsVq3g89MrRQ",
+    "businessName": "דקור עץ",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "https://www.dekor-etz.co.il/",
+    "normalizedDomain": "dekor-etz.co.il",
+    "rating": 4.7,
+    "userRatingCount": 105,
+    "formattedAddress": "שוקן 9, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.dekor-etz.co.il/",
+  "scrapedAt": "2026-12-01T13:25:29.546Z",
+  "scrapeDurationMs": 8861,
+  "seo": {
+    "title": "מחסן עצים תל אביב יפו | חיתוך עץ לפי מידה תל אביב | דקור עץ מדינה",
+    "metaDescription": "מחסן עצים תל אביב - מספק מבחר סוגי עץ איכותיים לנגריות ולקוחות פרטיים: עץ אורן, בוק, איפאה תיק, אגוז אפריקאי, מהגוני, מייפל, דובדבן ועוד >>",
+    "h1": {
+      "text": "דקור עץ מדינה",
+      "fontSizePx": 45
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "מחסן עצים תל אביב, נגריה ושירותי CNC בהתאמה אישית, כל סוגי העץ ומגוון פתרונות עצום, פלטות ולוחות עץ בחיתוך לפי מידה.",
+      "פלטות עץ לפי מידה",
+      "עבודות נגרות בהתאמה אישית",
+      "חיתוך CNC",
+      "מחסן עצים לפי מידה",
+      "מיטות מעץ",
+      "השכרת מכונת ליטוש",
+      "קצת על דקור עץ",
+      "חומרי גלם איכותיים",
+      "גלריית עבודות",
+      "איפה נמצא מחסן עצים בתל אביב של דקור עץ מדינה?",
+      "האם יש מחסן עצים תל אביב שמציע גם חיתוך לפי מידה?",
+      "אילו סוגי עצים אפשר למצוא בדקור עץ מדינה?",
+      "האם אפשר להגיע פיזית למחסן ולבחור עץ במקום?",
+      "האם דקור עץ מתאימה גם ללקוחות פרטיים ולא רק לנגרים?",
+      "האם אפשר לקבל ייעוץ בבחירת סוג העץ?",
+      "האם אתם מחזיקים מלאי זמין במקום?",
+      "האם אפשר לאסוף הזמנה מוכנה מהמחסן?",
+      "האם אתם עובדים עם אדריכלים ומעצבים?",
+      "מהן שעות הפתיחה של דקור עץ מדינה בתל אביב?",
+      "האם דקור עץ מדינה מספקת שירות גם מחוץ לתל אביב?",
+      "מידע נוסף על מחסן עצים תל אביב",
+      "איך בוחרים מחסן עצים תל אביב לפרויקט פרטי או מקצועי?",
+      "אילו עצים ופלטות אפשר למצוא אצלנו?",
+      "איפה נמצא מחסן עצים תל אביב עם חיתוך לפי מידה ו-CNC?",
+      "איך בוחרים את חומר הגלם המתאים לפרויקט?",
+      "אילו סוגי עץ ופלטות אפשר להזמין דרך מחסן עצים תל אביב?",
+      "כמה עולה להזמין ממחסן עצים תל אביב?",
+      "מחסן עצים בתל אביב גם ללקוחות פרטיים",
+      "האם אפשר להגיע למחסן, לראות מלאי ולקבל ייעוץ לפני הזמנה?"
+    ],
+    "h3Texts": [
+      "מאמרים",
+      "איך מתאימים את חומר הגלם לשימוש האמיתי",
+      "חשיבות הפיקוח על המסחר בעץ"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "דקור עץ מדינה",
+      "topOffsetPx": -1,
+      "heightPx": 642
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "פלטות עץ לפי מידה",
+      "topOffsetPx": 641,
+      "heightPx": 451
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "קצת על דקור עץ",
+      "topOffsetPx": 1092,
+      "heightPx": 1363
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "גלריית עבודות",
+      "topOffsetPx": 2495,
+      "heightPx": 1432
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מאמרים",
+      "topOffsetPx": 3918,
+      "heightPx": 686
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "איפה נמצא מחסן עצים בתל אביב של דקור עץ מדינה?",
+      "topOffsetPx": 4692,
+      "heightPx": 1018
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 5781,
+      "heightPx": 4319
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 10349,
+      "heightPx": 2299
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "לשירותים שלנו",
+      "href": "https://www.dekor-etz.co.il/#services",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למחשבון הפלטות",
+      "href": "https://www.dekor-etz.co.il/services/%D7%97%D7%99%D7%AA%D7%95%D7%9A-%D7%A4%D7%9C%D7%98%D7%AA-%D7%A2%D7%A5/#plata",
+      "backgroundColor": "#f1b98b",
+      "textColor": "#1a1f23",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "https://www.dekor-etz.co.il/services/%d7%97%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%9c%d7%98%d7%aa-%d7%a2%d7%a5/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.dekor-etz.co.il/about/",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להזמנות צרו קשר >>",
+      "href": "https://www.dekor-etz.co.il/contact/",
+      "backgroundColor": null,
+      "textColor": "#f1b98b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.dekor-etz.co.il/kama-ole-plata-etz-male-lefi-mida/",
+      "backgroundColor": null,
+      "textColor": "#9e5746",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל המאמרים >>",
+      "href": "https://www.dekor-etz.co.il/blog/",
+      "backgroundColor": null,
+      "textColor": "#1a1f23",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לחצו כאן והשאירו פרטים",
+      "href": "https://wa.me/972505037515?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%94%D7%92%D7%A2%D7%AA%D7%9D%20%D7%9C%D7%93%D7%A7%D7%95%D7%A8%20%D7%A2%D7%A5%20-%20%D7%91%D7%9E%D7%94%20%D7%A0%D7%95%D7%9B%D7%9C%20%D7%9C%D7%A2%D7%96%D7%95%D7%A8%3F",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "טלפון: ⁦03-6824347⁩",
+      "href": "tel:+97236824347",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "נייד: ⁦+972 507508299⁩",
+      "href": "https://wa.me/972505037515?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%94%D7%92%D7%A2%D7%AA%D7%9D%20%D7%9C%D7%93%D7%A7%D7%95%D7%A8%20%D7%A2%D7%A5%20-%20%D7%91%D7%9E%D7%94%20%D7%A0%D7%95%D7%9B%D7%9C%20%D7%9C%D7%A2%D7%96%D7%95%D7%A8%3F",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "מייל: medzachi@yahoo.com",
+      "href": "mailto:medzachi@yahoo.com",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "שוקן 9, תל אביב",
+      "href": "https://maps.app.goo.gl/uxVw8pYuR49GN5hT8",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "medzachi@yahoo.com",
+      "href": "mailto:medzachi@yahoo.com",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "⁦+972 507508299⁩",
+      "href": "tel:+972507508299",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דילוג לתוכן",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.dekor-etz.co.il/#content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": "https://wa.me/972505037515?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%94%D7%92%D7%A2%D7%AA%D7%9D%20%D7%9C%D7%93%D7%A7%D7%95%D7%A8%20%D7%A2%D7%A5%20-%20%D7%91%D7%9E%D7%94%20%D7%A0%D7%95%D7%9B%D7%9C%20%D7%9C%D7%A2%D7%96%D7%95%D7%A8%3F",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "036824347",
+      "0507508299",
+      "036828385"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972505037515?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%94%D7%92%D7%A2%D7%AA%D7%9D%20%D7%9C%D7%93%D7%A7%D7%95%D7%A8%20%D7%A2%D7%A5%20-%20%D7%91%D7%9E%D7%94%20%D7%A0%D7%95%D7%9B%D7%9C%20%D7%9C%D7%A2%D7%96%D7%95%D7%A8%3F"
+    ],
+    "emailLinks": [
+      "medzachi@yahoo.com"
+    ],
+    "navigationLinks": [
+      "https://maps.app.goo.gl/uxVw8pYuR49GN5hT8"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "maps.google.com"
+    ],
+    "accessibilityWidgets": [
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 12,
+    "totalImageCount": 17,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email",
+          "textarea"
+        ],
+        "placeholders": [
+          "שם מלא*",
+          "טלפון*",
+          "מייל*",
+          "הודעה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#fcfcfc",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#000000",
+    "headingFontFamilies": [
+      "Alef"
+    ],
+    "bodyFontFamilies": [
+      "Alef"
+    ],
+    "fontFamilies": [
+      "Alef"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דילוג לתוכן",
+        "href": "https://www.dekor-etz.co.il/#content",
+        "pageCategory": null
+      },
+      {
+        "text": "עמוד הבית",
+        "href": "https://www.dekor-etz.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "פלטות עץ לפי מידה",
+        "href": "https://www.dekor-etz.co.il/services/%d7%97%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%9c%d7%98%d7%aa-%d7%a2%d7%a5/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "נגרות בהתאמה אישית",
+        "href": "https://www.dekor-etz.co.il/services/carpentry/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "חיתוך CNC",
+        "href": "https://www.dekor-etz.co.il/services/cnc/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מחסן עצים",
+        "href": "https://www.dekor-etz.co.il/services/%d7%9e%d7%97%d7%a1%d7%9f-%d7%a2%d7%a6%d7%99%d7%9d/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מיטות מעץ",
+        "href": "https://www.dekor-etz.co.il/services/%d7%9e%d7%99%d7%98%d7%95%d7%aa-%d7%95%d7%9e%d7%96%d7%a8%d7%a0%d7%99%d7%9d/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "השכרת מכונת ליטוש",
+        "href": "https://www.dekor-etz.co.il/services/%d7%94%d7%a9%d7%9b%d7%a8%d7%aa-%d7%9e%d7%9b%d7%95%d7%a0%d7%aa-%d7%9c%d7%99%d7%98%d7%95%d7%a9/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "דף הבית",
+        "href": "https://www.dekor-etz.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.dekor-etz.co.il/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "שירותים",
+        "href": "https://www.dekor-etz.co.il/services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "בלוג",
+        "href": "https://www.dekor-etz.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "צרו קשר",
+        "href": "https://www.dekor-etz.co.il/contact/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "צבע לדק",
+        "href": "https://www.dekor-etz.co.il/%d7%a6%d7%91%d7%a2-%d7%9c%d7%93%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "שמן לדק",
+        "href": "https://www.dekor-etz.co.il/%d7%a9%d7%9e%d7%9f-%d7%9c%d7%93%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "פלטות עץ טבעי – סוגים, מחירים וספקים",
+        "href": "https://www.dekor-etz.co.il/%d7%a4%d7%9c%d7%98%d7%95%d7%aa-%d7%a2%d7%a5-%d7%98%d7%91%d7%a2%d7%99/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "הזמנת עצים לפי מידה: איך בוחרים מידות לפי צורך?",
+        "href": "https://www.dekor-etz.co.il/%d7%94%d7%96%d7%9e%d7%a0%d7%aa-%d7%a2%d7%a6%d7%99%d7%9d-%d7%9c%d7%a4%d7%99-%d7%9e%d7%99%d7%93%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "שמן לדק – המדריך המלא 2026",
+        "href": "https://www.dekor-etz.co.il/%d7%a9%d7%9e%d7%9f-%d7%9c%d7%93%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "צבע לדק – כיצד בוחרים צבע לדק עץ?",
+        "href": "https://www.dekor-etz.co.il/%d7%a6%d7%91%d7%a2-%d7%9c%d7%93%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיתוך עץ בלייזר: כל מה שרציתם לדעת",
+        "href": "https://www.dekor-etz.co.il/%d7%97%d7%99%d7%aa%d7%95%d7%9a-%d7%a2%d7%a5-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "איך לבחור עץ לפרגולות – המדריך המלא",
+        "href": "https://www.dekor-etz.co.il/%d7%a2%d7%a6%d7%99%d7%9d-%d7%9c%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "עץ לגדר: המדריך לבחירת עמודים לגדר עץ",
+        "href": "https://www.dekor-etz.co.il/%d7%a2%d7%a5-%d7%9c%d7%92%d7%93%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://www.dekor-etz.co.il/accessibility-statement/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://www.dekor-etz.co.il/privacy-policy/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות עוגיות",
+        "href": "https://www.dekor-etz.co.il/cookie-policy/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "אודות",
+      "בלוג",
+      "צור קשר",
+      "מחירון",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 52,
+    "slugs": [
+      "/blog",
+      "/חיתוך-עץ-בלייזר",
+      "/פלטות-עץ-טבעי",
+      "/עבודות-נגרות-לבית",
+      "/בסיס-מיטה-מעץ",
+      "/ארונות-בהתאמה-אישית",
+      "/חיפוי-עץ-לקיר",
+      "/פלטת-עץ-לשולחן",
+      "/שולחן-עבודה-בהתאמה-אישית",
+      "/מזנון-בהתאמה-אישית",
+      "/פלטת-עץ-דקור-עץ",
+      "/פלטות-עץ-מלא-2",
+      "/עץ-לגדר",
+      "/פלטת-עץ-אלון",
+      "/מכונת-cnc",
+      "/אספקת-עץ",
+      "/עצים-לפרגולות",
+      "/עצים-למכירה",
+      "/מדף-עץ-טבעי",
+      "/מחסן-עץ-תל-אביב",
+      "/עץ-לדקים-עצים-לדק-מחיר",
+      "/מחסן-עץ",
+      "/עבודות-נגרות-לבית-2",
+      "/שמן-לדק",
+      "/צבע-לדק",
+      "/לכה-שקופה-לעץ",
+      "/פלטות-עץ-תל-אביב",
+      "/הזמנת-עצים-לפי-מידה",
+      "/פלטת-עץ-לפי-מידה",
+      "/kama-ole-plata-etz-male-lefi-mida",
+      "/חיתוך-עץ-לפי-מידה",
+      "/machsan-etzim-tel-aviv",
+      "/לוחות-עץ",
+      "/",
+      "/about",
+      "/cookie-policy",
+      "/contact",
+      "/privacy-policy",
+      "/accessibility-statement",
+      "/services",
+      "/services/מיטות-ומזרנים",
+      "/services/חיתוך-פלטת-עץ",
+      "/services/cnc",
+      "/services/carpentry",
+      "/services/מחסן-עצים",
+      "/services/השכרת-מכונת-ליטוש",
+      "/category/category-deck-renovation",
+      "/category/cnc-cutting-category",
+      "/category/category-general",
+      "/category/category-timber-warehouse",
+      "/category/category-wooden-pallets-2",
+      "/category/category-wooden-pallets"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/dekor-etz.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/dekor-etz.co.il/mobile_full.png",
+    "desktopFold": "portfolio/dekor-etz.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 12647
+}

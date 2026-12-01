@@ -1,0 +1,392 @@
+{
+  "target": {
+    "placeId": "ChIJLSKcUTdNHRURFKZd7i1axuI",
+    "businessName": "Mentor Barber Shop Tlv | מספרת גברים בתל אביב",
+    "category": "appointments",
+    "subNiche": "barbers",
+    "searchQuery": "מספרת גברים בתל אביב",
+    "websiteUri": "https://mentortlv.com/",
+    "normalizedDomain": "mentortlv.com",
+    "rating": 4.9,
+    "userRatingCount": 2606,
+    "formattedAddress": "בן יהודה 46, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://mentortlv.com/",
+  "scrapedAt": "2026-12-01T13:24:21.133Z",
+  "scrapeDurationMs": 9533,
+  "seo": {
+    "title": "מנטור ברבר שופ | מספרת גברים תל אביב, תספורת פרימיום",
+    "metaDescription": "מספרה בתל אביב לגבר שלא מתפשר על הסטייל שלו! 100% דיוק ועמידה בזמנים ✔︎ חווית שירות אישית ✔︎ הגעתם למקום הנכון - לחצו עכשיו להזמנת תור ⇽",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "MENTOR",
+      "WHERE EVERY",
+      "ESTD",
+      "CUT IS A",
+      "2017",
+      "WORK OF ART",
+      "TEL AVIV",
+      "Where Every",
+      "Cut is a",
+      "Work of Art",
+      "THE MENTOR PHILOSOPHY",
+      "Rated 4.9/5",
+      "Based on 2,605 reviews",
+      "THE STUDIO",
+      "SERVICES & PRICING",
+      "תספורת גברים",
+      "₪120",
+      "תספורת וזקן",
+      "₪150",
+      "שעוות פנים",
+      "₪40-60",
+      "בלאק מאסק",
+      "₪70",
+      "עיצוב זקן",
+      "מנטור פלוס ✙ תספורת ✙ זקן ✙ שעוות פנים / בלאק מאסק",
+      "₪200",
+      "PRECISION. STYLE. NO DELAYS.",
+      "BOOK. WE REMIND.",
+      "DOWNLOAD OUR APP",
+      "CONTACT US",
+      "JOIN MENTOR TEAM",
+      "אנחנו מגייסים ספרים",
+      "©2026 ״Mentor LTD ״ כל הזכויות שמורות ל",
+      "Designed by SHONJAN.COM"
+    ],
+    "h3Texts": [
+      "מדיניות תורים וביטולים – מנטור"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "LocalBusiness",
+      "BarberShop"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "MENTOR",
+      "topOffsetPx": 20,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "THE MENTOR PHILOSOPHY",
+      "topOffsetPx": 864,
+      "heightPx": 327
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "Rated 4.9/5",
+      "topOffsetPx": 1191,
+      "heightPx": 193
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "THE STUDIO",
+      "topOffsetPx": 1383,
+      "heightPx": 479
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "SERVICES & PRICING",
+      "topOffsetPx": 1862,
+      "heightPx": 655
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "BOOK. WE REMIND.",
+      "topOffsetPx": 2517,
+      "heightPx": 853
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "DOWNLOAD OUR APP",
+      "topOffsetPx": 3371,
+      "heightPx": 1194
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "מדיניות תורים וביטולים – מנטור",
+      "topOffsetPx": 4565,
+      "heightPx": 840
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "להזמנת תור",
+      "href": "https://goappie.site/mentor-barbershop/",
+      "backgroundColor": "#957544",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "הצטרפו למנטור",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "03-741-7171",
+      "href": "tel:+97237417171",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://mentortlv.com/#",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "HE להזמנת תור",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://mentortlv.com/#",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "Toggle Accessibility Toolbar",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "English Accessibility Adjustments Powered by OneTap Hide Toolbar Content Modules",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://wponetap.com/?utm_source=frontend-link&utm_medium=link&utm_campaign=ref-link-toolbar",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "037417171"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972535372180"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://ul.waze.com/ul?place=ChIJjRqSKnxMHRURnDT3ydLPhWU&ll=32.07773040%2C34.76843860"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "OneTap"
+    ],
+    "galleryImageCount": 19,
+    "totalImageCount": 115,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f8fafc",
+    "primaryTextColor": "#ffffff",
+    "primaryCtaBackgroundColor": "#957544",
+    "headingFontFamilies": [
+      "ABC Diatype Mono",
+      "Alatsi",
+      "Inter",
+      "Arial"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Inter",
+      "system-ui",
+      "Segoe UI"
+    ],
+    "fontFamilies": [
+      "ABC Diatype Mono",
+      "Alatsi",
+      "Inter",
+      "Arial",
+      "-apple-system",
+      "system-ui",
+      "Segoe UI"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "שירותים",
+        "href": "https://mentortlv.com/#",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תספורת גברים",
+        "href": "https://mentortlv.com/mens-haircut/",
+        "pageCategory": null
+      },
+      {
+        "text": "תספורת שיער ארוך לגברים",
+        "href": "https://mentortlv.com/mens-long-hair-cut/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוגי תספורת גברים",
+        "href": "https://mentortlv.com/men-haircut-styles/",
+        "pageCategory": null
+      },
+      {
+        "text": "תספורת מולט",
+        "href": "https://mentortlv.com/haircut-mullet/",
+        "pageCategory": null
+      },
+      {
+        "text": "תספורת פייד",
+        "href": "https://mentortlv.com/fade-haircut-guide/",
+        "pageCategory": null
+      },
+      {
+        "text": "תספורת מוהיקן",
+        "href": "https://mentortlv.com/mohawk-haircut-guide/",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב זקן",
+        "href": "https://mentortlv.com/beard-styling/",
+        "pageCategory": null
+      },
+      {
+        "text": "זקן צרפתי",
+        "href": "https://mentortlv.com/french-beard-styling/",
+        "pageCategory": null
+      },
+      {
+        "text": "זקן איטלקי",
+        "href": "https://mentortlv.com/italian-beard-style/",
+        "pageCategory": null
+      },
+      {
+        "text": "זקן מלא",
+        "href": "https://mentortlv.com/full-beard-styling/",
+        "pageCategory": null
+      },
+      {
+        "text": "שעווה לגברים",
+        "href": "https://mentortlv.com/men-waxing/",
+        "pageCategory": null
+      },
+      {
+        "text": "שעווה לפנים",
+        "href": "https://mentortlv.com/mens-facial-waxing/",
+        "pageCategory": null
+      },
+      {
+        "text": "שעווה לאוזניים לגברים",
+        "href": "https://mentortlv.com/ear-waxing-men/",
+        "pageCategory": null
+      },
+      {
+        "text": "שעווה לאף לגברים",
+        "href": "https://mentortlv.com/nose-waxing-men/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרי שיער לגברים",
+        "href": "https://mentortlv.com/men-hair-products/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://mentortlv.com/accessibility-statement/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://mentortlv.com/privacy-policy/",
+        "pageCategory": null
+      },
+      {
+        "text": "בלוג",
+        "href": "https://mentortlv.com/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "מספרה בתל אביב",
+        "href": "https://mentortlv.com/barbershop-tel-aviv/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "נגישות",
+      "בלוג"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 24,
+    "slugs": [
+      "/blog",
+      "/men-waxing",
+      "/men-haircut-styles",
+      "/men-hair-products",
+      "/mens-long-hair-cut",
+      "/haircut-mullet",
+      "/italian-beard-style",
+      "/full-beard-styling",
+      "/french-beard-styling",
+      "/nose-waxing-men",
+      "/ear-waxing-men",
+      "/fade-haircut-guide",
+      "/mens-facial-waxing",
+      "/mohawk-haircut-guide",
+      "/teen-haircuts-2026",
+      "/beard-styling",
+      "/barbershop-tel-aviv",
+      "/mens-haircut",
+      "/",
+      "/privacy-policy",
+      "/home__trashed",
+      "/accessibility-statement",
+      "/category/uncategorized",
+      "/author/benmaman69gmail-com"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/mentortlv.com/mobile_fold.png",
+    "mobileFull": "appointments/mentortlv.com/mobile_full.png",
+    "desktopFold": "appointments/mentortlv.com/desktop_fold.png"
+  },
+  "pageHeightPx": 5405
+}

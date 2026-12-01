@@ -1,0 +1,675 @@
+{
+  "target": {
+    "placeId": "ChIJmUxpvthLHRUR6NWBzAKFPSQ",
+    "businessName": "מאי לי ביוטי - הדגשת תווי פנים: מיקרובליידינג, היפראליזם, מיקרושיידינג, הדגשת שפתיים, אייליינר, הסרת איפור קבוע בלייזר",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "https://mayleebeauty.co.il/",
+    "normalizedDomain": "mayleebeauty.co.il",
+    "rating": 4.7,
+    "userRatingCount": 183,
+    "formattedAddress": "מגדלי הצעירים, דרך מנחם בגין 160, תל אביב-יפו, 6492129",
+    "collectedAt": "2026-12-01T13:11:06.251Z"
+  },
+  "finalUrl": "https://mayleebeauty.co.il/",
+  "scrapedAt": "2026-12-01T13:19:31.961Z",
+  "scrapeDurationMs": 11296,
+  "seo": {
+    "title": "איפור קבוע בתל אביב: גבות, שפתיים ואייליינר | MAY LEE BEAUTY",
+    "metaDescription": "קליניקת MAY LEE BEAUTY בתל אביב מתמחה באיפור קבוע לגבות, לשפתיים ולאייליינר במראה טבעי, לצד תיקון והסרת איפור קבוע בגבות ובשפתיים בלייזר פיקו.",
+    "h1": {
+      "text": "איפור קבוע בתל אביב – מדגישים את היופי הטבעי שלך",
+      "fontSizePx": 32
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "הפרטיות שלך חשובה לנו",
+      "היפראליזם בגבות – הדמיית שערות במראה טבעי במיוחד",
+      "מיקרובליידינג בגבות – שיטת השערה למראה טבעי ומדויק",
+      "מיקרושיידינג בגבות – הצללה רכה למראה מלא ומטופח",
+      "השיטה המשולבת בגבות – הדמיית שערות והצללה רכה",
+      "פיגמנט שפתיים – הדגשת הגוון והיופי הטבעי",
+      "אייליינר קבוע – הדגשת קו הריסים למראה עיניים אלגנטי",
+      "הסרת איפור קבוע בגבות ובשפתיים – טיפול בהתאמה אישית",
+      "ברוכים הבאים לקליניקת MAY LEE BEAUTY",
+      "כל טיפול מתחיל בהתאמה אישית",
+      "איזה טיפול מתאים לך?",
+      "מאי לי",
+      "מה שמבדיל את הקליניקה",
+      "לקוחות מספרות",
+      "התהליך בקליניקה",
+      "לפני שמתחילים",
+      "היופי הטבעי שלך מתחיל בהקשבה",
+      "לשיחת ייעוץ ואבחון",
+      "הטיפולים שלנו",
+      "מידע וקישורים",
+      "יצירת קשר"
+    ],
+    "h3Texts": [
+      "היפראליזם בגבות",
+      "מיקרובליידינג בגבות – שיטת השערה",
+      "מיקרושיידינג בגבות",
+      "השיטה המשולבת בגבות",
+      "פיגמנט שפתיים – הדגשת שפתיים",
+      "אייליינר קבוע – הדגשת קו הריסים",
+      "הסרת איפור קבוע בגבות בלייזר פיקו",
+      "הסרת איפור קבוע ברימובר",
+      "הסרת איפור קבוע בשפתיים בלייזר פיקו",
+      "מה תרצי להדגיש?",
+      "התאמה למבנה הפנים",
+      "הדמיה לפני שמתחילים",
+      "מראה טבעי",
+      "ניסיון של שנים",
+      "גם תיקון והסרה",
+      "חוויית בוטיק",
+      "שלב 1: היכרות ראשונית ויצירת קשר",
+      "שלב 2: שיחת ייעוץ ראשונית והיכרות אישית",
+      "שלב 3: שליחת סרטון ואבחון מקצועי",
+      "שלב 4: פגישת הדמיה וטיפול ראשון באותו יום",
+      "שלב 5: הוראות לאחר הטיפול וקביעת טיפול שני",
+      "שלב 6: טיפול שני והתאמת המשך התהליך"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "Place",
+      "BeautySalon",
+      "PostalAddress",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "איפור קבוע בתל אביב – מדגישים את היופי הטבעי שלך",
+      "topOffsetPx": 113,
+      "heightPx": 1425
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ברוכים הבאים לקליניקת MAY LEE BEAUTY",
+      "topOffsetPx": 1538,
+      "heightPx": 8466
+    },
+    {
+      "sectionType": "About",
+      "headingText": "מאי לי",
+      "topOffsetPx": 10584,
+      "heightPx": 1276
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מה שמבדיל את הקליניקה",
+      "topOffsetPx": 11861,
+      "heightPx": 1496
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "לקוחות מספרות",
+      "topOffsetPx": 13357,
+      "heightPx": 1894
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "התהליך בקליניקה",
+      "topOffsetPx": 15250,
+      "heightPx": 3210
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "היופי הטבעי שלך מתחיל בהקשבה",
+      "topOffsetPx": 18460,
+      "heightPx": 909
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 19369,
+      "heightPx": 1610
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "טלפון: 054-608-0696",
+      "href": "tel:0546080696",
+      "backgroundColor": null,
+      "textColor": "#444444",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שיחת ייעוץ",
+      "href": "https://mayleebeauty.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+      "backgroundColor": "#111111",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "לשיחת ייעוץ ואבחון",
+      "href": "https://mayleebeauty.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+      "backgroundColor": "#111111",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "התקשרו לקליניקה 054-608-0696",
+      "href": "tel:0546080696",
+      "backgroundColor": "#ffffff",
+      "textColor": "#242424",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "הטיפול הקודם",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הטיפול הבא",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לשיחת ייעוץ ואבחון",
+      "href": "https://mayleebeauty.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/#mlf-form",
+      "backgroundColor": "#111111",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "שיחת ייעוץ ואבחון",
+      "href": "https://mayleebeauty.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/#mlf-form",
+      "backgroundColor": "#111111",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "להכיר את הקליניקה שלנו",
+      "href": "https://mayleebeauty.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למחירון המלא",
+      "href": "https://mayleebeauty.co.il/pricing/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גבות מילוי, עיבוי ועיצוב",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שפתיים גוון וקו מתאר",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "עיניים הדגשת קו הריסים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להסיר איפור קבוע ישן גבות או שפתיים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להתחיל מחדש",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#6b6b6b",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להכיר את מאי לי",
+      "href": "https://mayleebeauty.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל היתרונות של הקליניקה",
+      "href": "https://mayleebeauty.co.il/%d7%99%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%99%d7%99%d7%97%d7%95%d7%93%d7%99%d7%99%d7%9d/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל ההמלצות",
+      "href": "https://mayleebeauty.co.il/%d7%9e%d7%90%d7%99-%d7%9c%d7%99-%d7%94%d7%9e%d7%9c%d7%a6%d7%95%d7%aa/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "טופס יצירת קשר",
+      "href": "https://mayleebeauty.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "054-608-0696",
+      "href": "tel:0546080696",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דלג לתוכן הראשי",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://mayleebeauty.co.il/#content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "מאי לי ביוטי - הקליניקה המובילה והמתקדמת בישראל לטיפולי מיקרופיגמנטציה שעות פעיל",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://mayleebeauty.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "לשיחת ייעוץ ואבחון",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://mayleebeauty.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0546080696"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 8,
+    "totalImageCount": 21,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f5f5f5",
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": "#111111",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "מאי לי ביוטי - הקליניקה המובילה והמתקדמת בישראל לטיפולי מיקרופיגמנטציה",
+        "href": "https://mayleebeauty.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "שעות פעילות הקליניקה: א׳ עד ה׳ 10:00–17:00",
+        "href": "https://mayleebeauty.co.il/%D7%9B%D7%AA%D7%95%D7%91%D7%AA-%D7%9E%D7%90%D7%99-%D7%9C%D7%99-%D7%91%D7%99%D7%95%D7%98%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "כתובת: דרך מנחם בגין 160, תל אביב",
+        "href": "https://mayleebeauty.co.il/%D7%9B%D7%AA%D7%95%D7%91%D7%AA-%D7%9E%D7%90%D7%99-%D7%9C%D7%99-%D7%91%D7%99%D7%95%D7%98%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "MAY LEEBEAUTY",
+        "href": "https://mayleebeauty.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "דף הבית",
+        "href": "https://mayleebeauty.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "https://mayleebeauty.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "היתרונות הייחודיים",
+        "href": "https://mayleebeauty.co.il/%d7%99%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%99%d7%99%d7%97%d7%95%d7%93%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "לקוחות ממליצים",
+        "href": "https://mayleebeauty.co.il/%d7%9e%d7%90%d7%99-%d7%9c%d7%99-%d7%94%d7%9e%d7%9c%d7%a6%d7%95%d7%aa/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "מחירון טיפולים",
+        "href": "https://mayleebeauty.co.il/pricing/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "היפראליזם בגבות",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%99%d7%a4%d7%a8%d7%90%d7%9c%d7%99%d7%96%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מיקרובליידינג בגבות – שיטת השערה",
+        "href": "https://mayleebeauty.co.il/%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%91%d7%9c%d7%99%d7%99%d7%93%d7%99%d7%a0%d7%92/",
+        "pageCategory": null
+      },
+      {
+        "text": "מיקרושיידינג בגבות",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%a6%d7%9c%d7%9c%d7%aa-%d7%a4%d7%95%d7%93%d7%a8%d7%94-%d7%91%d7%92%d7%91%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "השיטה המשולבת בגבות",
+        "href": "https://mayleebeauty.co.il/combined-brows/",
+        "pageCategory": null
+      },
+      {
+        "text": "שפתיים",
+        "href": "https://mayleebeauty.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פיגמנט שפתיים – הדגשת שפתיים",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%93%d7%92%d7%a9%d7%aa-%d7%a9%d7%a4%d7%aa%d7%99%d7%99%d7%9d-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a4%d7%99%d7%92%d7%9e%d7%a0%d7%98%d7%a6%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אייליינר",
+        "href": "https://mayleebeauty.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "אייליינר קבוע – הדגשת קו הריסים",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%93%d7%92%d7%a9%d7%aa-%d7%a7%d7%95-%d7%a8%d7%99%d7%a1%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרות",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a7%d7%a2%d7%a7%d7%95%d7%a2-%d7%91%d7%92%d7%91%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת איפור קבוע בגבות בלייזר פיקו",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%a1%d7%a8%d7%aa-%d7%90%d7%99%d7%a4%d7%95%d7%a8-%d7%a7%d7%91%d7%95%d7%a2-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8-%d7%a4%d7%99%d7%a7%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת איפור קבוע ברימובר",
+        "href": "https://mayleebeauty.co.il/permanent-makeup-remover/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת איפור קבוע בשפתיים בלייזר פיקו",
+        "href": "https://mayleebeauty.co.il/pico-laser-lips/",
+        "pageCategory": null
+      },
+      {
+        "text": "גלריות וסרטונים",
+        "href": "https://mayleebeauty.co.il/%d7%a1%d7%a8%d7%98%d7%95%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "סרטוני לקוחות",
+        "href": "https://mayleebeauty.co.il/%d7%a1%d7%a8%d7%98%d7%95%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גלריה – מיקרובליידינג",
+        "href": "https://mayleebeauty.co.il/%d7%aa%d7%9e%d7%95%d7%a0%d7%95%d7%aa-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%91%d7%9c%d7%99%d7%99%d7%93%d7%99%d7%a0%d7%92/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "גלריה – מיקרושיידינג",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%a6%d7%9c%d7%9c%d7%aa-%d7%a4%d7%95%d7%93%d7%a8%d7%94-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a9%d7%99%d7%99%d7%93%d7%99%d7%a0%d7%92-%d7%92%d7%9c%d7%a8%d7%99%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "גלריה – הדגשת שפתיים",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%93%d7%92%d7%a9%d7%aa-%d7%a9%d7%a4%d7%aa%d7%99%d7%99%d7%9d-%d7%9c%d7%a4%d7%a0%d7%99-%d7%95%d7%90%d7%97%d7%a8%d7%99-%d7%92%d7%9c%d7%a8%d7%99%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%95%d7%aa/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "גלריה – אייליינר קו ריסים",
+        "href": "https://mayleebeauty.co.il/%d7%90%d7%99%d7%99%d7%9c%d7%99%d7%99%d7%a0%d7%a8-%d7%a7%d7%95-%d7%a8%d7%99%d7%a1%d7%99%d7%9d/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://mayleebeauty.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "דרכי הגעה לקליניקה בתל אביב",
+        "href": "https://mayleebeauty.co.il/%d7%9b%d7%aa%d7%95%d7%91%d7%aa-%d7%9e%d7%90%d7%99-%d7%9c%d7%99-%d7%91%d7%99%d7%95%d7%98%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ייעוץ אונליין",
+        "href": "https://mayleebeauty.co.il/online-consultation/",
+        "pageCategory": null
+      },
+      {
+        "text": "שאלות ותשובות",
+        "href": "https://mayleebeauty.co.il/faq/",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://mayleebeauty.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "שיחת ייעוץ ואבחוןשיחת ייעוץ",
+        "href": "https://mayleebeauty.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים ומדריכים",
+        "href": "https://mayleebeauty.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "שיחת ייעוץ",
+        "href": "https://mayleebeauty.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "לשיחת ייעוץ ואבחון",
+        "href": "https://mayleebeauty.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת טופס פנייה עם אפשרות שליחה בוואטסאפ",
+        "href": "https://mayleebeauty.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/#mlf-form",
+        "pageCategory": null
+      },
+      {
+        "text": "עמוד הבית",
+        "href": "https://mayleebeauty.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות MAY LEE BEAUTY",
+        "href": "https://mayleebeauty.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "גלריית שפתיים",
+        "href": "https://mayleebeauty.co.il/%d7%94%d7%93%d7%92%d7%a9%d7%aa-%d7%a9%d7%a4%d7%aa%d7%99%d7%99%d7%9d-%d7%9c%d7%a4%d7%a0%d7%99-%d7%95%d7%90%d7%97%d7%a8%d7%99-%d7%92%d7%9c%d7%a8%d7%99%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "המלצות לקוחות",
+        "href": "https://mayleebeauty.co.il/%d7%9e%d7%90%d7%99-%d7%9c%d7%99-%d7%94%d7%9e%d7%9c%d7%a6%d7%95%d7%aa/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "דרכי הגעה",
+        "href": "https://mayleebeauty.co.il/%d7%9b%d7%aa%d7%95%d7%91%d7%aa-%d7%9e%d7%90%d7%99-%d7%9c%d7%99-%d7%91%d7%99%d7%95%d7%98%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "תקנון ומדיניות",
+        "href": "https://mayleebeauty.co.il/refund_returns/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://mayleebeauty.co.il/accessibility-statement/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://mayleebeauty.co.il/privacy/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "המלצות",
+      "מחירון",
+      "גלריה",
+      "צור קשר",
+      "שאלות נפוצות",
+      "בלוג",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 52,
+    "slugs": [
+      "/2026/11/18/sparse-eyebrows-guide",
+      "/2026/11/16/permanent-eyeliner-by-eye-shape",
+      "/2026/11/16/how-to-choose-permanent-makeup-artist",
+      "/2026/11/16/permanent-makeup-preparation-checklist",
+      "/2026/11/16/pico-laser-vs-remover",
+      "/2026/11/16/dark-lips-neutralization",
+      "/2026/11/16/why-old-permanent-makeup-changes-color",
+      "/2026/11/16/permanent-makeup-oily-skin",
+      "/2026/11/16/how-long-does-permanent-makeup-last",
+      "/2026/11/16/hyperrealism-vs-microblading",
+      "/2026/11/16/brow-healing-day-by-day",
+      "/2026/11/15/lip-pigmentation-complete-guide",
+      "/",
+      "/accessibility-statement",
+      "/כתובת-מאי-לי-ביוטי",
+      "/יתרונות-ייחודיים",
+      "/blog",
+      "/תמונות-מיקרובליידינג",
+      "/הדגשת-שפתיים-לפני-ואחרי-גלריית-תמונות",
+      "/אייליינר-קו-ריסים",
+      "/מאי-לי-המלצות",
+      "/סרטונים",
+      "/אודות",
+      "/הצללת-פודרה-מיקרושיידינג-גלריית-תמונ",
+      "/pricing",
+      "/faq",
+      "/online-consultation",
+      "/faq/microblading",
+      "/faq/hyperrealism",
+      "/faq/microshading",
+      "/faq/combined-brows",
+      "/faq/lip-pigment",
+      "/faq/lip-neutralization",
+      "/faq/eyeliner",
+      "/faq/pico-laser-brows",
+      "/faq/remover",
+      "/faq/pico-laser-lips",
+      "/צור-קשר",
+      "/refund_returns",
+      "/privacy",
+      "/combined-brows",
+      "/היפראליזם",
+      "/מיקרובליידינג",
+      "/הצללת-פודרה-בגבות",
+      "/הדגשת-שפתיים-מיקרופיגמנטציה",
+      "/פיגמנט-בשפתיים",
+      "/הדגשת-קו-ריסים",
+      "/הסרת-קעקוע-בגבות",
+      "/pico-laser-lips",
+      "/permanent-makeup-remover",
+      "/הסרת-איפור-קבוע-בלייזר-פיקו",
+      "/locations.kml"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/mayleebeauty.co.il/mobile_fold.png",
+    "mobileFull": "appointments/mayleebeauty.co.il/mobile_full.png",
+    "desktopFold": "appointments/mayleebeauty.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 21061
+}

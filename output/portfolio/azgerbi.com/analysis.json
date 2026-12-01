@@ -1,0 +1,667 @@
+{
+  "target": {
+    "placeId": "ChIJu5VSuenKAhURzkyvsQ7RXqM",
+    "businessName": "Gerbi aluminum פרגולות אלומיניום גדרות אלומיניום שערים ודקים מכל הסוגים - זיתן",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בתל אביב",
+    "websiteUri": "https://www.azgerbi.com/",
+    "normalizedDomain": "azgerbi.com",
+    "rating": 4.8,
+    "userRatingCount": 369,
+    "formattedAddress": "71698, HaShlosha St 34, Zeitan",
+    "collectedAt": "2026-12-01T13:11:06.251Z"
+  },
+  "finalUrl": "https://www.azgerbi.com/",
+  "scrapedAt": "2026-12-01T13:16:16.776Z",
+  "scrapeDurationMs": 11458,
+  "seo": {
+    "title": "ג'רבי - יבואני אלומיניום פרגולות אלומיניום דקים מעץ | גדרות אלומיניום",
+    "metaDescription": "גרבי יבואני אלומיניום, פרגולות אלומיניום, דקים, גדרות, מחסן פרופילי אלומיניום חיפויים ופתרונות חוץ תחת שילוב של עיצוב מדויק, מחפשים יבואני אלומיניום זה ג'רבי",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "הסיפור שלנו",
+      "המוצרים שלנו",
+      "מחסן פרופילים לקבלנים",
+      "היתרונות שלנו",
+      "פרגולות",
+      "דקים",
+      "Pro Line",
+      "חווית חוץ",
+      "ניסיון ואמינות",
+      "אולם התצוגה שלנו",
+      "ממליצים עלינו",
+      "צרו איתנו קשר",
+      "ניווט באתר",
+      "מידע חשוב",
+      "מתעניינים ב- גרבי פתרונות חוץ, פרגולות אלומיניום?"
+    ],
+    "h3Texts": [
+      "פרגולות אלומיניום",
+      "דקים",
+      "גדרות ושערים",
+      "חיפוי קירות",
+      "סגירות זכוכית ו־Outdoor Zip Screens",
+      "מועדון ג׳רבי",
+      "הצטרפו לעולם של חווית חוץ יוקרתית",
+      "שירות לקוחות בוואטספ"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": -96,
+      "heightPx": 810
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "הסיפור שלנו",
+      "topOffsetPx": 714,
+      "heightPx": 2404
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "גדרות ושערים",
+      "topOffsetPx": 3102,
+      "heightPx": 641
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "חיפוי קירות",
+      "topOffsetPx": 3743,
+      "heightPx": 4449
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "ממליצים עלינו",
+      "topOffsetPx": 8697,
+      "heightPx": 546
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 9294,
+      "heightPx": 69
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "שירות לקוחות בוואטספ",
+      "topOffsetPx": 9363,
+      "heightPx": 1893
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "לחץ כאן",
+      "href": "https://www.azgerbi.com/#",
+      "backgroundColor": "#232323",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לתיאום פגישת ייעוץ",
+      "href": "tel:089208010",
+      "backgroundColor": null,
+      "textColor": "#232323",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שירות לקוחות בוואטספ",
+      "href": "https://wa.me/+97289208010",
+      "backgroundColor": null,
+      "textColor": "#232323",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "לתיאום פגישה בסניף",
+      "href": "tel:089208010",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שירות לקוחות בווטסאפ",
+      "href": "https://wa.me/+97289208010",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "gerbi@azgerbi.com",
+      "href": "mailto:gerbi@azgerbi.com",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "השלושה 34, מושב זיתן",
+      "href": "https://waze.com/ul/hsv8vcv5zx",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "כְּלֵי נְגִישׁוּת",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "לחץ כאן",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d-%d7%91%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%90%d7%99%d7%a9%d7%99/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7-%d7%91%d7%9e%d7%91%d7%95%d7%a7/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/product-categories/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/product-categories/%d7%a1%d7%92%d7%99%d7%a8%d7%95%d7%aa-%d7%96%d7%9b%d7%95%d7%9b%d7%99%d7%aa-%d7%9c%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%95%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%95%d7%aa/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.azgerbi.com/product-categories/profile-aluminum/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "לתיאום פגישת ייעוץ שירות לקוחות בוואטספ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.azgerbi.com/contact/",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "089208010"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/+97289208010"
+    ],
+    "emailLinks": [
+      "gerbi@azgerbi.com"
+    ],
+    "navigationLinks": [
+      "https://waze.com/ul/hsv8vcv5zx"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 18,
+    "totalImageCount": 32,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 5,
+        "fieldTypes": [
+          "text",
+          "email",
+          "tel",
+          "textarea",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם מלא",
+          "אימייל",
+          "טלפון",
+          "נושא הפנייה",
+          "הסכמה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#efefef",
+    "primaryTextColor": "#232323",
+    "primaryCtaBackgroundColor": "#232323",
+    "headingFontFamilies": [
+      "Manhattan",
+      "Polin"
+    ],
+    "bodyFontFamilies": [
+      "Polin",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Manhattan",
+      "Polin",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "עמוד הבית",
+        "href": "https://www.azgerbi.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "א.צ. ג'רבי אודותינו",
+        "href": "https://www.azgerbi.com/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "פרגולות אלומיניום",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "דקים",
+        "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות ושערים",
+        "href": "https://www.azgerbi.com/product-categories/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%95%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפוי קירות",
+        "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%a7%d7%99%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "קטלוג",
+        "href": "https://www.azgerbi.com/catalogue/",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.azgerbi.com/contact/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "אולם תצוגה",
+        "href": "https://www.azgerbi.com/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE1NDAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום בעיצוב אישי",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d-%d7%91%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%90%d7%99%d7%a9%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום חשמלית ביו-קלומטיק",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%aa-%d7%91%d7%99%d7%95-%d7%a7%d7%9c%d7%95%d7%9e%d7%98%d7%99%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום חשמליות PVC",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%95%d7%aa-pvc/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום קבועות",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d-%d7%a7%d7%91%d7%95%d7%a2%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום עשה זאת בעצמך DIY",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d-diy/",
+        "pageCategory": null
+      },
+      {
+        "text": "לכל הפרגולות",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "לחץ כאן",
+        "href": "https://www.azgerbi.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "דק aMboo במבוק",
+        "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7-%d7%91%d7%9e%d7%91%d7%95%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "דק סינטטי Exterpark",
+        "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7-%d7%a1%d7%99%d7%a0%d7%98%d7%98%d7%99-exterpark/",
+        "pageCategory": null
+      },
+      {
+        "text": "דק אורן",
+        "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7-%d7%90%d7%95%d7%a8%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "דקים DIY",
+        "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7-diy/",
+        "pageCategory": null
+      },
+      {
+        "text": "לכל הדקים",
+        "href": "https://www.azgerbi.com/product-categories/%d7%93%d7%a7%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות אלומיניום",
+        "href": "https://www.azgerbi.com/product-categories/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערי כניסה",
+        "href": "https://www.azgerbi.com/product-categories/entry/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערי חניה / הזזה",
+        "href": "https://www.azgerbi.com/product-categories/move/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתרונות עיצוב מיוחדים",
+        "href": "https://www.azgerbi.com/product-categories/special/",
+        "pageCategory": null
+      },
+      {
+        "text": "לכל המוצרים",
+        "href": "https://www.azgerbi.com/product-categories/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%95%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפוי אלומניום",
+        "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפוי במבוק aMbooo",
+        "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%a2%d7%a5/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפוי משולב",
+        "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%9e%d7%a9%d7%95%d7%9c%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפוי בהתאמה אישית",
+        "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%91%d7%94%d7%aa%d7%90%d7%9e%d7%94-%d7%90%d7%99%d7%a9%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "לכל המוצרים",
+        "href": "https://www.azgerbi.com/product-categories/%d7%97%d7%99%d7%a4%d7%95%d7%99-%d7%a7%d7%99%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירות זכוכית לפרגולות ולמרפסות",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a1%d7%92%d7%99%d7%a8%d7%95%d7%aa-%d7%96%d7%9b%d7%95%d7%9b%d7%99%d7%aa-%d7%9c%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%95%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "Outdoor Zip Screens חשמליים",
+        "href": "https://www.azgerbi.com/product-categories/outdoor-zip-screens-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתרונות משולבים זכוכית + בד",
+        "href": "https://www.azgerbi.com/product-categories/%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%9e%d7%a9%d7%95%d7%9c%d7%91%d7%99%d7%9d-%d7%96%d7%9b%d7%95%d7%9b%d7%99%d7%aa-%d7%91%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "לכל המוצרים",
+        "href": "https://www.azgerbi.com/product-categories/outdoor-zip-screens/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרופילי אלומיניום לפרגולות",
+        "href": "https://www.azgerbi.com/product-categories/profile-aluminum/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרופילי אלומיניום לגדרות ושערים",
+        "href": "https://www.azgerbi.com/product-categories/profile-fence/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרופילי עץ ודקים",
+        "href": "https://www.azgerbi.com/product-categories/profile-wood/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרופילים בהזמנה אישית",
+        "href": "https://www.azgerbi.com/product-categories/profile-costume/",
+        "pageCategory": null
+      },
+      {
+        "text": "לכל המוצרים",
+        "href": "https://www.azgerbi.com/product-categories/pro-line/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "https://www.azgerbi.com/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "Pro Line",
+        "href": "https://www.azgerbi.com/product-categories/pro-line/",
+        "pageCategory": null
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://www.azgerbi.com/%d7%9e%d7%99%d7%93%d7%a2-%d7%9e%d7%a7%d7%a6%d7%95%d7%a2%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://www.azgerbi.com/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%a4%d7%a8%d7%98%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://www.azgerbi.com/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "תעודות אחריות",
+        "href": "https://www.azgerbi.com/%d7%aa%d7%a2%d7%95%d7%93%d7%95%d7%aa-%d7%90%d7%97%d7%a8%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "צור קשר",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 103,
+    "slugs": [
+      "/",
+      "/sitemap.html",
+      "/tag/eos-ab",
+      "/tag/גדר-אלומיניום",
+      "/tag/גדר-מאלומיניום",
+      "/tag/גדרות-אלומיניום",
+      "/tag/דק-אורן",
+      "/tag/דק-במבוק",
+      "/tag/דק-נסינטטי",
+      "/tag/דקים-מעץ",
+      "/category/גדרות-אלומיניום",
+      "/category/דק-אורן",
+      "/category/דק-במבוק",
+      "/category/דק-סינטטי",
+      "/category/דקים",
+      "/category/דקים-מעץ",
+      "/category/דשא-סינטטי",
+      "/category/חיפוי-קירות",
+      "/category/מחסן-אלומיניום",
+      "/category/פרגולות",
+      "/category/פרגולות-אלומיניום",
+      "/category/פרגולות-אלומיניום-עשה-זאת-בעצמך",
+      "/category/פתרונות-הצללה",
+      "/category/קירוי-לפרגולות",
+      "/category/שערים-מאלומיניום",
+      "/products/non-ab-dolores-quia-molestiae-sed",
+      "/דקים",
+      "/category-גדרות",
+      "/כיסוי-פלסטיק-לפרגולה",
+      "/דקים-דק-במבוק",
+      "/סוגי-דקים",
+      "/למה-דק-במבוק-כל-כך-מומלץ",
+      "/דקים-קצת-מידע",
+      "/דקים-עשה-זאת-בעצמך",
+      "/פרגולות-אלומיניום",
+      "/דקים-דק-אורן",
+      "/סנטף-במבצע",
+      "/category-מומלצים",
+      "/פרגולות-עם-קירוי-סנטף",
+      "/פרגולות-אלומיניום-מהיבואן-לצרכן",
+      "/אביזרים-לדק-במבוק",
+      "/התקנת-דק-במבוק",
+      "/היתרונות-של-סנטף-לפרגולה",
+      "/פרגולה-נגד-גשם",
+      "/פרגולות-מאלומיניום-עשה-זאת-בעצמך",
+      "/דק-במבוק-ישירות-מהיבואן",
+      "/מחירי-דקים-במבצע",
+      "/התקנת-דק-סינטטי",
+      "/כיצד-עושים-קירוי-פרגולה-מושלם",
+      "/category-סנטף",
+      "/פרגולת-אלומיניום-או-פרגולה-מעץ-כיצד-תד",
+      "/דק-אורן-מוקצע-ומחוטא-במבצע-לזמן-מוגבל",
+      "/דקים-מעץ-הבלוג-של-א-צ-גרבי",
+      "/דק-סינטטי-כל-מה-שרציתם-לדעת",
+      "/פרגולות-אלומיניום-אם-יש-לך-מרפסת",
+      "/גדרות-אלומיניום-להתקנה-בגינה-פתרון-מו",
+      "/טיפים-לשמירה-על-הדק-בחורף",
+      "/דקים-במבצע-כל-השנה",
+      "/מאיפה-משתלם-לרכוש-פרגולה",
+      "/דשא-סינטטי-חשיבות-האיכות",
+      "/דק-סינטטי-הפתרון-האידיאלי-לגינות-פרטי",
+      "/סנטף-לפרגולות",
+      "/tag-כיסוי-פלסטיק-לפרגולה",
+      "/דק-במבוק-יופי-ועמידות",
+      "/פרגולה-אלומיניום-הרכבה-עצמית",
+      "/כל-אפשרויות-ההצללה-בגינה",
+      "/דק-אורן-בהתאמה-אישית-ישירות-מהיבואן",
+      "/יתרונות-וחסרונות-של-דק-אורן",
+      "/למה-מומלץ-להתקין-פרגולת-אלומיניום-בגי",
+      "/דק-במבוק-לגינה",
+      "/דק-במבוק-בגוון-איפאה",
+      "/היתרונות-והחוזקות-של-דק-אורן",
+      "/דקים-מעץ-למרפסת-לגינה-ולבריכה",
+      "/סוגי-פרגולות-לגינה-לכל-טעם",
+      "/דקים-לגינה-מה-האפשרויות",
+      "/חיפוי-קירות-פנים",
+      "/בניית-דקים",
+      "/חידוש-דקים-איך-עושים-את-זה",
+      "/עץ-או-אלומיניום-לפרגולת-החלומות",
+      "/חידוש-דקים",
+      "/tag-קירוי-לפרגולות",
+      "/פרגולות-הצללה",
+      "/התקנת-דקים",
+      "/tag-התקנת-סנטף-על-פרגולות",
+      "/דף-נחיתה-דק-איפאה",
+      "/פרגולות-אלומיניום-למי-הן-מתאימות",
+      "/פרגולות-אלומיניום-כל-מה-שצריך-לדעת",
+      "/גדרות-אלומיניום",
+      "/סנטף",
+      "/דק-סינטטי-extrapark",
+      "/דק-סינטטי-המדריך-המלא",
+      "/פרגולות-אלומיניום-מחיר-ועוד-דברים-שחש",
+      "/גדרות-אלומיניום-הבחירה-הטובה-ביותר",
+      "/דק-סינטטי",
+      "/פרגולות-אלומיניום-כולל-התקנה-המדריך",
+      "/דק-במבוק-הבחירה-החכמה",
+      "/גדרות-אלומיניום-שילוב-מושלם-בין-ביט",
+      "/דק-אורן-פתרון-טבעי-חמים-ואיכותי-לחצר",
+      "/דק-סינטטי-פתרון-חיפוי-חוץ-עמיד-מעוצב",
+      "/דק-במבוק-פתרון-טבעי-יוקרתי-ועמיד-לחצ",
+      "/פרגולות-אלומיניום-ישירות-מהיבואן",
+      "/שערי-כניסה-מאלומיניום-שילוב-של-ביטח",
+      "/פרגולות-אלומיניום-הפתרון-המושלם-למר"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/azgerbi.com/mobile_fold.png",
+    "mobileFull": "portfolio/azgerbi.com/mobile_full.png",
+    "desktopFold": "portfolio/azgerbi.com/desktop_fold.png"
+  },
+  "pageHeightPx": 11256
+}

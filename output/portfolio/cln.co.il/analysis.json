@@ -1,0 +1,775 @@
+{
+  "target": {
+    "placeId": "ChIJA8LaS3JLHRURM_gQK-mUUQA",
+    "businessName": "דוקטור פוליש - חברת ניקיון בתים מספר 1 בישראל",
+    "category": "portfolio",
+    "subNiche": "cleaning-companies",
+    "searchQuery": "חברת ניקיון בתל אביב",
+    "websiteUri": "https://www.cln.co.il/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+    "normalizedDomain": "cln.co.il",
+    "rating": 4.7,
+    "userRatingCount": 263,
+    "formattedAddress": "וינגייט 23, תל אביב-יפו, 6706914",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.cln.co.il/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+  "scrapedAt": "2026-12-01T13:26:04.238Z",
+  "scrapeDurationMs": 6979,
+  "seo": {
+    "title": "חברת ניקיון בתים ופוליש ✓ משלמים בסוף | דוקטור פוליש",
+    "metaDescription": "משלמים בסוף, אחרי שאתם רואים את התוצאה. חברת ניקיון בתים מאז 2006: ניקיון יסודי לפני כניסה, אחרי שיפוץ ולפני מעבר, ופוליש לרצפה.",
+    "h1": {
+      "text": "חברת ניקיון בתים — ניקיון ופוליש ביום עבודה אחד",
+      "fontSizePx": 36
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "השירותים שלנו",
+      "מה בדיוק כולל ניקיון יסודי?",
+      "כפי שראיתם בטלוויזיה 📺",
+      "התוצאות מדברות בעד עצמן",
+      "למה אנחנו?",
+      "איך זה עובד?",
+      "כמה עולה חברת ניקיון בתים?",
+      "השירות שלנו לא מתאים לכל אחד!",
+      "חברות ניקיון יש הרבה - דוקטור פוליש יש רק אחד",
+      "חברת ניקיון מומלצת",
+      "חברת ניקיון מומלצת - דוקטור פוליש",
+      "שאלות נפוצות",
+      "שירותי ניקיון בכל רחבי הארץ",
+      "מעוניינים בהצעת מחיר?"
+    ],
+    "h3Texts": [
+      "ניקיון בתים",
+      "פוליש לרצפות",
+      "טיפול בהצפות",
+      "ניקיון אחרי שיפוץ",
+      "ניקיון משרדים",
+      "פונים אלינו",
+      "מתאמים מועד",
+      "עבודה מקצועית",
+      "משלמים בסוף",
+      "מחיר זול",
+      "אהבה גדולה",
+      "משק בית שוטף",
+      "חפיפניקים",
+      "הכירו את דוקטור פוליש",
+      "לקוחות ממליצים",
+      "משלמים בסוף. מתקנים עד שמרוצים.",
+      "חברת ניקיון",
+      "פוליש לרצפה",
+      "חבילת ניקיון",
+      "צור קשר"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness",
+      "HomeAndConstructionBusiness",
+      "WebSite",
+      "WebPage",
+      "FAQPage"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "חברת ניקיון בתים — ניקיון ופוליש ביום עבודה אחד",
+      "topOffsetPx": 100,
+      "heightPx": 970
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 1070,
+      "heightPx": 382
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 1452,
+      "heightPx": 1210
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מה בדיוק כולל ניקיון יסודי?",
+      "topOffsetPx": 2662,
+      "heightPx": 488
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "כפי שראיתם בטלוויזיה 📺",
+      "topOffsetPx": 3150,
+      "heightPx": 826
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "למה אנחנו?",
+      "topOffsetPx": 3976,
+      "heightPx": 1806
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "כמה עולה חברת ניקיון בתים?",
+      "topOffsetPx": 5782,
+      "heightPx": 1817
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "חברות ניקיון יש הרבה - דוקטור פוליש יש רק אחד",
+      "topOffsetPx": 7600,
+      "heightPx": 1065
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "חברת ניקיון מומלצת",
+      "topOffsetPx": 8664,
+      "heightPx": 1850
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות נפוצות",
+      "topOffsetPx": 10514,
+      "heightPx": 696
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותי ניקיון בכל רחבי הארץ",
+      "topOffsetPx": 11210,
+      "heightPx": 322
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מעוניינים בהצעת מחיר?",
+      "topOffsetPx": 11532,
+      "heightPx": 416
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "חברת ניקיון",
+      "topOffsetPx": 11948,
+      "heightPx": 1154
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "052-4883550",
+      "href": "tel:052-4883550",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "קבלו הצעת מחיר",
+      "href": "https://www.cln.co.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%97%D7%99%D7%A8/",
+      "backgroundColor": "#f59e0b",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "חבילת ניקיון",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פוליש לרצפה",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "משהו אחר",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נגן סרטון של דוקטור פוליש",
+      "href": null,
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קבלו הצעת מחיר",
+      "href": "https://www.cln.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+      "backgroundColor": "#f59e0b",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "חברת ניקיון בירושלים",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון באבן יהודה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%90%D7%91%D7%9F-%D7%99%D7%94%D7%95%D7%93%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון באור יהודה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%90%D7%95%D7%A8-%D7%99%D7%94%D7%95%D7%93%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון באלעד",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%90%D7%9C%D7%A2%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון באשדוד",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון באשקלון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בבאר יעקוב",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%91%D7%90%D7%A8-%D7%99%D7%A2%D7%A7%D7%95%D7%91/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בבאר שבע",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בבני ברק",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%91%D7%A0%D7%99-%D7%91%D7%A8%D7%A7/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בבת ים",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%91%D7%AA-%D7%99%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בגבעתיים",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%92%D7%91%D7%A2%D7%AA%D7%99%D7%99%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בגדרה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%92%D7%93%D7%A8%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בדרום",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%93%D7%A8%D7%95%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בהוד השרון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%94%D7%95%D7%93-%D7%94%D7%A9%D7%A8%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בהרצליה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בחדרה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%97%D7%93%D7%A8%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בחולון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%97%D7%95%D7%9C%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בחיפה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A4%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ביבנה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%99%D7%91%D7%A0%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ביהוד",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%99%D7%94%D7%95%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בכרמיאל",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%9B%D7%A8%D7%9E%D7%99%D7%90%D7%9C/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בלוד",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%9C%D7%95%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון במודיעין",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון במרכז",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%9E%D7%A8%D7%9B%D7%96/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בנס ציונה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A0%D7%A1-%D7%A6%D7%99%D7%95%D7%A0%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בנתניה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A0%D7%AA%D7%A0%D7%99%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בעפולה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A2%D7%A4%D7%95%D7%9C%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בפתח תקווה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בצפון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A6%D7%A4%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בקריית אונו",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA-%D7%90%D7%95%D7%A0%D7%95/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בקרית גת",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A7%D7%A8%D7%99%D7%AA-%D7%92%D7%AA/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בראש העין",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בראשון לציון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ברחובות",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ברמלה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%9E%D7%9C%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ברמת גן",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%9E%D7%AA-%D7%92%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ברמת השרון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%9E%D7%AA-%D7%94%D7%A9%D7%A8%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון ברעננה",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A8%D7%A2%D7%A0%D7%A0%D7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בשוהם",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A9%D7%95%D7%94%D7%9D/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בשרון",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%A9%D7%A8%D7%95%D7%9F/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בתל אביב",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בתל מונד",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%9E%D7%95%D7%A0%D7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חברת ניקיון בכפר סבא",
+      "href": "https://www.cln.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%9B%D7%A4%D7%A8-%D7%A1%D7%91%D7%90/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#374151",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להצעת מחיר מהירה",
+      "href": "https://www.cln.co.il/%D7%94%D7%A6%D7%A2%D7%AA-%D7%9E%D7%97%D7%99%D7%A8/",
+      "backgroundColor": "#f59e0b",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "שלחו הודעה בוואטסאפ",
+      "href": "https://wa.me/972524883550?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8",
+      "backgroundColor": "#22c55e",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Spotify",
+      "href": "https://open.spotify.com/show/6c7974kACtU1F3YtD44o0W",
+      "backgroundColor": "#1f2937",
+      "textColor": "#d1d5db",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חייגו עכשיו",
+      "href": "tel:052-4883550",
+      "backgroundColor": null,
+      "textColor": "#1e40af",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972524883550?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8",
+      "backgroundColor": "#22c55e",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דוקטור פוליש.",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://www.cln.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "חייגו עכשיו וואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:052-4883550",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0524883550"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972524883550?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 12,
+    "totalImageCount": 18,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#000000",
+    "primaryTextColor": "#4b5563",
+    "primaryCtaBackgroundColor": "#f59e0b",
+    "headingFontFamilies": [
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Heebo",
+      "Rubik"
+    ],
+    "fontFamilies": [
+      "Rubik",
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "אודות",
+        "href": "https://www.cln.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://www.cln.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "שאלות נפוצות",
+        "href": "https://www.cln.co.il/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D/",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.cln.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "דוקטור פוליש. מומחה הפוליש והניקיון מאז 2006",
+        "href": "https://www.cln.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון דירות",
+        "href": "https://www.cln.co.il/%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%93%D7%99%D7%A8%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון בית חדש",
+        "href": "https://www.cln.co.il/%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%99%D7%AA-%D7%97%D7%93%D7%A9/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון לפני אכלוס",
+        "href": "https://www.cln.co.il/%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%9C%D7%A4%D7%A0%D7%99-%D7%90%D7%9B%D7%9C%D7%95%D7%A1/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון אחרי שיפוץ",
+        "href": "https://www.cln.co.il/%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%90%D7%97%D7%A8%D7%99-%D7%A9%D7%99%D7%A4%D7%95%D7%A5/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחיר ניקיון דירה",
+        "href": "https://www.cln.co.il/%D7%9E%D7%97%D7%99%D7%A8-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%93%D7%99%D7%A8%D7%94/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "פינוי דירה וניקיון",
+        "href": "https://www.cln.co.il/%D7%A4%D7%99%D7%A0%D7%95%D7%99-%D7%93%D7%99%D7%A8%D7%94-%D7%95%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי ניקיון",
+        "href": "https://www.cln.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "פוליש לרצפה",
+        "href": "https://www.cln.co.il/%D7%A4%D7%95%D7%9C%D7%99%D7%A9/",
+        "pageCategory": null
+      },
+      {
+        "text": "פוליש קריסטל",
+        "href": "https://www.cln.co.il/%D7%A4%D7%95%D7%9C%D7%99%D7%A9/%D7%A4%D7%95%D7%9C%D7%99%D7%A9-%D7%A7%D7%A8%D7%99%D7%A1%D7%98%D7%9C/",
+        "pageCategory": null
+      },
+      {
+        "text": "פוליש לטרצו",
+        "href": "https://www.cln.co.il/%D7%A4%D7%95%D7%9C%D7%99%D7%A9/%D7%A4%D7%95%D7%9C%D7%99%D7%A9-%D7%9C%D7%98%D7%A8%D7%A6%D7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "פוליש לשיש",
+        "href": "https://www.cln.co.il/%D7%A4%D7%95%D7%9C%D7%99%D7%A9/%D7%A4%D7%95%D7%9C%D7%99%D7%A9-%D7%9C%D7%A8%D7%A6%D7%A4%D7%AA-%D7%A9%D7%99%D7%A9/",
+        "pageCategory": null
+      },
+      {
+        "text": "הברקה קריסטלית",
+        "href": "https://www.cln.co.il/%D7%A4%D7%95%D7%9C%D7%99%D7%A9/%D7%94%D7%91%D7%A8%D7%A7%D7%94-%D7%A7%D7%A8%D7%99%D7%A1%D7%98%D7%9C%D7%99%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "פוליש לגרניט פורצלן",
+        "href": "https://www.cln.co.il/%D7%A4%D7%95%D7%9C%D7%99%D7%A9-%D7%9C%D7%A8%D7%A6%D7%A4%D7%AA-%D7%92%D7%A8%D7%A0%D7%99%D7%98-%D7%A4%D7%95%D7%A8%D7%A6%D7%9C%D7%9F/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "אזורי שירות",
+      "שאלות נפוצות",
+      "צור קשר",
+      "מחירון"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/cln.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/cln.co.il/mobile_full.png",
+    "desktopFold": "portfolio/cln.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 13158
+}

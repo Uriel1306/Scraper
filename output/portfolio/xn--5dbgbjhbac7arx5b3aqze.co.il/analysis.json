@@ -1,0 +1,261 @@
+{
+  "target": {
+    "placeId": "ChIJY6OeV6sTHRURPTl4kIxdiD0",
+    "businessName": "תריסי ליאל - תיקון תריסים בחיפה",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בחיפה",
+    "websiteUri": "https://תיקוןתריסיםבחיפה.co.il/",
+    "normalizedDomain": "xn--5dbgbjhbac7arx5b3aqze.co.il",
+    "rating": 5,
+    "userRatingCount": 296,
+    "formattedAddress": "התעשייה 42, נשר",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/",
+  "scrapedAt": "2026-12-01T12:33:28.055Z",
+  "scrapeDurationMs": 10646,
+  "seo": {
+    "title": "תיקון תריסים בחיפה, קריות, נשר - תריסי ליאל מתחייב למחירון הזול בצפון",
+    "metaDescription": "תיקון תריסים בחיפה - כנסו לקריאת ההמלצות, מתקן תריסים בקריות, נשר ובאזור הצפון. כנסו למחירון הזול בצפון, אם תמצאו אתר שמפרסם זול יותר ממני תקבלו את ההפרש!",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "​​​תיקון תריסים בחיפה והצפון",
+      "תקלות בתריסים באזור חיפה, מה עושים?",
+      "זמן עבודה",
+      "תפריט נגישות"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 251,
+      "heightPx": 228
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 479,
+      "heightPx": 1063
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 1557,
+      "heightPx": 1156
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "תקלות בתריסים באזור חיפה, מה עושים?",
+      "topOffsetPx": 2745,
+      "heightPx": 17311
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 20976,
+      "heightPx": 716
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "הוסף תגובה",
+      "href": "javascript:AddComment(451109)",
+      "backgroundColor": "#0e5197",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שלח",
+      "href": null,
+      "backgroundColor": "#131313",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "לחיוג מהיר לחצו כאן: 052-297-8855",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "javascript:GConvertion('tel:052-297-8855', 'AW-991764002/LUQpCODTtvUDEKK89NgD')",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#ivf2g6e",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "javascript:GConvertion('https://wa.me/972052-297-8855', 'AW-991764002/sDmrCKC8yogYEKK89NgD')",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "דף הבית תיקון תריסים חשמליים תיקון תריסים בצפון גלריית תמונות אזורים נוספים",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "button#accBtn",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0522978855"
+    ],
+    "whatsappLinks": [
+      "javascript:GConvertion('https://wa.me/972052-297-8855', 'AW-991764002/sDmrCKC8yogYEKK89NgD')"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 16,
+    "totalImageCount": 26,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 2,
+        "fieldTypes": [
+          "text",
+          "text"
+        ],
+        "placeholders": [
+          "שם מלא *",
+          "טלפון / נייד *"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#1f1f1f",
+    "primaryCtaBackgroundColor": "#0e5197",
+    "headingFontFamilies": [
+      "Open Sans Hebrew",
+      "Arial"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Open Sans Hebrew",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דלג לכותרת",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "דלג לתפריט",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "דלג לתוכן הראשי",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "דלג לתחתית",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "דף הבית",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון תריסים חשמליים",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%AA%D7%A8%D7%99%D7%A1%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D.htm",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון תריסים בצפון",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%AA%D7%A8%D7%99%D7%A1%D7%99%D7%9D-%D7%91%D7%A6%D7%A4%D7%95%D7%9F.htm",
+        "pageCategory": null
+      },
+      {
+        "text": "גלריית תמונות",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/%D7%92%D7%9C%D7%A8%D7%99%D7%99%D7%AA-%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA.htm",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורים נוספים",
+        "href": "https://xn--5dbgbjhbac7arx5b3aqze.co.il/%D7%99%D7%A7%D7%A0%D7%A2%D7%9D-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-%D7%A8%D7%9E%D7%AA-%D7%99%D7%A9%D7%99-%D7%A0%D7%94%D7%A8%D7%99%D7%94-%D7%98%D7%91%D7%A2%D7%95%D7%9F.htm",
+        "pageCategory": "אזורי שירות"
+      }
+    ],
+    "pageCategories": [
+      "אזורי שירות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 6,
+    "slugs": [
+      "/דף-הבית-7.htm",
+      "/",
+      "/תיקון-תריסים-חשמליים.htm",
+      "/תיקון-תריסים-בצפון.htm",
+      "/גלריית-תמונות.htm",
+      "/יקנעם-זכרון-רמת-ישי-נהריה-טבעון.htm"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/xn--5dbgbjhbac7arx5b3aqze.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/xn--5dbgbjhbac7arx5b3aqze.co.il/mobile_full.png",
+    "desktopFold": "portfolio/xn--5dbgbjhbac7arx5b3aqze.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 21692
+}

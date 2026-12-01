@@ -1,0 +1,713 @@
+{
+  "target": {
+    "placeId": "ChIJWSyxOCOzAhURKsvUcSwa1cE",
+    "businessName": "ארטיום - מנעולן בבת ים והמרכז",
+    "category": "emergency",
+    "subNiche": "locksmiths",
+    "searchQuery": "מנעולן בתל אביב",
+    "websiteUri": "https://topmanulan.co.il/",
+    "normalizedDomain": "topmanulan.co.il",
+    "rating": 5,
+    "userRatingCount": 297,
+    "formattedAddress": "רוטשילד 58, בת ים, 5938259",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://topmanulan.co.il/",
+  "scrapedAt": "2026-12-01T13:23:27.300Z",
+  "scrapeDurationMs": 9853,
+  "seo": {
+    "title": "מנעולן מקצועי ואמין | מחיר זול ומשתלם | ניסיון גדול • ארטיום המנעולן",
+    "metaDescription": "צריכים מנעולן? ארטיום המנעולן מציע שירותי מנעולנות במקצועיות ואמינות, מחירים זולים ומשתלמים, הגעה מהירה, שירות ויחס אישי ואחריות על העבודה",
+    "h1": {
+      "text": "מנעולן - ארטיום",
+      "fontSizePx": 42.9
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "מה אומרים הלקוחות?",
+      "ארטיום מנעולן מוסמך",
+      "למה לבחור בארטיום המנעולן?",
+      "נתקעתם? צריכים מנעולן עכשיו?",
+      "עבודות מהשטח",
+      "פתרון לכל בעיה במקצועיות ואמינות",
+      "מנעולן – מה זה בכלל?",
+      "מנעולן במחיר זול",
+      "לאילו צרכים משתמשים במנעולן?",
+      "מנעולן מחיר עדכני:",
+      "מנעולן מחירון",
+      "גורמים עיקריים המשפיעים על מחיר מנעולן",
+      "מנעולן אמין עם ניסיון",
+      "טיפים לבחירת מנעולן מקצועי",
+      "למה לבחור דווקא בארטיום המנעולן?",
+      "מנעולן - שאלות נפוצות",
+      "השאירו את המספר שלכם ואנחנו נחזור אליכם כדי לחשב את העלות",
+      "Артём — мастер по замкам",
+      "ТЕХНИК ПО ЗАМКАМ И НИЗКОВОЛЬТНЫМ СИСТЕМАМ",
+      "Оставьте Ваш номер и мы перезвоним чтобы рассчитать стоимость"
+    ],
+    "h3Texts": [
+      "הגעה מהירה",
+      "אחריות מלאה",
+      "פתרון לכל בעיה",
+      "עבודה נקייה",
+      "יחס אישי ושקיפות",
+      "ניסיון והמלצות",
+      "פתרונות מותאמים",
+      "המפתח נתקע במנעול",
+      "הדלת ננעלה",
+      "המנעול לא נסגר",
+      "המפתח לא נכנס למנעול",
+      "המפתח לא מסתובב",
+      "התקנת מנעול או צילינדר נוסף",
+      "פתיחת דלתות במקרי חירום",
+      "החלפת צילינדר ומנעולים",
+      "תיקון תקלות במנגנוני נעילה",
+      "שירותי מנעולנות לרכב ולכספות",
+      "סוג השירות הנדרש",
+      "סוג הדלת והמנעול",
+      "שעת הקריאה ודחיפות השירות",
+      "מיקום וזמן הגעה",
+      "בדקו ניסיון והתאמה לסוג השירות",
+      "בקשו הערכת מחיר ברורה מראש",
+      "שימו לב לאמינות וליחס",
+      "העדיפו מנעולן שמקפיד על עבודה מסודרת",
+      "שירות מקצועי",
+      "מחירים משתלמים והוגנים",
+      "אמינות ושקיפות",
+      "אחריות על כל עבודה"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "מנעולן - ארטיום",
+      "topOffsetPx": 97,
+      "heightPx": 712
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "הגעה מהירה",
+      "topOffsetPx": 809,
+      "heightPx": 532
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "מה אומרים הלקוחות?",
+      "topOffsetPx": 1341,
+      "heightPx": 724
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ארטיום מנעולן מוסמך",
+      "topOffsetPx": 2085,
+      "heightPx": 1386
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "למה לבחור בארטיום המנעולן?",
+      "topOffsetPx": 3506,
+      "heightPx": 896
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נתקעתם? צריכים מנעולן עכשיו?",
+      "topOffsetPx": 4403,
+      "heightPx": 712
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "עבודות מהשטח",
+      "topOffsetPx": 5127,
+      "heightPx": 1921
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מנעולן – מה זה בכלל?",
+      "topOffsetPx": 7093,
+      "heightPx": 3058
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותי מנעולנות לרכב ולכספות",
+      "topOffsetPx": 10267,
+      "heightPx": 1835
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "גורמים עיקריים המשפיעים על מחיר מנעולן",
+      "topOffsetPx": 12162,
+      "heightPx": 431
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "סוג השירות הנדרש",
+      "topOffsetPx": 12607,
+      "heightPx": 320
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "סוג הדלת והמנעול",
+      "topOffsetPx": 12941,
+      "heightPx": 320
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שעת הקריאה ודחיפות השירות",
+      "topOffsetPx": 13275,
+      "heightPx": 323
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "מיקום וזמן הגעה",
+      "topOffsetPx": 13613,
+      "heightPx": 320
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 13962,
+      "heightPx": 606
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "בדקו ניסיון והתאמה לסוג השירות",
+      "topOffsetPx": 14613,
+      "heightPx": 413
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "בקשו הערכת מחיר ברורה מראש",
+      "topOffsetPx": 15040,
+      "heightPx": 1557
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירות מקצועי",
+      "topOffsetPx": 16669,
+      "heightPx": 550
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "אמינות ושקיפות",
+      "topOffsetPx": 17247,
+      "heightPx": 460
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "מנעולן - שאלות נפוצות",
+      "topOffsetPx": 17739,
+      "heightPx": 1008
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 18747,
+      "heightPx": 616
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "חייגו עכשיו",
+      "href": "tel:+972537273111",
+      "backgroundColor": "#0daeea",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שלחו וואטסאפ",
+      "href": "https://wa.me/+972537273111",
+      "backgroundColor": "#44bc4d",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "כתוב ביקורת",
+      "href": "https://admin.trustindex.io/api/googleWriteReview?place-id=ChIJWSyxOCOzAhURKsvUcSwa1cE",
+      "backgroundColor": "#ffffff",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "053-727-3111",
+      "href": "tel:053-727-3111",
+      "backgroundColor": null,
+      "textColor": "#0d6385",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "archttplayer@gmail.com",
+      "href": "mailto:archttplayer@gmail.com",
+      "backgroundColor": null,
+      "textColor": "#0d6385",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0537273111"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/+972537273111",
+      "https://wa.me/972537273111?text=%D7%94%D7%99%D7%99,+%D7%90%D7%A9%D7%9E%D7%97+%D7%9C%D7%A7%D7%91%D7%9C+%D7%A4%D7%A8%D7%98%D7%99%D7%9D+%D7%A2%D7%9C+"
+    ],
+    "emailLinks": [
+      "archttplayer@gmail.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 12,
+    "totalImageCount": 110,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "checkbox"
+        ],
+        "placeholders": [
+          "מה השם שלך?",
+          "מה המספר שלך?",
+          "קראתי ואני מאשר/ת את מדיניות הפרטיות"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f7f8fd",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#38424a",
+    "primaryCtaBackgroundColor": "#0daeea",
+    "headingFontFamilies": [
+      "Roboto",
+      "Ubuntu"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Ubuntu",
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "Roboto",
+      "Ubuntu",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "<img width=\"198\" height=\"73\" src=\"https://topmanulan.co.il/wp-content/uploads/2024/08/ארטיום-המנעולן.svg\" class=\"attachment-large size-large wp-image-6035\" alt=\"ארטיום המנעולן\" data-eio=\"l\" />",
+        "href": "https://topmanulan.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן",
+        "href": "https://topmanulan.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://topmanulan.co.il/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "שירותים",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תיקונים וכיוונים",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון דלת פלדלת",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%aa%d7%99%d7%a7%d7%95%d7%9f-%d7%93%d7%9c%d7%aa-%d7%a4%d7%9c%d7%93%d7%9c%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון משקוף",
+        "href": "https://topmanulan.co.il/services/door-frame-repair/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תיקון תריס חשמלי",
+        "href": "https://topmanulan.co.il/services/%d7%aa%d7%99%d7%a7%d7%95%d7%9f-%d7%aa%d7%a8%d7%99%d7%a1-%d7%97%d7%a9%d7%9e%d7%9c%d7%99/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תיקון דלתות הזזה",
+        "href": "https://topmanulan.co.il/services/sliding-door-repair/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "כיוון דלת",
+        "href": "https://topmanulan.co.il/services/door-alignment/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "כיוון דלת ממ”ד",
+        "href": "https://topmanulan.co.il/services/mamad-door-adjustment/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "כיוון דלת זכוכית",
+        "href": "https://topmanulan.co.il/services/glass-door-adjustment/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "פריצות",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת דלת פלדלת",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%aa%d7%99%d7%a7%d7%95%d7%9f-%d7%93%d7%9c%d7%aa-%d7%a4%d7%9c%d7%93%d7%9c%d7%aa/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%93%d7%9c%d7%aa-%d7%a4%d7%9c%d7%93%d7%9c%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת דלת טרוקה",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%93%d7%9c%d7%aa-%d7%98%d7%a8%d7%95%d7%a7%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת כספת",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%9b%d7%a1%d7%a4%d7%95%d7%aa/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%9b%d7%a1%d7%a4%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת דלת ממ”ד",
+        "href": "https://topmanulan.co.il/services/mamad-door-opening/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "התקנה והחלפה",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת כספות",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%9b%d7%a1%d7%a4%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מנעול חכם",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%9e%d7%a0%d7%a2%d7%95%d7%9c-%d7%97%d7%9b%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת צילינדר",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%94%d7%97%d7%9c%d7%a4%d7%aa-%d7%a6%d7%99%d7%9c%d7%99%d7%a0%d7%93%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת ידיות פלדלת",
+        "href": "https://topmanulan.co.il/services/security-door-handle-replacement/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "החלפת ידיות לדלת ממ”ד",
+        "href": "https://topmanulan.co.il/services/mamad-door-handle-replacement/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "התקנת קודן",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%a7%d7%95%d7%93%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מנעול חשמלי",
+        "href": "https://topmanulan.co.il/services/electric-lock-installation/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "התקנת מנעול כספת",
+        "href": "https://topmanulan.co.il/services/safe-lock-installation/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "שירותי רכב",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת רכבים",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%a8%d7%9b%d7%91%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח לרכב",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%a8%d7%9b%d7%91%d7%99%d7%9d/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "שחזור מפתח לרכב",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%a8%d7%9b%d7%91%d7%99%d7%9d/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a8%d7%9b%d7%91/%d7%a9%d7%97%d7%96%d7%95%d7%a8-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורים",
+        "href": "https://topmanulan.co.il/#",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "מנעולן במרכז",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בתל אביב",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בחולון",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%97%d7%95%d7%9c%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בבת ים",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%91%d7%aa-%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בראשון לציון",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%9c%d7%a6%d7%99%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בבאר יעקב",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%91%d7%90%d7%a8-%d7%99%d7%a2%d7%a7%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בנס ציונה",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%a0%d7%a1-%d7%a6%d7%99%d7%95%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בפתח תקווה",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%a4%d7%aa%d7%97-%d7%aa%d7%a7%d7%95%d7%95%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן ברמת גן",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%a8%d7%9e%d7%aa-%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בגבעתיים",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%92%d7%91%d7%a2%d7%aa%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן בגבעת שמואל",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%92%d7%91%d7%a2%d7%aa-%d7%a9%d7%9e%d7%95%d7%90%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן ברעננה",
+        "href": "https://topmanulan.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%91%d7%a8%d7%a2%d7%a0%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://topmanulan.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://topmanulan.co.il/contacts/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "HE",
+        "href": "https://topmanulan.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "RU",
+        "href": "https://topmanulan.co.il/ru/main/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שירותים",
+      "אזורי שירות",
+      "בלוג",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 67,
+    "slugs": [
+      "/blog",
+      "/מנעול-חכם-7-יתרונות-מדהימים",
+      "/אבטחת-הבית-12-טיפים-לחופשה-בראש-שקט",
+      "/מצבים-נפוצים-להזמנת-פורץ-מנעולים",
+      "/ציפוי-דלת-פלדלת-בזול",
+      "/החלפת-מנעול-רב-בריח",
+      "/שחזור-מפתח-לרכב-אחרי-גניבה",
+      "/צילינדר-מתאים-לביתרב-בריח-מולטילוק",
+      "/פריצת-דלת-שלבים-ראשונים-לפני-שמגיע-המנ",
+      "/איך-לשמור-על-מנעול-רב-בריח-לאורך-שנים-תח",
+      "/התקנת-מנעול-חשמלי-במשרד-פתרונות-אבטחה",
+      "/לפרוץ-לבד-את-הדלת-בבית",
+      "/מנעול-חכם-מול-מנעול-רגיל-מה-יותר-בטוח",
+      "/התקנת-מנגנון-דלת-פנים-מגנטי-לשונית-תפו",
+      "/התקנת-מנעול-מגנטי-ביטחון-אמיתי-או-תחוש",
+      "/תיקון-סגירה-בדלת-ממד-מדריך-בטיחותי",
+      "/שכפול-מפתח-לרכב-בבת-ים",
+      "/התקנת-מנעול-כספת-בבת-ים-מתי-נחוץ",
+      "/התקנת-מנעול-חכם-עם-שליטה-מרחוק-בבת-ים",
+      "/מנעול-חשמלי-בבת-ים-ביטחון-או-נוחות",
+      "/עינית-דיגיטלית-בבת-ים-בניין-משותף",
+      "/התקנת-קודן-בבת-ים-פתרון-קבוע-או-זמני",
+      "/שדרוג-ידיות-לדלתות-פנים-בבת-ים-שקט-בבית",
+      "/התקנת-מנגנונים-מגנטיים-ותפוס-פנוי-במש",
+      "/החלפת-ציר-עליון-לדלת-זכוכית-בתל-אביב",
+      "/התקנת-ידית-בתל-אביב",
+      "/",
+      "/ru/safety-doors-ru",
+      "/ru/safes-ru",
+      "/מנעולן/מנעולן-במרכז",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בבת-ים",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בתל-אביב",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בבאר-יעקב",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בראשון-לציון",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בחולון",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בנס-ציונה",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בפתח-תקווה",
+      "/מנעולן/מנעולן-במרכז/מנעולן-ברמת-גן",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בגבעת-שמואל",
+      "/about",
+      "/מנעולן/החלפת-צילינדר",
+      "/contacts",
+      "/מנעולן/התקנת-מנעול-חכם",
+      "/מנעולן/פריצת-דלת-טרוקה",
+      "/מנעולן/תיקון-דלת-פלדלת",
+      "/מנעולן/תיקון-דלת-פלדלת/פריצת-דלת-פלדלת",
+      "/מנעולן/מנעולן-במרכז/מנעולן-ברעננה",
+      "/מנעולן/התקנת-כספות",
+      "/מנעולן/פריצת-רכבים",
+      "/מנעולן/מנעולן-במרכז/מנעולן-בגבעתיים",
+      "/מנעולן/התקנת-קודן",
+      "/מנעולן/התקנת-כספות/פריצת-כספת",
+      "/מנעולן/פריצת-רכבים/שכפול-מפתח-לרכב",
+      "/ru/main",
+      "/מנעולן/פריצת-רכבים/שכפול-מפתח-לרכב/שחזור-מפתח-לרכב",
+      "/services",
+      "/services/safe-lock-installation",
+      "/services/electric-lock-installation",
+      "/services/mamad-door-handle-replacement",
+      "/services/security-door-handle-replacement",
+      "/services/mamad-door-opening",
+      "/services/glass-door-adjustment",
+      "/services/mamad-door-adjustment",
+      "/services/door-alignment",
+      "/services/sliding-door-repair",
+      "/services/תיקון-תריס-חשמלי",
+      "/services/door-frame-repair"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/topmanulan.co.il/mobile_fold.png",
+    "mobileFull": "emergency/topmanulan.co.il/mobile_full.png",
+    "desktopFold": "emergency/topmanulan.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 19363
+}

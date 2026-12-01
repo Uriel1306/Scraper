@@ -1,0 +1,272 @@
+{
+  "target": {
+    "placeId": "ChIJxUqbSF5LHRUR6nUHY3cxXPc",
+    "businessName": "עדן מזגנים וחשמל",
+    "category": "emergency",
+    "subNiche": "electricians",
+    "searchQuery": "חשמלאי בתל אביב",
+    "websiteUri": "https://edenmazganim.co.il/",
+    "normalizedDomain": "edenmazganim.co.il",
+    "rating": 4.8,
+    "userRatingCount": 132,
+    "formattedAddress": "שינקין, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://edenmazganim.co.il/",
+  "scrapedAt": "2026-12-01T13:24:01.038Z",
+  "scrapeDurationMs": 11734,
+  "seo": {
+    "title": "עדן מיזוג אוויר וחשמל",
+    "metaDescription": null,
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "עדן מיזוג אוויר וחשמל​",
+      "מתקין מזגנים, טכנאי מזגנים וחשמלאי",
+      "קצת עלינו",
+      "תוכן נוסף",
+      "גלריה",
+      "מקצועיות וניסיון",
+      "שירות לקוחות אישי",
+      "שירותים רחבים",
+      "חדשנות ואיכות",
+      "השירותים שלנו",
+      "התקנות מערכות מיזוג אוויר",
+      "תיקון מזגנים",
+      "התקנות מערכות VRF",
+      "מערכות אינוורטר",
+      "ניקוי מזגנים יסודי",
+      "השאירו פרטים",
+      "נבנה ע\"י - יאמו דיגיטל - בניית אתרים"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "עדן מיזוג אוויר וחשמל​",
+      "topOffsetPx": 20,
+      "heightPx": 264
+    },
+    {
+      "sectionType": "About",
+      "headingText": "קצת עלינו",
+      "topOffsetPx": 284,
+      "heightPx": 661
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "גלריה",
+      "topOffsetPx": 945,
+      "heightPx": 524
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "מקצועיות וניסיון",
+      "topOffsetPx": 1489,
+      "heightPx": 1014
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 2503,
+      "heightPx": 334
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 2907,
+      "heightPx": 90
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "התקנות מערכות מיזוג אוויר",
+      "topOffsetPx": 2997,
+      "heightPx": 1544
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "השאירו פרטים",
+      "topOffsetPx": 4590,
+      "heightPx": 1108
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "0538767188 - WhatsApp",
+      "href": "https://api.whatsapp.com/send?phone=972538767188",
+      "backgroundColor": "#004aad",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חייג עכשיו",
+      "href": "tel:0538767188",
+      "backgroundColor": "#004aad",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "053-876-7188",
+      "href": "tel:+972538767188",
+      "backgroundColor": null,
+      "textColor": "#333333",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "IW",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://edenmazganim.co.il/#",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0538767188"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972538767188"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "maps.google.com",
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 5,
+    "totalImageCount": 32,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 2,
+        "fieldTypes": [
+          "text",
+          "tel"
+        ],
+        "placeholders": [
+          "שם מלא",
+          "טלפון"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#2c3550",
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": "#004aad",
+    "headingFontFamilies": [
+      "Noto Sans Hebrew",
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Noto Sans Hebrew",
+      "Karla"
+    ],
+    "fontFamilies": [
+      "Noto Sans Hebrew",
+      "Rubik",
+      "Karla"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://edenmazganim.co.il/#",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "emergency/edenmazganim.co.il/mobile_fold.png",
+    "mobileFull": "emergency/edenmazganim.co.il/mobile_full.png",
+    "desktopFold": "emergency/edenmazganim.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 5718
+}

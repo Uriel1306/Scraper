@@ -1,0 +1,1134 @@
+{
+  "generatedAt": "2026-12-01",
+  "siteCount": 58,
+  "isBalancedBySubNiche": true,
+  "excludedEcommerceSites": [],
+  "scrapeStatusCounts": {
+    "Completed": 58,
+    "Failed:TIMEOUT_ERROR": 1,
+    "Failed:UNKNOWN_ERROR": 1
+  },
+  "categories": [
+    {
+      "category": "emergency",
+      "siteCount": 19,
+      "subNicheComposition": [
+        {
+          "subNiche": "plumbers",
+          "availableCount": 3,
+          "includedCount": 3
+        },
+        {
+          "subNiche": "locksmiths",
+          "availableCount": 4,
+          "includedCount": 4
+        },
+        {
+          "subNiche": "ac-technicians",
+          "availableCount": 4,
+          "includedCount": 4
+        },
+        {
+          "subNiche": "electricians",
+          "availableCount": 4,
+          "includedCount": 4
+        },
+        {
+          "subNiche": "pest-control",
+          "availableCount": 4,
+          "includedCount": 4
+        }
+      ],
+      "excludedForBalanceCount": 0,
+      "unreliableSectionSiteCount": 2,
+      "aboveFold": {
+        "clickToCallPercent": 89.5,
+        "whatsappPercent": 63.2,
+        "leadFormPercent": 10.5,
+        "h1Percent": 89.5,
+        "heroMediaPercent": 73.7
+      },
+      "floating": {
+        "floatingWhatsappPercent": 42.1,
+        "floatingClickToCallPercent": 57.9
+      },
+      "topSectionSequences": [
+        {
+          "value": "Hero → About → Gallery → ContactMap → Footer",
+          "count": 1,
+          "sharePercent": 5.9
+        },
+        {
+          "value": "Hero → About → Gallery → ServicesPricing → ContactMap",
+          "count": 1,
+          "sharePercent": 5.9
+        },
+        {
+          "value": "Hero → About → ServicesPricing → Reviews → ServiceAreas → Faq → ContactMap → Footer",
+          "count": 1,
+          "sharePercent": 5.9
+        }
+      ],
+      "topOpeningSequences": [
+        {
+          "value": "Hero → Gallery → Reviews → ServicesPricing",
+          "count": 2,
+          "sharePercent": 11.8
+        },
+        {
+          "value": "Hero → About → Gallery → ContactMap",
+          "count": 1,
+          "sharePercent": 5.9
+        },
+        {
+          "value": "Hero → About → Gallery → ServicesPricing",
+          "count": 1,
+          "sharePercent": 5.9
+        }
+      ],
+      "sectionPresencePercent": {
+        "ServicesPricing": 70.6,
+        "Gallery": 76.5,
+        "Reviews": 64.7,
+        "About": 35.3,
+        "Faq": 58.8,
+        "ServiceAreas": 35.3,
+        "ContactMap": 70.6
+      },
+      "h1Length": {
+        "sampleCount": 18,
+        "averageCharCount": 27.8,
+        "minCharCount": 9,
+        "maxCharCount": 64
+      },
+      "h2Length": {
+        "sampleCount": 189,
+        "averageCharCount": 22.9,
+        "minCharCount": 4,
+        "maxCharCount": 62
+      },
+      "averageH1FontSizePx": 34.9,
+      "topCtaTexts": [
+        {
+          "value": "חיוג (click-to-call)",
+          "count": 18,
+          "sharePercent": 94.7
+        },
+        {
+          "value": "WhatsApp",
+          "count": 14,
+          "sharePercent": 73.7
+        },
+        {
+          "value": "אימייל",
+          "count": 4,
+          "sharePercent": 21.1
+        },
+        {
+          "value": "הדברת נמלים",
+          "count": 3,
+          "sharePercent": 15.8
+        },
+        {
+          "value": "ניווט (Waze / Maps)",
+          "count": 3,
+          "sharePercent": 15.8
+        },
+        {
+          "value": "גבעתיים",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "הדברת דג הכסף",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "הדברת טרמיטים",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "הדברת יתושים",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "הדברת עכבישים",
+          "count": 2,
+          "sharePercent": 10.5
+        }
+      ],
+      "topNavigationPages": [
+        {
+          "value": "צור קשר",
+          "count": 14,
+          "sharePercent": 73.7
+        },
+        {
+          "value": "אודות",
+          "count": 12,
+          "sharePercent": 63.2
+        },
+        {
+          "value": "שירותים",
+          "count": 10,
+          "sharePercent": 52.6
+        },
+        {
+          "value": "אזורי שירות",
+          "count": 7,
+          "sharePercent": 36.8
+        },
+        {
+          "value": "בלוג",
+          "count": 7,
+          "sharePercent": 36.8
+        },
+        {
+          "value": "מחירון",
+          "count": 7,
+          "sharePercent": 36.8
+        },
+        {
+          "value": "המלצות",
+          "count": 5,
+          "sharePercent": 26.3
+        },
+        {
+          "value": "נגישות",
+          "count": 4,
+          "sharePercent": 21.1
+        }
+      ],
+      "averageSitemapPageCount": 96.2,
+      "medianSitemapPageCount": 71,
+      "featureAdoption": {
+        "visiblePricingPercent": 36.8,
+        "bookingWidgetPercent": 0,
+        "mapOrWazePercent": 42.1,
+        "accessibilityWidgetPercent": 78.9,
+        "accessibilityStatementPercent": 21.1,
+        "faqPercent": 57.9,
+        "schemaMarkupPercent": 84.2
+      },
+      "cmsPlatforms": [
+        {
+          "value": "ElementorWordPress",
+          "count": 10,
+          "sharePercent": 52.6
+        },
+        {
+          "value": "Custom",
+          "count": 5,
+          "sharePercent": 26.3
+        },
+        {
+          "value": "WordPress",
+          "count": 4,
+          "sharePercent": 21.1
+        }
+      ],
+      "bookingSystems": [],
+      "accessibilityWidgets": [
+        {
+          "value": "OneClickAccessibility",
+          "count": 9,
+          "sharePercent": 47.4
+        },
+        {
+          "value": "Ally",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "GenericAccessibilityTrigger",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "AccessiBe",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "Enable",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "NagishLi",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "Sogo",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "UserWay",
+          "count": 1,
+          "sharePercent": 5.3
+        }
+      ],
+      "palette": {
+        "bodyBackgroundColors": [
+          {
+            "value": "#ffffff",
+            "count": 18,
+            "sharePercent": 94.7
+          },
+          {
+            "value": "#000000",
+            "count": 1,
+            "sharePercent": 5.3
+          }
+        ],
+        "primaryCtaBackgroundColors": [
+          {
+            "value": "#ffffff",
+            "count": 3,
+            "sharePercent": 15.8
+          },
+          {
+            "value": "#008cd6",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#009900",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#fcb720",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#004aad",
+            "count": 1,
+            "sharePercent": 5.3
+          },
+          {
+            "value": "#1f7a3a",
+            "count": 1,
+            "sharePercent": 5.3
+          }
+        ],
+        "primaryTextColors": [
+          {
+            "value": "#333333",
+            "count": 9,
+            "sharePercent": 47.4
+          },
+          {
+            "value": "#000000",
+            "count": 5,
+            "sharePercent": 26.3
+          },
+          {
+            "value": "#666666",
+            "count": 5,
+            "sharePercent": 26.3
+          }
+        ],
+        "cardSurfaceColors": [
+          {
+            "value": "#ffffff",
+            "count": 8,
+            "sharePercent": 42.1
+          },
+          {
+            "value": "#0f1f63",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#202020",
+            "count": 1,
+            "sharePercent": 5.3
+          },
+          {
+            "value": "#ba1d1f",
+            "count": 1,
+            "sharePercent": 5.3
+          },
+          {
+            "value": "#e0e0e0",
+            "count": 1,
+            "sharePercent": 5.3
+          }
+        ]
+      },
+      "topFonts": [
+        {
+          "value": "Heebo",
+          "count": 8,
+          "sharePercent": 42.1
+        },
+        {
+          "value": "Arial",
+          "count": 5,
+          "sharePercent": 26.3
+        },
+        {
+          "value": "Open Sans Hebrew",
+          "count": 4,
+          "sharePercent": 21.1
+        },
+        {
+          "value": "Rubik",
+          "count": 3,
+          "sharePercent": 15.8
+        },
+        {
+          "value": "Assistant",
+          "count": 2,
+          "sharePercent": 10.5
+        }
+      ]
+    },
+    {
+      "category": "appointments",
+      "siteCount": 19,
+      "subNicheComposition": [
+        {
+          "subNiche": "barbers",
+          "availableCount": 5,
+          "includedCount": 5
+        },
+        {
+          "subNiche": "cosmeticians",
+          "availableCount": 5,
+          "includedCount": 5
+        },
+        {
+          "subNiche": "nail-technicians",
+          "availableCount": 5,
+          "includedCount": 5
+        },
+        {
+          "subNiche": "brow-artists",
+          "availableCount": 4,
+          "includedCount": 4
+        }
+      ],
+      "excludedForBalanceCount": 0,
+      "unreliableSectionSiteCount": 3,
+      "aboveFold": {
+        "clickToCallPercent": 42.1,
+        "whatsappPercent": 47.4,
+        "leadFormPercent": 0,
+        "h1Percent": 52.6,
+        "heroMediaPercent": 78.9
+      },
+      "floating": {
+        "floatingWhatsappPercent": 47.4,
+        "floatingClickToCallPercent": 15.8
+      },
+      "topSectionSequences": [
+        {
+          "value": "Hero → About → Reviews → ContactMap",
+          "count": 1,
+          "sharePercent": 6.3
+        },
+        {
+          "value": "Hero → ContactMap",
+          "count": 1,
+          "sharePercent": 6.3
+        },
+        {
+          "value": "Hero → ContactMap → Footer",
+          "count": 1,
+          "sharePercent": 6.3
+        }
+      ],
+      "topOpeningSequences": [
+        {
+          "value": "Hero → Reviews → Gallery → ServicesPricing",
+          "count": 2,
+          "sharePercent": 12.5
+        },
+        {
+          "value": "Hero → About → Reviews → ContactMap",
+          "count": 1,
+          "sharePercent": 6.3
+        },
+        {
+          "value": "Hero → ContactMap",
+          "count": 1,
+          "sharePercent": 6.3
+        }
+      ],
+      "sectionPresencePercent": {
+        "ServicesPricing": 68.8,
+        "Gallery": 43.8,
+        "Reviews": 37.5,
+        "About": 25,
+        "Faq": 0,
+        "ServiceAreas": 0,
+        "ContactMap": 43.8
+      },
+      "h1Length": {
+        "sampleCount": 11,
+        "averageCharCount": 29,
+        "minCharCount": 11,
+        "maxCharCount": 54
+      },
+      "h2Length": {
+        "sampleCount": 196,
+        "averageCharCount": 28.8,
+        "minCharCount": 3,
+        "maxCharCount": 480
+      },
+      "averageH1FontSizePx": 32.5,
+      "topCtaTexts": [
+        {
+          "value": "חיוג (click-to-call)",
+          "count": 13,
+          "sharePercent": 68.4
+        },
+        {
+          "value": "WhatsApp",
+          "count": 10,
+          "sharePercent": 52.6
+        },
+        {
+          "value": "ניווט (Waze / Maps)",
+          "count": 6,
+          "sharePercent": 31.6
+        },
+        {
+          "value": "אימייל",
+          "count": 3,
+          "sharePercent": 15.8
+        },
+        {
+          "value": "הסרת שיער בלייזר",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "לכל המוצרים",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "פנים",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "[ קרא עוד ]",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "אביזרים",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "אדום קלאסי",
+          "count": 1,
+          "sharePercent": 5.3
+        }
+      ],
+      "topNavigationPages": [
+        {
+          "value": "אודות",
+          "count": 8,
+          "sharePercent": 42.1
+        },
+        {
+          "value": "בלוג",
+          "count": 6,
+          "sharePercent": 31.6
+        },
+        {
+          "value": "צור קשר",
+          "count": 5,
+          "sharePercent": 26.3
+        },
+        {
+          "value": "נגישות",
+          "count": 4,
+          "sharePercent": 21.1
+        },
+        {
+          "value": "שירותים",
+          "count": 3,
+          "sharePercent": 15.8
+        },
+        {
+          "value": "מחירון",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "גלריה",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "המלצות",
+          "count": 1,
+          "sharePercent": 5.3
+        }
+      ],
+      "averageSitemapPageCount": 188,
+      "medianSitemapPageCount": 50,
+      "featureAdoption": {
+        "visiblePricingPercent": 31.6,
+        "bookingWidgetPercent": 0,
+        "mapOrWazePercent": 57.9,
+        "accessibilityWidgetPercent": 57.9,
+        "accessibilityStatementPercent": 21.1,
+        "faqPercent": 10.5,
+        "schemaMarkupPercent": 73.7
+      },
+      "cmsPlatforms": [
+        {
+          "value": "Custom",
+          "count": 10,
+          "sharePercent": 52.6
+        },
+        {
+          "value": "ElementorWordPress",
+          "count": 8,
+          "sharePercent": 42.1
+        },
+        {
+          "value": "Wix",
+          "count": 1,
+          "sharePercent": 5.3
+        }
+      ],
+      "bookingSystems": [],
+      "accessibilityWidgets": [
+        {
+          "value": "GenericAccessibilityTrigger",
+          "count": 6,
+          "sharePercent": 31.6
+        },
+        {
+          "value": "OneClickAccessibility",
+          "count": 2,
+          "sharePercent": 10.5
+        },
+        {
+          "value": "Ally",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "Enable",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "EqualWeb",
+          "count": 1,
+          "sharePercent": 5.3
+        },
+        {
+          "value": "OneTap",
+          "count": 1,
+          "sharePercent": 5.3
+        }
+      ],
+      "palette": {
+        "bodyBackgroundColors": [
+          {
+            "value": "#ffffff",
+            "count": 18,
+            "sharePercent": 94.7
+          },
+          {
+            "value": "#000000",
+            "count": 1,
+            "sharePercent": 5.3
+          }
+        ],
+        "primaryCtaBackgroundColors": [
+          {
+            "value": "#000000",
+            "count": 3,
+            "sharePercent": 15.8
+          },
+          {
+            "value": "#1a73e8",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#957544",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#ebd0cd",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#1aa8ff",
+            "count": 1,
+            "sharePercent": 5.3
+          },
+          {
+            "value": "#743f29",
+            "count": 1,
+            "sharePercent": 5.3
+          }
+        ],
+        "primaryTextColors": [
+          {
+            "value": "#000000",
+            "count": 10,
+            "sharePercent": 52.6
+          },
+          {
+            "value": "#333333",
+            "count": 5,
+            "sharePercent": 26.3
+          },
+          {
+            "value": "#505050",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#ffffff",
+            "count": 2,
+            "sharePercent": 10.5
+          }
+        ],
+        "cardSurfaceColors": [
+          {
+            "value": "#ffffff",
+            "count": 9,
+            "sharePercent": 47.4
+          },
+          {
+            "value": "#111111",
+            "count": 2,
+            "sharePercent": 10.5
+          },
+          {
+            "value": "#899c7f",
+            "count": 1,
+            "sharePercent": 5.3
+          },
+          {
+            "value": "#f2dccf",
+            "count": 1,
+            "sharePercent": 5.3
+          }
+        ]
+      },
+      "topFonts": [
+        {
+          "value": "Roboto",
+          "count": 5,
+          "sharePercent": 26.3
+        },
+        {
+          "value": "Assistant",
+          "count": 4,
+          "sharePercent": 21.1
+        },
+        {
+          "value": "Heebo",
+          "count": 4,
+          "sharePercent": 21.1
+        },
+        {
+          "value": "Rubik",
+          "count": 4,
+          "sharePercent": 21.1
+        },
+        {
+          "value": "arial",
+          "count": 2,
+          "sharePercent": 10.5
+        }
+      ]
+    },
+    {
+      "category": "portfolio",
+      "siteCount": 20,
+      "subNicheComposition": [
+        {
+          "subNiche": "carpenters",
+          "availableCount": 5,
+          "includedCount": 5
+        },
+        {
+          "subNiche": "aluminum-pergolas",
+          "availableCount": 5,
+          "includedCount": 5
+        },
+        {
+          "subNiche": "cleaning-companies",
+          "availableCount": 5,
+          "includedCount": 5
+        },
+        {
+          "subNiche": "moving-companies",
+          "availableCount": 5,
+          "includedCount": 5
+        }
+      ],
+      "excludedForBalanceCount": 0,
+      "unreliableSectionSiteCount": 5,
+      "aboveFold": {
+        "clickToCallPercent": 70,
+        "whatsappPercent": 55,
+        "leadFormPercent": 35,
+        "h1Percent": 85,
+        "heroMediaPercent": 100
+      },
+      "floating": {
+        "floatingWhatsappPercent": 55,
+        "floatingClickToCallPercent": 30
+      },
+      "topSectionSequences": [
+        {
+          "value": "Hero → ContactMap → Reviews → Gallery → ContactMap → Footer",
+          "count": 1,
+          "sharePercent": 6.7
+        },
+        {
+          "value": "Hero → ContactMap → ServiceAreas → Gallery → Footer",
+          "count": 1,
+          "sharePercent": 6.7
+        },
+        {
+          "value": "Hero → ContactMap → ServicesPricing → ServiceAreas → ServicesPricing → Reviews → ContactMap → Footer",
+          "count": 1,
+          "sharePercent": 6.7
+        }
+      ],
+      "topOpeningSequences": [
+        {
+          "value": "Hero → ContactMap → Reviews → Gallery",
+          "count": 1,
+          "sharePercent": 6.7
+        },
+        {
+          "value": "Hero → ContactMap → ServiceAreas → Gallery",
+          "count": 1,
+          "sharePercent": 6.7
+        },
+        {
+          "value": "Hero → ContactMap → ServicesPricing → ServiceAreas",
+          "count": 1,
+          "sharePercent": 6.7
+        }
+      ],
+      "sectionPresencePercent": {
+        "ServicesPricing": 46.7,
+        "Gallery": 66.7,
+        "Reviews": 86.7,
+        "About": 13.3,
+        "Faq": 40,
+        "ServiceAreas": 46.7,
+        "ContactMap": 46.7
+      },
+      "h1Length": {
+        "sampleCount": 19,
+        "averageCharCount": 35.4,
+        "minCharCount": 6,
+        "maxCharCount": 109
+      },
+      "h2Length": {
+        "sampleCount": 212,
+        "averageCharCount": 26.5,
+        "minCharCount": 5,
+        "maxCharCount": 116
+      },
+      "averageH1FontSizePx": 32.1,
+      "topCtaTexts": [
+        {
+          "value": "חיוג (click-to-call)",
+          "count": 16,
+          "sharePercent": 80
+        },
+        {
+          "value": "אימייל",
+          "count": 8,
+          "sharePercent": 40
+        },
+        {
+          "value": "ניווט (Waze / Maps)",
+          "count": 8,
+          "sharePercent": 40
+        },
+        {
+          "value": "WhatsApp",
+          "count": 7,
+          "sharePercent": 35
+        },
+        {
+          "value": "צור קשר",
+          "count": 3,
+          "sharePercent": 15
+        },
+        {
+          "value": "קרא עוד",
+          "count": 3,
+          "sharePercent": 15
+        },
+        {
+          "value": "קראו עוד",
+          "count": 2,
+          "sharePercent": 10
+        },
+        {
+          "value": "💬 שאל את המוביל",
+          "count": 1,
+          "sharePercent": 5
+        },
+        {
+          "value": "🧮 מחיר",
+          "count": 1,
+          "sharePercent": 5
+        },
+        {
+          "value": "אור יהודה",
+          "count": 1,
+          "sharePercent": 5
+        }
+      ],
+      "topNavigationPages": [
+        {
+          "value": "צור קשר",
+          "count": 16,
+          "sharePercent": 80
+        },
+        {
+          "value": "אודות",
+          "count": 14,
+          "sharePercent": 70
+        },
+        {
+          "value": "מחירון",
+          "count": 7,
+          "sharePercent": 35
+        },
+        {
+          "value": "שירותים",
+          "count": 7,
+          "sharePercent": 35
+        },
+        {
+          "value": "בלוג",
+          "count": 6,
+          "sharePercent": 30
+        },
+        {
+          "value": "גלריה",
+          "count": 6,
+          "sharePercent": 30
+        },
+        {
+          "value": "המלצות",
+          "count": 5,
+          "sharePercent": 25
+        },
+        {
+          "value": "נגישות",
+          "count": 5,
+          "sharePercent": 25
+        }
+      ],
+      "averageSitemapPageCount": 121,
+      "medianSitemapPageCount": 107,
+      "featureAdoption": {
+        "visiblePricingPercent": 40,
+        "bookingWidgetPercent": 0,
+        "mapOrWazePercent": 50,
+        "accessibilityWidgetPercent": 65,
+        "accessibilityStatementPercent": 25,
+        "faqPercent": 45,
+        "schemaMarkupPercent": 85
+      },
+      "cmsPlatforms": [
+        {
+          "value": "ElementorWordPress",
+          "count": 13,
+          "sharePercent": 65
+        },
+        {
+          "value": "Custom",
+          "count": 6,
+          "sharePercent": 30
+        },
+        {
+          "value": "WordPress",
+          "count": 1,
+          "sharePercent": 5
+        }
+      ],
+      "bookingSystems": [],
+      "accessibilityWidgets": [
+        {
+          "value": "OneClickAccessibility",
+          "count": 6,
+          "sharePercent": 30
+        },
+        {
+          "value": "GenericAccessibilityTrigger",
+          "count": 5,
+          "sharePercent": 25
+        },
+        {
+          "value": "Ally",
+          "count": 2,
+          "sharePercent": 10
+        },
+        {
+          "value": "Enable",
+          "count": 1,
+          "sharePercent": 5
+        },
+        {
+          "value": "EqualWeb",
+          "count": 1,
+          "sharePercent": 5
+        },
+        {
+          "value": "UserWay",
+          "count": 1,
+          "sharePercent": 5
+        },
+        {
+          "value": "WpAccessibility",
+          "count": 1,
+          "sharePercent": 5
+        }
+      ],
+      "palette": {
+        "bodyBackgroundColors": [
+          {
+            "value": "#ffffff",
+            "count": 19,
+            "sharePercent": 95
+          },
+          {
+            "value": "#0ab4ff",
+            "count": 1,
+            "sharePercent": 5
+          }
+        ],
+        "primaryCtaBackgroundColors": [
+          {
+            "value": "#ffffff",
+            "count": 4,
+            "sharePercent": 20
+          },
+          {
+            "value": "#14243b",
+            "count": 3,
+            "sharePercent": 15
+          },
+          {
+            "value": "#0e9dc7",
+            "count": 2,
+            "sharePercent": 10
+          },
+          {
+            "value": "#000000",
+            "count": 1,
+            "sharePercent": 5
+          },
+          {
+            "value": "#0f5fc2",
+            "count": 1,
+            "sharePercent": 5
+          },
+          {
+            "value": "#25d366",
+            "count": 1,
+            "sharePercent": 5
+          }
+        ],
+        "primaryTextColors": [
+          {
+            "value": "#000000",
+            "count": 7,
+            "sharePercent": 35
+          },
+          {
+            "value": "#2c3e70",
+            "count": 5,
+            "sharePercent": 25
+          },
+          {
+            "value": "#141d2d",
+            "count": 4,
+            "sharePercent": 20
+          },
+          {
+            "value": "#7a7a7a",
+            "count": 4,
+            "sharePercent": 20
+          }
+        ],
+        "cardSurfaceColors": [
+          {
+            "value": "#ffffff",
+            "count": 10,
+            "sharePercent": 50
+          },
+          {
+            "value": "#000000",
+            "count": 2,
+            "sharePercent": 10
+          },
+          {
+            "value": "#1abc9c",
+            "count": 1,
+            "sharePercent": 5
+          },
+          {
+            "value": "#66c7f2",
+            "count": 1,
+            "sharePercent": 5
+          }
+        ]
+      },
+      "topFonts": [
+        {
+          "value": "Assistant",
+          "count": 6,
+          "sharePercent": 30
+        },
+        {
+          "value": "Heebo",
+          "count": 5,
+          "sharePercent": 25
+        },
+        {
+          "value": "Arial",
+          "count": 3,
+          "sharePercent": 15
+        },
+        {
+          "value": "Rubik",
+          "count": 3,
+          "sharePercent": 15
+        },
+        {
+          "value": "Open Sans",
+          "count": 2,
+          "sharePercent": 10
+        }
+      ]
+    }
+  ]
+}

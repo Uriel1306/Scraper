@@ -1,0 +1,788 @@
+{
+  "target": {
+    "placeId": "ChIJQa6SMcS0AhURDsc0Q_Oyads",
+    "businessName": "סקיירוף - פרגולות אלומיניום - סקיילייט - פתרונות הצללה מתקדמים",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בתל אביב",
+    "websiteUri": "https://www.skyroof.co.il/",
+    "normalizedDomain": "skyroof.co.il",
+    "rating": 4.9,
+    "userRatingCount": 124,
+    "formattedAddress": "הלהב 15, חולון, 5885707",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.skyroof.co.il/",
+  "scrapedAt": "2026-12-01T13:25:59.730Z",
+  "scrapeDurationMs": 7364,
+  "seo": {
+    "title": "פתרונות הצללה בהתאמה אישית | סקיירופ",
+    "metaDescription": "פתרונות הצללה מתקדמים ואיכותיים בהתאמה אישית לבית ולעסק. למעלה מ-20 שנות ניסיון, חומרי גלם מובחרים ושירות מקצועי ואמין לאורך שנים.",
+    "h1": {
+      "text": "פתרונות הצללה בהתאמה אישית",
+      "fontSizePx": 20
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "גלריות SKYROOF",
+      "המלצות",
+      "בין לקוחותינו",
+      "פותחים לכם חלון לשמיים",
+      "מאמרים מקצועיים"
+    ],
+    "h3Texts": [
+      "דור העתיד של הצללה",
+      "גלריית סוככים",
+      "גלריית סקיילייט",
+      "גלריית פרגולות",
+      "גלריית סגירת חורף",
+      "לקוחות מדברים",
+      "רשימה חלקית של לקוחות",
+      "בלוג שלנו",
+      "כתבות לוברים",
+      "כתבות סקיילייט",
+      "כתבות פרגולות",
+      "כתבות סגירת חורף",
+      "כתבות סוככים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 84,
+      "heightPx": 613
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 697,
+      "heightPx": 643
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "דור העתיד של הצללה",
+      "topOffsetPx": 1371,
+      "heightPx": 277
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "לקוחות מדברים",
+      "topOffsetPx": 1648,
+      "heightPx": 916
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "רשימה חלקית של לקוחות",
+      "topOffsetPx": 2564,
+      "heightPx": 395
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "פותחים לכם חלון לשמיים",
+      "topOffsetPx": 2959,
+      "heightPx": 1330
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 4349,
+      "heightPx": 1149
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "העדפות הסכמה",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חייגו לסקיירופ",
+      "href": "tel:036728864",
+      "backgroundColor": null,
+      "textColor": "#195e9f",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://wa.me/97236728864?text=",
+      "backgroundColor": "#25d366",
+      "textColor": "#195e9f",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "שלחי",
+      "href": null,
+      "backgroundColor": "#252a31",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלריות נוספות",
+      "href": "https://www.skyroof.co.il/galleries/",
+      "backgroundColor": "#1c79bc",
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל ההמלצות",
+      "href": "https://www.skyroof.co.il/%d7%aa%d7%92%d7%95%d7%91%d7%95%d7%aa/",
+      "backgroundColor": "#252a31",
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל הלקוחות",
+      "href": "https://www.skyroof.co.il/category/%d7%a4%d7%a8%d7%95%d7%99%d7%99%d7%a7%d7%98%d7%99%d7%9d/",
+      "backgroundColor": "#252a31",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד על סקיילייט",
+      "href": "https://www.skyroof.co.il/category/%D7%A1%D7%A7%D7%99%D7%99%D7%9C%D7%99%D7%98/",
+      "backgroundColor": "#252a31",
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מאמרים נוספים",
+      "href": "https://www.skyroof.co.il/articles/",
+      "backgroundColor": "#252a31",
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הלהב 15 חולון",
+      "href": "http://maps.google.com/maps?q=%D7%94%D7%9C%D7%94%D7%91+15+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+      "backgroundColor": null,
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "03-672-88-64",
+      "href": "tel:036728864",
+      "backgroundColor": null,
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "info@skyroof.co.il",
+      "href": "mailto:info@skyroof.co.il",
+      "backgroundColor": null,
+      "textColor": "#195e9f",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "איך להגיע לאולם התצוגה?",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.waze.com/ul?ll=32.01175470%2C34.80247280&navigate=yes",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "036728864"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/97236728864",
+      "https://wa.me/97236728864?text="
+    ],
+    "emailLinks": [
+      "info@skyroof.co.il"
+    ],
+    "navigationLinks": [
+      "https://www.waze.com/ul?ll=32.01175470%2C34.80247280&navigate=yes",
+      "http://maps.google.com/maps?q=%D7%94%D7%9C%D7%94%D7%91+15+%D7%97%D7%95%D7%9C%D7%95%D7%9F"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "maps.google.com",
+      "google.com"
+    ],
+    "accessibilityWidgets": [
+      "WpAccessibility"
+    ],
+    "galleryImageCount": 15,
+    "totalImageCount": 27,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 8,
+        "fieldTypes": [
+          "text",
+          "text",
+          "email",
+          "tel",
+          "text",
+          "text",
+          "checkbox",
+          "checkbox"
+        ],
+        "placeholders": [
+          "Please leave this field empty.",
+          "your-name",
+          "your-email",
+          "your-phone",
+          "your-message",
+          "Please leave this field empty.",
+          "מאשר/ת קבלת מידע בדיוור",
+          "הנני מאשר כי קראתי והבנתי את תנאי השימוש, מדיניות הפרטיות ושמירת המידע במאגרי החברה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      },
+      {
+        "fieldCount": 8,
+        "fieldTypes": [
+          "text",
+          "text",
+          "email",
+          "tel",
+          "text",
+          "text",
+          "checkbox",
+          "checkbox"
+        ],
+        "placeholders": [
+          "Please leave this field empty.",
+          "your-name",
+          "your-email",
+          "your-phone",
+          "your-message",
+          "Please leave this field empty.",
+          "מאשר/ת קבלת מידע בדיוור",
+          "הנני מאשר כי קראתי והבנתי את תנאי השימוש, מדיניות הפרטיות ושמירת המידע במאגרי החברה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f2f2f2",
+    "primaryTextColor": "#141d2d",
+    "primaryCtaBackgroundColor": "#252a31",
+    "headingFontFamilies": [
+      "Open Sans Hebrew Condensed",
+      "Open Sans Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Open Sans Hebrew Condensed",
+      "Open Sans Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "<img width=\"1038\" height=\"370\" src=\"https://www.skyroof.co.il/wp-content/uploads/2020/04/WhatsApp-Image-2024-04-18-at-12.32.48.jpeg\" class=\"attachment-full size-full wp-image-17527\" alt=\"סקיירוף פתרונות אלומיניום\" />",
+        "href": "https://www.skyroof.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "דף הבית",
+        "href": "https://www.skyroof.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "https://www.skyroof.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa%d7%99%d7%a0%d7%95/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "פרגולות",
+        "href": "https://www.skyroof.co.il/category/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום",
+        "href": "https://www.skyroof.co.il/services/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "פרגולה חשמלית",
+        "href": "https://www.skyroof.co.il/services/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%aa/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "פרגולה למרפסת",
+        "href": "https://www.skyroof.co.il/services/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%aa/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "סקיילייט",
+        "href": "https://www.skyroof.co.il/category/%d7%a1%d7%a7%d7%99%d7%99%d7%9c%d7%99%d7%98/",
+        "pageCategory": null
+      },
+      {
+        "text": "סקיילייט ידני",
+        "href": "https://www.skyroof.co.il/projects/%d7%a1%d7%a7%d7%99%d7%99%d7%9c%d7%99%d7%99%d7%98-%d7%99%d7%93%d7%a0%d7%99/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "סקיילייט חשמלי",
+        "href": "https://www.skyroof.co.il/projects/%d7%a1%d7%a7%d7%99%d7%99%d7%9c%d7%99%d7%99%d7%98-%d7%97%d7%a9%d7%9e%d7%9c%d7%99/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "סקיילייט קבוע",
+        "href": "https://www.skyroof.co.il/projects/%d7%a1%d7%a7%d7%99%d7%99%d7%9c%d7%99%d7%99%d7%98-%d7%a7%d7%91%d7%95%d7%a2/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "סגירת חורף",
+        "href": "https://www.skyroof.co.il/category/%d7%a1%d7%92%d7%99%d7%a8%d7%aa-%d7%97%d7%95%d7%a8%d7%a3/",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת חורף למרפסת",
+        "href": "https://www.skyroof.co.il/projects/%d7%a1%d7%92%d7%99%d7%a8%d7%aa-%d7%97%d7%95%d7%a8%d7%a3-%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%aa/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "סגירת חורף לפרגולה",
+        "href": "https://www.skyroof.co.il/projects/%d7%a1%d7%92%d7%99%d7%a8%d7%aa-%d7%97%d7%95%d7%a8%d7%a3-%d7%9c%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "סגירת חורף מתקפלת",
+        "href": "https://www.skyroof.co.il/projects/%d7%a1%d7%92%d7%99%d7%a8%d7%aa-%d7%97%d7%95%d7%a8%d7%a3-%d7%9e%d7%aa%d7%a7%d7%a4%d7%9c%d7%aa/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "סוככים",
+        "href": "https://www.skyroof.co.il/category/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "לוברים",
+        "href": "https://www.skyroof.co.il/category/%d7%9c%d7%95%d7%91%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גלריות",
+        "href": "https://www.skyroof.co.il/galleries/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרוייקטים",
+        "href": "https://www.skyroof.co.il/category/%d7%a4%d7%a8%d7%95%d7%99%d7%99%d7%a7%d7%98%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "בלוג",
+        "href": "https://www.skyroof.co.il/articles/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.skyroof.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "איך להגיע לאולם התצוגה?",
+        "href": "https://www.skyroof.co.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE5ODAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות |",
+        "href": "https://www.skyroof.co.il/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מפת אתר |",
+        "href": "https://www.skyroof.co.il/%d7%9e%d7%a4%d7%aa-%d7%90%d7%aa%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "הגנת פרטיות |",
+        "href": "https://www.skyroof.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%92%d7%a0%d7%aa-%d7%a4%d7%a8%d7%98%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "תקנון |",
+        "href": "https://www.skyroof.co.il/privacy-policy/",
+        "pageCategory": null
+      },
+      {
+        "text": "© כל הזכויות שמורות לSKYROOF",
+        "href": "https://www.skyroof.co.il/#",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שירותים",
+      "גלריה",
+      "בלוג",
+      "צור קשר",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 332,
+    "slugs": [
+      "/",
+      "/מדיניות-הגנת-פרטיות",
+      "/תגובות",
+      "/הצהרת-נגישות",
+      "/צור-קשר",
+      "/אודותינו",
+      "/privacy-policy",
+      "/מפת-אתר",
+      "/galleries",
+      "/galleries/פרגולה-מותאמת-לחג-הסוכות",
+      "/galleries/סקיילייט-קבוע-תוצרת-סקיירוף-לגגות-בטו",
+      "/galleries/פרגולה-חשמלית-לחצר",
+      "/galleries/תמונות-סקיילייט-הזזה-חשמלי",
+      "/galleries/פרגולת-אלומיניום-חשמלית-תוצרת-סקיירו",
+      "/galleries/project-holy-city-jerusalem",
+      "/galleries/סקיילייט-הזזה-חשמלי-לפתח-יציאה-לגג-הבי",
+      "/galleries/תמונת-פרגולת-חשמלית-יוקרתית",
+      "/galleries/תמונות-פרגולות-מתכווננות-והצללה",
+      "/galleries/פרגולות-רפרפות-אלומיניום-חשמליות",
+      "/galleries/תמונה-פרגולה-חשמלית-בתל-אביב",
+      "/galleries/תמונה-פרגולה-חשמלית-עם-סגירה",
+      "/galleries/תמונת-פרגולה-חשמלית-וסגירת-חורף",
+      "/galleries/תמונת-פרגולה-במזכרת-בתיה",
+      "/galleries/פרגולת-אלומיניום-חשמלית-בפנטהאוז",
+      "/galleries/תמונות-של-פרגולות-תלויות",
+      "/galleries/תמונה-פרגולה-חשמלית-בהרצליה",
+      "/galleries/תמונה-פרגולת-חשמלית-תלויה",
+      "/galleries/תמונות-פרגולות-בין-קורות-בטון",
+      "/galleries/פרגולה-חשמלית-הפתרון-להגדלת-הבית",
+      "/galleries/תמונות-סקיילייט-בצורן",
+      "/galleries/סקיילייט-הזזה-ליציאה-בצורת-תיבה",
+      "/galleries/תמונות-פרגולה-חשמלית-עם-סוכך",
+      "/galleries/סקיילייט-ידני",
+      "/galleries/סקיילייט-חשמלי",
+      "/galleries/פרגולת-אלומיניום-חשמלית-סגירת-חורף",
+      "/galleries/תמונות-של-פרגולה-חשמלית-בדירת-גן",
+      "/galleries/תמונות-ופרוייקטים-של-פרגולות-לחצר",
+      "/galleries/פרגולה-תלויה-2",
+      "/galleries/תמונות-פרגולות-עם-סגירת-חורף",
+      "/galleries/תמונות-ופרוייקטים-של-פרגולות-בתוספת-ס",
+      "/galleries/תמונות-של-פרגולות-בין-קורות",
+      "/galleries/סקיילייט-חשמלי-לשחרור-עשן",
+      "/galleries/תמונות-סגירת-חורף-זכוכית-מתקפלת",
+      "/galleries/מערכת-חיפוי-הצללה-מרפפות-אלומיניום-חש",
+      "/galleries/תמונות-פרוייקטים-לפרגולות-לחצר",
+      "/galleries/תמונות-של-פרגולה-חשמלית-בקורות",
+      "/galleries/תמונות-סקיילייט-קבוע",
+      "/galleries/סגירת-חורף-זכוכיות-הזזה",
+      "/galleries/סקיילייט-קבוע-בתוספת-חלון-ידני",
+      "/galleries/תמונות-של-פרגולה-בין-קורות",
+      "/galleries/סגירת-סוככי-מסך-copy",
+      "/galleries/סגירת-סוככי-מסך",
+      "/galleries/סגירת-זכוכיות-הזזה-למרפסת-פתוחה",
+      "/galleries/סקיילייט-הזזה-חשמלי-בתוספת-הצללה-חיצו",
+      "/galleries/סגירת-חורף-למרפסות",
+      "/galleries/סגירת-חורף-זכוכיות-הזזה-copy",
+      "/galleries/וידאו-סקיילייט",
+      "/galleries/וידאו-סגירת-חורף",
+      "/galleries/וידאו-פרגולות",
+      "/articles",
+      "/articles/גגות-חשמליים",
+      "/articles/סקיילייט-נפתח",
+      "/articles/סגירת-חורף-ליצירת-מרפסת-שמש-מושלמת",
+      "/articles/סגירות-חורף-נקודות-שחשוב-להכיר",
+      "/articles/סגירת-חורף-לעסקים-להגדלת-הפוטנציאל-הע",
+      "/articles/סגירת-חורף-לבריכה",
+      "/articles/סגירת-חורף-חלון",
+      "/articles/פרגולה-קירוי-חצר",
+      "/articles/פרגולה-לדים",
+      "/articles/פרגולה-לעסק",
+      "/articles/מדוע-מקומם-של-חלונות-גג-באדריכלות-המוד",
+      "/articles/חלון-גג-זכוכית-גם-עבור-דירות-ובתים-פר",
+      "/articles/סוגי-סגירות-חורף",
+      "/articles/פתרונות-סגירת-פרגולה-לחורף",
+      "/articles/סגירת-מרפסת-לחורף",
+      "/articles/תקרת-זכוכית",
+      "/articles/האם-הסקיילייט-בדרך-להפוך-לסטנדרט-בישר",
+      "/articles/סגירת-חורף-דלתות",
+      "/articles/השפעת-הסקיילייט-על-בריאות-הגוף-והנפש-ב",
+      "/articles/העקרונות-והפילוסופיה-שמאחורי-גגות-זכ",
+      "/articles/מה-בין-המודעות-הגוברת-למשבר-הסביבתי-לב",
+      "/articles/גגות-זכוכית-הופכים-לאלמנט-מרכזי-ונפוץ",
+      "/articles/ייעול-פעילות-העסק-והגדלת-הרווח-באמצעו",
+      "/articles/מה-צריך-לדעת-על-סגירת-חורף",
+      "/articles/פרגולות-שאלות-ותשובות-נפוצות",
+      "/articles/סגירות-חורף-לשבת-במרפסת",
+      "/articles/סגירת-חורף-לפרגולות-חשוב-לשים-לב",
+      "/articles/מדריך-להוספת-פרגולת-אלומיניום-במרפסת",
+      "/articles/יצירת-חלל-חוץ-נוח-ומוגן",
+      "/articles/פרגולות-מעוצבות",
+      "/articles/עיצוב-עילי-לאיכות-ישראלית-ללא-פשרות",
+      "/articles/לוברים-שאלות-ותשובות",
+      "/articles/תכנון-נכון-של-מרחב-חוץ",
+      "/articles/סקיילייט-מיוחד-במינו-שימושים-מיוחדים",
+      "/articles/סגירת-מרפסות",
+      "/articles/מתקינים-סוכך-למרפסת-מה-חשוב-לוודא",
+      "/articles/סקיילייט-נפתח-לבית-על-מה-להקפיד",
+      "/articles/טעויות-שעושים-כשמתקינים-פרגולה",
+      "/articles/איך-להכין-את-הפרגולה-לקיץ-החם",
+      "/articles/בית-שמתחבר-לסביבה",
+      "/articles/לשמור-על-פרגולה-לאורך-שנים",
+      "/articles/החלטות-חשובות-לפני-תכנון-מרחב-החוץ",
+      "/articles/פרטים-קטנים-שעושים-הבדל-גדול",
+      "/articles/כשהבית-מתאים-לצרכים-המשתנים",
+      "/articles/כשהחוץ-הופך-לחלק-מהבית",
+      "/articles/הרגעים-הקטנים-שעושים-הבדל-גדול",
+      "/articles/ליהנות-מהפרגולה-לכל-אורך-השנה",
+      "/articles/אקלים-ותכנון-הבית",
+      "/articles/הקשר-בין-הבית-לטבע-ואיכות-החיים",
+      "/articles/איך-מתכננים-הצללה-לבית",
+      "/articles/תכנון-המרחב-החיצוני",
+      "/articles/תכנון-מרחב-חיצוני-נוח",
+      "/articles/מחיר-פרגולה",
+      "/articles/תכנון-הצללה-לשטח-החוץ",
+      "/articles/הצללה-במרפסת",
+      "/articles/פרגולה-ברוחות-חזקות",
+      "/articles/מפת-חשיפה-לשמש",
+      "/articles/מרחבי-חוץ-שמרגישים-חלק-מהבית",
+      "/articles/חומרים-מתקדמים-לעיצוב-חוץ",
+      "/articles/ישראלים-עוברים-לפרגולות-מאלומיניום",
+      "/articles/פרגולה-שמשתלבת-עם-מטבח-חוץ",
+      "/articles/המדריך-המלא-לבחירת-פרגולה",
+      "/articles/השוואת-יתרונות-וחסרונות-בחומרים-לפרג",
+      "/articles/מדריך-טיפים-וחומרים-לפרויקט",
+      "/articles/חולמים-על-פרגולה",
+      "/articles/איך-לעצב-את-חלל-החוץ-שלך",
+      "/articles/פרגולה-לבית-פרטי-מול-פרגולה-לעסק",
+      "/articles/תכנון-פרגולה-עם-אדריכל",
+      "/articles/שילוב-מושלם-של-טכנולוגיה",
+      "/articles/לבחור-את-הסוג-הנכון-של-הפרגולה",
+      "/articles/איך-לשלב-פרגולה-עם-מטבח-חוץ-בחצר",
+      "/articles/תחזוקה-של-פרגולות-מאלומיניום",
+      "/articles/פרגולות-אלומיניום-מול-פרגולות-מעץ",
+      "/articles/פרגולות-ופתרונות-הצללה",
+      "/articles/טרנדים-בעולם-הפרגולות",
+      "/articles/הצללה-למרפסת-הפתרון-האידיאלי",
+      "/articles/פרגולה-למרפסת-הפתרון-האידיאלי-לקיץ",
+      "/articles/פרגולה-לגינה-להפוך-את-הגינה-למיוחדת",
+      "/articles/מה-חשוב-לדעת-על-פרגולות-למרפסת",
+      "/articles/פרגולה-חשמלית-איך-היא-בנויה",
+      "/articles/מתחממים-לקיץ-עם-פרגולות-לגינה",
+      "/articles/איך-מתאימים-פרגולות",
+      "/articles/מה-כדאי-לדעת-על-הפרגולה-התלויה",
+      "/articles/לדעת-על-מערכות-הצללה-יוקרתיים",
+      "/articles/כיצד-יכולה-סגירת-חורף-לתרום-להתמודדות",
+      "/articles/מה-חשוב-לדעת-לפני-שרוכשים-פתרון-הצללה",
+      "/articles/פרגולה-חשמלית-מהו-סוד-ההצלחה",
+      "/articles/פרגולות-למרפסת-ולגינה",
+      "/articles/פרגולה-לסוכה",
+      "/articles/פתרון-סגירת-חורף-למרפסת",
+      "/articles/פתרונות-הצללה-לחורף",
+      "/articles/סגירת-חורף-לפרגולות-ולמרפסת",
+      "/articles/פרגולה-צפה",
+      "/articles/היתרונות-של-פרגולה-חשמלית",
+      "/articles/פתרונות-הצללה-אלגנטיים",
+      "/articles/יתרונות-חשובים-לפרגולה-עם-מנוע",
+      "/articles/כיצד-לבחור-פרגולה-חדשה-למרפסת",
+      "/articles/בניית-פרגולות-מה-כולל-התהליך",
+      "/articles/פתרונות-הצללה-לקיץ",
+      "/articles/מדוע-דווקא-פרגולת-אלומיניום-למרפסת",
+      "/articles/הצללה-למרפסת",
+      "/articles/פרגולה-וסגירת-מרפסת",
+      "/articles/חשוב-לדעת-לפני-שמזמינים-פרגולה-למרפסת",
+      "/articles/דגשים-להזמנת-פרגולה-לחצר-ולמרפסת",
+      "/articles/חידושים-בעולם-הפרגולות-2021",
+      "/articles/מה-האפשרויות-של-סגירת-מרפסת",
+      "/articles/פתרונות-הצללה-לחורף-נעים",
+      "/articles/הגנה-מגשם",
+      "/articles/פתרונות-הצללה-מומלצים-לבית-פרטי",
+      "/articles/פרגולה-לגינה-מה-האפשרויות",
+      "/articles/מתכננים-פרגולה-לבית",
+      "/articles/פתרונות-הצללה-מתקדמים-לשנה-החדשה",
+      "/articles/פרגולה-וסגירת-חורף-למרפסת",
+      "/articles/פרגולות-כחלק-ממגמה-חדשה",
+      "/articles/מה-מתאים-לבית-שלכם",
+      "/articles/פרגולות-שכדאי-להכיר",
+      "/articles/פתרונות-הצללה-וסגירות-חורף-מתי-הזמן",
+      "/articles/סגירות-חורף-עבור-מי-הן-רלבנטיות",
+      "/articles/ניקיון-בקלות-ויעילות-כלכלית-תכונות",
+      "/articles/שרים-מהמרפסות-פתרונות-הצללה-יעילים",
+      "/articles/הוצאות-בזמן-משבר-על-מה-באמת-כדאי-להוצ",
+      "/articles/פרגולה-נפתחת",
+      "/articles/כיצד-להרחיב-את-שטח-הבית-באמצעות-פתרונו",
+      "/articles/שימושיות-גם-ובמיוחד-עבור-החורף",
+      "/articles/האם-המחיר-משתלם",
+      "/articles/פרגולה-למרפסת-אשר-עמידה-בכל-תנאי-מזג-הא",
+      "/articles/מה-משתלם-מבחינת-מחיר-בתחום-ההצללה",
+      "/articles/איך-מגדילים-את-שטח-המחייה-בבית",
+      "/articles/פתרון-סביבתי-לקירוי-בעולם-האדריכלות",
+      "/articles/יתרונות-ייחודיים-לפרגולה-עם-מנוע",
+      "/articles/עיצוב-גינה-סביבתי-ובר-קיימא",
+      "/articles/פרגולה-אלומיניום-לגג",
+      "/articles/פרגולת-אלומיניום-שמנת",
+      "/articles/פרגולות-דמוי-עץ",
+      "/articles/פרגולה-אלומיניום-לבן",
+      "/articles/בניית-פרגולה",
+      "/articles/פרגולות-מתכווננות",
+      "/articles/סגירת-פרגולה-מאלומיניום",
+      "/articles/פרגולה-למרפסת-מחיר",
+      "/articles/פרגולה-למרפסת-נגד-גשם-להרחיב-בפועל-א",
+      "/articles/תקופת-הקורונה-כהזדמנות-מצוינת-לשפץ-ול",
+      "/articles/מחיר-פרגולת-אלומיניום",
+      "/articles/ככה-בונים-היום-פרגולה",
+      "/articles/פרגולה-חשמלית-מרפסת-מה-חשוב-לקחת-בחש",
+      "/articles/פרגולה-חשמלית-למרפסת-כל-היתרונות",
+      "/articles/קירוי-פרגולה-לשימוש-במרפסת-ובחצר-לאור",
+      "/articles/האם-המחיר-שהוצע-לכם-הוגן",
+      "/articles/על-היתרונות-של-פרגולה-חשמלית-למרפסת",
+      "/articles/להרחיב-את-הבית-באמצעות-פרגולה",
+      "/articles/קירוי-פרגולה-נגד-גשם",
+      "/articles/פתרונות-ההצללה-של-העתיד",
+      "/articles/קירוי-פרגולות-והכנת-פינת-הישיבה-בחצר-ל",
+      "/articles/כיצד-לבחור-את-הסקיילייט-המושלם-עבור-הב",
+      "/articles/סקיילייט-להכניס-אור-לחלל-תוך-הוזלה-ש",
+      "/articles/חלון-גג-זכוכית-עולם-של-אפשרויות",
+      "/articles/טיפים-לבחירת-סקיילייט",
+      "/articles/השקעה-חד-פעמית-והנאה-ארוכת-טווח-גגות",
+      "/articles/חלון-גג-זכוכית-האם-זה-רלבנטי-גם-עבורנ",
+      "/articles/חלון-גג-כרכיב-בסיסי-ומרכזי-בעולם-הבניי",
+      "/articles/סקיילייט-חשמלי-או-רגיל-יתרונות-וחסר",
+      "/articles/החצר-אחרי-השקיעה",
+      "/articles/פרגולה-ממונעת-אטומה-למים",
+      "/articles/ניצול-אופטימלי-של-שטח-החוץ-של-הבית",
+      "/articles/פרגולות-איך-זה-מוסיף-לאיכות-הנכס",
+      "/articles/כך-מחדשים-את-החצר-בלי-להתחיל-מאפס",
+      "/articles/הצעת-מחיר-להצללה",
+      "/articles/עיצוב-חוץ-לקיץ-2026",
+      "/articles/איך-פרגולת-אלומיניום-אחת-משנה-חצר-שלמה",
+      "/articles/לא-רק-עבור-האלפיון-העליון",
+      "/articles/עולם-עיצוב-החוץ-והאדריכלות-המודרנית",
+      "/articles/עולם-הבנייה-הקלה-בתחום-ההצללה",
+      "/articles/הדור-הבא-של-פתרונות-הצללה",
+      "/articles/כשהמרחב-החיצוני-הופך-לחלק-מהבית",
+      "/articles/השוואה-בין-סוגי-פרגולות",
+      "/articles/לכל-בית-יש-אופי-משלו",
+      "/articles/שאלות-ותשובות-על-סגירת-חורף",
+      "/articles/פרגולה-סגורה-פתרון-מושלם-לכל-עונה",
+      "/articles/טעויות-נפוצות-בהתקנת-סגירת-חורף",
+      "/articles/איך-סוגרים-מרפסת-לחורף-בלי-היתר-בנייה",
+      "/articles/החלטות-תכנון-שנשארות-נכונות",
+      "/articles/תכנון-הצללה-חכמה",
+      "/articles/הפרגולה-לא-מספיק-מוצלת",
+      "/articles/סגירת-חורף-למה-כל-לקוח-מתכוון",
+      "/articles/איך-להפוך-את-הגינה-לחדר-נוסף",
+      "/articles/פרגולה-חשמלית-או-קבועה",
+      "/articles/פרגולה-חשמלית-משדרגת-חוויית-הלקוחות",
+      "/articles/מנועים-לפרגולות",
+      "/articles/תכנון-נכון-של-פרגולה-בשלב-בניית-הבית",
+      "/articles/סגירת-חורף-למרפסות-קטנות",
+      "/articles/תחזוקה-נכונה-של-לוברים",
+      "/articles/פרגולה-לגינה-או-למרפסת",
+      "/articles/מרפסת-מוצלת-ומעוצבת",
+      "/articles/סגירת-חורף-ובידוד",
+      "/articles/איך-לשמור-על-סגירת-חורף-לאורך-שנים",
+      "/articles/היתרונות-של-פרגולות-חשמליות",
+      "/articles/פרגולה-לגג-בניין",
+      "/articles/איך-לזהות-סגירת-חורף-איכותית",
+      "/articles/הסיבות-לבחור-בפרגולה-חשמלית-למרפסת",
+      "/articles/המדריך-לבחירת-פרגולת-אלומיניום",
+      "/articles/מתי-פרגולת-אלומיניום-עדיפה",
+      "/articles/פרגולות-חכמות-משנות-את-חוקי-ההצללה",
+      "/articles/סגירת-חורף-למרפסת-היתרונות",
+      "/articles/בחירת-פרגולה-לתנאי-מזג-אוויר-משתנים",
+      "/articles/הטרנדים-החמים-לשנת-2025",
+      "/articles/מדריך-להתקנת-פרגולה-עשה-זאת-בעצמך",
+      "/articles/איך-להכין-את-הפרגולה-לחורף",
+      "/articles/פרגולה-תלויה-או-עומדת",
+      "/articles/פרגולה-חשמלית-שמגיבה-למזג-האוויר",
+      "/articles/סוככי-זרועות",
+      "/articles/נקודות-לקחת-בחשבון-בבחירת-סוכך",
+      "/articles/סוכך-חשמלי-למרפסת",
+      "/articles/סוכך-זרועות-הפתרון-הקל-האיכותי-והפש",
+      "/articles/עיצוב-חוץ-הבית-או-העסק-באמצעות-סוככי-זר",
+      "/articles/סוככים-ופרגולות",
+      "/articles/סוכך-למרפסת",
+      "/articles/לוברים",
+      "/articles/הצללה-דינמית-למרפסת",
+      "/articles/התאמת-הצללה-לשטח-החוץ",
+      "/articles/חלון-גג-קבוע",
+      "/articles/יציאה-לגג-דרך-חלון-גג",
+      "/articles/סגירת-מרפסת-זכוכית",
+      "/articles/סגירת-חורף-זמנית",
+      "/articles/סוככים-חשמליים",
+      "/articles/טיפים-לסגירות-חורף",
+      "/articles/סוככי-קסטה",
+      "/articles/סקיילייט-מחירים",
+      "/articles/חשוב-לדעת-אודות-פתרונות-הצללה",
+      "/articles/סגירת-חורף-זכוכית",
+      "/articles/מהן-פרגולות-סגורות",
+      "/articles/תכנון-פרגולה-לחצר",
+      "/articles/אפשרויות-של-סגירות-חורף",
+      "/articles/מדוע-נכון-להשקיע-ברכישת-פרגולה",
+      "/articles/אינספור-אפשרויות-בתחום-גגות-הזכוכית",
+      "/articles/להוסיף-כיוון-אוויר-נוסף-לבית-סקיילי",
+      "/articles/כיצד-משתלב-הסקיילייט-באקלים-הים-תיכונ",
+      "/articles/גגות-זכוכית-מדוע-הם-כל-כך-נפוצים-בבתי",
+      "/articles/סוגי-פרגולות-עיקריים",
+      "/articles/skylight",
+      "/articles/סוככים",
+      "/articles/סוככי-מסך"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/skyroof.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/skyroof.co.il/mobile_full.png",
+    "desktopFold": "portfolio/skyroof.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 5499
+}

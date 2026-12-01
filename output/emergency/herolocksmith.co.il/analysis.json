@@ -1,0 +1,304 @@
+{
+  "target": {
+    "placeId": "ChIJs8k_aWw1HRUR3fE-OKXH98o",
+    "businessName": "מנעולן בתל אביב | המנעולן הגיבור | פורץ מנעולים",
+    "category": "emergency",
+    "subNiche": "locksmiths",
+    "searchQuery": "מנעולן בתל אביב",
+    "websiteUri": "https://herolocksmith.co.il/",
+    "normalizedDomain": "herolocksmith.co.il",
+    "rating": 5,
+    "userRatingCount": 203,
+    "formattedAddress": "ארלוזורוב 180, תל אביב-יפו, 6492306",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://herolocksmith.co.il/",
+  "scrapedAt": "2026-12-01T12:30:30.167Z",
+  "scrapeDurationMs": 7571,
+  "seo": {
+    "title": "המנעולן הגיבור - מנעולן מקצועי הגון ומהיר - מנעולן במרכז הארץ",
+    "metaDescription": "מחפשים מנעולן? מצאתם! מנעולן מוסמך - מגיע אליכם בתוך 20 דקות, מנעולן בכל אזור המרכז! פורץ דלתות, פורץ מנעולים ורכבים, התקנת כספות. התקשרו עכשיו.",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "שעות פעילות המנעולן",
+      "ללא הפסקה 24/7",
+      "נתקעתם מחוץ לבית? זקוקים לעזרה? מנעולן גיבור בדרך אליכם...",
+      "המליצו עלינו",
+      "רוצים להמליץ גם?",
+      "רוצים להתקין מנעול חכם על דלת קיימת? מתקין במהירות ומקצועיות מנעולי E-Lock ביומטריים: פתיחה עם טביעת אצבע, קוד ואפשרויות נוספות. מתאים לרוב סוגי הדלתות! התקשרו עכשיו לקבלת מחיר התקנה של המותג המוביל E-Lock התקנה באזור המרכז.",
+      "איך אפשר להציל אותך? התקשר עכשיו ומנעולן גיבור כבר בדרך אליך...",
+      "שירות מנעולן בכל אזור המרכז",
+      "5 REASONS WHY YOU SHOULD CHOOSE THE HERO LOCKSMITH",
+      "מנעולן גיבור חייגו עכשיו",
+      "שמרו על קשר",
+      "2026 © כל הזכויות שמורות למנעולן הגיבור",
+      "הצהרת נגישות",
+      "מדיניות ופרטיות",
+      "Made with Keshet Studio"
+    ],
+    "h3Texts": [
+      "שירות מהיר",
+      "עד 20 דק׳ הגעה לבית הלקוח",
+      "נתקעת מחוץ לרכב?",
+      "פורץ רכבים הכי מהיר שיש",
+      "נתקעת מחוץ לבית?",
+      "פורץ דלתות הכי מהיר שיש",
+      "צריכים החלפת צילינדר?",
+      "החלפת צילינדר בצ׳יק צאק",
+      "ללא הפסקה 24/7"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "שעות פעילות המנעולן",
+      "topOffsetPx": 0,
+      "heightPx": 696
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "נתקעתם מחוץ לבית? זקוקים לעזרה? מנעולן גיבור בדרך אליכם...",
+      "topOffsetPx": 696,
+      "heightPx": 1418
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "המליצו עלינו",
+      "topOffsetPx": 2114,
+      "heightPx": 1009
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "רוצים להתקין מנעול חכם על דלת קיימת? מתקין במהירות ומקצועיות מנעולי E-Lock ביומטריים: פתיחה עם טביעת אצבע, קוד ואפשרויות",
+      "topOffsetPx": 3123,
+      "heightPx": 1282
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירות מנעולן בכל אזור המרכז",
+      "topOffsetPx": 4405,
+      "heightPx": 354
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "5 REASONS WHY YOU SHOULD CHOOSE THE HERO LOCKSMITH",
+      "topOffsetPx": 4759,
+      "heightPx": 1114
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "מנעולן גיבור חייגו עכשיו",
+      "topOffsetPx": 5873,
+      "heightPx": 844
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "דרגו אותנו בגוגל",
+      "href": "https://g.page/locksmith-hero/review?rc",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "דרגו אותנו במקצוענים",
+      "href": "https://www.pro.co.il/locksmiths/business-id-14641",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "דרגו אותנו באיזי",
+      "href": "https://easy.co.il/page/10054016?acq=%D7%94%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F%20%D7%94%D7%92%D7%99%D7%91%D7%95%D7%A8",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "התקשרו עכשיו",
+      "href": "tel:052-4406822",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "052-4406822",
+      "href": "tel:052-4406822",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972524406822&text=%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%92%D7%99%D7%91%D7%95%D7%A8",
+      "backgroundColor": null,
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Envelope",
+      "href": "mailto:Noamb_87@bezeqint.net",
+      "backgroundColor": null,
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://api.whatsapp.com/send?phone=+972-52-440-6822",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0524406822"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972524406822&text=%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%92%D7%99%D7%91%D7%95%D7%A8",
+      "https://api.whatsapp.com/send?phone=+972-52-440-6822"
+    ],
+    "emailLinks": [
+      "noamb_87@bezeqint.net"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 2,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#000000",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#000000",
+    "headingFontFamilies": [
+      "Rubik",
+      "Oswald"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Rubik",
+      "Oswald"
+    ],
+    "fontFamilies": [
+      "Rubik",
+      "Oswald",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ראשי",
+        "href": "https://herolocksmith.co.il/#top",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותים",
+        "href": "https://herolocksmith.co.il/#services",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "התקנת מנעול כספת",
+        "href": "https://herolocksmith.co.il/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%9e%d7%a0%d7%a2%d7%95%d7%9c-%d7%9b%d7%a1%d7%a4%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן רכב",
+        "href": "https://herolocksmith.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת דלת",
+        "href": "https://herolocksmith.co.il/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%93%d7%9c%d7%aa%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פריצת כספות",
+        "href": "https://herolocksmith.co.il/%d7%a4%d7%a8%d7%99%d7%a6%d7%aa-%d7%9b%d7%a1%d7%a4%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "ממליצים",
+        "href": "https://herolocksmith.co.il/#testimonials",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://herolocksmith.co.il/#contact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "| EN",
+        "href": "https://herolocksmith.co.il/#en",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "המלצות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 7,
+    "slugs": [
+      "/",
+      "/פריצת-דלתות",
+      "/נגישות",
+      "/privacy",
+      "/מנעולן-רכב",
+      "/התקנת-מנעול-כספת",
+      "/פריצת-כספות"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/herolocksmith.co.il/mobile_fold.png",
+    "mobileFull": "emergency/herolocksmith.co.il/mobile_full.png",
+    "desktopFold": "emergency/herolocksmith.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 6718
+}

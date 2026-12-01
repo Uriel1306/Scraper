@@ -1,0 +1,603 @@
+{
+  "target": {
+    "placeId": "ChIJTVqwq2BLHRURAkuLZopenLI",
+    "businessName": "חברת ניקיון -אקסטרא קלין פוליש",
+    "category": "portfolio",
+    "subNiche": "cleaning-companies",
+    "searchQuery": "חברת ניקיון בתל אביב",
+    "websiteUri": "http://www.extra-clean.co.il/",
+    "normalizedDomain": "extra-clean.co.il",
+    "rating": 4.6,
+    "userRatingCount": 188,
+    "formattedAddress": "התיבונים 27, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.extra-clean.co.il/",
+  "scrapedAt": "2026-12-01T13:26:11.535Z",
+  "scrapeDurationMs": 7292,
+  "seo": {
+    "title": "חברת ניקיון בתים אקסטרא קלין - המקצוענים בניקיון » מומלץ 2026",
+    "metaDescription": "ברוכים הבאים לאקסטרא קלין חברת ניקיון מובילה ומומלצת בישראל, מקצוענים בניקיון בתים וניקיון לאחר שיפוץ דירה, היכנסו לאתר הרשמי והתרשמו מאיכות העבודה שלנו.",
+    "h1": {
+      "text": "נכנסתם לדירה חדשה? הדירה שלכם לאחר שיפוץ? צריכים חברת ניקיון?",
+      "fontSizePx": 28
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "ניקיון ופוליש יסודי - רק עם אקסטרא קלין",
+      "יצירת קשר",
+      "ניקיון דירה חדשה",
+      "ניקיון לאחר שיפוץ",
+      "עבודות פוליש",
+      "מה הלקוחות חושבים עלינו?",
+      "כל סוגי הניקיון",
+      "קצת עלינו",
+      "תמונות מעבודות שביצענו:",
+      "למה אנחנו?",
+      "מה ההבדל בין חברת ניקיון לעוזרת בית?",
+      "בניהולו של יוחנן שאלתיאל - חברת ניקיון מאז 1987",
+      "אז מה אנחנו מנקים?",
+      "אם אתם צריכים ניקיון יסודי עם פוליש ולא עוזרת בית דברו איתנו",
+      "השאירו את הפרטים שלכם ונחזור אליכם בהקדם!"
+    ],
+    "h3Texts": [
+      "ניקיון דירה חדשה",
+      "ניקיון לאחר שריפה",
+      "ניקוי ספות",
+      "ניקיון שטיחים",
+      "פוליש",
+      "ניקיון חדרימדרגות",
+      "שירותי ניקיון בתים",
+      "ניקיון חלונות",
+      "טיפול בהצפות",
+      "ניקיון לאחר שיפוץ",
+      "טיפולבהצפות",
+      "ליהנות משירות ניקיון ברמה הגבוהה ביותר",
+      "מגיעים לכל הארץ",
+      "1987 מאז שנת",
+      "ציוד מקצועי",
+      "הכל תחת קורת גג אחת",
+      "מידע שימושי",
+      "שירותים",
+      "יצירת קשר",
+      "שעות פעילות"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "נכנסתם לדירה חדשה? הדירה שלכם לאחר שיפוץ? צריכים חברת ניקיון?",
+      "topOffsetPx": -24,
+      "heightPx": 560
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "יצירת קשר",
+      "topOffsetPx": 556,
+      "heightPx": 304
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ניקיון דירה חדשה",
+      "topOffsetPx": 859,
+      "heightPx": 3387
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 4306,
+      "heightPx": 417
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 4722,
+      "heightPx": 2783
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 7601,
+      "heightPx": 3390
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 11161,
+      "heightPx": 2077
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "אם אתם צריכים ניקיון יסודי עם פוליש ולא עוזרת בית דברו איתנו",
+      "topOffsetPx": 13285,
+      "heightPx": 439
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "מידע שימושי",
+      "topOffsetPx": 13743,
+      "heightPx": 809
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "למידע נוסף",
+      "href": "https://www.extra-clean.co.il/category/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%93%d7%99%d7%a8%d7%94-%d7%97%d7%93%d7%a9%d7%94",
+      "backgroundColor": "#e1f3fb",
+      "textColor": "#2c3e70",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למידע נוסף",
+      "href": "https://www.extra-clean.co.il/category/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9c%d7%90%d7%97%d7%a8-%d7%a9%d7%99%d7%a4%d7%95%d7%a5",
+      "backgroundColor": "#e1f3fb",
+      "textColor": "#2c3e70",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "055-2133955",
+      "href": "tel:055-2133955",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "יש לך שאלה ?",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://api.whatsapp.com/send?phone=972505358473",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0552133955"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972505358473"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://www.google.com/maps/place/%D7%97%D7%91%D7%A8%D7%AA+%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F+-%D7%90%D7%A7%D7%A1%D7%98%D7%A8%D7%90+%D7%A7%D7%9C%D7%99%D7%9F+%D7%A4%D7%95%D7%9C%D7%99%D7%A9%E2%80%AD/@32.0518826,34.7793226,17z/data=!3m1!4b1!4m6!3m5!1s0x151d4b60abb05a4d:0xb29c5e8a668b4b02!8m2!3d32.0518826!4d34.7793226!16s%2Fg%2F1yg4vbftl?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 127,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email"
+        ],
+        "placeholders": [
+          "שם מלא",
+          "טלפון",
+          "כתובת אימייל"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      },
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email"
+        ],
+        "placeholders": [
+          "שם מלא",
+          "טלפון",
+          "כתובת אימייל"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#66c7f2",
+    "primaryTextColor": "#2c3e70",
+    "primaryCtaBackgroundColor": "#e1f3fb",
+    "headingFontFamilies": [
+      "Coherenti"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Coherenti"
+    ],
+    "fontFamilies": [
+      "Coherenti",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://www.extra-clean.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון",
+        "href": "https://www.extra-clean.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון לבתים",
+        "href": "https://www.extra-clean.co.il/category/%D7%A0%D7%99%D7%A7%D7%99%D7%95%D7%9F-%D7%91%D7%AA%D7%99%D7%9D-%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון לאחר שיפוץ",
+        "href": "https://www.extra-clean.co.il/category/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9c%d7%90%d7%97%d7%a8-%d7%a9%d7%99%d7%a4%d7%95%d7%a5",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון דירה חדשה",
+        "href": "https://www.extra-clean.co.il/category/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%93%d7%99%d7%a8%d7%94-%d7%97%d7%93%d7%a9%d7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי ניקיון",
+        "href": "https://www.extra-clean.co.il/category/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f",
+        "pageCategory": null
+      },
+      {
+        "text": "פוליש לרצפות",
+        "href": "https://www.extra-clean.co.il/category/polish",
+        "pageCategory": null
+      },
+      {
+        "text": "אקרילי",
+        "href": "https://www.extra-clean.co.il/category/polishing-acrylic",
+        "pageCategory": null
+      },
+      {
+        "text": "ווקס",
+        "href": "https://www.extra-clean.co.il/category/%d7%a4%d7%95%d7%9c%d7%99%d7%a9-%d7%95%d7%95%d7%a7%d7%a1-%d7%9c%d7%a8%d7%a6%d7%a4%d7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "טרצו",
+        "href": "https://www.extra-clean.co.il/category/polish-terrazzo",
+        "pageCategory": null
+      },
+      {
+        "text": "גרניט פורצלן",
+        "href": "https://www.extra-clean.co.il/category/polishing-for-granite-porcelain",
+        "pageCategory": null
+      },
+      {
+        "text": "שיש",
+        "href": "https://www.extra-clean.co.il/category/polishing-for-marble",
+        "pageCategory": null
+      },
+      {
+        "text": "קריסטל",
+        "href": "https://www.extra-clean.co.il/category/polish-1",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול בהצפות",
+        "href": "https://www.extra-clean.co.il/category/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%91%d7%94%d7%a6%d7%a4%d7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "שאיבת מים",
+        "href": "https://www.extra-clean.co.il/category/%d7%a9%d7%90%d7%99%d7%91%d7%aa-%d7%9e%d7%99%d7%9d",
+        "pageCategory": null
+      },
+      {
+        "text": "שאיבת הצפות",
+        "href": "https://www.extra-clean.co.il/category/%d7%a9%d7%90%d7%99%d7%91%d7%aa-%d7%94%d7%a6%d7%a4%d7%95%d7%aa-%d7%9e%d7%99%d7%9d",
+        "pageCategory": null
+      },
+      {
+        "text": "איזורי שירות",
+        "href": "https://www.extra-clean.co.il/%d7%90%d7%96%d7%95%d7%a8%d7%99-%d7%a9%d7%99%d7%a8%d7%95%d7%aa-%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f",
+        "pageCategory": null
+      },
+      {
+        "text": "מרכז",
+        "href": "https://www.extra-clean.co.il/category/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96",
+        "pageCategory": null
+      },
+      {
+        "text": "צפון",
+        "href": "https://www.extra-clean.co.il/category/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%a6%d7%a4%d7%95%d7%9f",
+        "pageCategory": null
+      },
+      {
+        "text": "דרום",
+        "href": "https://www.extra-clean.co.il/category/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%93%d7%a8%d7%95%d7%9d",
+        "pageCategory": null
+      },
+      {
+        "text": "שרון",
+        "href": "https://www.extra-clean.co.il/category/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%a9%d7%a8%d7%95%d7%9f",
+        "pageCategory": null
+      },
+      {
+        "text": "ירושלים",
+        "href": "https://www.extra-clean.co.il/category/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
+        "pageCategory": null
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://www.extra-clean.co.il/professional-information",
+        "pageCategory": null
+      },
+      {
+        "text": "שאלות ותשובות",
+        "href": "https://www.extra-clean.co.il/category/questions",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "העבודות שלנו",
+        "href": "https://www.extra-clean.co.il/category/your-jobs",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "מחירים",
+        "href": "https://www.extra-clean.co.il/prices",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.extra-clean.co.il/about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.extra-clean.co.il/contact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "<img width=\"240\" height=\"64\" src=\"https://www.extra-clean.co.il/wp-content/uploads/2023/12/logo.png\" class=\"attachment-full size-full wp-image-2718\" alt=\"\" />",
+        "href": "https://www.extra-clean.co.il/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שאלות נפוצות",
+      "גלריה",
+      "מחירון",
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 136,
+    "slugs": [
+      "/professional-information",
+      "/category/פוליש-ווקס-לרצפה",
+      "/category/polish-terrazzo",
+      "/category/polishing-for-granite-porcelain",
+      "/category/polishing-for-marble",
+      "/category/טיפול-בהצפה",
+      "/category/שאיבת-מים",
+      "/category/חידוש-דקים",
+      "/category/חידוש-הרצפה",
+      "/category/סילר-לשיש",
+      "/category/חידוש-ניקוי-וליטוש-פנלים",
+      "/category/טיפים-לניקיון-הבית",
+      "/category/חברת-ניקיון-בראשון-לציון",
+      "/category/חברת-ניקיון-רחובות",
+      "/category/חברת-ניקיון-בהרצליה",
+      "/category/ניקיון-בתים-בנס-ציונה",
+      "/category/חברת-ניקיון-בתים-בשוהם",
+      "/category/חברת-ניקיון-בשרון",
+      "/category/polishing-acrylic",
+      "/category/חברת-ניקיון-במודיעין",
+      "/category/ניקיון-מבנה-לאחר-שריפה",
+      "/category/חברת-ניקיון-בבנימינה",
+      "/category/ניקיון-בחדרה",
+      "/category/חברת-ניקיון-באורנית",
+      "/category/חברת-ניקיון-בכפר-שמריהו",
+      "/category/חברת-ניקיון-באריאל",
+      "/category/ניקיון-לבתים-ברעננה",
+      "/category/חברת-ניקיון-ירושלים",
+      "/category/חברת-ניקיון-בשדרות",
+      "/category/חברת-ניקיון-בקרית-מלאכי",
+      "/category/חברת-ניקיון-ברמת-אפעל",
+      "/category/חברת-ניקיון-בקריות",
+      "/category/חברת-ניקיון-ביהוד",
+      "/category/חברת-ניקיון-ברמלה",
+      "/category/חברת-ניקיון-בכפר-יונה",
+      "/category/חברת-ניקיון-בבית-שמש",
+      "/category/ניקיון-בתים-בקריית-גת",
+      "/category/חברת-ניקיון-בפרדס-חנה",
+      "/category/חברת-ניקיון-נתניה",
+      "/category/חברת-ניקיון-בקריית-אונו",
+      "/category/חברת-ניקיון-בבית-דגן",
+      "/category/חברת-ניקיון-דירות-בגדרה",
+      "/category/חברת-ניקיון-בקריית",
+      "/category/ניקיון-ביבנה",
+      "/category/חברת-ניקיון-בלוד",
+      "/category/שירותי-ניקיון-בקיסריה",
+      "/category/חברת-ניקיון-באר-שבע",
+      "/category/ניקיון-חדרי-מדרגות",
+      "/category/ניקיון-חלונות",
+      "/category/carpet-cleaning",
+      "/category/ניקוי-ספות-וריפודים",
+      "/category/ניקיון-דירת-5-חדרים",
+      "/category/בחירת-חברת-ניקיון",
+      "/category/polishing-the-floor",
+      "/category/ניקוי-כלים-סניטרים",
+      "/category/ניקיון-דירה-4-חדרים",
+      "/category/ניקיון-בירושלים",
+      "/category/ניקיון-דירה-3-חדרים",
+      "/category/למה-לבחור-באקסטרא-קלין",
+      "/category/ניקוי-אבן-ירושלמית",
+      "/category/ניקוי-אבנים-משתלבות",
+      "/category/כיצד-לבחור-חברת-ניקיון",
+      "/category/צוות-ניקיון-מקצועי",
+      "/category/ניקיון-בתים-לפני-אכלוס",
+      "/category/ניקיון-לפני-כניסה",
+      "/category/ניקוי-גרניט-פורצלן",
+      "/category/ניקוי-גרנוליט",
+      "/category/ניקיון-לפסח",
+      "/category/marble-polishing",
+      "/category/cleaning-company",
+      "/category/חברת-ניקיון-בגבעת-שמואל",
+      "/category/ניקיון-לבתים-ב-גבעתיים",
+      "/category/חברת-ניקיון-בתל-אביב",
+      "/category/שירותי-ניקיון",
+      "/category/חברת-ניקיון-באשדוד",
+      "/category/polish-1",
+      "/category/ניקיון-בתים-בכפר-סבא",
+      "/category/חברת-ניקיון-בשוהם-אקסטרא-קלין",
+      "/category/ניקיון-דירות-בבני-ברק",
+      "/category/חברת-ניקיון-בחיפה",
+      "/category/חברת-ניקיון-באלעד",
+      "/category/ניקיון-לבתים-ברמת-השרון",
+      "/category/חברת-ניקיון-בבית-שאן",
+      "/category/ניקיון-בבאר-יעקב",
+      "/category/חברת-ניקיון-ברמת-גן",
+      "/category/ניקיון-לאחר-שיפוץ",
+      "/category/questions",
+      "/category/polish3",
+      "/category/שירותי-ניקיון-בכרמיאל",
+      "/category/ניקיון-בתים-באשקלון",
+      "/category/חברת-ניקיון-באזור",
+      "/category/ניקיון-בתים-בעפולה",
+      "/category/שאיבת-הצפות-מים",
+      "/category/polish",
+      "/category/ניקיון-בחולון",
+      "/category/ניקיון-דירות-בראש-העין",
+      "/category/ניקיון-דירה-שכורה",
+      "/category/ניקיון-בתים-באור-עקיבא",
+      "/category/your-jobs",
+      "/category/ניקיון-דירות-בפתח-תקווה",
+      "/category/חברת-ניקיון-בגני-תקווה",
+      "/category/חברת-ניקיון-בדרום",
+      "/category/חברת-ניקיון-בצפון",
+      "/category/אקסטרא-קלין-חברת-ניקיון-בנס-ציונה",
+      "/category/ניקוי-ושימון-דק-עץ",
+      "/category/חברת-ניקיון-או-עוזרת-בית",
+      "/category/comments",
+      "/category/ניקיון-לבתים-חדשים",
+      "/category/ניקיון-בתים-לאחר-בניה",
+      "/category/חברת-ניקיון-במרכז",
+      "/category/ניקיון-בתים-בבת-ים",
+      "/category/חברת-ניקיון-שירותים-מיוחדים",
+      "/category/האם-כדאי-לקחת-חברה",
+      "/category/ליטוש-מרצפות-אבן",
+      "/category/polishing",
+      "/category/ניקוי-אסלות-שירותים",
+      "/category/הסרת-צבע",
+      "/category/שמירה-על-הרצפה",
+      "/category/כמה-זמן-מנקים",
+      "/category/ניקוי-אבנית",
+      "/category/ניקיון-דירה-חדשה",
+      "/category/איך-לנקות-כתמים",
+      "/category/רגיל-או-יסודי",
+      "/category/אחריות",
+      "/category/ניקיון-לפני-מסירה",
+      "/category/לשמור-על-הניקיון",
+      "/",
+      "/thanks",
+      "/about",
+      "/sitemap",
+      "/accessibility-statement",
+      "/privacy-policy",
+      "/customer-testimonial",
+      "/prices",
+      "/contact",
+      "/אזורי-שירות-חברת-ניקיון"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/extra-clean.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/extra-clean.co.il/mobile_full.png",
+    "desktopFold": "portfolio/extra-clean.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 14553
+}

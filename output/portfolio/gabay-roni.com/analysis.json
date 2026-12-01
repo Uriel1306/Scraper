@@ -1,0 +1,227 @@
+{
+  "target": {
+    "placeId": "ChIJn43o52FLHRUR122u8MVlRys",
+    "businessName": "גבאי רוני ריהוט משרדי ( ג'י אר אופיס )",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "https://www.gabay-roni.com/app/main",
+    "normalizedDomain": "gabay-roni.com",
+    "rating": 4.9,
+    "userRatingCount": 218,
+    "formattedAddress": "צ'לנוב 29, תל אביב-יפו, 66048",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://www.gabay-roni.com/app/main",
+  "scrapedAt": "2026-12-01T12:33:02.940Z",
+  "scrapeDurationMs": 5561,
+  "seo": {
+    "title": "גבאי רוני - ריהוט משרדי",
+    "metaDescription": "גבאי רוני-חנות המפעל ליצור כסאות שולחנות ואביזרי משרד",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "en",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 137,
+      "heightPx": 363
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 137,
+      "heightPx": 3884
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 924,
+      "heightPx": 566
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 1490,
+      "heightPx": 2081
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "להצעת מחיר במייל",
+      "href": null,
+      "backgroundColor": "#f44336",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "התקשר עכשיו",
+      "href": "tel:03-6397544",
+      "backgroundColor": "#4caf50",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דף הבית",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "להצעת מחיר במייל",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "a",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://api.whatsapp.com/send?phone=972505280243",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "התקשר עכשיו",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:03-6397544",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0505280243",
+      "036397544"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972505280243"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 16,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#f44336",
+    "headingFontFamilies": [],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דף הבית",
+        "href": "https://www.gabay-roni.com/app/main",
+        "pageCategory": null
+      },
+      {
+        "text": "שולחנות משרד",
+        "href": "https://www.gabay-roni.com/app/products/1",
+        "pageCategory": null
+      },
+      {
+        "text": "שולחנות מנהל",
+        "href": "https://www.gabay-roni.com/app/products/2",
+        "pageCategory": null
+      },
+      {
+        "text": "ארונות משרד",
+        "href": "https://www.gabay-roni.com/app/products/3",
+        "pageCategory": null
+      },
+      {
+        "text": "שולחנות ישיבות",
+        "href": "https://www.gabay-roni.com/app/products/4",
+        "pageCategory": null
+      },
+      {
+        "text": "עמדות מזכירה",
+        "href": "https://www.gabay-roni.com/app/products/5",
+        "pageCategory": null
+      },
+      {
+        "text": "כסאות משרד",
+        "href": "https://www.gabay-roni.com/app/products/6",
+        "pageCategory": null
+      },
+      {
+        "text": "כסאות מנהל",
+        "href": "https://www.gabay-roni.com/app/products/7",
+        "pageCategory": null
+      },
+      {
+        "text": "כסאות המתנה",
+        "href": "https://www.gabay-roni.com/app/products/8",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.gabay-roni.com/app/contact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.gabay-roni.com/app/aboutUs",
+        "pageCategory": "אודות"
+      }
+    ],
+    "pageCategories": [
+      "צור קשר",
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/gabay-roni.com/mobile_fold.png",
+    "mobileFull": "portfolio/gabay-roni.com/mobile_full.png",
+    "desktopFold": "portfolio/gabay-roni.com/desktop_fold.png"
+  },
+  "pageHeightPx": 3604
+}

@@ -1,0 +1,611 @@
+{
+  "target": {
+    "placeId": "ChIJkVE74Pm7HRURSusaT7WyYUI",
+    "businessName": "פאי קלין",
+    "category": "portfolio",
+    "subNiche": "cleaning-companies",
+    "searchQuery": "חברת ניקיון בחיפה",
+    "websiteUri": "https://paiclean.com/",
+    "normalizedDomain": "paiclean.com",
+    "rating": 5,
+    "userRatingCount": 323,
+    "formattedAddress": "מקלף מרדכי 22, חיפה",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://paiclean.com/",
+  "scrapedAt": "2026-12-01T12:33:44.478Z",
+  "scrapeDurationMs": 14332,
+  "seo": {
+    "title": "חברת ניקיון בחיפה | שירותי ניקיון בחיפה - פאי קלין - אחזקת מבנים ונכסים",
+    "metaDescription": "פאי קלין - חברת ניקיון מומלצת בחיפה שתעשה לכם סדר בבאלגן ותספק לכם מעטפת מלאה עם כלל השירותים שיש לה להציע! השאירו פרטים עכשיו ונחזור אליכם!",
+    "h1": {
+      "text": "חברת ניקיון ואחזקה",
+      "fontSizePx": 40
+    },
+    "h1Count": 3,
+    "h2Texts": [
+      "חברה מובילה לאחזקה וניקיון בישראל",
+      "כמה עולה שירותי חברת ניקיון?",
+      "חברת ניקיון בחיפה",
+      "שירותי ניקיון בחיפה",
+      "חברת ניקיון מומלצת בחיפה",
+      "חברת ניקיון בחיפה והקריות",
+      "התאמות נגישות"
+    ],
+    "h3Texts": [
+      "חברת ניקיון בחיפה – מיומנות ואחריות",
+      "שירותי ניקיון בחיפה – על פי מפרטים מגוונים",
+      "התאמה לצרכי הלקוח",
+      "חברת ניקיון מומלצת בחיפה – איכות ואחריות",
+      "חברת ניקיון בחיפה והקריות – ניקיון שוטף ומיוחד",
+      "בחר את פרופיל הנגישות שלך",
+      "מודולי תוכן",
+      "מודולי צבע",
+      "מודולי כיוון"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "חברה מובילה לאחזקה וניקיון בישראל",
+      "topOffsetPx": 0,
+      "heightPx": 631
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 323,
+      "heightPx": 285
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 608,
+      "heightPx": 990
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 1598,
+      "heightPx": 643
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 2241,
+      "heightPx": 1391
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 3632,
+      "heightPx": 2374
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": null,
+      "topOffsetPx": 6006,
+      "heightPx": 1691
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 7697,
+      "heightPx": 1489
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "ליצירת קשר",
+      "href": "https://paiclean.com/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+      "backgroundColor": "#04223a",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "https://paiclean.com/%D7%90%D7%95%D7%93%D7%95%D7%AA/",
+      "backgroundColor": "#04223a",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "צרו קשר",
+      "href": null,
+      "backgroundColor": "#025cbb",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל השירותים",
+      "href": "https://paiclean.com/category/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/",
+      "backgroundColor": "#04223a",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל המאמרים",
+      "href": "https://paiclean.com/category/%D7%9E%D7%90%D7%9E%D7%A8%D7%99%D7%9D/",
+      "backgroundColor": "#04223a",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "052-5618799",
+      "href": "tel:052-5618799",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "paiclean.il@gmail.com",
+      "href": "mailto:paiclean.il@gmail.com",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "התאמות נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "עברית התאמות נגישות מופעל על ידי OneTap הסתר סרגל כלים מודולי תוכן גודל גופן ברי",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://wponetap.com/?utm_source=frontend-link&utm_medium=link&utm_campaign=ref-link-toolbar",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0525618799",
+      "0538585580"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972548668851"
+    ],
+    "emailLinks": [
+      "paiclean.il@gmail.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [
+      "OneTap"
+    ],
+    "galleryImageCount": 59,
+    "totalImageCount": 163,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 5,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email",
+          "select",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם מלא:",
+          "טלפון",
+          "מייל",
+          "בחר שירות",
+          "מאשר/ת כי קראתי והבנתי את מדיניות הפרטיות של האתר, ואני מסכימ/ה לשימוש במידע בהתאם לאמור בה."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם מלא:",
+          "טלפון:",
+          "מייל",
+          "מאשר/ת כי קראתי והבנתי את מדיניות הפרטיות של האתר, ואני מסכימ/ה לשימוש במידע בהתאם לאמור בה."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f8fafc",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#04223a",
+    "headingFontFamilies": [
+      "Noto Sans Hebrew",
+      "system-ui"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Noto Sans Hebrew",
+      "system-ui"
+    ],
+    "fontFamilies": [
+      "Noto Sans Hebrew",
+      "system-ui",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "בית",
+        "href": "https://paiclean.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://paiclean.com/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "שירותים",
+        "href": "https://paiclean.com/category/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "ניקיון משרדים",
+        "href": "https://paiclean.com/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9e%d7%a9%d7%a8%d7%93%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון מבנים",
+        "href": "https://paiclean.com/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9e%d7%91%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון מוצרי טקסטיל",
+        "href": "https://paiclean.com/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%98%d7%a7%d7%a1%d7%98%d7%99%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון לאחר שיפוץ",
+        "href": "https://paiclean.com/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9c%d7%90%d7%97%d7%a8-%d7%a9%d7%99%d7%a4%d7%95%d7%a5/",
+        "pageCategory": null
+      },
+      {
+        "text": "אחזקה וניהול מבנים",
+        "href": "https://paiclean.com/%d7%90%d7%97%d7%96%d7%a7%d7%94-%d7%95%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%9e%d7%91%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "צבע",
+        "href": "https://paiclean.com/%d7%a6%d7%91%d7%a2/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי הדברה",
+        "href": "https://paiclean.com/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%94%d7%93%d7%91%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניהול ועדי בית",
+        "href": "https://paiclean.com/%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%95%d7%a2%d7%93%d7%99-%d7%91%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "שיפוצים",
+        "href": "https://paiclean.com/%d7%a9%d7%99%d7%a4%d7%95%d7%a6%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפיצי ריח יוקרתיים",
+        "href": "https://paiclean.com/%d7%9e%d7%a4%d7%99%d7%a6%d7%99-%d7%a8%d7%99%d7%97-%d7%99%d7%95%d7%a7%d7%a8%d7%aa%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://paiclean.com/category/%d7%9e%d7%90%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://paiclean.com/category/%d7%90%d7%96%d7%95%d7%a8%d7%99-%d7%a9%d7%99%d7%a8%d7%95%d7%aa/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "מרכז והסביבה",
+        "href": "https://paiclean.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון תל אביב",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון גבעתיים",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%92%d7%91%d7%a2%d7%aa%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון ראשון לציון",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%9c%d7%a6%d7%99%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון בת ים",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%aa-%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון הרצליה",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%94%d7%a8%d7%a6%d7%9c%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון כפר סבא",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9b%d7%a4%d7%a8-%d7%a1%d7%91%d7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון חולון",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%97%d7%95%d7%9c%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון קיסריה",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%a7%d7%99%d7%a1%d7%a8%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "צפון והסביבה",
+        "href": "https://paiclean.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפה",
+        "href": "https://paiclean.com/category/%d7%97%d7%99%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריות",
+        "href": "https://paiclean.com/category/%d7%a7%d7%a8%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "נשר",
+        "href": "https://paiclean.com/category/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%a0%d7%a9%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון טירת הכרמל",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%98%d7%99%d7%a8%d7%aa-%d7%94%d7%9b%d7%a8%d7%9e%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון בטבעון",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%98%d7%91%d7%a2%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "נתניה",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%a0%d7%aa%d7%a0%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון זיכרון יעקב",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-%d7%99%d7%a2%d7%a7%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "חברת ניקיון חדרה",
+        "href": "https://paiclean.com/%d7%97%d7%91%d7%a8%d7%aa-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%97%d7%93%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://paiclean.com/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "חברת ניקיון",
+        "href": "https://paiclean.com/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "אחזקת מבנים בקריות",
+        "href": "https://paiclean.com/%d7%90%d7%97%d7%96%d7%a7%d7%aa-%d7%9e%d7%91%d7%a0%d7%99%d7%9d-%d7%91%d7%a7%d7%a8%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "שיפוצים ותיקוני תקלות",
+        "href": "https://paiclean.com/%d7%a9%d7%99%d7%a4%d7%95%d7%a6%d7%99%d7%9d-%d7%a7%d7%98%d7%a0%d7%99%d7%9d-%d7%91%d7%97%d7%99%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי ניקיון למשרדים",
+        "href": "https://paiclean.com/category/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9e%d7%a9%d7%a8%d7%93%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון לבניינים וחדרי מדרגות",
+        "href": "https://paiclean.com/category/%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%91%d7%a0%d7%99%d7%99%d7%a0%d7%99%d7%9d-%d7%95%d7%97%d7%93%d7%a8%d7%99-%d7%9e%d7%93%d7%a8%d7%92%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי ניקיון לדירות ובתים פרטיים",
+        "href": "https://paiclean.com/category/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%a0%d7%99%d7%a7%d7%99%d7%95%d7%9f-%d7%9c%d7%93%d7%99%d7%a8%d7%95%d7%aa-%d7%95%d7%91%d7%aa%d7%99%d7%9d-%d7%a4%d7%a8%d7%98%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי ניקיון למוצרי טקסטיל",
+        "href": "https://paiclean.com/%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a1%d7%a4%d7%95%d7%aa-%d7%a9%d7%98%d7%99%d7%97%d7%99%d7%9d-%d7%95%d7%9e%d7%96%d7%a8%d7%95%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אחזקה וניהול מבנים",
+        "href": "https://paiclean.com/%d7%90%d7%97%d7%96%d7%a7%d7%aa-%d7%9e%d7%91%d7%a0%d7%99%d7%9d-%d7%91%d7%a7%d7%a8%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שירותים",
+      "בלוג",
+      "אזורי שירות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 100,
+    "slugs": [
+      "/עבודות-רובה",
+      "/ניקוי-ספות",
+      "/פוליש-לרצפה",
+      "/חברת-ניקיון-מבצעי-קורונה",
+      "/פאי-קלין-אחזקות-חברה-לשיפוצים-וניקי",
+      "/עבודות-צבע",
+      "/עבודות-גמר-ושיפוצים",
+      "/ניהול-ועד-בית",
+      "/גינון-וגיזום",
+      "/הדברה",
+      "/חברת-ניקיון-ראשון-לציון",
+      "/חברת-ניקיון-כפר-סבא",
+      "/חברת-ניקיון-תל-אביב",
+      "/חברת-ניקיון-בת-ים",
+      "/חברת-ניקיון-גבעתיים",
+      "/חברת-ניקיון-נתניה",
+      "/חברת-ניקיון-קיסריה",
+      "/חברת-ניקיון-הרצליה",
+      "/חברת-ניקיון-זיכרון-יעקב",
+      "/חברת-ניקיון-חולון",
+      "/חברת-ניקיון-חדרה",
+      "/חברת-ניקיון-טירת-הכרמל",
+      "/חברת-ניקיון-בטבעון",
+      "/קריות",
+      "/חיפה",
+      "/ניקיון-דירה-חדשה",
+      "/שיפוצים-קטנים-בחיפה",
+      "/חברת-ניקיונות-בחיפה",
+      "/ניקוי-ספות-שטיחים-ומזרונים",
+      "/שירותי-ניקיון",
+      "/ניקיון-לאחר-שיפוץ-בנווה-שאנן",
+      "/ניקוי-ספות-מקצועי-בחיפה",
+      "/נווה-שאנן",
+      "/ניקיון-דירות-לפני-מעבר",
+      "/ניקוי-ספות-בד",
+      "/שירותי-ניקיון-למשרדים",
+      "/ניקוי-ספות-בחיפה",
+      "/חברת-ניקיון-משרדים-ביקנעם",
+      "/ניקיון-חדרי-מדרגות-ולובי-בחיפה",
+      "/ניקיון-משרדים-בערב",
+      "/ניקיון-למשרדים-אחר-הצהריים-מקצועיות",
+      "/חברת-ניקיון-משרדים-בחיפה",
+      "/איך-לבחור-חברת-ניקיון",
+      "/חברת-ניקיון-משרדים-בקריות",
+      "/חברת-ניקיון-משרדים-בנשר",
+      "/צבע",
+      "/ניהול-ועדי-בית",
+      "/שירותי-הדברה",
+      "/ניקיון-מבנים",
+      "/אחזקה-וניהול-מבנים",
+      "/מפיצי-ריח-יוקרתיים",
+      "/ניקיון-לאחר-שיפוץ",
+      "/חידוש-ספות",
+      "/ניקיון-משרדים",
+      "/ניקיון-מוצרי-טקסטיל",
+      "/שיפוצים",
+      "/ניקיון-משרדים-בחיפה",
+      "/ניקיון-חדרי-מדרגות-בחיפה",
+      "/חברת-ניקיון-בנהריה",
+      "/ניקיון-משרדים-בקריות",
+      "/חברת-ניקיון-בעכו",
+      "/ניהול-נכסים-בחיפה",
+      "/ניהול-נכסים-בקריות",
+      "/חברת-אחזקת-מבנים-בצפון",
+      "/אחזקת-מבנים-בקריות",
+      "/חברת-ניקיון-דירות-לאחר-שיפוץ-בחיפה",
+      "/אחזקת-מבנים-בחיפה",
+      "/חברת-ניקיון-בקריות",
+      "/",
+      "/גלריה",
+      "/בין-לקוחותינו",
+      "/אודות",
+      "/מדיניות-פרטיות",
+      "/הצהרת-נגישות",
+      "/צור-קשר",
+      "/category/אזורי-שירות",
+      "/category/שירותים/אחזקה-וניהול-מבנים",
+      "/category/חברת-אחזקת-מבנים",
+      "/category/חברת-אחזקת-מבנים-בחיפה",
+      "/category/חברת-ניקיון-בנשר",
+      "/category/חברת-ניקיון-לאחר-שיפוץ-בחיפה",
+      "/category/חברת-ניקיון-לבניינים",
+      "/category/חיפה",
+      "/category/מאמרים",
+      "/category/מוצרי-טקסטיל",
+      "/category/מחירון",
+      "/category/ניקוי-מזרנים",
+      "/category/ניקוי-ספות",
+      "/category/ניקוי-ספות-בחיפה",
+      "/category/ניקוי-שטיחים",
+      "/category/ניקיון-בניינים-וחדרי-מדרגות",
+      "/category/ניקיון-לאחר-שיפוץ-בחיפה-נווה-שאנן",
+      "/category/ניקיון-לאחר-שיפוץ-בנווה-שאנן-חיפה",
+      "/category/ניקיון-משרדים",
+      "/category/ניקיון-משרדים-בנשר",
+      "/category/ניקיון-משרדים-בצפון",
+      "/category/קריות",
+      "/category/שיפוצים-ותיקוני-תקלות",
+      "/category/שירותי-ניקיון-לדירות-ובתים-פרטיים",
+      "/category/שירותים"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/paiclean.com/mobile_fold.png",
+    "mobileFull": "portfolio/paiclean.com/mobile_full.png",
+    "desktopFold": "portfolio/paiclean.com/desktop_fold.png"
+  },
+  "pageHeightPx": 9186
+}

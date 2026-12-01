@@ -1,0 +1,159 @@
+{
+  "target": {
+    "placeId": "ChIJwea9V181HRURdIcbB_AynOw",
+    "businessName": "נגרית וילדי - המרכז לנגר החובב",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "http://viladi.co.il/",
+    "normalizedDomain": "viladi.co.il",
+    "rating": 4.9,
+    "userRatingCount": 59,
+    "formattedAddress": "אזור התעשיה החדש, מעלה החומה 1, אור יהודה",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "http://viladi.co.il/",
+  "scrapedAt": "2026-12-01T13:25:32.884Z",
+  "scrapeDurationMs": 8131,
+  "seo": {
+    "title": "נגרית וילדי - דף הבית",
+    "metaDescription": "נגרית וילדי - המרכז לנגר החובב",
+    "h1": {
+      "text": "נגרית וילדי - 100 שנים של נגרות",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "חיתוך לפי מידה",
+      "בואו לוילדי נגריות להגשים חלומות!"
+    ],
+    "h3Texts": [
+      "סיפור של משפחה.",
+      "שירותיים שניתן לקבל בנגרייה",
+      "אפשרות להרכבה עצמית ואפשרות להרכבה של צוות הנגרייה:",
+      "מילון לנגר",
+      "פרוייקטים בנגרות"
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "נגרית וילדי - 100 שנים של נגרות",
+      "topOffsetPx": 80,
+      "heightPx": 1118
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "viladi1@012.net.il",
+      "href": "mailto:viladi1@012.net.il",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [],
+  "contacts": {
+    "phoneNumbers": [
+      "035334901",
+      "035338767"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [
+      "viladi1@012.net.il"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "facebook.com",
+      "apis.google.com",
+      "accounts.google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 3,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#24170d",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Arial"
+    ],
+    "bodyFontFamilies": [
+      "Times New Roman",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Arial",
+      "Times New Roman"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 29,
+    "slugs": [
+      "/",
+      "/index.html",
+      "/moshe_viladi.html",
+      "/DIY.html",
+      "/galleria.html",
+      "/deals.html",
+      "/kesher.html",
+      "/sitemap.html",
+      "/Tools-Dictionary.html",
+      "/Power-Tools-Dictionary.html",
+      "/kaveret.html",
+      "/mechalit-al-galgalim.html",
+      "/3-madafim.html",
+      "/shidrug-megirot-plastic.html",
+      "/wood.html",
+      "/paint.html",
+      "/tips_01.html",
+      "/measure.html",
+      "/wardrobe-roi.html",
+      "/wardrobe-yuval+2.html",
+      "/wardrobe-nofar.html",
+      "/wardrobe-yuval.html",
+      "/wardrobe-itai.html",
+      "/map.html",
+      "/docs/Mechalit-al-galalim.pdf",
+      "/docs/3-shelves.pdf",
+      "/docs/Upgrading-Plastic-Drawers.pdf",
+      "/map1.html",
+      "/map2.html"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/viladi.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/viladi.co.il/mobile_full.png",
+    "desktopFold": "portfolio/viladi.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 2121
+}

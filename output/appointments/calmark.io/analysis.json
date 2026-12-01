@@ -1,0 +1,165 @@
+{
+  "target": {
+    "placeId": "ChIJ7cLR6TO7HRURDcuDW6zQTSM",
+    "businessName": "Nail's by Marina Romi",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בחיפה",
+    "websiteUri": "https://calmark.io/p/Sldbd",
+    "normalizedDomain": "calmark.io",
+    "rating": 4.9,
+    "userRatingCount": 156,
+    "formattedAddress": "יצחק אלחנן 3, חיפה, 3474602",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://calmark.io/p/Sldbd",
+  "scrapedAt": "2026-12-01T12:32:35.409Z",
+  "scrapeDurationMs": 7019,
+  "seo": {
+    "title": "Calmark - nailromi marina",
+    "metaDescription": "קבעו תור ל nailromi marina דרך קלמארק! בכתובת יצחק אלחנן 3, חיפה. עם שירותי ציפורן xl , מילוי ג'ל ועוד.",
+    "h1": {
+      "text": "nailromi marina",
+      "fontSizePx": 22
+    },
+    "h1Count": 7,
+    "h2Texts": [
+      "יצחק אלחנן 3, חיפה"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness"
+    ],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 250
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "nailromi marina",
+      "topOffsetPx": 250,
+      "heightPx": 190
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 460,
+      "heightPx": 150
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 681,
+      "heightPx": 274
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "בחירת שירותים",
+      "topOffsetPx": 975,
+      "heightPx": 532
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 1579,
+      "heightPx": 632
+    }
+  ],
+  "callsToAction": [],
+  "floatingElements": [
+    {
+      "description": "מילוי/בניה חדשה ציפורן טבעית/לק ג׳ל פדיקור טיפול ברגליים גבות/שפם/הלחמת ריסים אי",
+      "position": "sticky",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "a",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://accessibility-widget.pages.dev/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0548105171"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 24,
+    "totalImageCount": 26,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 1,
+        "fieldTypes": [
+          "select"
+        ],
+        "placeholders": [],
+        "isLeadForm": false,
+        "isAboveTheFold": true
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f6f6f6",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "NotoSansHebrew"
+    ],
+    "bodyFontFamilies": [
+      "NotoSansHebrew"
+    ],
+    "fontFamilies": [
+      "NotoSansHebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "appointments/calmark.io/mobile_fold.png",
+    "mobileFull": "appointments/calmark.io/mobile_full.png",
+    "desktopFold": "appointments/calmark.io/desktop_fold.png"
+  },
+  "pageHeightPx": 844
+}

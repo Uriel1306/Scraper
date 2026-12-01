@@ -1,0 +1,248 @@
+{
+  "target": {
+    "placeId": "ChIJLftgFDpJHRURN5WiHd7Xu2U",
+    "businessName": "רעות ששון – עיצוב גבות ואיפור קבוע בצפון תל אביב",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "https://www.reutsasson.co.il/",
+    "normalizedDomain": "reutsasson.co.il",
+    "rating": 5,
+    "userRatingCount": 93,
+    "formattedAddress": "רפידים 83, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:11:06.251Z"
+  },
+  "finalUrl": "https://reutsasson.co.il/",
+  "scrapedAt": "2026-12-01T13:16:05.257Z",
+  "scrapeDurationMs": 14603,
+  "seo": {
+    "title": "reutsasson – קורס מדידה",
+    "metaDescription": null,
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "קורס מדידת גבות לפי תווי פנים",
+      "ראשון מסוגו!",
+      "הקורס הזה בדיוק בשבילך!",
+      "סרגל המדידה ששיגע את עולם מאסטריות הגבות יכול להיות שלך!",
+      "(כולל סירטון מפורט שבו אדגים ואסביר כל שלב ושלב במדידה)",
+      "את יודעת איך זה?",
+      "מבצע לחודש הקרוב בלבד!",
+      "סרגל מדידה + הדרכה דיגיטלית כולל משלוח:",
+      "₪149.00",
+      "תלמידות מספרות...",
+      "לכל הקורסים:",
+      "לפרטים נוספים ויצירת קשר:",
+      "רוצה שאחזור אלייך?"
+    ],
+    "h3Texts": [
+      "₪299.00"
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "קורס מדידת גבות לפי תווי פנים",
+      "topOffsetPx": 0,
+      "heightPx": 429
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "הקורס הזה בדיוק בשבילך!",
+      "topOffsetPx": 429,
+      "heightPx": 2317
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "מבצע לחודש הקרוב בלבד!",
+      "topOffsetPx": 2746,
+      "heightPx": 767
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "תלמידות מספרות...",
+      "topOffsetPx": 3513,
+      "heightPx": 685
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "לכל הקורסים:",
+      "topOffsetPx": 4198,
+      "heightPx": 599
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "לרכישה ב ₪129 בלבד!",
+      "href": "https://reutsasson.co.il/#bb",
+      "backgroundColor": "#dcc085",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה",
+      "href": "https://reutsasson.co.il/#bb",
+      "backgroundColor": "#dcc085",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה מאובטחת",
+      "href": null,
+      "backgroundColor": "#27c12b",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "054-584-3433",
+      "href": "tel:0545843433",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "לשיחה ב- Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972545843433",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חזרי אליי!",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#404040",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [],
+  "contacts": {
+    "phoneNumbers": [
+      "0545843433"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972545843433"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "player.vimeo.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 3,
+    "totalImageCount": 12,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 1,
+        "fieldTypes": [
+          "checkbox"
+        ],
+        "placeholders": [
+          "אני מאשר/ת שקראתי והסכמתי לתנאי השימוש"
+        ],
+        "isLeadForm": false,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 2,
+        "fieldTypes": [
+          "text",
+          "email"
+        ],
+        "placeholders": [
+          "שם",
+          "טלפון"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#535353",
+    "primaryCtaBackgroundColor": "#dcc085",
+    "headingFontFamilies": [
+      "Assistant",
+      "Roboto"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Roboto",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "קורס מדידת פנים",
+        "href": "https://reutsasson.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "קורס הרמת ריסים",
+        "href": "https://reutsasson.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%94%d7%a8%d7%9e%d7%aa-%d7%a8%d7%99%d7%a1%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "קורס חינה",
+        "href": "https://reutsasson.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%97%d7%99%d7%a0%d7%94/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 10,
+    "slugs": [
+      "/שלום-עולם",
+      "/",
+      "/thankyou",
+      "/medida-video",
+      "/medida-thankyou",
+      "/סרטונים-הרמת-ריסים",
+      "/קורס-הרמת-ריסים",
+      "/קורס-חינה",
+      "/category/כללי",
+      "/author/reutsasson"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/reutsasson.co.il/mobile_fold.png",
+    "mobileFull": "appointments/reutsasson.co.il/mobile_full.png",
+    "desktopFold": "appointments/reutsasson.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 4798
+}

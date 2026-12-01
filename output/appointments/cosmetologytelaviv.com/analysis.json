@@ -1,0 +1,566 @@
+{
+  "target": {
+    "placeId": "ChIJ80CGTplLHRURbvHOG8xM8ds",
+    "businessName": "Cosmetology Tel-Aviv קוסמטיקאית תל אביב",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "http://www.cosmetologytelaviv.com/",
+    "normalizedDomain": "cosmetologytelaviv.com",
+    "rating": 4.7,
+    "userRatingCount": 153,
+    "formattedAddress": "ריינס 18, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.cosmetologytelaviv.com/",
+  "scrapedAt": "2026-12-01T13:25:26.144Z",
+  "scrapeDurationMs": 11663,
+  "seo": {
+    "title": "Cosmetology Tel‑Aviv — клиника эстетической и аппаратной косметологии, магазин косметикив в Израиле",
+    "metaDescription": "Cosmetology Tel‑Aviv, косметология и магазин косметики в Израиле — 20 лет опыта, 26 специалистов, 9000 довольных клиентов. Услуги: инъекции, SMAS‑лифтинг, лазер, массаж, трихология. Тел‑Авив, ул. Райнесс 18.",
+    "h1": {
+      "text": "Modern medical approach to cosmetic procedures",
+      "fontSizePx": 24
+    },
+    "h1Count": 6,
+    "h2Texts": [],
+    "h3Texts": [
+      "Запишитесь и получите скидку на процедуру",
+      "Почему выбирают именно нас?",
+      "Консультация, подбор процедур и домашнего ухода"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebSite",
+      "LocalBusiness"
+    ],
+    "htmlLang": "ru",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 4667
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 1162
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 626,
+      "heightPx": 1160
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "BOOK NOW!",
+      "topOffsetPx": 1821,
+      "heightPx": 2093
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 2589,
+      "heightPx": 702
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 3914,
+      "heightPx": 753
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "Записаться",
+      "href": "https://n480639.alteg.io/company/431602/personal/select-services?hl=ru-GE&gei=8XHiaIesDrWWxc8Po5HN4Qw&rwg_token=ACgRB3cYQWt3fm3-9aKdQDymXB_no2dNxi-vqQVBpz5DTRmSDfmQAPnUzSO1Qk627svUHU5Efn5HqJsyRMvxv2oRMlQvuVKgwA%3D%3D&authuser=3&o=m-1",
+      "backgroundColor": "#000000",
+      "textColor": "#0000ee",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Акции месяца",
+      "href": "https://www.cosmetologytelaviv.com/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0000ee",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Отправить заявку",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "+972 53-5200903",
+      "href": "tel:+972 53-5200903",
+      "backgroundColor": null,
+      "textColor": "#afb300",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "info@cosmetologytelaviv.com",
+      "href": "mailto:info@cosmetologytelaviv.com",
+      "backgroundColor": null,
+      "textColor": "#afb300",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "Открыть настройки специальных возможностей",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "RU EN HE",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://www.cosmetologytelaviv.com/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#comp-mh24bt95-pinned-layer",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#BACK_TO_TOP_BUTTON",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "Онлайн запись",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://n480647.alteg.io/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0535200903"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send/?phone=972535200903&text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21+&type=phone_number&app_absent=0"
+    ],
+    "emailLinks": [
+      "info@cosmetologytelaviv.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Wix",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "www-cosmetologytelaviv-com.filesusr.com",
+      "engage.wixapps.net",
+      "static.parastorage.com"
+    ],
+    "accessibilityWidgets": [
+      "Ally"
+    ],
+    "galleryImageCount": 27,
+    "totalImageCount": 28,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#000000",
+    "headingFontFamilies": [
+      "bitter"
+    ],
+    "bodyFontFamilies": [
+      "Arial",
+      "almoni-dl-aaa-400"
+    ],
+    "fontFamilies": [
+      "bitter",
+      "Arial",
+      "almoni-dl-aaa-400"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "#comp-me85n87a svg [data-color=\"1\"] {fill: #AFB300;}",
+        "href": "https://www.cosmetologytelaviv.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "0",
+        "href": "https://www.cosmetologytelaviv.com/cart-page",
+        "pageCategory": null
+      },
+      {
+        "text": "Главная",
+        "href": "https://www.cosmetologytelaviv.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "Косметология эстетическая и аппаратная",
+        "href": "https://www.cosmetologytelaviv.com/aestheticcosmetology",
+        "pageCategory": null
+      },
+      {
+        "text": "Инъекции",
+        "href": "https://www.cosmetologytelaviv.com/injections",
+        "pageCategory": null
+      },
+      {
+        "text": "Капельницы",
+        "href": "https://www.cosmetologytelaviv.com/ivs",
+        "pageCategory": null
+      },
+      {
+        "text": "Эпиляция",
+        "href": "https://www.cosmetologytelaviv.com/epilation",
+        "pageCategory": null
+      },
+      {
+        "text": "Гинеколог",
+        "href": "https://www.cosmetologytelaviv.com/gynecologist",
+        "pageCategory": null
+      },
+      {
+        "text": "Массаж и коррекция тела",
+        "href": "https://www.cosmetologytelaviv.com/massageandbodycorrection",
+        "pageCategory": null
+      },
+      {
+        "text": "Ногтевой сервис",
+        "href": "https://www.cosmetologytelaviv.com/nails",
+        "pageCategory": null
+      },
+      {
+        "text": "Проблемы кожи лица и головы",
+        "href": "https://www.cosmetologytelaviv.com/dermatologyandtrichology",
+        "pageCategory": null
+      },
+      {
+        "text": "Ресницы, брови и перманентный макияж",
+        "href": "https://www.cosmetologytelaviv.com/eyelashes",
+        "pageCategory": null
+      },
+      {
+        "text": "Для мужчин",
+        "href": "https://www.cosmetologytelaviv.com/formen",
+        "pageCategory": null
+      },
+      {
+        "text": "Прайс-лист",
+        "href": "https://www.cosmetologytelaviv.com/_files/ugd/7b0935_5869524249334d1d82efd0b516b23af5.pdf",
+        "pageCategory": null
+      },
+      {
+        "text": "Магазин косметики",
+        "href": "https://www.cosmetologytelaviv.com/shopcosmetics",
+        "pageCategory": null
+      },
+      {
+        "text": "Макияж",
+        "href": "https://www.cosmetologytelaviv.com/make-up",
+        "pageCategory": null
+      },
+      {
+        "text": "Уход за волосами",
+        "href": "https://www.cosmetologytelaviv.com/haircare",
+        "pageCategory": null
+      },
+      {
+        "text": "Dr. Sorbie",
+        "href": "https://www.cosmetologytelaviv.com/drsorbie",
+        "pageCategory": null
+      },
+      {
+        "text": "Уход за лицом",
+        "href": "https://www.cosmetologytelaviv.com/facecare",
+        "pageCategory": null
+      },
+      {
+        "text": "Витамины",
+        "href": "https://www.cosmetologytelaviv.com/vitamins",
+        "pageCategory": null
+      },
+      {
+        "text": "Уход за телом",
+        "href": "https://www.cosmetologytelaviv.com/body",
+        "pageCategory": null
+      },
+      {
+        "text": "Подарочная карта",
+        "href": "https://www.cosmetologytelaviv.com/gift-card",
+        "pageCategory": null
+      },
+      {
+        "text": "Контакты",
+        "href": "https://www.cosmetologytelaviv.com/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 215,
+    "slugs": [
+      "/post/минеральная-вода-роль-в-обмене-веществ-и-борьба-отёчностью",
+      "/post/какой-лазер-выбрать-для-эпиляции",
+      "/post/увеличение-точки-g-филлерами-что-это-и-как-работает",
+      "/post/нутрициология-ваш-путь-к-здоровью-энергии-и-гармонии",
+      "/post/капельницы-с-nad-эликсир-молодости-и-энергии",
+      "/post/ems-кресло-новая-эра-в-восстановлении-интимного-здоровья",
+      "/post/gloweyes-микротоковая-терапия-для-зоны-вокруг-глаз-с-научно-доказанной-эффективностью",
+      "/blog",
+      "/product-page/yon-ka-cream-pamplemousse-png",
+      "/product-page/гель-для-душа-musk-incense-rose-fragrance-200ml",
+      "/product-page/algae-vitalizer-babor",
+      "/product-page/firming-serum-47-мл",
+      "/product-page/сomplexion-renewal-pads-60",
+      "/product-page/peptide-facial-refining-concentrate-30-ml",
+      "/product-page/oil-control-pads-60",
+      "/product-page/dual-action-scrub",
+      "/product-page/phyto-hy-öl-booster-reactivating-babor",
+      "/product-page/molochko-uvlazhnyayushchee-ambra-muskus-santal",
+      "/product-page/копия-yon-ka-booster-defense",
+      "/product-page/ph-formula-e-x-f-o-cleanse",
+      "/product-page/ph-formula-sos-repair-cream",
+      "/product-page/молочко-orange-blossom-fragrance-200ml",
+      "/product-page/daily-power-defense-50-ml",
+      "/product-page/zo-skin-health-smart-tone-broad-spectrum-spf-50",
+      "/product-page/growth-factor-eye-serum-15-ml",
+      "/product-page/perfume-gift-set-amber-musk-sandalwood-fragrance",
+      "/product-page/ph-formula-compact-foundation-spf50-medium",
+      "/product-page/ph-formula-m-e-l-a-homecare-kit",
+      "/product-page/крем-душ-амбра-мускус-сантал",
+      "/product-page/bioplasma-nsa-5-azelaic-cream-15-gigi",
+      "/product-page/масло-orange-blossom-fragrance-200ml",
+      "/product-page/sos-calming-babor",
+      "/product-page/sunscreen-primer-spf-30",
+      "/product-page/precise-demi-makeup-spf50",
+      "/product-page/yon-ka-booster-lift",
+      "/product-page/moisturizing-fragrance-mist-ayurvedic-fragrance-oriental-amber-vanilla-patc",
+      "/product-page/moisturizing-mist-amber-musk-sandalwood-fragrance-200ml",
+      "/product-page/magiray-puree-treat",
+      "/product-page/power-serum-ampoules-beta-glucan-doctor-babor",
+      "/product-page/yon-ka-booster-defense",
+      "/product-page/ph-formula-a-g-e-recovery",
+      "/product-page/power-serum-ampoules-vitamin-c-doctor-babor-20",
+      "/product-page/illuminating-aox-serum-50-ml",
+      "/product-page/копия-ph-formula-a-c-homecare-kit",
+      "/product-page/mini-leave-in-molecular-repair-hair-mask-5ml",
+      "/product-page/babor-hsr-lifting-serum",
+      "/product-page/рукавичка-кесса-для-тела",
+      "/product-page/скраб-для-тела-аюрведический",
+      "/product-page/ph-formula-m-e-l-a-recovery",
+      "/product-page/intense-eye-crème-15-ml",
+      "/product-page/ph-formula-vita-c-bright-overnight-mask",
+      "/product-page/ph-formula-vita-c-cream",
+      "/product-page/ph-formula-a-c-homecare-kit",
+      "/product-page/double-fight",
+      "/product-page/soothing-hydro-mist-100-ml",
+      "/product-page/damage-shield-protective-conditioner",
+      "/product-page/ph-formula-sos-rescue-cream",
+      "/product-page/lotion-yon-ka-dry-skin",
+      "/product-page/magiray-vita-night-cream",
+      "/product-page/ph-formula-vita-c-concentrated-corrective-serum",
+      "/product-page/ph-formula-sos-eye-rescue",
+      "/product-page/skin-normalizing-system",
+      "/product-page/ph-formula-sos-rescue-oil",
+      "/product-page/hydra-plus-babor",
+      "/product-page/gentle-cleanser",
+      "/product-page/lift-express-babor",
+      "/product-page/magiray-clarity-plus",
+      "/product-page/power-serum-ampoules-retinol-doctor-babor",
+      "/product-page/масло-карите-амбра-мускус-сантал",
+      "/product-page/magiray-vita-lifting-serum",
+      "/product-page/active-purifier-babor",
+      "/product-page/кремовая-помада-для-губ",
+      "/product-page/anna-lotan-lightening-cream-spf50",
+      "/product-page/shield-smooth-routine",
+      "/product-page/soothing-rose-toner-babor",
+      "/product-page/magiray-quatro-gel",
+      "/product-page/увлажняющее-масло-для-губ",
+      "/product-page/magiray-detox-plant-mask",
+      "/product-page/yon-ka-elastine-jour",
+      "/product-page/babor-hsr-lifting-eye-cream",
+      "/product-page/phyto-hy-öl-booster-calming-babor",
+      "/product-page/magiray-regenerating-cream-acai-plus",
+      "/product-page/growth-factor-serum-30-ml",
+      "/product-page/крем-душ-зеленый-чай-имбирь",
+      "/product-page/perfume-gift-set-musk-incense-rose-fragrance",
+      "/product-page/zo-skin-retinol-1-brightener",
+      "/product-page/ph-formula-vita-a-rejuvenating-mask",
+      "/product-page/babor-hsr-lifting-cream",
+      "/product-page/refining-enzyme-vitamin-c-cleanser-babor",
+      "/product-page/moisturizing-mist-musk-incense-rose-fragrance-200ml",
+      "/product-page/deep-cleansing-foam-babor",
+      "/product-page/moisturizing-mist-ginger-green-tea-fragrance-200ml",
+      "/product-page/complexion-clarifying-serum-50ml",
+      "/product-page/увлажняющий-флюид-тинт",
+      "/product-page/zo-skin-health-daily-sheer-spf-45",
+      "/product-page/peptide-prep-detox-shampoo",
+      "/product-page/aggressive-anti-aging-program",
+      "/product-page/leave-in-molecular-repair-hair-mask",
+      "/product-page/wrinkle-texture-repair-0-5-retinol-50-ml",
+      "/product-page/active-night-babor",
+      "/product-page/magiray-sebofin-cream-mask",
+      "/product-page/парфюмерная-вода-зеленый-чай-имбирь",
+      "/product-page/гель-для-душа-orange-blossom-fragrance-200ml",
+      "/product-page/magiray-sambucus-mask",
+      "/product-page/масло-карите-зеленый-чай-имбирь",
+      "/product-page/hy-öl-cleanser-babor",
+      "/product-page/ph-formula-hydra-concentrated-corrective-serum",
+      "/product-page/ph-formula-c-r-recovery",
+      "/product-page/phyto-hy-öl-booster-hydrating-babor",
+      "/product-page/mini-molecular-repair-hair-oil-15ml",
+      "/product-page/magiray-vita-neck-decollete-butter",
+      "/product-page/skin-brightening-program",
+      "/product-page/enzymatic-peel-50-ml",
+      "/product-page/парфюмерная-вода-амбра-ваниль-пачули",
+      "/product-page/yon-ka-gel-nettoyant",
+      "/product-page/увлажняющий-тональный-крем",
+      "/product-page/парфюмерная-вода-orange-blossom-100-мл",
+      "/product-page/instant-pore-refiner-30-ml",
+      "/product-page/ph-formula-sos-h-y-d-r-a-gel-mask",
+      "/product-page/phyto-hy-öl-booster-balancing-babor",
+      "/product-page/тональный-флюид-3d-лифтинг",
+      "/product-page/collagen-booster-babor",
+      "/product-page/eye-brightening-crème-15-ml",
+      "/product-page/magiray-refining-toner",
+      "/product-page/perfect-glow-babor",
+      "/product-page/ph-formula-sos-lip-rescue",
+      "/product-page/magiray-extra-light-cream",
+      "/product-page/damage-shield-ph-protective-shampoo",
+      "/product-page/magiray-pearl-moisturizing-toner",
+      "/product-page/zo-skin-health-sheer-fluid-spf-50",
+      "/product-page/exfoliating-polish",
+      "/product-page/молочко-для-тела-musk-incense-rose-200-мл",
+      "/product-page/тональный-крем-коллаген-deluxe",
+      "/product-page/double-white-50-ml",
+      "/product-page/multi-vitamin-babor",
+      "/product-page/матовая-помада-для-губ",
+      "/product-page/mini-molecular-repair-hair-oil-4ml",
+      "/product-page/calming-toner-ph-balancer",
+      "/product-page/масло-для-тела-зеленый-чай-имбирь",
+      "/product-page/brightalive-skin-brightener-50-ml",
+      "/product-page/la-sultane-de-saba-black-soap-eucalyptus",
+      "/product-page/magiray-argalane-cream-mask",
+      "/product-page/perfume-gift-set-oriental-ayurvedic-amber-vanilla-patchouli-fragrance",
+      "/product-page/power-serum-ampoules-ceramide-doctor-babor",
+      "/product-page/lotion-yon-ka-normal-to-oily",
+      "/product-page/10-vitamin-c-self-activating-50-ml",
+      "/product-page/копия-yon-ka-hydra-1-serum",
+      "/product-page/damage-shield-routine-kit",
+      "/product-page/масло-ши-orange-blossom-fragrance-300g",
+      "/product-page/power-serum-ampoules-peptides-doctor-babor",
+      "/product-page/brush-and-go-spf50",
+      "/product-page/radical-night-repair-1-retinol-60-ml",
+      "/product-page/копия-ph-formula-vita-a-rejuvenating-mask",
+      "/product-page/rozatrol-50-ml",
+      "/product-page/zein-obagi-zo-skin-health-skin-brightening-program-texture-repair",
+      "/product-page/magiray-balance-plus",
+      "/product-page/ph-formula-vita-a-cream",
+      "/product-page/vitamin-e-hydratant-spf-20-gigi",
+      "/product-page/magiray-calmfin-cream-mask",
+      "/product-page/масло-ши-ayurvedic-fragrance-oriental-amber-vanilla-patchouli-300-ml",
+      "/product-page/масло-musk-incense-rose-fragrance-200ml",
+      "/product-page/magiray-replenishing-cream",
+      "/product-page/k18-molecular-repair-hair-oil-30ml",
+      "/product-page/gel-tonic-cleanser-babor",
+      "/product-page/retinol-blemish-complex",
+      "/product-page/ph-formula-vita-b3-cream",
+      "/product-page/perfume-gift-set-orange-blossom-fragrance",
+      "/product-page/масло-для-тела-амбра-мускус-сантал",
+      "/product-page/yon-ka-booster-hydra",
+      "/product-page/ph-formula-mela-concentrated-corrective-serum",
+      "/product-page/ph-formula-a-g-e-homecare-kit",
+      "/product-page/balancing-cleansing-emulsion",
+      "/product-page/ph-formula-a-c-recovery",
+      "/product-page/молочко-увлажняющее-зеленый-чай-имбирь",
+      "/product-page/moisturizing-mist-orange-blossom-fragrance-200ml",
+      "/product-page/туалетная-вода-rose-musk-incense",
+      "/product-page/magiray-vita-cleanser",
+      "/product-page/vitamin-e-night-lifting-cream-gigi",
+      "/product-page/копия-тональный-флюид-3d-лифтинг",
+      "/product-page/precise-moisturizing-cream-spf50",
+      "/product-page/magiray-eye-contour-bio-cream",
+      "/product-page/yon-ka-hydra-1-serum",
+      "/product-page/magiray-liftifin-mask",
+      "/product-page/anti-aging-program",
+      "/product-page/holy-land-white-peel",
+      "/product-page/zo-skin-health-daily-skincare-program",
+      "/product-page/babor-skinovage-calming-cream",
+      "/product-page/magiray-vita-protector-spf25",
+      "/product-page/3d-firming-babor",
+      "/product-page/exfoliating-cleanser",
+      "/product-page/exfoliation-accelerator-50-ml",
+      "/product-page/leave-in-molecular-repair-hair-mask-50ml",
+      "/product-page/yon-ka-advanced-optimizer-serum",
+      "/product-page/копия-консилер-3d-лифтинг",
+      "/make-up",
+      "/",
+      "/aestheticcosmetology",
+      "/ivs",
+      "/gynecologist",
+      "/haircare",
+      "/shopcosmetics",
+      "/eyelashes",
+      "/gift-card",
+      "/injections",
+      "/facecare",
+      "/search",
+      "/form",
+      "/epilation",
+      "/vitamins",
+      "/dermatologyandtrichology",
+      "/formen",
+      "/drsorbie",
+      "/nails",
+      "/body",
+      "/massageandbodycorrection"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/cosmetologytelaviv.com/mobile_fold.png",
+    "mobileFull": "appointments/cosmetologytelaviv.com/mobile_full.png",
+    "desktopFold": "appointments/cosmetologytelaviv.com/desktop_fold.png"
+  },
+  "pageHeightPx": 4667
+}

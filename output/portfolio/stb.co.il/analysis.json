@@ -1,0 +1,721 @@
+{
+  "target": {
+    "placeId": "ChIJ17IhjUhIHRUR4CtDww18y-I",
+    "businessName": "סוככים למרפסת - סוכך זרועות, מסך,מסילות, זיפטראק, מרקיזות ועוד | פרגולות אלומיניום - סוככי תבל",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בתל אביב",
+    "websiteUri": "https://stb.co.il/",
+    "normalizedDomain": "stb.co.il",
+    "rating": 4.8,
+    "userRatingCount": 201,
+    "formattedAddress": "י.ל. פרץ 4, רמת השרון",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.stb.co.il/",
+  "scrapedAt": "2026-12-01T13:25:57.238Z",
+  "scrapeDurationMs": 15701,
+  "seo": {
+    "title": "פרגולות אלומיניום,סוככים ומערכות הצללה מתקדמות - סוככי תבל",
+    "metaDescription": "https://youtu.be/Eoz_Mzh06vYhttps://youtu.be/2xIPhEJWBBwhttps://youtu.be/mwClWuA37fshttps://youtu.be/lD_o_8Smvh4",
+    "h1": {
+      "text": "פרגולות אלומיניום וסוככים - סוככי תבל בע\"מ",
+      "fontSizePx": 22
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "פרגולות אלומיניום",
+      "סוככים למרפסת",
+      "סגירת מרפסת",
+      "סוככי זרועות",
+      "סוככים למרפסת – סוכך זרועות, מסך,מסילות, זיפטראק, מרקיזות ועוד | פרגולות אלומיניום – סוככי תבל"
+    ],
+    "h3Texts": [
+      "מה לקוחות אומרים?"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "Place",
+      "LocalBusiness",
+      "Organization",
+      "WebSite",
+      "ImageObject",
+      "WebPage",
+      "Person",
+      "Article"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "פרגולות אלומיניום וסוככים - סוככי תבל בע\"מ",
+      "topOffsetPx": 8,
+      "heightPx": 164
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 180,
+      "heightPx": 3274
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "סוככים למרפסת – סוכך זרועות, מסך,מסילות, זיפטראק, מרקיזות ועוד | פרגולות אלומיניום – סוככי תבל",
+      "topOffsetPx": 3453,
+      "heightPx": 2070
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 5523,
+      "heightPx": 1280
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "Emmanuel Berdugo’s Avatar",
+      "href": "https://www.google.com/maps/contrib/110101472550445373452/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Emmanuel Berdugo",
+      "href": "https://www.google.com/maps/contrib/110101472550445373452/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Sagi Web’s Avatar",
+      "href": "https://www.google.com/maps/contrib/109433005956619663349/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Sagi Web",
+      "href": "https://www.google.com/maps/contrib/109433005956619663349/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "michal weisman’s Avatar",
+      "href": "https://www.google.com/maps/contrib/113962729013804335560/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "michal weisman",
+      "href": "https://www.google.com/maps/contrib/113962729013804335560/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "irit taub’s Avatar",
+      "href": "https://www.google.com/maps/contrib/115065526572084705156/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "irit taub",
+      "href": "https://www.google.com/maps/contrib/115065526572084705156/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "David Lufshis’s Avatar",
+      "href": "https://www.google.com/maps/contrib/106333141101939697634/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "David Lufshis",
+      "href": "https://www.google.com/maps/contrib/106333141101939697634/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Elan Zehavi’s Avatar",
+      "href": "https://www.google.com/maps/contrib/106724975743104640171/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Elan Zehavi",
+      "href": "https://www.google.com/maps/contrib/106724975743104640171/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "אודי פרץ’s Avatar",
+      "href": "https://www.google.com/maps/contrib/109872656838120419864/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "אודי פרץ",
+      "href": "https://www.google.com/maps/contrib/109872656838120419864/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "tzahi a’s Avatar",
+      "href": "https://www.google.com/maps/contrib/115191456473623571295/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "tzahi a",
+      "href": "https://www.google.com/maps/contrib/115191456473623571295/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Avshu Mekayten’s Avatar",
+      "href": "https://www.google.com/maps/contrib/116658924941219472341/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Avshu Mekayten",
+      "href": "https://www.google.com/maps/contrib/116658924941219472341/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Assaf Lengy’s Avatar",
+      "href": "https://www.google.com/maps/contrib/106153632141998812469/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Assaf Lengy",
+      "href": "https://www.google.com/maps/contrib/106153632141998812469/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Orna Inbar’s Avatar",
+      "href": "https://www.google.com/maps/contrib/117953695580715102419/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Orna Inbar",
+      "href": "https://www.google.com/maps/contrib/117953695580715102419/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "אפרת גלעדי’s Avatar",
+      "href": "https://www.google.com/maps/contrib/116265450779968286073/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "אפרת גלעדי",
+      "href": "https://www.google.com/maps/contrib/116265450779968286073/reviews",
+      "backgroundColor": null,
+      "textColor": "#4f0007",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "שליחת הודעה בוואטסאפ",
+      "href": "https://wa.me/97235408022",
+      "backgroundColor": null,
+      "textColor": "#991617",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חיוג אלינו",
+      "href": "tel:1700555507",
+      "backgroundColor": null,
+      "textColor": "#991617",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "בצעו הדמיה LIVE !",
+      "href": "https://www.stb.co.il/%d7%94%d7%93%d7%9e%d7%99%d7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#991617",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "שליחת הודעה בוואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/97235408022",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "חיוג אלינו",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:1700555507",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    },
+    {
+      "description": "בצעו הדמיה LIVE ! ×",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "https://www.stb.co.il/%d7%94%d7%93%d7%9e%d7%99%d7%94/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "1700555507"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/97235408022",
+      "https://wa.me/?text=%D7%A4%D7%A8%D7%92%D7%95%D7%9C%D7%95%D7%AA%20%D7%90%D7%9C%D7%95%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%9D%2C%D7%A1%D7%95%D7%9B%D7%9B%D7%99%D7%9D%20%D7%95%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA%20%D7%94%D7%A6%D7%9C%D7%9C%D7%94%20%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%95%D7%AA%20-%20%D7%A1%D7%95%D7%9B%D7%9B%D7%99%20%D7%AA%D7%91%D7%9C%20https%3A%2F%2Fwww.stb.co.il%2F"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com",
+      "google.com"
+    ],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 136,
+    "totalImageCount": 136,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 5,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email",
+          "textarea",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם",
+          "טלפון",
+          "אימייל",
+          "איך נוכל לעזור?",
+          "אני מאשר/ת את השימוש בפרטים שלי לצורך טיפול בפנייה, בהתאם למדיניות הפרטיות."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Heebo",
+      "Alef Hebrew",
+      "Arial"
+    ],
+    "bodyFontFamilies": [
+      "Ovo",
+      "Heebo",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "Alef Hebrew",
+      "Arial",
+      "Ovo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "<img width=\"210\" height=\"110\" src=\"https://www.stb.co.il/wp-content/uploads/2019/05/לוגו-סוככי-תבל.jpg\" class=\"attachment-large size-large wp-image-11410\" alt=\"לוגו סוככי תבל\" />",
+        "href": "https://www.stb.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://www.stb.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום מחיר",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/#pergola_price",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "פרגולה אלומיניום תלויה",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/#hanging",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום דמוי עץ",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/#wood",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת חורף לפרגולה",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/#closed",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה חשמלית נאספת",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%aa-%d7%a0%d7%90%d7%a1%d7%a4%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה סוכה",
+        "href": "https://www.stb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%94-%d7%a1%d7%95%d7%9b%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככים",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9a-%d7%96%d7%a8%d7%95%d7%a2%d7%95%d7%aa1/",
+        "pageCategory": null
+      },
+      {
+        "text": "מרקיזות",
+        "href": "https://www.stb.co.il/%d7%9e%d7%a8%d7%a7%d7%99%d7%96%d7%94-%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך חשמלי",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9a-%d7%97%d7%a9%d7%9e%d7%9c%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך מסילות",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9a-%d7%9e%d7%a1%d7%99%d7%9c%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך חלון",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9a-%d7%9c%d7%97%d7%9c%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך מתקפל",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9a-%d7%9e%d7%aa%d7%a7%d7%a4%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך מסך ®ZipRoll",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9a-%d7%9e%d7%a1%d7%9a/",
+        "pageCategory": null
+      },
+      {
+        "text": "זיפטראק ®Ziptrak",
+        "href": "https://www.stb.co.il/%d7%96%d7%99%d7%a4%d7%98%d7%a8%d7%90%d7%a7-ziptrak/",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת מרפסת",
+        "href": "https://www.stb.co.il/%d7%a1%d7%92%d7%99%d7%a8%d7%aa-%d7%9e%d7%a8%d7%a4%d7%a1%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת מרפסת זכוכית מתקפלת",
+        "href": "https://www.stb.co.il/%D7%A1%D7%92%D7%99%D7%A8%D7%AA-%D7%9E%D7%A8%D7%A4%D7%A1%D7%AA/#folding_glass",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת מרפסת לחורף",
+        "href": "https://www.stb.co.il/%D7%A1%D7%92%D7%99%D7%A8%D7%AA-%D7%9E%D7%A8%D7%A4%D7%A1%D7%AA/#winter",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת מרפסת שמש",
+        "href": "https://www.stb.co.il/%D7%A1%D7%92%D7%99%D7%A8%D7%AA-%D7%9E%D7%A8%D7%A4%D7%A1%D7%AA/#sunroom",
+        "pageCategory": null
+      },
+      {
+        "text": "הצללה למרפסת",
+        "href": "https://www.stb.co.il/%d7%94%d7%a6%d7%9c%d7%9c%d7%94-%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "גגון כניסה לבית",
+        "href": "https://www.stb.co.il/%d7%92%d7%92%d7%95%d7%9f-%d7%9b%d7%a0%d7%99%d7%a1%d7%94-%d7%9c%d7%91%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.stb.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "אזורי השרות",
+        "href": "https://www.stb.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "השרון",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%94%d7%a9%d7%a8%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "באר שבע והדרום",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d-%d7%95%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%91%d7%90%d7%a8-%d7%a9%d7%91%d7%a2-%d7%95%d7%94%d7%93%d7%a8%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "קריות, עכו וחיפה",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d-%d7%95%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%91%d7%90%d7%96%d7%95%d7%a8-%d7%94%d7%a7%d7%a8%d7%99%d7%95%d7%aa-%d7%a2%d7%9b%d7%95-%d7%95%d7%97%d7%99%d7%a4/",
+        "pageCategory": null
+      },
+      {
+        "text": "בת ים חולון, ראשון לציון והסביבה",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d-%d7%95%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%91%d7%91%d7%aa-%d7%99%d7%9d-%d7%97%d7%95%d7%9c%d7%95%d7%9f-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%9c%d7%a6%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ירושלים והסביבה",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d-%d7%95%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d-%d7%95%d7%94%d7%a1%d7%91%d7%99%d7%91%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "תל אביב והמרכז",
+        "href": "https://www.stb.co.il/%d7%a1%d7%95%d7%9b%d7%9b%d7%99%d7%9d-%d7%95%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91-%d7%95%d7%94%d7%9e%d7%a8%d7%9b%d7%96/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.stb.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "<img width=\"210\" height=\"110\" src=\"https://www.stb.co.il/wp-content/uploads/2019/05/לוגו-פרגולות-תבל.jpg\" class=\"attachment-large size-large wp-image-11409\" alt=\"לוגו פרגולות תבל\" />",
+        "href": "https://www.stb.co.il/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "מחירון",
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 78,
+    "slugs": [
+      "/",
+      "/2019/04/22/פרגולות-אלומיניום-חשמליות-לכל-סוגי-המ",
+      "/2019/05/21/סוככים-איכותיים-בשלל-דגמים",
+      "/2019/04/29/אודותינו-2",
+      "/2019/04/27/סוככים-באזור-השרון",
+      "/2019/04/27/סוככים-ופרגולות-באזור-באר-שבע-והדרום",
+      "/2019/04/27/סוככים-ופרגולות-באזור-הקריות-עכו-וחיפ",
+      "/2019/04/27/סוככים-ופרגולות-בבת-ים-חולון-ראשון-לצי",
+      "/2019/04/27/סוככים-ופרגולות-בירושלים-והסביבה",
+      "/2019/04/27/סוככים-ופרגולות-בתל-אביב-והמרכז",
+      "/צור-קשר-1",
+      "/blog-list",
+      "/author/eyaldorf",
+      "/2019/04/27/סוככים-לבית-למרפסת-ולגינה-בשלל-דגמים",
+      "/2019/04/27/פרגולת-אלומיניום-קבועה-מדגם-מקבילית-ב",
+      "/2019/05/21/סוכך-זרועות-משפחת-כהן-נתניה",
+      "/2019/05/21/גלריית-עבודות-סוכך-זרועות",
+      "/2019/05/21/סוכך-זרועות",
+      "/2019/05/21/סגירת-מרפסת-ומערכות-הצללה",
+      "/2019/05/15/קטלוג-עבודות-נבחרות",
+      "/2019/04/28/מערכות-הצללה-מתקדמות-וסגירת-מרפסת",
+      "/2019/04/27/הקמת-פרגולה-חשמלית-נאספת-ברחובות-דגם-sky-lig",
+      "/2019/04/27/הקמת-פרגולה-קבועה-בכיספין-רמת-הגולן",
+      "/blog-list/page/2",
+      "/blog-list/page/3",
+      "/blog-list/page/4",
+      "/blog-list/page/5",
+      "/blog-list/page/6",
+      "/blog-list/page/7",
+      "/2019/04/27/סגירת-חורף-נאספת-בחולון-פרגולה-דגם-סטא",
+      "/author/eyaldorf/page/2",
+      "/author/eyaldorf/page/3",
+      "/author/eyaldorf/page/4",
+      "/author/eyaldorf/page/5",
+      "/author/eyaldorf/page/6",
+      "/author/eyaldorf/page/7",
+      "/2019/04/27/פרגולות-אלומיניום-תלויות-מדגם-מקבילי",
+      "/2019/04/27/פרגולה-מסתבסבת-מרחפת-כפר-יונה",
+      "/2019/04/27/התקנת-פרגולה-נאספת-בהוד-השרון",
+      "/2019/04/27/הקמת-פרגולה-חשמלית-בנתניה",
+      "/2019/04/27/פרויקט-קירוי-מרפסת-ברעננה-על-ידי-פרגול",
+      "/2019/04/27/התקנה-בקיבוץ-איילת-השחר-של-פרגולת-אלומ",
+      "/2019/04/27/פרויקט-התקנת-פרגולה-חשמלית-ביפו",
+      "/2019/04/27/פרגולות-הצללה-בקיבוץ-ניר-אליהו",
+      "/2019/04/27/התקנת-פרגולות-אלומיניום-בגבעת-עדה",
+      "/2019/04/27/התקנת-פרגולה-חשמלית-אוסטרלית-בקיסריה",
+      "/2019/04/27/התקנת-פרגולה-חשמלית-במושב-יד-בינימין",
+      "/2019/04/27/התקנת-פרגולה-חשמלית-למרפסת-בפתח-תקווה",
+      "/2019/04/26/למה-סוככים-חשובים-לכל-בית-או-עסק",
+      "/2019/04/25/רשת-צל-למרפסת-לימי-הקיץ-החמים",
+      "/2019/04/25/גגון-למרפסת-ומרקיזות-מעוצבות",
+      "/2019/04/25/היתרונות-של-פרגולות-אלומיניום-בחורף",
+      "/2019/04/25/פרגולה-תלויה-באיכות-הגבוהה-ביותר",
+      "/2019/04/24/סוככים-למרפסת-שיהפכו-אותה-למושלמת",
+      "/2019/04/24/למה-כדאי-לכם-להתקין-סוכך-בגינה",
+      "/2019/04/24/תנו-לשמש-לעלות-כל-היתרונות-שיש-לכם-עם-ס",
+      "/2019/04/24/התקנת-פרגולה-ממנפת-את-איכות-החיים-שלכם",
+      "/2019/04/24/פתרונות-ההצללה-הקיימים-הכירו",
+      "/2019/04/24/שדרוג-הגינה-בעזרת-סוככים",
+      "/2019/04/24/כל-מה-שרציתם-לדעת-על-גדרות-ומעקות-אלומי",
+      "/2019/04/24/כל-מה-שצריך-לדעת-על-סוכך-מתקפל",
+      "/2019/04/24/הדגמים-המובילים-של-הפרגולות-החשמליות",
+      "/2019/04/23/צור-קשר",
+      "/2019/04/23/אודותינו",
+      "/2019/04/23/סוכך-חלון-לחזית-מעוצבת-ומלאת-אופי",
+      "/2019/04/23/סוכך-מסך-הצללה-לחזית-או-לדופן-המבנה",
+      "/2019/04/23/סוכך-קבוע-ללא-צורך-בקיפול-וחשש-ממזג-אוו",
+      "/2019/04/23/צלון-חשמלי-תחליף-מושלם-לוילון-שלכם",
+      "/2019/04/23/סוכך-מסילות-חשמלי-פתרון-הצללה-טכנולוג",
+      "/2019/04/23/סוכך-זרועות-פתרון-הצללה-איכותי",
+      "/2019/04/23/סוככי-זרועות-קסטה-מלאה",
+      "/2019/04/23/סוככים-איכותיים-בשלל-דגמים-2",
+      "/2019/04/22/פרגולה-חשמלית-מדגם-טופ-סטאר-חסכונית-במ",
+      "/2019/04/22/פרגולות-אלומיניום-קבועות-בעיצובים-מר",
+      "/2019/04/22/פרגולה-חשמלית-מדגם-פרסה-בעל-שלבים-מתכו",
+      "/2019/04/22/פרגולה-חשמלית-מדגם-אוסטרליה",
+      "/2019/04/22/פרגולה-חשמלית-מדגם-אירופאי",
+      "/2019/04/22/פרגולה-חשמלית-מדגם-סטאר"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/stb.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/stb.co.il/mobile_full.png",
+    "desktopFold": "portfolio/stb.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 6803
+}

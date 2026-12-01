@@ -1,0 +1,518 @@
+{
+  "target": {
+    "placeId": "ChIJKfWSNWo2HRURAoZwClMcw6s",
+    "businessName": "יוסף קליניק - קליניקה לאסתטיקה מבית יוסף גבות",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "https://www.yossef-gabot.co.il/",
+    "normalizedDomain": "yossef-gabot.co.il",
+    "rating": 4.7,
+    "userRatingCount": 204,
+    "formattedAddress": "נעמי שמר 5, קרית אונו",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://yossef-gabot.co.il/",
+  "scrapedAt": "2026-12-01T12:32:54.761Z",
+  "scrapeDurationMs": 9955,
+  "seo": {
+    "title": "יוסף קליניק - עמוד הבית | איפור קבוע, פיסול פנים, הזרקות ועוד מבית יוסף קליניק",
+    "metaDescription": "יוסף קליניק – בית לאסתטיקה מתקדמת: איפור קבוע, הזרקות, טיפולי אנטי אייג’ינג, פיסול פנים ועוד. חווית יופי אישית ומקצועית ברמה הגבוהה ביותר.",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "נעמי שמר 5, קרית אונו | 03-5252-622",
+      "Permanent Makeup",
+      "- איפור קבוע -",
+      "Face Sculpture​",
+      "- פיסולי פנים והזרקות -",
+      "Tattoo Removal",
+      "- הסרת קעקועים -",
+      "Body Care",
+      "- טיפולי גוף -",
+      "facial treatments",
+      "- טיפולי פנים -",
+      "אודות יוסף גבות מדיקל"
+    ],
+    "h3Texts": [
+      "איפור קבוע",
+      "פיסולי פנים והזרקות",
+      "הסרת קעקועים",
+      "הסרת שיער",
+      "טיפולי גוף",
+      "טיפולי פנים",
+      "מוצר לדוגמא"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 182,
+      "heightPx": 279
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "איפור קבוע",
+      "topOffsetPx": 466,
+      "heightPx": 658
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 1124,
+      "heightPx": 653
+    },
+    {
+      "sectionType": "About",
+      "headingText": "אודות יוסף גבות מדיקל",
+      "topOffsetPx": 1777,
+      "heightPx": 1408
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 3185,
+      "heightPx": 881
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "שלח/י",
+      "href": null,
+      "backgroundColor": "#383838",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נשמח לארח אתכם : )",
+      "href": "https://yossef-gabot.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+      "backgroundColor": "#149a9b",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Call Now Button",
+      "href": "tel:03-5252-622",
+      "backgroundColor": "#ab8932",
+      "textColor": "#ab8932",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שלח",
+      "href": "javascript:void(0);",
+      "backgroundColor": "#00897b",
+      "textColor": "#ab8932",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "Call Now Button",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:03-5252-622",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    },
+    {
+      "description": "ESC סגירה ביטול הבהובים Shift+B מונוכרום Shift+C ספיה Shift+D ניגודיות גבוהה Shi",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.enable.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#enable-toast",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "img#whatsapp_icn",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "X סיגל מחובר/ת",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "javascript:void(0);",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "035252622"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "myprice.co.il"
+    ],
+    "accessibilityWidgets": [
+      "Enable",
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 6,
+    "totalImageCount": 19,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם",
+          "טלפון",
+          "שליחת הטופס מהווה הסכמה לקריאה ואישור של מדיניות הפרטיות"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם",
+          "טלפון",
+          "שליחת הטופס מהווה הסכמה לקריאה ואישור של מדיניות הפרטיות"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#000000",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#ffffff",
+    "primaryCtaBackgroundColor": "#ab8932",
+    "headingFontFamilies": [
+      "Assistant",
+      "Calibri-M",
+      "Work Sans"
+    ],
+    "bodyFontFamilies": [
+      "Assistant",
+      "Work Sans",
+      "Calibri-M",
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Calibri-M",
+      "Work Sans",
+      "Open Sans Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "עמוד הבית",
+        "href": "https://yossef-gabot.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://yossef-gabot.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "איפור קבוע",
+        "href": "https://yossef-gabot.co.il/category/%d7%90%d7%99%d7%a4%d7%95%d7%a8-%d7%a7%d7%91%d7%95%d7%a2/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי גבות בשיטת השערה",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%92%d7%91%d7%95%d7%aa-%d7%91%d7%a9%d7%99%d7%98%d7%aa-%d7%94%d7%a9%d7%a2%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת עיניים אייליינר",
+        "href": "https://yossef-gabot.co.il/%d7%94%d7%93%d7%92%d7%a9%d7%aa-%d7%a2%d7%99%d7%a0%d7%99%d7%99%d7%9d-%d7%90%d7%99%d7%99%d7%9c%d7%99%d7%99%d7%a0%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת שפתיים אקוורל",
+        "href": "https://yossef-gabot.co.il/%d7%94%d7%93%d7%92%d7%a9%d7%aa-%d7%a9%d7%a4%d7%aa%d7%99%d7%99%d7%9d-%d7%90%d7%a7%d7%95%d7%95%d7%a8%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי גבות בשיטת מיקרובליידינג",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%92%d7%91%d7%95%d7%aa-%d7%91%d7%a9%d7%99%d7%98%d7%aa-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%91%d7%9c%d7%99%d7%99%d7%93%d7%99%d7%a0%d7%92/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי גבות בשיטת פודרה",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%92%d7%91%d7%95%d7%aa-%d7%91%d7%a9%d7%99%d7%98%d7%aa-%d7%a4%d7%95%d7%93%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים",
+        "href": "https://yossef-gabot.co.il/category/%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99-%d7%a4%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול פנים",
+        "href": "https://yossef-gabot.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%a4%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי שפתיים",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%a9%d7%a4%d7%aa%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי חריצים בצידי האף והפה",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%97%d7%a8%d7%99%d7%a6%d7%99%d7%9d-%d7%91%d7%a6%d7%99%d7%93%d7%99-%d7%94%d7%90%d7%a3-%d7%95%d7%94%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי שקעי עיניים",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%a9%d7%a7%d7%a2%d7%99-%d7%a2%d7%99%d7%a0%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב עצמות לחיים",
+        "href": "https://yossef-gabot.co.il/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%a2%d7%a6%d7%9e%d7%95%d7%aa-%d7%9c%d7%97%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "פיסול קו לסת וסנטר",
+        "href": "https://yossef-gabot.co.il/%d7%a4%d7%99%d7%a1%d7%95%d7%9c-%d7%a7%d7%95-%d7%9c%d7%a1%d7%aa-%d7%95%d7%a1%d7%a0%d7%98%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי אסתטיקה",
+        "href": "https://yossef-gabot.co.il/category/%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99-%d7%90%d7%a1%d7%aa%d7%98%d7%99%d7%a7%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצרת היקפים",
+        "href": "https://yossef-gabot.co.il/%d7%94%d7%a6%d7%a8%d7%aa-%d7%94%d7%99%d7%a7%d7%a4%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול בהזעת יתר",
+        "href": "https://yossef-gabot.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%91%d7%94%d7%96%d7%a2%d7%aa-%d7%99%d7%aa%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת קעקועים",
+        "href": "https://yossef-gabot.co.il/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a7%d7%a2%d7%a7%d7%95%d7%a2%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מהתקשורת",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%94%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סרטונים",
+        "href": "https://yossef-gabot.co.il/%d7%a1%d7%a8%d7%98%d7%95%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://yossef-gabot.co.il/%d7%9e%d7%90%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://yossef-gabot.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "בלוג",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 128,
+    "slugs": [
+      "/טיפולי-עיניים",
+      "/טיפול-אסתטי-לפנים",
+      "/הזרקות",
+      "/חידוש-מרקם-העור",
+      "/פילינג-רפואי",
+      "/הדגשת-עיניים-אייליינר",
+      "/מילוי-חריצים-בצידי-האף-והפה",
+      "/טיפול-פנים",
+      "/טיפול-בהזעת-יתר",
+      "/הסרת-קעקועים",
+      "/מילוי-גבות-בשיטת-פודרה",
+      "/הדגשת-שפתיים-אקוורל",
+      "/מילוי-גבות-בשיטת-השערה",
+      "/עיצוב-גבות-עבות",
+      "/איפה-אפשר-לבצע-הסרת-שיער",
+      "/איפור-קבוע-עיניים-אייליינר",
+      "/שיקום-גבות-יתרונות-וחסרונות",
+      "/הסרת-איפור-קבוע",
+      "/מילוי-גבות-טבעי",
+      "/שיטת-הצללה-לגבות",
+      "/איפור-קבוע-לגבות",
+      "/אקדמיה-לאיפור-קבוע",
+      "/הצללה-בגבות",
+      "/לימודי-שיטת-השערה",
+      "/עיצוב-גבות-איפור-קבוע",
+      "/עיצוב-גבות-בשיטת-ההצללה",
+      "/פדיקור-לרגליים",
+      "/עיצוב-גבות-בשיטת-השערה",
+      "/מילוי-גבות",
+      "/עצבי-את-הגבות-בהתאם-למבנה-הפנים-שלך",
+      "/קורס-עיצוב-גבות-2",
+      "/מילוי-גבות-בשיטת-מיקרובליידינג",
+      "/הצרת-היקפים",
+      "/מילוי-שקעי-עיניים",
+      "/עיצוב-עצמות-לחיים",
+      "/מילוי-שפתיים",
+      "/תיקון-ומחיקת-איפור-קבוע",
+      "/בוטוקס-במצח",
+      "/מניקור-פדיקור-תל-אביב",
+      "/מניקור-פדיקור-ברמת-גן",
+      "/מילוי-גבות-ברמת-גן",
+      "/הרמת-גבות-ללא-ניתוח",
+      "/פדיקור-רפואי-רמת-גן",
+      "/הסרת-שיער-לצמיתות",
+      "/פדיקור-רפואי-בתל-אביב",
+      "/פיסול-קו-לסת-וסנטר",
+      "/מיקרובליידינג-או-מילוי-גבות",
+      "/מילוי-גבות-בראשון-לציון",
+      "/אודות",
+      "/מזרק-חומצה-היאלורונית",
+      "/טיפולי-אסתטיקה-לא-פולשניים",
+      "/סוגי-הזרקות-בפנים",
+      "/פיסול-ועיצוב-פנים",
+      "/מתיחת-עור-פנים-ללא-ניתוח",
+      "/חומצה-היאלורונית-רסטילן",
+      "/שקעי-עיניים-טיפול-טבעי",
+      "/טיפול-בכהויות-מתחת-לעיניים",
+      "/כמה-עולה-מילוי-שפתיים",
+      "/פיסול-פנים-קו-הלסת",
+      "/מתיחת-פנים-ללא-ניתוח-מחירים",
+      "/טיפול-מיצוק-העור",
+      "/אחרי-כמה-זמן-בוטוקס-משפיע",
+      "/מיצוק-צוואר-וסנטר",
+      "/הזרקות-חומצה-היאלורונית",
+      "/סקולפטרה-חומר-מילוי",
+      "/הרמת-צוואר-ללא-ניתוח",
+      "/הרמת-פנים-ללא-ניתוח",
+      "/הרמת-עפעפיים-ללא-ניתוח",
+      "/בוטוקס-או-חומצה-בשפתיים",
+      "/בוטוקוס-לבית-שחי",
+      "/המסת-כיסים-שחורים-מתחת-לעיניים",
+      "/אך-להעלים-כהויות-מסביב-לעיניים",
+      "/מילוי-קמטים-בשפתיים",
+      "/מילוי-קמטים",
+      "/מילוי-שפתיים-בחומצה-היאלורונית",
+      "/מה-אסור-לעשות-אחרי-בוטוקס",
+      "/מילוי-קמטים-במצח",
+      "/מילוי-קמטים-מתחת-לעיניים",
+      "/מיצוק-פנים-בלייזר",
+      "/מיצוק-צוואר-ולסת",
+      "/פיסול-אף-פנים",
+      "/פיסול-פנים-ללא-ניתוח",
+      "/קו-לסת-גברים",
+      "/מילוי-שקעי-עיניים-ולמה-כדאי",
+      "/מילוי-שפתיים-למראה-טבעי-ומלא",
+      "/עיצוב-עצמות-לחיים-למראה-מודגש-ומורם",
+      "/פיסול-קו-לסת-בשיטות-מתקדמות",
+      "/מהו-עיצוב-עצמות-לחיים",
+      "/מה-זה-פיסול-פנים-ולמי-זה-מתאים",
+      "/מהו-פיסול-קו-לסת",
+      "/סוגי-טכניקות-לעיצוב-עצמות-לחיים",
+      "/ההבדלים-בין-פיסול-פנים",
+      "/איך-מתבצעת-הסרת-קעקועים",
+      "/מילוי-גבות-בטכניקות-מתקדמות",
+      "/הדגשת-שפתיים-איפור-קבוע",
+      "/הדגשת-עיניים-בשיטות-קוסמטיות",
+      "/מחיקת-קעקועים-בגוף",
+      "/תיקון-איפור-קבוע-בגבות",
+      "/למה-כדאי-לעשות-איפור-קבוע-לשפתיים",
+      "/",
+      "/טיפולים",
+      "/סרטונים",
+      "/מהתקשורת",
+      "/momplus",
+      "/האקדמיה",
+      "/מאמרים",
+      "/מדיניות-פרטיות",
+      "/צור-קשר",
+      "/cookie-policy",
+      "/פיסול-אף",
+      "/הזרקות-בפנים",
+      "/מילוי-קמטים-בצידי-הפה",
+      "/מילוי-קמטים-בצידי-האף",
+      "/פיסול-פנים",
+      "/פיסול-אף-ללא-ניתוח",
+      "/מילוי-קמטים-בפנים",
+      "/עיצוב-קו-לסת",
+      "/עיצוב-סנטר",
+      "/עיבוי-שפתיים",
+      "/negishot",
+      "/category/איפור-קבוע",
+      "/category/הסרת-קעקועים",
+      "/category/טיפולי-אסתטיקה",
+      "/category/טיפולי-אסתטיקה-לפנים-ולגוף",
+      "/category/טיפולים",
+      "/category/כללי",
+      "/category/מאמרים",
+      "/category/פיסול-פנים"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/yossef-gabot.co.il/mobile_fold.png",
+    "mobileFull": "appointments/yossef-gabot.co.il/mobile_full.png",
+    "desktopFold": "appointments/yossef-gabot.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 4067
+}

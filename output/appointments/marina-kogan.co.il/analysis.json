@@ -1,0 +1,741 @@
+{
+  "target": {
+    "placeId": "ChIJs7XMTA2wHRURES0G6M5Yrr0",
+    "businessName": "מרינה קוגן",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בחיפה",
+    "websiteUri": "https://marina-kogan.co.il/",
+    "normalizedDomain": "marina-kogan.co.il",
+    "rating": 4.8,
+    "userRatingCount": 154,
+    "formattedAddress": "חניתה 10, קריית ביאליק",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://marina-kogan.co.il/",
+  "scrapedAt": "2026-12-01T12:32:43.828Z",
+  "scrapeDurationMs": 14291,
+  "seo": {
+    "title": "מכון יופי בחיפה והקריות – הלחמת ריסים, מניקור ואיפור קבוע | מרינה קוגן",
+    "metaDescription": "מכון היופי מרינה קוגן בקריית ביאליק – סלון היופי שלך בקריות: הלחמת ריסים, מניקור ופדיקור, איפור קבוע, קוסמטולוגיה, הסרת שיער בלייזר, תספורות, תסרוקות ופן. קבעי תור!",
+    "h1": {
+      "text": "מכון יופי בחיפה והקריות",
+      "fontSizePx": 32
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "מקום שמקשיבים לך כבר מהמשפט הראשון",
+      "השירותים שלנו",
+      "סלון יופי מרינה קוגן בחיפה והקריות",
+      "למה נשים מחיפה והקריות חוזרות למרינה קוגן שוב ושוב",
+      "סלון כלות מרינה קוגןהרמוניה של סגנון ואלגנטיות",
+      "כרטיסי מתנה וכרטיס נאמנות",
+      "הטיפולים הפופולריים בקריות",
+      "קוסמטולוגיה לבריאות ולזוהר העור",
+      "אולי יעניין אותך",
+      "רפואה אסתטית",
+      "טקסי טיפוח אישי",
+      "השירותים החדשים שלנו",
+      "הסרת שיער בלייזר",
+      "אקדמיית היופי של מרינה קוגן",
+      "מכון היופי מרינה קוגן מקבל לקוחות מחיפה, קריית מוצקין, קריית ביאליק, קריית ים, קריית אתא, עכו וכל אזור הקריות"
+    ],
+    "h3Texts": [
+      "מרינה קוגן: עשרים שנה בעולם היופי, ועדיין עם מכחול ביד",
+      "סלון כלות מרינה קוגן הרמוניה של סגנון ואלגנטיות",
+      "איפור ותסרוקות כלות בחיפה והקריות",
+      "כרטיס מתנה",
+      "מועדון VIP",
+      "קוסמטיקאית בקריות ובחיפה, שקודם מסתכלת על העור שלך",
+      "מספרה לנשים בקריות",
+      "איפור ערב וכלות",
+      "רפואה אסתטית בחיפה והקריות אצל ד״ר מאור, רופא מוסמך",
+      "RF-ליפטינג",
+      "פרסותרפיה",
+      "הסרת שיער בלייזר בקריות לנשים ולגברים",
+      "אמנות האיפור המקצועי בהדרכת מרינה קוגן",
+      "סלון יופי חיפה",
+      "מכון יופי קריית מוצקין",
+      "סלון יופי קריית ביאליק",
+      "מכון יופי קריות"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "Place",
+      "BeautySalon",
+      "Organization",
+      "WebSite",
+      "ImageObject",
+      "AboutPage",
+      "VideoObject"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "מכון יופי בחיפה והקריות",
+      "topOffsetPx": 80,
+      "heightPx": 944
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 1024,
+      "heightPx": 419
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "סלון יופי מרינה קוגן בחיפה והקריות",
+      "topOffsetPx": 1443,
+      "heightPx": 1163
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "למה נשים מחיפה והקריות חוזרות למרינה קוגן שוב ושוב",
+      "topOffsetPx": 2606,
+      "heightPx": 1963
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "איפור ותסרוקות כלות בחיפה והקריות",
+      "topOffsetPx": 4629,
+      "heightPx": 2484
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "הטיפולים הפופולריים בקריות",
+      "topOffsetPx": 7112,
+      "heightPx": 102
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 7214,
+      "heightPx": 1583
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 8826,
+      "heightPx": 740
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "קוסמטולוגיה לבריאות ולזוהר העור",
+      "topOffsetPx": 9566,
+      "heightPx": 5487
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים החדשים שלנו",
+      "topOffsetPx": 15093,
+      "heightPx": 1126
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "הסרת שיער בלייזר",
+      "topOffsetPx": 16279,
+      "heightPx": 3384
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "מכון היופי מרינה קוגן מקבל לקוחות מחיפה, קריית מוצקין, קריית ביאליק, קריית ים, קריית אתא, עכו וכל אזור הקריות",
+      "topOffsetPx": 19662,
+      "heightPx": 988
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 20650,
+      "heightPx": 766
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "קביעת תור",
+      "href": "https://n99299.alteg.io/company/111914/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/brides-salon/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/gift-card/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/vip-club/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/nail-service/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/permanent-makeup/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/eyelash-extension/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/cosmetology/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/hair-services/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/makeup/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/aesthetic-medicine/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/massage/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/hair-epilation/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/eyelash-lamination/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/rf-lift/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/pressotherapy/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/laser-hair-removal/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/hair-design/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים",
+      "href": "https://marina-kogan.co.il/beauty-academy/",
+      "backgroundColor": "#114143",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הרשמה אונליין",
+      "href": "https://n99299.alteg.io/company/111914/",
+      "backgroundColor": "#b11e4f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "✕ ראשי שירותי המכון יופי כרטיס מתנה מועדון לקוחות אודות המכון יופי מחירון חוות ד",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://marina-kogan.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "הרשמה אונליין",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:+972527863873",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0527863873"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972527863873",
+      "https://wa.me/+972527863873?text=%D7%A9%D7%9C%D7%95%D7%9D%21+%D7%90%D7%A0%D7%99+%D7%A8%D7%95%D7%A6%D7%94+%D7%9C%D7%A7%D7%91%D7%95%D7%A2+%D7%AA%D7%95%D7%A8."
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 28,
+    "totalImageCount": 82,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#1e1e1e",
+    "primaryCtaBackgroundColor": "#b11e4f",
+    "headingFontFamilies": [
+      "Arial"
+    ],
+    "bodyFontFamilies": [
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "שירותי הסלון",
+        "href": "https://marina-kogan.co.il/services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הארכת ריסים",
+        "href": "https://marina-kogan.co.il/eyelash-extension/",
+        "pageCategory": null
+      },
+      {
+        "text": "רפואה אסתטית",
+        "href": "https://marina-kogan.co.il/aesthetic-medicine/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי ציפורניים",
+        "href": "https://marina-kogan.co.il/nail-service/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מניקור",
+        "href": "https://marina-kogan.co.il/manicure/",
+        "pageCategory": null
+      },
+      {
+        "text": "פדיקור",
+        "href": "https://marina-kogan.co.il/pedicure/",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור קבוע",
+        "href": "https://marina-kogan.co.il/permanent-makeup/",
+        "pageCategory": null
+      },
+      {
+        "text": "קוסמטולוגיה מכשירנית",
+        "href": "https://marina-kogan.co.il/cosmetology/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי מספרה",
+        "href": "https://marina-kogan.co.il/hair-services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "איפור",
+        "href": "https://marina-kogan.co.il/makeup/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר",
+        "href": "https://marina-kogan.co.il/laser-hair-removal/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בשעווה",
+        "href": "https://marina-kogan.co.il/hair-epilation/",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב שיער ותסרוקות",
+        "href": "https://marina-kogan.co.il/hair-design/",
+        "pageCategory": null
+      },
+      {
+        "text": "RF-ליפטינג",
+        "href": "https://marina-kogan.co.il/rf-lift/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרסותרפיה",
+        "href": "https://marina-kogan.co.il/pressotherapy/",
+        "pageCategory": null
+      },
+      {
+        "text": "עיסוי רפואי",
+        "href": "https://marina-kogan.co.il/massage/",
+        "pageCategory": null
+      },
+      {
+        "text": "למינציה של ריסים וגבות",
+        "href": "https://marina-kogan.co.il/eyelash-lamination/",
+        "pageCategory": null
+      },
+      {
+        "text": "סלון כלות יוקרתי מרינה קוגן",
+        "href": "https://marina-kogan.co.il/brides-salon/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות הסלון",
+        "href": "https://marina-kogan.co.il/about-us/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "מחירון",
+        "href": "https://marina-kogan.co.il/price-list/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "חוות דעת של לקוחות סלון היופי מרינה קוגן",
+        "href": "https://marina-kogan.co.il/reviews/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://marina-kogan.co.il/contact/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "סלון פייסבוק מרינה קוגן",
+        "href": "https://marina-kogan.co.il/facebook-marinakogan/",
+        "pageCategory": "קביעת תור"
+      },
+      {
+        "text": "Instagram-marinakogan",
+        "href": "https://marina-kogan.co.il/instagram-marinakogan/",
+        "pageCategory": null
+      },
+      {
+        "text": "סלון טיק-טוק מרינה קוגן",
+        "href": "https://marina-kogan.co.il/tik-tok-marinakogan/",
+        "pageCategory": null
+      },
+      {
+        "text": "בלוג",
+        "href": "https://marina-kogan.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "אקדמיה ליופי",
+        "href": "https://marina-kogan.co.il/beauty-academy/",
+        "pageCategory": null
+      },
+      {
+        "text": "מועדון VIP",
+        "href": "https://marina-kogan.co.il/vip-club/",
+        "pageCategory": null
+      },
+      {
+        "text": "כרטיס מתנה",
+        "href": "https://marina-kogan.co.il/gift-card/",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשי",
+        "href": "https://marina-kogan.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי המכון יופי",
+        "href": "https://marina-kogan.co.il/services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הלחמת ריסים",
+        "href": "https://marina-kogan.co.il/eyelash-extension/",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור ערב וכלות",
+        "href": "https://marina-kogan.co.il/makeup/",
+        "pageCategory": null
+      },
+      {
+        "text": "מועדון לקוחות",
+        "href": "https://marina-kogan.co.il/vip-club/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות המכון יופי",
+        "href": "https://marina-kogan.co.il/about-us/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "חוות דעת",
+        "href": "https://marina-kogan.co.il/reviews/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "עברית",
+        "href": "https://marina-kogan.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "Русский",
+        "href": "https://marina-kogan.co.il/ru/",
+        "pageCategory": null
+      },
+      {
+        "text": "English",
+        "href": "https://marina-kogan.co.il/en/",
+        "pageCategory": null
+      },
+      {
+        "text": "العربية",
+        "href": "https://marina-kogan.co.il/ar/",
+        "pageCategory": null
+      },
+      {
+        "text": "ביקורות",
+        "href": "https://marina-kogan.co.il/reviews/",
+        "pageCategory": "המלצות"
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "אודות",
+      "מחירון",
+      "המלצות",
+      "צור קשר",
+      "קביעת תור",
+      "בלוג"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 129,
+    "slugs": [
+      "/blog",
+      "/הדבקת-ריסים/מהי-הארכת-ריסים",
+      "/ar/تركيب-الرموش-الصناعية/ما-هو-تركيب-الرموش؟",
+      "/הדבקת-ריסים/איך-לבחור-מאסטרית-להארכת-ריסים",
+      "/en/eyelash-extensions/what-are-eyelash-extensions",
+      "/ar/تركيب-الرموش-الصناعية/كيف-تختارين-خبيرة-تركيب-الرموش؟",
+      "/en/eyelash-extensions/how-to-choose-a-lash-extension-technician",
+      "/en/eyelash-extensions/how-safe-are-eyelash-extensions",
+      "/ar/تركيب-الرموش-الصناعية/ما-مدى-أمان-تركيب-الرموش-الصناعية؟",
+      "/הדבקת-ריסים/עד-כמה-בטוח-הדבקת-ריסים",
+      "/ru/eyelash-extensions/что-такое-наращивание-ресниц",
+      "/ru/eyelash-extensions/как-выбрать-мастера-для-наращивания-р",
+      "/ru/eyelash-extensions/насколько-безопасно-наращивание-рес",
+      "/",
+      "/ru",
+      "/en/facebook-marinakogan",
+      "/ar/facebook-marinakogan",
+      "/ar/instagram-marinakogan",
+      "/en/instagram-marinakogan",
+      "/ar/reviews",
+      "/en/reviews",
+      "/reviews",
+      "/ar/tik-tok-marinakogan",
+      "/en/tik-tok-marinakogan",
+      "/en/cosmetology",
+      "/en/massage",
+      "/beauty-academy",
+      "/ar/massage",
+      "/ar/beauty-academy",
+      "/ar/manicure",
+      "/ar/pedicure",
+      "/en/eyelash-lamination",
+      "/contact",
+      "/ar/eyelash-lamination",
+      "/ar/contact",
+      "/ar/laser-hair-removal",
+      "/ar/aesthetic-medicine",
+      "/ar/pressotherapy",
+      "/en/rf-lift",
+      "/ar/rf-lift",
+      "/en/hair-epilation",
+      "/ar/hair-epilation",
+      "/ar/permanent-makeup",
+      "/ar/makeup",
+      "/en/hair-design",
+      "/ar/hair-design",
+      "/en/hair-services",
+      "/ar/hair-services",
+      "/ar/cosmetology",
+      "/en/nail-service",
+      "/ar/nail-service",
+      "/price-list",
+      "/about-us",
+      "/ar/price-list",
+      "/en/about-us",
+      "/ar/about-us",
+      "/ar/vip-club",
+      "/ar/gift-card",
+      "/gift-card",
+      "/en/brides-salon",
+      "/services",
+      "/ar/brides-salon",
+      "/ar/services",
+      "/en/eyelash-extension",
+      "/ar/eyelash-extension",
+      "/ar",
+      "/ar/blog",
+      "/vip-club",
+      "/nail-service",
+      "/aesthetic-medicine",
+      "/eyelash-extension",
+      "/ru/nail-service",
+      "/en/aesthetic-medicine",
+      "/ru/aesthetic-medicine",
+      "/rf-lift",
+      "/ru/rf-lift",
+      "/ru/eyelash-extension",
+      "/massage",
+      "/ru/massage",
+      "/eyelash-lamination",
+      "/ru/eyelash-lamination",
+      "/en/manicure",
+      "/manicure",
+      "/ru/manicure",
+      "/en/makeup",
+      "/makeup",
+      "/ru/makeup",
+      "/brides-salon",
+      "/ru/brides-salon",
+      "/hair-design",
+      "/ru/hair-design",
+      "/en",
+      "/en/pedicure",
+      "/en/pressotherapy",
+      "/pedicure",
+      "/pressotherapy",
+      "/en/permanent-makeup",
+      "/permanent-makeup",
+      "/ru/pressotherapy",
+      "/ru/permanent-makeup",
+      "/ru/pedicure",
+      "/hair-services",
+      "/ru/hair-services",
+      "/ru/reviews",
+      "/laser-hair-removal",
+      "/en/laser-hair-removal",
+      "/ru/laser-hair-removal",
+      "/hair-epilation",
+      "/ru/hair-epilation",
+      "/cosmetology",
+      "/ru/cosmetology",
+      "/en/beauty-academy",
+      "/ru/beauty-academy",
+      "/ru/about-us",
+      "/en/contact",
+      "/ru/contact",
+      "/en/services",
+      "/en/price-list",
+      "/ru/price-list",
+      "/ru/services",
+      "/en/gift-card",
+      "/ru/gift-card",
+      "/en/vip-club",
+      "/ru/vip-club",
+      "/en/blog",
+      "/ru/blog",
+      "/ru/category/eyelash-extensions",
+      "/category/הדבקת-ריסים",
+      "/locations.kml"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/marina-kogan.co.il/mobile_fold.png",
+    "mobileFull": "appointments/marina-kogan.co.il/mobile_full.png",
+    "desktopFold": "appointments/marina-kogan.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 21446
+}

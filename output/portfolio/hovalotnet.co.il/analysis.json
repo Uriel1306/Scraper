@@ -1,0 +1,719 @@
+{
+  "target": {
+    "placeId": "ChIJywLOQ0VJHRURMjqJM4_Z0Ro",
+    "businessName": "הובלות דירה א.א מובילים בע״מ",
+    "category": "portfolio",
+    "subNiche": "moving-companies",
+    "searchQuery": "חברת הובלות בתל אביב",
+    "websiteUri": "https://hovalotnet.co.il/",
+    "normalizedDomain": "hovalotnet.co.il",
+    "rating": 4.9,
+    "userRatingCount": 329,
+    "formattedAddress": "חת\"ם סופר 4, פתח תקווה, 4925723",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://hovalotnet.co.il/",
+  "scrapedAt": "2026-12-01T13:26:25.557Z",
+  "scrapeDurationMs": 6609,
+  "seo": {
+    "title": "הובלות, אריזה ואחסנה מ-2007 – 4.9 בגוגל | א.א מובילים",
+    "metaDescription": "חברת הובלות ואחסנה משנת 2007, מדורגת 4.9 בגוגל מ-366 ביקורות. הובלת דירה, משרד ומפעל, אריזה מקצועית ומחסנים מאובטחים בכל הארץ. קבלו הצעת מחיר ברורה.",
+    "h1": {
+      "text": "מובילים בכל פתרונות ההובלה והאחסנה, במקום אחד",
+      "fontSizePx": 36
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "הכירו את השירותים שלנו",
+      "למה לבחור דווקא בא.א מובילים?",
+      "איך זה עובד? 4 צעדים פשוטים",
+      "הבטחות שאנחנו עומדים מאחוריהן",
+      "מוכנים להוביל ולאחסן בראש שקט?",
+      "שירותי הובלה",
+      "שירותי אחסנה",
+      "א.א מובילים בפעולה"
+    ],
+    "h3Texts": [
+      "19+ שנות ניסיון",
+      "4.9 בגוגל · 366+ ביקורות",
+      "שירותי הובלות",
+      "שירותי אריזה",
+      "שירותי אחסנה",
+      "מעבר ואחסנה “רגיל”",
+      "עם א.א מובילים",
+      "1 · שיחת ייעוץ",
+      "2 · תיאום מועד",
+      "3 · אריזה והובלה",
+      "4 · פריקה וסידור",
+      "ביטוח מלא",
+      "מחיר סגור מראש",
+      "עמידה בזמנים",
+      "אריזה מקצועית",
+      "מה כתבו עלינו",
+      "ברוכים הבאים להובלה ואחסנה!",
+      "מה עושה אותנו מיוחדים?",
+      "למה לבחור בשירותי האחסנה שלנו?",
+      "תשובות לשאלות נפוצות",
+      "טלפון",
+      "אימייל",
+      "ווצאפ",
+      "Waze"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "HomeAndConstructionBusiness",
+      "SiteNavigationElement",
+      "FAQPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "מובילים בכל פתרונות ההובלה והאחסנה, במקום אחד",
+      "topOffsetPx": 101,
+      "heightPx": 805
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 905,
+      "heightPx": 179
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותי אחסנה",
+      "topOffsetPx": 1246,
+      "heightPx": 1078
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "למה לבחור דווקא בא.א מובילים?",
+      "topOffsetPx": 2415,
+      "heightPx": 945
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "איך זה עובד? 4 צעדים פשוטים",
+      "topOffsetPx": 3360,
+      "heightPx": 1262
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ביטוח מלא",
+      "topOffsetPx": 4826,
+      "heightPx": 980
+    },
+    {
+      "sectionType": "About",
+      "headingText": "מה כתבו עלינו",
+      "topOffsetPx": 5928,
+      "heightPx": 387
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מוכנים להוביל ולאחסן בראש שקט?",
+      "topOffsetPx": 6315,
+      "heightPx": 1632
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "למה לבחור בשירותי האחסנה שלנו?",
+      "topOffsetPx": 8173,
+      "heightPx": 1130
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 9323,
+      "heightPx": 655
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "תשובות לשאלות נפוצות",
+      "topOffsetPx": 10014,
+      "heightPx": 970
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "טלפון",
+      "topOffsetPx": 11034,
+      "heightPx": 2295
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "קבלת הצעת מחיר",
+      "href": "https://hovalotnet.co.il/#lead",
+      "backgroundColor": "#0f5fc2",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Quote"
+    },
+    {
+      "text": "חייגו אלינו",
+      "href": "tel:0529709097",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f5fc2",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שירותי הובלות",
+      "href": "https://hovalotnet.co.il/moving-services/",
+      "backgroundColor": "#eaf2fc",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לעוד פרטים",
+      "href": "https://hovalotnet.co.il/moving-services/",
+      "backgroundColor": "#0f5fc2",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שירותי אריזה",
+      "href": "https://hovalotnet.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%90%d7%a8%d7%99%d7%96%d7%94/",
+      "backgroundColor": "#eaf2fc",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לעוד פרטים",
+      "href": "https://hovalotnet.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%90%d7%a8%d7%99%d7%96%d7%94/",
+      "backgroundColor": "#0f5fc2",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שירותי אחסנה",
+      "href": "https://hovalotnet.co.il/storage-services/",
+      "backgroundColor": "#eaf2fc",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לעוד פרטים",
+      "href": "https://hovalotnet.co.il/storage-services/",
+      "backgroundColor": "#0f5fc2",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קבלת הצעת מחיר בוואטסאפ",
+      "href": "https://wa.me/972529709097",
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חייגו 052-970-9097",
+      "href": "tel:0529709097",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "בואו נתחיל לחשב",
+      "href": "https://hovalotnet.co.il/%d7%9e%d7%97%d7%a9%d7%91%d7%95%d7%9f-%d7%94%d7%95%d7%91%d7%9c%d7%94-%d7%97%d7%9b%d7%9d/",
+      "backgroundColor": "#0f5fc2",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להובלות דירה",
+      "href": "https://hovalotnet.co.il/moving-services/moving-apartment/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f5fc2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להובלות משרדים",
+      "href": "https://hovalotnet.co.il/moving-services/%d7%94%d7%95%d7%91%d7%9c%d7%aa-%d7%9e%d7%a9%d7%a8%d7%93/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f5fc2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בואו נתחיל לחשב",
+      "href": "https://hovalotnet.co.il/%d7%9e%d7%97%d7%a9%d7%91%d7%95%d7%9f-%d7%94%d7%95%d7%91%d7%9c%d7%94-%d7%97%d7%9b%d7%9d-2/",
+      "backgroundColor": "#0f5fc2",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לאחסנת דירה",
+      "href": "https://hovalotnet.co.il/storage-services/%d7%90%d7%97%d7%a1%d7%95%d7%9f-%d7%aa%d7%9b%d7%95%d7%9c%d7%aa-%d7%93%d7%99%d7%a8%d7%94/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f5fc2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לאחסנת משרדים",
+      "href": "https://hovalotnet.co.il/storage-services/%d7%90%d7%97%d7%a1%d7%95%d7%9f-%d7%a6%d7%99%d7%95%d7%93-%d7%9e%d7%a9%d7%a8%d7%93%d7%99/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f5fc2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לאחסנה לטווח קצר/ארוך",
+      "href": "https://hovalotnet.co.il/storage-services/long-term-storage/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f5fc2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "טלפון",
+      "href": "https://hovalotnet.co.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI5NzkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "backgroundColor": "#eaf1f9",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אימייל",
+      "href": "mailto:aamovilim@gmail.com",
+      "backgroundColor": "#eaf1f9",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "ווצאפ",
+      "href": "https://hovalotnet.co.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI5ODgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "backgroundColor": "#eaf1f9",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Waze",
+      "href": "https://www.waze.com/he/live-map/directions?to=ll.32.123144%2C34.950964",
+      "backgroundColor": "#eaf1f9",
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972503888899",
+      "backgroundColor": null,
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Envelope",
+      "href": "mailto:aamovilim@gmail.com",
+      "backgroundColor": null,
+      "textColor": "#15447c",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דילוג לתוכן",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://hovalotnet.co.il/#content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0529709097",
+      "0567895430",
+      "0529096557"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972529709097",
+      "https://api.whatsapp.com/send?phone=972503888899",
+      "https://api.whatsapp.com/send?phone=972505888834"
+    ],
+    "emailLinks": [
+      "aamovilim@gmail.com"
+    ],
+    "navigationLinks": [
+      "https://www.waze.com/he/live-map/directions?to=ll.32.123144%2C34.950964"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 11,
+    "totalImageCount": 14,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "textarea",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם מלא",
+          "טלפון",
+          "הודעה",
+          "אני מאשר/ת קבלת דיוור מהחברה, כולל עדכונים ומידע נוסף, בהתאם לתקנון החברה"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#eef5fc",
+    "primaryTextColor": "#33475b",
+    "primaryCtaBackgroundColor": "#0f5fc2",
+    "headingFontFamilies": [
+      "Noto Sans Hebrew",
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "Noto Sans Hebrew",
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Noto Sans Hebrew",
+      "Assistant"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דילוג לתוכן",
+        "href": "https://hovalotnet.co.il/#content",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://hovalotnet.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות דירה",
+        "href": "https://hovalotnet.co.il/moving-services/moving-apartment/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות משרדים",
+        "href": "https://hovalotnet.co.il/moving-services/%d7%94%d7%95%d7%91%d7%9c%d7%aa-%d7%9e%d7%a9%d7%a8%d7%93/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות מנוף",
+        "href": "https://hovalotnet.co.il/%d7%94%d7%95%d7%91%d7%9c%d7%95%d7%aa-%d7%9e%d7%a0%d7%95%d7%a3/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות מפעלים",
+        "href": "https://hovalotnet.co.il/moving-services/factory-transports/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלה ואריזה",
+        "href": "https://hovalotnet.co.il/moving-services/moving-and-packing/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלה ואחסון תכולת דירה",
+        "href": "https://hovalotnet.co.il/moving-services/transport-and-storage-of-apartment-contents/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות מחירים",
+        "href": "https://hovalotnet.co.il/moving-services/moving-prices/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלת דירה כולל אריזה ופירוק",
+        "href": "https://hovalotnet.co.il/moving-services/moving-an-apartment-including-packing-and-unpacking/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מעבר דירה",
+        "href": "https://hovalotnet.co.il/moving-services/moving-apartment/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אריזה",
+        "href": "https://hovalotnet.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%90%d7%a8%d7%99%d7%96%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אריזת דירה",
+        "href": "https://hovalotnet.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%90%d7%a8%d7%99%d7%96%d7%94/%d7%90%d7%a8%d7%99%d7%96%d7%aa-%d7%93%d7%99%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אריזת משרדים",
+        "href": "https://hovalotnet.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99-%d7%90%d7%a8%d7%99%d7%96%d7%94/%d7%90%d7%a8%d7%99%d7%96%d7%aa-%d7%9e%d7%a9%d7%a8%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי אחסנה",
+        "href": "https://hovalotnet.co.il/storage-services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אחסון תכולת דירה",
+        "href": "https://hovalotnet.co.il/storage-services/%d7%90%d7%97%d7%a1%d7%95%d7%9f-%d7%aa%d7%9b%d7%95%d7%9c%d7%aa-%d7%93%d7%99%d7%a8%d7%94/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אחסון ציוד משרדי",
+        "href": "https://hovalotnet.co.il/storage-services/%d7%90%d7%97%d7%a1%d7%95%d7%9f-%d7%a6%d7%99%d7%95%d7%93-%d7%9e%d7%a9%d7%a8%d7%93%d7%99/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אחסון לטווח ארוך",
+        "href": "https://hovalotnet.co.il/storage-services/long-term-storage/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מחסן להשכרה",
+        "href": "https://hovalotnet.co.il/storage-services/garage-rental/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מכולות לאחסון",
+        "href": "https://hovalotnet.co.il/storage-services/storage-containers/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "יחידת אחסון",
+        "href": "https://hovalotnet.co.il/storage-services/%d7%99%d7%97%d7%99%d7%93%d7%aa-%d7%90%d7%97%d7%a1%d7%95%d7%9f/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מחסן לאחסון דירה",
+        "href": "https://hovalotnet.co.il/storage-services/%d7%90%d7%97%d7%a1%d7%95%d7%9f-%d7%aa%d7%9b%d7%95%d7%9c%d7%aa-%d7%93%d7%99%d7%a8%d7%94/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אחסון על גבי משטחים",
+        "href": "https://hovalotnet.co.il/storage-services/pallet-storage/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "השכרת מחסן מחיר",
+        "href": "https://hovalotnet.co.il/storage-services/warehouse-rental-price/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות במרכז",
+        "href": "https://hovalotnet.co.il/moving-services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות בתל אביב",
+        "href": "https://hovalotnet.co.il/moving-services/moving-in-tel-aviv/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות בראשון לציון",
+        "href": "https://hovalotnet.co.il/moving-services/transport-in-rishon-lezion/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות בחולון",
+        "href": "https://hovalotnet.co.il/moving-services/transportation-in-holon/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות בבת ים",
+        "href": "https://hovalotnet.co.il/moving-services/transport-in-bat-yam/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "הובלות בפתח תקווה",
+        "href": "https://hovalotnet.co.il/moving-services/transportation-in-petah-tikva/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://hovalotnet.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "אודות",
+        "href": "https://hovalotnet.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://hovalotnet.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "בלוג",
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 108,
+    "slugs": [
+      "/",
+      "/moving-services/moving-services-in-harish",
+      "/moving-services/moving-in-ramat-gan",
+      "/storage-services/מחסנים-להשכרה-בנס-ציונה",
+      "/storage-services/warehouses-for-rent-in-gedera",
+      "/storage-services/warehouse-rental-in-bat-yam",
+      "/storage-services/warehouses-for-rent-in-yavne",
+      "/storage-services/warehouses-for-rent-in-holon",
+      "/storage-services/warehouses-for-rent-in-rishon-lezion",
+      "/storage-services/warehouse-for-rent-in-rehovot",
+      "/storage-services/warehouse-for-rent-in-herzliya",
+      "/storage-services/warehouse-for-rent-in-rosh-haayin",
+      "/storage-services/warehouses-for-rent-in-hod-hasharon",
+      "/storage-services/warehouse-for-rent-in-sharon",
+      "/storage-services/warehouse-for-rent-tel-aviv",
+      "/storage-services/warehouse-for-rent-in-netanya",
+      "/storage-services/warehouse-for-rent-in-ramat-gan",
+      "/storage-services/מחסנים-להשכרה-במרכז",
+      "/storage-services/מחסנים-להשכרה-בפתח-תקווה",
+      "/storage-services/warehouse-rental-in-givatayim",
+      "/storage-services/warehouses-in-kiryat-ono",
+      "/storage-services/warehouse-for-rent-in-raanana",
+      "/moving-services/transportation-in-bnei-brak",
+      "/storage-services/warehouses-for-rent-in-kfar-yona",
+      "/storage-services/warehouses-for-rent-in-beer-yaakov",
+      "/storage-services/warehouse-for-rent-in-lod",
+      "/storage-services/warehouse-for-rent-in-savyon",
+      "/storage-services/warehouses-for-rent-in-shoham",
+      "/transportation-in-shoham",
+      "/warehouses-for-rent-in-or-yehuda",
+      "/tips-for-packing-before-storage",
+      "/warehouse-or-container",
+      "/moving-services/transportation-in-beer-yaakov",
+      "/moving-services/moving-in-lod",
+      "/moving-services/transportation-in-kiryat-ono",
+      "/moving-services/moving-in-ramla",
+      "/moving-services/trucking-in-yavne",
+      "/moving-services/moving-in-rosh-hayin",
+      "/moving-services/transportation-in-azor",
+      "/moving-services/moving-in-gedera",
+      "/moving-services/trucking-in-raanana",
+      "/moving-services/savyon-transportation",
+      "/moving-services/transportation-in-ness-ziona",
+      "/moving-services/hauling-in-hod-hasharon",
+      "/moving-services/transport-in-kfar-saba",
+      "/moving-services/transportation-in-ramat-hasharon",
+      "/moving-services/moving-in-kfar-yona",
+      "/moving-services/transportation-in-rehovot",
+      "/moving-services/transportation-in-givatayim",
+      "/crane-transportation",
+      "/apartment-storage",
+      "/moving-with-a-gap-between-dates",
+      "/common-mistakes-in-industrial-transport",
+      "/מדיניות-פרטיות",
+      "/הצהרת-נגישות",
+      "/צור-קשר",
+      "/אודות",
+      "/מחשבון-הובלה-חכם",
+      "/מחשבון-הובלה-חכם-2",
+      "/storage-services/pallet-storage",
+      "/moving-services/factory-transports",
+      "/moving-services/moving-and-packing",
+      "/moving-services/moving-an-apartment-including-packing-and-unpacking",
+      "/שירותי-אריזה",
+      "/שירותי-אריזה/אריזת-משרד",
+      "/moving-services/trucking-in-herzliya",
+      "/moving-services/moving-in-tel-aviv",
+      "/moving-services/transport-in-rishon-lezion",
+      "/moving-services/transportation-in-holon",
+      "/moving-services/transport-in-bat-yam",
+      "/moving-services/transportation-in-petah-tikva",
+      "/blog/transportation-of-factories",
+      "/blog/crane-transportation-advanced-solutions",
+      "/blog/moving-a-high-rise-apartment",
+      "/blog/apartment-moving-price",
+      "/blog/how-much-does-storage-cost",
+      "/storage-services/אחסון-ציוד-משרדי",
+      "/storage-services/יחידת-אחסון",
+      "/estimating-capacity-before-choosing-a-warehouse",
+      "/office-equipment-storage",
+      "/pack-furniture-for-storage",
+      "/storage-services/warehouse-for-rent-in-bnei-brak",
+      "/storage-services/warehouse-rentals-in-the-area",
+      "/storage-services/warehouses-for-rent-in-ramla",
+      "/storage-services",
+      "/storage-services/garage-rental",
+      "/storage-services/warehouse-rental-price",
+      "/storage-services/long-term-storage",
+      "/blog",
+      "/moving-services",
+      "/moving-services/moving-apartment",
+      "/הובלות-מנוף",
+      "/שירותי-אריזה/אריזת-דירה",
+      "/common-mistakes-on-moving-day-and-how-to-avoid-them",
+      "/moving-services/הובלת-משרד",
+      "/moving-services/moving-prices",
+      "/moving-services/transport-and-storage-of-apartment-contents",
+      "/office-moving-how-to-make-the-move",
+      "/packing-yourself-or-a-packing-company",
+      "/transportation-in-or-yehuda",
+      "/transportation-in-summer-versus-winter-what-to-pay-attention-to",
+      "/transportation-in-the-center-without-an-elevator",
+      "/what-is-important-to-know-before-moving-to-high-floors-without-an-elevator",
+      "/what-should-you-know-before-moving",
+      "/storage-services/אחסון-תכולת-דירה",
+      "/storage-services/storage-containers",
+      "/furniture-storage",
+      "/blog/temporary-storage"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/hovalotnet.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/hovalotnet.co.il/mobile_full.png",
+    "desktopFold": "portfolio/hovalotnet.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 13329
+}

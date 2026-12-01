@@ -1,0 +1,568 @@
+{
+  "target": {
+    "placeId": "ChIJfaPwbdEpAxURto_p0y3p7YI",
+    "businessName": "נובו מטבחים",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בירושלים",
+    "websiteUri": "http://www.novok.co.il/",
+    "normalizedDomain": "novok.co.il",
+    "rating": 4.5,
+    "userRatingCount": 282,
+    "formattedAddress": "שלומציון המלכה 18, ירושלים",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://novok.co.il/",
+  "scrapedAt": "2026-12-01T12:33:17.388Z",
+  "scrapeDurationMs": 12963,
+  "seo": {
+    "title": "נובו מטבחים | חברת מטבחים בייצור עצמי ובהתאמה אישית",
+    "metaDescription": "מטבחים מודרניים, כפריים, קלאסיים ולבנים בהתאמה אישית, בייצור עצמי בשני המפעלים של נובו. אחריות 12 שנה וסניפים בראשון לציון, ירושלים, רמת השרון וחיפה.",
+    "h1": {
+      "text": "נובו מטבחים",
+      "fontSizePx": 20
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "נובו מובילה את תחום המטבחים בארץ זה עשרות שנים בזכות עיצוב",
+      "קולקציית",
+      "מטבחים מודרנים",
+      "מטבחים כפריים",
+      "מטבחים קלאסיים"
+    ],
+    "h3Texts": [
+      "מוצרי חשמל",
+      "משטחי עבודה",
+      "סניטריה",
+      "חיפויים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 693
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "נובו מטבחים",
+      "topOffsetPx": 693,
+      "heightPx": 847
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "קולקציית",
+      "topOffsetPx": 1732,
+      "heightPx": 3328
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 5404,
+      "heightPx": 1688
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "ליצירת קשר וקביעת פגישה לחצו",
+      "href": "https://novok.co.il/#frm",
+      "backgroundColor": "#070707",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לקולקציה המלאה לחצו",
+      "href": "https://novok.co.il/%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D-%D7%9E%D7%95%D7%93%D7%A8%D7%A0%D7%99%D7%99%D7%9D/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עלינו עוד",
+      "href": "https://novok.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa%d7%99%d7%a0%d7%95/",
+      "backgroundColor": null,
+      "textColor": "#070707",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לקולקציה המלאה לחצו",
+      "href": "https://novok.co.il/%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D-%D7%9B%D7%A4%D7%A8%D7%99%D7%99%D7%9D/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לקולקציה המלאה לחצו",
+      "href": "https://novok.co.il/%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D-%D7%A7%D7%9C%D7%90%D7%A1%D7%99%D7%99%D7%9D/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "https://novok.co.il/%d7%98%d7%a8%d7%a0%d7%93%d7%99%d7%9d-%d7%91%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9e%d7%98%d7%91%d7%97%d7%99%d7%9d-2026-%d7%a6%d7%91%d7%a2%d7%99%d7%9d-%d7%97%d7%95%d7%9e%d7%a8%d7%99%d7%9d-%d7%95%d7%97-2/",
+      "backgroundColor": null,
+      "textColor": "#070707",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "https://novok.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%a0%d7%a4%d7%95%d7%a6%d7%95%d7%aa-%d7%a2%d7%9c-%d7%a8%d7%9b%d7%99%d7%a9%d7%aa-%d7%9e%d7%98%d7%91%d7%97-%d7%a0%d7%95%d7%91%d7%95-%d7%9e%d7%98%d7%91%d7%97%d7%99%d7%9d-2/",
+      "backgroundColor": null,
+      "textColor": "#070707",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "https://novok.co.il/%d7%97%d7%91%d7%a8%d7%95%d7%aa-%d7%9e%d7%98%d7%91%d7%97%d7%99%d7%9d-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%95%d7%aa-%d7%91%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%94%d7%9e%d7%93%d7%a8%d7%99%d7%9a-%d7%9c%d7%91-2/",
+      "backgroundColor": null,
+      "textColor": "#070707",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "סניף ראשון לציון – סניף מונגש",
+      "href": "https://www.google.com/maps/place/%D7%A0%D7%95%D7%91%D7%95+%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D%E2%80%AD/@31.9894035,34.7711464,17z/data=!3m1!4b1!4m6!3m5!1s0x1502b3911ad02e89:0xb5908baede36bbf6!8m2!3d31.9894035!4d34.7711464!16s%2Fg%2F11v0j55nhy?entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D",
+      "backgroundColor": null,
+      "textColor": "#808080",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "סניף ירושלים – סניף מונגש",
+      "href": "https://www.google.com/maps/place/%D7%A9%D7%9C%D7%95%D7%9E%D7%A6%D7%99%D7%95%D7%9F+%D7%94%D7%9E%D7%9C%D7%9B%D7%94+18,+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%E2%80%AD/@31.779119,35.2221902,17z/data=!3m1!4b1!4m6!3m5!1s0x150329d16cf9db45:0x260fa5299881465!8m2!3d31.779119!4d35.2221902!16s%2Fg%2F11c21b7hl0?hl=iw&entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D",
+      "backgroundColor": null,
+      "textColor": "#808080",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "סניף רמת השרון – סניף מונגש",
+      "href": "https://www.google.com/maps/place/%D7%A1%D7%95%D7%A7%D7%95%D7%9C%D7%95%D7%91+27,+%D7%A8%D7%9E%D7%AA+%D7%94%D7%A9%D7%A8%D7%95%D7%9F%E2%80%AD/@32.1409168,34.8361595,17z/data=!3m1!4b1!4m6!3m5!1s0x151d484921e7fb6b:0xed26facf85f156f!8m2!3d32.1409168!4d34.8361595!16s%2Fg%2F11gzn7hypz?hl=iw&entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D",
+      "backgroundColor": null,
+      "textColor": "#808080",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "סניף חיפה – סניף מונגש",
+      "href": "https://www.waze.com/he/live-map/directions/il/%D7%9E%D7%97%D7%95%D7%96-%D7%97%D7%99%D7%A4%D7%94/%D7%97%D7%99%D7%A4%D7%94/%D7%94%D7%A7%D7%95%D7%A8%D7%A0%D7%A1-5?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJNYk5zn66HRURDSvz03h_LuM",
+      "backgroundColor": null,
+      "textColor": "#808080",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "מפעל בית שמש",
+      "href": "https://www.waze.com/he/live-map/directions/il/%D7%9E%D7%97%D7%95%D7%96-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D/%D7%91%D7%99%D7%AA-%D7%A9%D7%9E%D7%A9/%D7%90%D7%96%D7%95%D7%A8-%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%94-%D7%91%D7%A8%D7%95%D7%A9-%D7%9E%D7%A2%D7%A8%D7%91?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJld6drvnDAhUR0bCTIjX5DyY",
+      "backgroundColor": null,
+      "textColor": "#808080",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "מפעל קבלנים – מישור אדומים",
+      "href": "https://ul.waze.com/ul?place=ChIJk_sscakuAxURGL1i9kMPn7Y&ll=31.77736900%2C35.29795500&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location",
+      "backgroundColor": null,
+      "textColor": "#808080",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "073-2262800",
+      "href": "tel:0732262800",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דילוג לתוכן",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://novok.co.il/#content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "ליצירת קשר וקביעת פגישה לחצו",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://novok.co.il/#frm",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0732262800"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://www.google.com/maps/place/%D7%A0%D7%95%D7%91%D7%95+%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D%E2%80%AD/@31.9894035,34.7711464,17z/data=!3m1!4b1!4m6!3m5!1s0x1502b3911ad02e89:0xb5908baede36bbf6!8m2!3d31.9894035!4d34.7711464!16s%2Fg%2F11v0j55nhy?entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D",
+      "https://www.google.com/maps/place/%D7%A9%D7%9C%D7%95%D7%9E%D7%A6%D7%99%D7%95%D7%9F+%D7%94%D7%9E%D7%9C%D7%9B%D7%94+18,+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%E2%80%AD/@31.779119,35.2221902,17z/data=!3m1!4b1!4m6!3m5!1s0x150329d16cf9db45:0x260fa5299881465!8m2!3d31.779119!4d35.2221902!16s%2Fg%2F11c21b7hl0?hl=iw&entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D",
+      "https://www.google.com/maps/place/%D7%A1%D7%95%D7%A7%D7%95%D7%9C%D7%95%D7%91+27,+%D7%A8%D7%9E%D7%AA+%D7%94%D7%A9%D7%A8%D7%95%D7%9F%E2%80%AD/@32.1409168,34.8361595,17z/data=!3m1!4b1!4m6!3m5!1s0x151d484921e7fb6b:0xed26facf85f156f!8m2!3d32.1409168!4d34.8361595!16s%2Fg%2F11gzn7hypz?hl=iw&entry=ttu&g_ep=EgoyMDI1MDcxMy4wIKXMDSoASAFQAw%3D%3D",
+      "https://www.waze.com/he/live-map/directions/il/%D7%9E%D7%97%D7%95%D7%96-%D7%97%D7%99%D7%A4%D7%94/%D7%97%D7%99%D7%A4%D7%94/%D7%94%D7%A7%D7%95%D7%A8%D7%A0%D7%A1-5?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJNYk5zn66HRURDSvz03h_LuM",
+      "https://www.waze.com/he/live-map/directions/il/%D7%9E%D7%97%D7%95%D7%96-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D/%D7%91%D7%99%D7%AA-%D7%A9%D7%9E%D7%A9/%D7%90%D7%96%D7%95%D7%A8-%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%94-%D7%91%D7%A8%D7%95%D7%A9-%D7%9E%D7%A2%D7%A8%D7%91?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJld6drvnDAhUR0bCTIjX5DyY",
+      "https://ul.waze.com/ul?place=ChIJk_sscakuAxURGL1i9kMPn7Y&ll=31.77736900%2C35.29795500&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com",
+      "maps.google.com"
+    ],
+    "accessibilityWidgets": [
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 16,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 5,
+        "fieldTypes": [
+          "text",
+          "email",
+          "tel",
+          "select",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם",
+          "אימייל",
+          "טלפון",
+          "בחירה",
+          "דיוור"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#0b0a0a",
+    "primaryTextColor": "#070707",
+    "primaryCtaBackgroundColor": "#070707",
+    "headingFontFamilies": [
+      "aktiv-grotesk-ex-hebrew"
+    ],
+    "bodyFontFamilies": [
+      "aktiv-grotesk-ex-hebrew"
+    ],
+    "fontFamilies": [
+      "aktiv-grotesk-ex-hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דילוג לתוכן",
+        "href": "https://novok.co.il/#content",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "https://novok.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa%d7%99%d7%a0%d7%95/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "קטלוג מטבחים",
+        "href": "https://novok.co.il/%D7%9E%D7%98%D7%91%D7%97%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "PURE NATURE",
+        "href": "https://novok.co.il/series_category/pure-nature/",
+        "pageCategory": null
+      },
+      {
+        "text": "מגירות הנבטה",
+        "href": "https://novok.co.il/series/%d7%9e%d7%92%d7%99%d7%a8%d7%95%d7%aa-%d7%94%d7%a0%d7%91%d7%98%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "חזיתות",
+        "href": "https://novok.co.il/series/%d7%97%d7%96%d7%99%d7%aa%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "קיר הידרופוני",
+        "href": "https://novok.co.il/series/%d7%a7%d7%99%d7%a8-%d7%94%d7%99%d7%93%d7%a8%d7%95%d7%a4%d7%95%d7%a0%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "LIMITED EDITION",
+        "href": "https://novok.co.il/series_category/limited-edition/",
+        "pageCategory": null
+      },
+      {
+        "text": "PURE METAL סדרת החומרים",
+        "href": "https://novok.co.il/series/pure-metal-%d7%a1%d7%93%d7%a8%d7%aa-%d7%94%d7%97%d7%95%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "קולקציות חזיתות",
+        "href": "https://novok.co.il/series/%d7%a7%d7%95%d7%9c%d7%a7%d7%a6%d7%99%d7%95%d7%aa-%d7%97%d7%96%d7%99%d7%aa%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מערכת דלתות כיס REVEGO",
+        "href": "https://novok.co.il/series/revego-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-%d7%93%d7%9c%d7%aa%d7%95%d7%aa-%d7%9b%d7%99%d7%a1/",
+        "pageCategory": null
+      },
+      {
+        "text": "GRASS V8mm מגירה",
+        "href": "https://novok.co.il/series/grass-v8mm-%d7%9e%d7%92%d7%99%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מתקן צד נשפך לקבוקים וצנצנות",
+        "href": "https://novok.co.il/series/%d7%9e%d7%aa%d7%a7%d7%9f-%d7%a6%d7%93-%d7%a0%d7%a9%d7%9c%d7%a3-%d7%9c%d7%91%d7%a7%d7%91%d7%95%d7%a7%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מתקן נשפך לחומרי ניקוי",
+        "href": "https://novok.co.il/series/%d7%9e%d7%aa%d7%a7%d7%9f-%d7%a0%d7%a9%d7%9c%d7%98-%d7%9c%d7%97%d7%95%d7%9e%d7%a8%d7%99-%d7%a0%d7%99%d7%a7%d7%95%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שחור אוניקס CLIP TOP BLUMOTION צירים",
+        "href": "https://novok.co.il/series/%d7%a6%d7%99%d7%a8%d7%99-clip-top-blumotion/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפויי קירות",
+        "href": "https://novok.co.il/series/%d7%97%d7%99%d7%a4%d7%95%d7%99%d7%99-%d7%a7%d7%99%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "EXCLUSIVE",
+        "href": "https://novok.co.il/series_category/exclusive/",
+        "pageCategory": null
+      },
+      {
+        "text": "Hailo Micro Garden | מגירת הנבטה",
+        "href": "https://novok.co.il/series/%d7%9e%d7%92%d7%99%d7%a8%d7%95%d7%aa-%d7%94%d7%a0%d7%91%d7%98%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "PURE METAL | סדרת החומרים",
+        "href": "https://novok.co.il/series/pure-metal-%d7%a1%d7%93%d7%a8%d7%aa-%d7%94%d7%97%d7%95%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת מגירות mm8V",
+        "href": "https://novok.co.il/series/grass-v8mm-%d7%9e%d7%92%d7%99%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מתקן צד נשלף לבקבוקים",
+        "href": "https://novok.co.il/series/%d7%9e%d7%aa%d7%a7%d7%9f-%d7%a6%d7%93-%d7%a0%d7%a9%d7%9c%d7%a3-%d7%9c%d7%91%d7%a7%d7%91%d7%95%d7%a7%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מתקן נשלף לחומרי ניקוי",
+        "href": "https://novok.co.il/series/%d7%9e%d7%aa%d7%a7%d7%9f-%d7%a0%d7%a9%d7%9c%d7%98-%d7%9c%d7%97%d7%95%d7%9e%d7%a8%d7%99-%d7%a0%d7%99%d7%a7%d7%95%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "צירי CLIP TOP BLUMOTION",
+        "href": "https://novok.co.il/series/%d7%a6%d7%99%d7%a8%d7%99-clip-top-blumotion/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרוייקטים",
+        "href": "https://novok.co.il/%d7%a4%d7%a8%d7%95%d7%99%d7%99%d7%a7%d7%98%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אדריכלים ומעצבים",
+        "href": "https://novok.co.il/%d7%90%d7%93%d7%a8%d7%99%d7%9b%d7%9c%d7%99%d7%9d-%d7%95%d7%9e%d7%a2%d7%a6%d7%91%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://novok.co.il/%d7%9e%d7%90%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "סניפים",
+        "href": "https://novok.co.il/%d7%a1%d7%a0%d7%99%d7%a4%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "Novo Store",
+        "href": "https://novok.co.il/novo-store/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרי חשמל",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "תנורים",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%aa%d7%a0%d7%95%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "כיריים",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9b%d7%99%d7%a8%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מגירת חימום",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9e%d7%92%d7%99%d7%a8%d7%aa-%d7%97%d7%99%d7%9e%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מקרר יין",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9e%d7%a7%d7%a8%d7%a8-%d7%99%d7%99%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "מיקרוגל אינטגרלי",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%92%d7%9c-%d7%90%d7%99%d7%a0%d7%98%d7%92%d7%a8%d7%9c%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיח כלים",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9e%d7%93%d7%99%d7%97-%d7%9b%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מקרר ומקפיא",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9e%d7%a7%d7%a8%d7%a8-%d7%95%d7%9e%d7%a7%d7%a4%d7%99%d7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "קולט אדים",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%a7%d7%95%d7%9c%d7%98-%d7%90%d7%93%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מכונת קפה",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9e%d7%9b%d7%95%d7%a0%d7%aa-%d7%a7%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "משטחי עבודה",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%a9%d7%98%d7%97%d7%99-%d7%a2%d7%91%d7%95%d7%93%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קוורץ",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%a9%d7%98%d7%97%d7%99-%d7%a2%d7%91%d7%95%d7%93%d7%94/%d7%a7%d7%95%d7%95%d7%a8%d7%a5/",
+        "pageCategory": null
+      },
+      {
+        "text": "פורצלן",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%a9%d7%98%d7%97%d7%99-%d7%a2%d7%91%d7%95%d7%93%d7%94/%d7%a4%d7%95%d7%a8%d7%a6%d7%9c%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "סניטריה",
+        "href": "https://novok.co.il/product-category/%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "כיורים",
+        "href": "https://novok.co.il/product-category/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%97%d7%a9%d7%9e%d7%9c/%d7%9b%d7%99%d7%a8%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "ברזים",
+        "href": "https://novok.co.il/product-category/%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%94/%d7%91%d7%a8%d7%96%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "טוחן אשפה",
+        "href": "https://novok.co.il/product-category/%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%94/%d7%98%d7%95%d7%97%d7%9f-%d7%90%d7%a9%d7%a4%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מערכות טיהור מים",
+        "href": "https://novok.co.il/product-category/%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%94/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%98%d7%99%d7%94%d7%95%d7%a8-%d7%9e%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיפויים",
+        "href": "https://novok.co.il/product-category/%d7%97%d7%99%d7%a4%d7%95%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "Icon Design",
+        "href": "https://novok.co.il/product-category/%d7%97%d7%99%d7%a4%d7%95%d7%99%d7%99%d7%9d/icon-design/",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://novok.co.il/%d7%99%d7%a6%d7%99%d7%a8%d7%aa-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "כיורים",
+        "href": "https://novok.co.il/product-category/%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%94/%d7%9b%d7%99%d7%95%d7%a8%d7%99%d7%9d-%d7%a1%d7%a0%d7%99%d7%98%d7%a8%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "ליצירת קשר וקביעת פגישה לחצו",
+        "href": "https://novok.co.il/#frm",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "בלוג",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/novok.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/novok.co.il/mobile_full.png",
+    "desktopFold": null
+  },
+  "pageHeightPx": 7092
+}

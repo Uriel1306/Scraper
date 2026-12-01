@@ -1,0 +1,816 @@
+{
+  "target": {
+    "placeId": "ChIJifYvP7iwHRURbgzlumYY2mE",
+    "businessName": "שרות הוגן תכנון וביצוע מיזוג אוויר בע\"מ",
+    "category": "emergency",
+    "subNiche": "ac-technicians",
+    "searchQuery": "טכנאי מזגנים בחיפה",
+    "websiteUri": "http://www.sh100.co.il/",
+    "normalizedDomain": "sh100.co.il",
+    "rating": 4.7,
+    "userRatingCount": 406,
+    "formattedAddress": "חוצות המפרץ, העמלים 34, חיפה, 2624409",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://www.sh100.co.il/",
+  "scrapedAt": "2026-12-01T12:30:45.696Z",
+  "scrapeDurationMs": 15522,
+  "seo": {
+    "title": "שרות הוגן | תכנון וביצוע מערכות מיזוג",
+    "metaDescription": "שרות הוגן מעניקה שרותי תכנון וביצוע מערכות מיזוג אוויר ומערכות קירור לתעשייה לעסקים ולקוחות פרטיים על ידי צוות מהנדסים מומחים כבר למעלה מ40 שנים.",
+    "h1": {
+      "text": "אודות שרות הוגן",
+      "fontSizePx": 38
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "השרותים שלנו",
+      "פרויקטים נבחרים",
+      "למה לבחור בנו",
+      "נשמח לעמוד לשירותך"
+    ],
+    "h3Texts": [
+      "40 שנות ניסיון",
+      "מקצועיות ואמינות",
+      "מקבוצת אפקון",
+      "חטיבת הנדסה ופרויקטים",
+      "חטיבת מיזוג למגורים",
+      "חטיבת השירות והאחזקה",
+      "מחלקת התקנות",
+      "תקנים ותעודות",
+      "מי הצוות שידאג לי?",
+      "מתודולוגיה חדשנית של ניהול ובקרה",
+      "שייכים לקבוצת אפקון"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 70,
+      "heightPx": 774
+    },
+    {
+      "sectionType": "About",
+      "headingText": "אודות שרות הוגן",
+      "topOffsetPx": 844,
+      "heightPx": 1473
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 2378,
+      "heightPx": 1340
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השרותים שלנו",
+      "topOffsetPx": 3767,
+      "heightPx": 381
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "חטיבת הנדסה ופרויקטים",
+      "topOffsetPx": 4148,
+      "heightPx": 1260
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "חטיבת מיזוג למגורים",
+      "topOffsetPx": 5408,
+      "heightPx": 1006
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "חטיבת השירות והאחזקה",
+      "topOffsetPx": 6413,
+      "heightPx": 662
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מחלקת התקנות",
+      "topOffsetPx": 7075,
+      "heightPx": 1223
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "פרויקטים נבחרים",
+      "topOffsetPx": 8299,
+      "heightPx": 495
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 8793,
+      "heightPx": 2282
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "תקנים ותעודות",
+      "topOffsetPx": 11075,
+      "heightPx": 516
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "נשמח לעמוד לשירותך",
+      "topOffsetPx": 11592,
+      "heightPx": 1180
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 12774,
+      "heightPx": 1454
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://www.sh100.co.il/project-managment/",
+      "backgroundColor": "#202020",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://www.sh100.co.il/living/",
+      "backgroundColor": "#202020",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לפרטים נוספים",
+      "href": "https://www.sh100.co.il/maintenance/",
+      "backgroundColor": "#202020",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לתיק עבודות",
+      "href": "https://www.sh100.co.il/projects-list/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "ESC סגירה ביטול הבהובים Shift+B מונוכרום Shift+C ספיה Shift+D ניגודיות גבוהה Shi",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.enable.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#enable-toast",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [],
+    "whatsappLinks": [],
+    "emailLinks": [
+      "office@sh100.co.il"
+    ],
+    "navigationLinks": [
+      "https://goo.gl/maps/ssGA6EJUjzx"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "WordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "Enable",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 25,
+    "totalImageCount": 38,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text",
+          "textarea"
+        ],
+        "placeholders": [
+          "שם*",
+          "טלפון*",
+          "דוא\"ל",
+          "הודעה*"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#4c4c4c",
+    "primaryCtaBackgroundColor": "#202020",
+    "headingFontFamilies": [
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "Assistant",
+      "Roboto Condensed",
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Roboto Condensed",
+      "Open Sans Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דף הבית",
+        "href": "https://www.sh100.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "הבחירה הנכונה",
+        "href": "https://www.sh100.co.il/benefit/",
+        "pageCategory": null
+      },
+      {
+        "text": "צוות החברה",
+        "href": "https://www.sh100.co.il/our-team/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותנו",
+        "href": "https://www.sh100.co.il/aboutus/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "אמנת השירות",
+        "href": "https://www.sh100.co.il/service-declaration/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "חזון חברת שרות הוגן",
+        "href": "https://www.sh100.co.il/vision/",
+        "pageCategory": null
+      },
+      {
+        "text": "אירועים וכנסים",
+        "href": "https://www.sh100.co.il/category/events/",
+        "pageCategory": null
+      },
+      {
+        "text": "סיור 360 במשרדי החברה",
+        "href": "https://www.sh100.co.il/360-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "מיזוג אוויר לתעשייה",
+        "href": "https://www.sh100.co.il/industrial-hvac/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי מיזוג תעשייתי",
+        "href": "https://www.sh100.co.il/industrial-hvac/#iservice",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תכנון מערכות מיזוג וקירור",
+        "href": "https://www.sh100.co.il/industrial-hvac/#iplan",
+        "pageCategory": null
+      },
+      {
+        "text": "ייצור מערכות מיזוג תעשייתיות",
+        "href": "https://www.sh100.co.il/industrial-hvac/#imanufacture",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנות מזגנים תעשייתיים",
+        "href": "https://www.sh100.co.il/industrial-hvac/#iinstallation",
+        "pageCategory": null
+      },
+      {
+        "text": "תחזוקת מזגנים תעשייתיים",
+        "href": "https://www.sh100.co.il/industrial-hvac/#imaintenance",
+        "pageCategory": null
+      },
+      {
+        "text": "פרויקטים נבחרים",
+        "href": "https://www.sh100.co.il/industrial-hvac/#iprojects",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://www.sh100.co.il/industrial-hvac/#iblog",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.sh100.co.il/industrial-hvac/#icontact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "מיזוג מסחרי",
+        "href": "https://www.sh100.co.il/commercial/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי מיזוג לעסקים",
+        "href": "https://www.sh100.co.il/commercial/",
+        "pageCategory": null
+      },
+      {
+        "text": "תכנון מערכות מיזוג מסחריות",
+        "href": "https://www.sh100.co.il/commercial/#cplan",
+        "pageCategory": null
+      },
+      {
+        "text": "מיזוג מסחרי למשרדים",
+        "href": "https://www.sh100.co.il/commercial/#cwork",
+        "pageCategory": null
+      },
+      {
+        "text": "מיזוג מרכזי מסחר",
+        "href": "https://www.sh100.co.il/commercial/#cshop",
+        "pageCategory": null
+      },
+      {
+        "text": "מיזוג מוסדות לימוד",
+        "href": "https://www.sh100.co.il/commercial/#cschool",
+        "pageCategory": null
+      },
+      {
+        "text": "מיזוג מקומות בילוי",
+        "href": "https://www.sh100.co.il/commercial/#crestaurant",
+        "pageCategory": null
+      },
+      {
+        "text": "פרויקטים נבחרים",
+        "href": "https://www.sh100.co.il/commercial/#cprojects",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://www.sh100.co.il/commercial/#cblog",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.sh100.co.il/commercial/#ccontact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "מיזוג למגורים",
+        "href": "https://www.sh100.co.il/living/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי מיזוג למגורים",
+        "href": "https://www.sh100.co.il/living/#lservice",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "סוגי מזגנים למגורים",
+        "href": "https://www.sh100.co.il/living/#ltype",
+        "pageCategory": null
+      },
+      {
+        "text": "תכנון מיזוג למגורים",
+        "href": "https://www.sh100.co.il/living/#lplan",
+        "pageCategory": null
+      },
+      {
+        "text": "גרילים ומפזרים דקורטיביים",
+        "href": "https://www.sh100.co.il/living/#ldesign",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מזגנים למגורים",
+        "href": "https://www.sh100.co.il/living/#linstalation",
+        "pageCategory": null
+      },
+      {
+        "text": "שרות ללקוחות פרטיים",
+        "href": "https://www.sh100.co.il/living/#lservice",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "עמידה בדרישות אדריכליות",
+        "href": "https://www.sh100.co.il/living/#larchitect",
+        "pageCategory": null
+      },
+      {
+        "text": "פרויקטים נבחרים",
+        "href": "https://www.sh100.co.il/living#lprojects",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://www.sh100.co.il/living/#lblog",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.sh100.co.il/living/#lcontact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "חטיבת השרות",
+        "href": "https://www.sh100.co.il/maintenance/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי תחזוקת מזגנים",
+        "href": "https://www.sh100.co.il/maintenance/#mservices",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מחלקות השרות",
+        "href": "https://www.sh100.co.il/maintenance/#mcenter",
+        "pageCategory": null
+      },
+      {
+        "text": "תחזוקת צ'ילרים",
+        "href": "https://www.sh100.co.il/maintenance/",
+        "pageCategory": null
+      },
+      {
+        "text": "VRF תחזוקת מזגני",
+        "href": "https://www.sh100.co.il/maintenance/#mvrf",
+        "pageCategory": null
+      },
+      {
+        "text": "תחזוקת מיזוג שרתים",
+        "href": "https://www.sh100.co.il/maintenance/#mserver",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.sh100.co.il/maintenance/#mcontact",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "אוורור ופינוי עשן",
+        "href": "https://www.sh100.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "שחרור עשן",
+        "href": "https://www.sh100.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "בטיחות אש במבנים ממוזגים",
+        "href": "https://www.sh100.co.il/industrial-hvac/sii-1001/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדפי עשן ואש",
+        "href": "https://www.sh100.co.il/commercial/fire-dumper/",
+        "pageCategory": null
+      },
+      {
+        "text": "אוורור",
+        "href": "https://www.sh100.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אוורור חניונים",
+        "href": "https://www.sh100.co.il/commercial/car-park-air-ventilation/",
+        "pageCategory": null
+      },
+      {
+        "text": "אוויר צח",
+        "href": "https://www.sh100.co.il/commercial/%d7%90%d7%95%d7%95%d7%99%d7%a8-%d7%a6%d7%97/",
+        "pageCategory": null
+      },
+      {
+        "text": "אוורור מעבדות",
+        "href": "https://www.sh100.co.il/commercial/%d7%90%d7%95%d7%95%d7%a8%d7%95%d7%a8-%d7%9e%d7%a2%d7%91%d7%93%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפוחים ומנדפים",
+        "href": "https://www.sh100.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפוח תעלה",
+        "href": "https://www.sh100.co.il/air-qulity/%d7%9e%d7%a4%d7%95%d7%97-%d7%aa%d7%a2%d7%9c%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפוח נייד",
+        "href": "https://www.sh100.co.il/air-qulity/%d7%9e%d7%a4%d7%95%d7%97-%d7%a0%d7%99%d7%99%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפוח לפינוי עשן",
+        "href": "https://www.sh100.co.il/air-qulity/%d7%9e%d7%a4%d7%95%d7%97-%d7%9c%d7%a4%d7%99%d7%a0%d7%95%d7%99-%d7%a2%d7%a9%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפוח צנטריפוגלי",
+        "href": "https://www.sh100.co.il/air-qulity/%d7%9e%d7%a4%d7%95%d7%97-%d7%a6%d7%a0%d7%98%d7%a8%d7%99%d7%a4%d7%95%d7%92%d7%9c%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "מקבוצת אפקון",
+        "href": "https://www.sh100.co.il/afcon/",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://www.sh100.co.il/contact-us/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "חטיבת השרות תחזוקת מזגנים",
+        "href": "https://www.sh100.co.il/maintenance/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיק עבודות",
+        "href": "https://www.sh100.co.il/#",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "פרויקטים מיזוג לעסקים",
+        "href": "https://www.sh100.co.il/business/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "פרויקטים מיזוג תעשייתי",
+        "href": "https://www.sh100.co.il/industrial-portfolio/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "מידע מקצועי",
+        "href": "https://www.sh100.co.il/blog/",
+        "pageCategory": "בלוג"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שירותים",
+      "גלריה",
+      "בלוג",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 211,
+    "slugs": [
+      "/blog",
+      "/events/archi-oct-2018",
+      "/events/shatit",
+      "/hvac-tips/winter-heating",
+      "/hvac-tips/safty-heating",
+      "/hvac-tips/heat-canon",
+      "/hvac-tips/outdoor-heating",
+      "/hvac-tips/ac-choice",
+      "/hvac-tips/summer-ac",
+      "/hvac-tips/5-tips",
+      "/hvac-tips/inventer-technology",
+      "/hvac-tips/israel-qlimate",
+      "/hvac-tips/tadiran-ac",
+      "/residential/interior-design-hvac",
+      "/industrial-hvac/industry-hvac",
+      "/hvac-tips/ac-r410",
+      "/air-qulity/venta",
+      "/commercial/ventra_ac",
+      "/industrial-hvac/chillers-information",
+      "/events/afcon-event-2018",
+      "/commercial/אוויר-צח",
+      "/commercial/car-park-air-ventilation",
+      "/residential/multi-vrf",
+      "/commercial/אוורור-מעבדות",
+      "/commercial/industrial-portable-ac",
+      "/commercial/מגדל-קירור",
+      "/industrial-hvac/server-cooling",
+      "/commercial/project-managment",
+      "/commercial/fire-dumper",
+      "/industrial-hvac/logistic-center-hvac",
+      "/commercial/מזגן-עומד",
+      "/commercial/מזגן-package",
+      "/industrial-hvac/sii-1001",
+      "/commercial/מערכות-vrf",
+      "/air-qulity/מפוח-תעלה",
+      "/residential/מזגן-מרכזי",
+      "/air-qulity/מפוח-לפינוי-עשן",
+      "/air-qulity/מפוח-נייד",
+      "/air-qulity/מפוח-צנטריפוגלי",
+      "/hvac-tips/2",
+      "/hvac-tips/hvac-notions",
+      "/hvac-tips/air-curtain",
+      "/hvac-tips/air-condition-remote",
+      "/hvac-tips/central-ac",
+      "/events/samsung-seoul",
+      "/hvac-tips/torndado-electra",
+      "/events/architect-event-2017",
+      "/",
+      "/industrial-portfolio",
+      "/term",
+      "/projects-list",
+      "/business",
+      "/service-declaration",
+      "/aboutus",
+      "/benefit",
+      "/vision",
+      "/fm-service",
+      "/360-2",
+      "/maintenance",
+      "/construction-service",
+      "/project-managment",
+      "/thanks",
+      "/afcon",
+      "/industrial-hvac",
+      "/living",
+      "/commercial",
+      "/our-team",
+      "/contact",
+      "/hvac-maintenance-and-operation-division",
+      "/homepage",
+      "/123-2",
+      "/contact-us",
+      "/privacy-policy",
+      "/portfolio-item",
+      "/portfolio-item/project-in-progress-2",
+      "/portfolio-item/בניינים",
+      "/portfolio-item/big",
+      "/portfolio-item/מיזוג-במה-בבסיס-חיל-האוויר-תל-נוף",
+      "/portfolio-item/רפאל-מערכות-לחימה-מתקדמות",
+      "/portfolio-item/מיזוג-חדר-אוכל-ומטבח-בבסיס-גלילות",
+      "/portfolio-item/gil-law",
+      "/portfolio-item/kimerling-2",
+      "/portfolio-item/herzelia-building",
+      "/portfolio-item/sapir-center",
+      "/portfolio-item/penthouse-hvac",
+      "/portfolio-item/five",
+      "/portfolio-item/james",
+      "/portfolio-item/aroma-big",
+      "/portfolio-item/aroma-kfar-saba",
+      "/portfolio-item/yavne-green",
+      "/portfolio-item/markolet",
+      "/portfolio-item/proov",
+      "/portfolio-item/herzeliah-college",
+      "/portfolio-item/lavan",
+      "/portfolio-item/caesarea-vrf-villa",
+      "/portfolio-item/baronh",
+      "/portfolio-item/pivko",
+      "/portfolio-item/almog-west",
+      "/portfolio-item/sviro-gans",
+      "/portfolio-item/shlomo",
+      "/portfolio-item/hi-building",
+      "/portfolio-item/paposhado",
+      "/portfolio-item/gnei-tikva",
+      "/portfolio-item/moshavot",
+      "/portfolio-item/oscar",
+      "/portfolio-item/markolet-2",
+      "/portfolio-item/binyamin",
+      "/portfolio-item/savyonei-denia",
+      "/portfolio-item/bar-ilan",
+      "/portfolio-item/hotels",
+      "/portfolio-item/health",
+      "/portfolio-item/sport",
+      "/portfolio-item/museum",
+      "/portfolio-item/commerce",
+      "/portfolio-item/modern-homes-2",
+      "/portfolio-item/office_gov_ac",
+      "/portfolio-item/idom",
+      "/portfolio-item/hadar-petah-tikva",
+      "/portfolio-item/upark",
+      "/portfolio-item/dan-building",
+      "/portfolio-item/green-kfar-saba",
+      "/portfolio-item/hen-haifa",
+      "/portfolio-item/hi-gold",
+      "/portfolio-item/raanana-pool",
+      "/portfolio-item/מיזוג-קאנטרי-360-ראשון-לציון",
+      "/portfolio-item/herzelia-pool",
+      "/portfolio-item/sport-arial",
+      "/portfolio-item/country-raanana",
+      "/portfolio-item/vim",
+      "/portfolio-item/מיזוג-קאנטרי-רמות",
+      "/portfolio-item/sport-bialik",
+      "/portfolio-item/country-zeev",
+      "/portfolio-item/alonim",
+      "/portfolio-item/peres",
+      "/portfolio-item/dinor",
+      "/portfolio-item/yarka-vila",
+      "/portfolio-item/mtheraphy",
+      "/portfolio-item/mindustry",
+      "/portfolio-item/mmosadot",
+      "/portfolio-item/pbc",
+      "/portfolio-item/ppc",
+      "/portfolio-item/moffice",
+      "/portfolio-item/mevent",
+      "/portfolio-item/mhotel",
+      "/portfolio-item/leonardo",
+      "/portfolio-item/suzan",
+      "/portfolio-item/iclimb",
+      "/portfolio-item/military_hvacp",
+      "/portfolio-item/train-ccs",
+      "/portfolio-item/villa-hitachi-vrf",
+      "/portfolio-item/academic-tzaft",
+      "/portfolio-item/nicat",
+      "/portfolio-item/ahva",
+      "/portfolio-item/nes-villa",
+      "/portfolio-item/m-adi",
+      "/portfolio-item/mishorim",
+      "/portfolio-item/topolski-store",
+      "/portfolio-item/eve-ceramic",
+      "/portfolio-item/kraiza-one",
+      "/portfolio-item/honigman",
+      "/portfolio-item/organic-market",
+      "/portfolio-item/tnt-ashdod",
+      "/portfolio-item/hovav-a",
+      "/portfolio-item/ramala-court",
+      "/portfolio-item/panda",
+      "/portfolio-item/or-rabin",
+      "/portfolio-item/julies",
+      "/portfolio-item/golf",
+      "/portfolio-item/renuar-logistics",
+      "/portfolio-item/amin-toyota",
+      "/portfolio-item/carmielb",
+      "/portfolio-item/ziv",
+      "/portfolio-item/showe",
+      "/portfolio-item/bialiq",
+      "/portfolio-item/ekron",
+      "/portfolio-item/natanya",
+      "/portfolio-item/dagan",
+      "/portfolio-item/yavne",
+      "/portfolio-item/levontin",
+      "/portfolio-item/tambour-ako",
+      "/portfolio-item/green-city",
+      "/portfolio-item/game-on",
+      "/portfolio-item/hod-assaf-metal",
+      "/portfolio-item/mserver",
+      "/team-member",
+      "/team-member/guy",
+      "/team-member/arik",
+      "/team-member/lior",
+      "/team-member/סתיו-ציטרון",
+      "/team-member/דרור-כהן",
+      "/team-member/עדי-גדבאן",
+      "/team-member/שש-לביא",
+      "/team-member/לילך-מור-לזר",
+      "/team-member/אורטל-קפילוטו",
+      "/team-member/charlie",
+      "/team-member/רחל-תורגמן",
+      "/team-member/קובי-משה",
+      "/team-member/ronen",
+      "/team-member/nir",
+      "/team-member/סימונה-ירון",
+      "/team-member/שי-ירון",
+      "/team-member/dudu",
+      "/category/air-qulity",
+      "/category/events",
+      "/category/hvac-tips",
+      "/category/residential",
+      "/category/commercial",
+      "/category/industrial-hvac",
+      "/category/air-qulity/fliters",
+      "/category/air-qulity/blowers",
+      "/category/air-qulity/release"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/sh100.co.il/mobile_fold.png",
+    "mobileFull": "emergency/sh100.co.il/mobile_full.png",
+    "desktopFold": "emergency/sh100.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 14228
+}

@@ -1,0 +1,316 @@
+{
+  "target": {
+    "placeId": "ChIJaelghY5LHRURgmAlXOgTuKA",
+    "businessName": "מרכז הרכב הנייד-שירות חשמלאי רכב נייד",
+    "category": "emergency",
+    "subNiche": "electricians",
+    "searchQuery": "חשמלאי בתל אביב",
+    "websiteUri": "https://www.car-vip.co.il/",
+    "normalizedDomain": "car-vip.co.il",
+    "rating": 4.8,
+    "userRatingCount": 371,
+    "formattedAddress": "דיזנגוף 134, תל אביב-יפו, 6346104",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://carvip.co.il/",
+  "scrapedAt": "2026-12-01T13:23:52.962Z",
+  "scrapeDurationMs": 8181,
+  "seo": {
+    "title": "מרכז הרכב הנייד - הפתרון המושלם לרכב שלך | 050-5248722",
+    "metaDescription": "מרכז הרכב הנייד הוקם בשנת 1995 על ידי יריב כהן, חשמלאי רכב המחזיק בוותק של 30 בתחום. הרכב הנייד מציע שירות ייחודי של ניידת חשמל לרכב שתגיע עד",
+    "h1": {
+      "text": "ברוכים הבאים למרכז הרכב הנייד",
+      "fontSizePx": 33.6
+    },
+    "h1Count": 1,
+    "h2Texts": [],
+    "h3Texts": [
+      "מרכז הרכב הנייד הוקם בשנת 1995 על ידי יריב כהן, חשמלאי רכב המחזיק בוותק של שלושים שנים בתחום. מרכז הרכב הנייד מציע שירות ייחודי של ניידת חשמל לרכב שתגיע עד אליכם (הראשון בארץ) – לבית או למקום בו רכבכם הושבת. מרכז הרכב הנייד יבצעו את כל הפעולות הדרושות להשבת פעילותו המלאה של הרכב, וזאת תוך זמן קצר ועל הצד הטוב ביותר."
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebSite",
+      "ImageObject",
+      "WebPage"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "ברוכים הבאים למרכז הרכב הנייד",
+      "topOffsetPx": 159,
+      "heightPx": 2312
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 2470,
+      "heightPx": 604
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "Call Now Button",
+      "href": "tel:0505248722",
+      "backgroundColor": "#009900",
+      "textColor": "#225e9b",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "Call Now Button",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:0505248722",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0505248722",
+      "089300472"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "WordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 1,
+    "totalImageCount": 3,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#009900",
+    "headingFontFamilies": [
+      "Arial"
+    ],
+    "bodyFontFamilies": [
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "צור קשר",
+        "href": "https://carvip.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "לקוחות ממליצים",
+        "href": "https://carvip.co.il/%d7%9c%d7%a7%d7%95%d7%97%d7%95%d7%aa-%d7%9e%d7%9e%d7%9c%d7%99%d7%a6%d7%99%d7%9d/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "גלריית תמונות",
+        "href": "https://carvip.co.il/%d7%92%d7%9c%d7%a8%d7%99%d7%aa-%d7%aa%d7%9e%d7%95%d7%a0%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "שאלות ותשובות",
+        "href": "https://carvip.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%95%d7%91%d7%95%d7%aa/",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "סטרטר לרכב – מתנע",
+        "href": "https://carvip.co.il/%d7%a1%d7%98%d7%a8%d7%98%d7%a8-%d7%9c%d7%a8%d7%9b%d7%91%d7%9e%d7%aa%d7%a0%d7%a2/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניתוק קודן לרכב | תיקון והחלפה 6\\24",
+        "href": "https://carvip.co.il/#m1",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת קוד בקודנית לרכב",
+        "href": "https://carvip.co.il/%d7%a7%d7%95%d7%93%d7%9f-%d7%9c%d7%a8%d7%9b%d7%91/%d7%a9%d7%99%d7%a0%d7%95%d7%99-%d7%a7%d7%95%d7%93-%d7%91%d7%a8%d7%9b%d7%91-%d7%a7%d7%95%d7%93%d7%a0%d7%99%d7%aa-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניתוק קודן לרכב",
+        "href": "https://carvip.co.il/%d7%a0%d7%99%d7%aa%d7%95%d7%a7-%d7%a7%d7%95%d7%93%d7%9f-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב",
+        "href": "https://carvip.co.il/#m2",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמל לרכב",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%a0%d7%99%d7%99%d7%93-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב נייד",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%a0%d7%99%d7%99%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב בתל אביב",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב בנס ציונה רחובות והסביבה",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%a0%d7%a1-%d7%a6%d7%99%d7%95%d7%a0%d7%94-%d7%a8%d7%97%d7%95%d7%91%d7%95%d7%aa-%d7%95%d7%94%d7%a1%d7%91%d7%99%d7%91%d7%94-050-5248722/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב בפתח תקווה",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%a4%d7%aa%d7%97-%d7%aa%d7%a7%d7%95%d7%95%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב ברמת גן",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%a8%d7%9e%d7%aa-%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב בגבעתיים",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%92%d7%91%d7%a2%d7%aa%d7%99%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב בבת ים",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%91%d7%aa-%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב בחולון",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%97%d7%95%d7%9c%d7%95%d7%9f-050-5248722-%d7%9e%d7%a8%d7%9b%d7%96-%d7%94%d7%a8%d7%9b%d7%91-%d7%94%d7%a0%d7%99%d7%99%d7%93/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב באילת",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%91%d7%90%d7%99%d7%9c%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מצבר לרכב עד הבית | car-vip 24\\6",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91/%d7%9e%d7%a6%d7%91%d7%a8-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוסך נייד",
+        "href": "https://carvip.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "חילוץ רכב",
+        "href": "https://carvip.co.il/%d7%97%d7%99%d7%9c%d7%95%d7%a5-%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "https://carvip.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "דף הבית",
+        "href": "https://carvip.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעולן לרכב",
+        "href": "https://carvip.co.il/%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "האזעקה ברכב",
+        "href": "https://carvip.co.il/%d7%94%d7%90%d7%96%d7%a2%d7%a7%d7%94-%d7%91%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב נייד-המלצה",
+        "href": "https://carvip.co.il/775-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "חשמלאי רכב , הקודן ברכב ננעל ? | יש לנו את הפיתרון בשבילך | 050-5248722",
+        "href": "https://carvip.co.il/%d7%97%d7%a9%d7%9e%d7%9c%d7%90%d7%99-%d7%a8%d7%9b%d7%91-%d7%94%d7%a7%d7%95%d7%93%d7%9f-%d7%91%d7%a8%d7%9b%d7%91-%d7%a0%d7%a0%d7%a2%d7%9c-%d7%99%d7%a9-%d7%9c%d7%a0%d7%95-%d7%90%d7%aa-%d7%94%d7%a4/",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס קודן לרכב",
+        "href": "https://carvip.co.il/%d7%90%d7%99%d7%a4%d7%95%d7%a1-%d7%a7%d7%95%d7%93%d7%9f-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "מרכז הרכב הנייד |תהלוכת ל\"ג בעומר | בית חב\"ד נס ציונה",
+        "href": "https://carvip.co.il/%d7%9e%d7%a8%d7%9b%d7%96-%d7%94%d7%a8%d7%9b%d7%91-%d7%94%d7%a0%d7%99%d7%99%d7%93-%d7%aa%d7%94%d7%9c%d7%95%d7%9b%d7%aa-%d7%9c%d7%92-%d7%91%d7%a2%d7%95%d7%9e%d7%a8-%d7%91%d7%99%d7%aa-%d7%97%d7%91/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "צור קשר",
+      "המלצות",
+      "שאלות נפוצות",
+      "שירותים",
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 25,
+    "slugs": [
+      "/",
+      "/קודן-לרכב",
+      "/חשמלאי-רכב-בנס-ציונה-רחובות-והסביבה",
+      "/חשמלאי-רכב/חשמלאי-רכב-בתל-אביב",
+      "/טסט-לרכב-עד-הבית",
+      "/לקוחות-ממליצים",
+      "/האזעקה-ברכב",
+      "/חשמלאי-רכב/חשמלאי-רכב-נייד",
+      "/אודות",
+      "/סטרטר-לרכבמתנע",
+      "/חשמלאי-רכב",
+      "/שירותים",
+      "/מיגון-לרכב-מרכז-הרכב-הנייד",
+      "/קודן-לרכב/שינוי-קוד-ברכב-קודנית-לרכב",
+      "/מרכז-הרכב-הנייד-תהלוכת-לג-בעומר-בית-חב",
+      "/אזעקות-לרכב",
+      "/375-2",
+      "/379-2",
+      "/חשמלאי-רכב/מצבר-לרכב",
+      "/371-2",
+      "/צור-קשר",
+      "/גלרית-תמונות",
+      "/שאלות-ותשובות",
+      "/jpg",
+      "/סרטונים"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/car-vip.co.il/mobile_fold.png",
+    "mobileFull": "emergency/car-vip.co.il/mobile_full.png",
+    "desktopFold": "emergency/car-vip.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 3074
+}

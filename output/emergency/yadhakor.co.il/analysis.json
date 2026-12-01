@@ -1,0 +1,457 @@
+{
+  "target": {
+    "placeId": "ChIJ691AvJ5LHRUReGgRwQdKTvY",
+    "businessName": "יד הקור טכנאי מזגנים מוסמך",
+    "category": "emergency",
+    "subNiche": "ac-technicians",
+    "searchQuery": "טכנאי מזגנים בתל אביב",
+    "websiteUri": "https://www.yadhakor.co.il/",
+    "normalizedDomain": "yadhakor.co.il",
+    "rating": 4.9,
+    "userRatingCount": 174,
+    "formattedAddress": "מאירבר 12, דירה1, תל אביב-יפו, 6683369",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.yadhakor.co.il/",
+  "scrapedAt": "2026-12-01T13:23:44.774Z",
+  "scrapeDurationMs": 13881,
+  "seo": {
+    "title": "טכנאי מזגנים מורשה דוד חיימוב - שירות מהיר אמין מכל ה-❤️",
+    "metaDescription": "מחפשים טכנאי מזגנים? הכירו את יד הקור בהנהלת דוד חיימוב תיקון והתקנת מזגנים מורשים של כל החברות הגדולות טורנדו אלקטרה תדיראן ופימלי.",
+    "h1": {
+      "text": "יד הקור תיקון והתקנת מזגנים במרכז",
+      "fontSizePx": 38
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "דוד חיימוב טכנאי מזגנים מורשה",
+      "ציון 4.9 מהלקוחות שהמליצו עלינו בגוגל",
+      "קצת על העשייה שלנו"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "יד הקור תיקון והתקנת מזגנים במרכז",
+      "topOffsetPx": 72,
+      "heightPx": 432
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 504,
+      "heightPx": 530
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 1034,
+      "heightPx": 130
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "דוד חיימוב טכנאי מזגנים מורשה",
+      "topOffsetPx": 1164,
+      "heightPx": 3607
+    },
+    {
+      "sectionType": "About",
+      "headingText": "ציון 4.9 מהלקוחות שהמליצו עלינו בגוגל",
+      "topOffsetPx": 4771,
+      "heightPx": 1199
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 5970,
+      "heightPx": 403
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 6412,
+      "heightPx": 416
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 6828,
+      "heightPx": 590
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 7418,
+      "heightPx": 964
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "דברו איתי",
+      "href": null,
+      "backgroundColor": "#feac00",
+      "textColor": "#010039",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חייגו אלי: 054-7360560",
+      "href": "tel:%20054-7360560",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Phone",
+      "href": "tel:054-7360560",
+      "backgroundColor": "#ffffff",
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972547360560&text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20...#",
+      "backgroundColor": "#ffffff",
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Youtube",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "וואטצאפ",
+      "href": "https://api.whatsapp.com/send?phone=972547360560&text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A0%D7%99%20%20%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20...#",
+      "backgroundColor": null,
+      "textColor": "#13aff0",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "דילוג לתוכן",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.yadhakor.co.il/#content",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0547360560"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972547360560&text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20...#",
+      "https://api.whatsapp.com/send?phone=972547360560&text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A0%D7%99%20%20%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20...#"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 9,
+    "totalImageCount": 16,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "checkbox",
+          "text",
+          "tel",
+          "text"
+        ],
+        "placeholders": [
+          "אני מאשר/ת כי מסרתי את הפרטים מרצוני החופשי ומסכים/ה לשימוש בהם ליצירת קשר, וכי השימוש במידע נעשה לפי מדיניות הפרטיות של האתר",
+          "שם מלא:",
+          "טלפון:",
+          "עיר:"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      },
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "checkbox",
+          "text",
+          "tel",
+          "email"
+        ],
+        "placeholders": [
+          "אני מאשר/ת כי מסרתי את הפרטים מרצוני החופשי ומסכים/ה לשימוש בהם ליצירת קשר, וכי השימוש במידע נעשה לפי מדיניות הפרטיות של האתר",
+          "שם מלא:",
+          "שם מלא:",
+          "אימייל"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#000000",
+    "cardSurfaceColor": "#e0e0e0",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#ffffff",
+    "headingFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans",
+      "Open Sans Hebrew",
+      "system-ui"
+    ],
+    "fontFamilies": [
+      "Open Sans Hebrew",
+      "Open Sans",
+      "system-ui"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דילוג לתוכן",
+        "href": "https://www.yadhakor.co.il/#content",
+        "pageCategory": null
+      },
+      {
+        "text": "קבלו הצעת מחיר",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "054-7360560",
+        "href": "https://www.yadhakor.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים",
+        "href": "https://www.yadhakor.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בתל אביב",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%98%d7%9b%d7%a0%d7%90%d7%99-%d7%9e%d7%96%d7%92%d7%a0%d7%99%d7%9d-%d7%91%d7%a4%d7%a8%d7%99%d7%a1%d7%94-%d7%90%d7%a8%d7%a6%d7%99%d7%aa/%d7%98%d7%9b%d7%a0%d7%90%d7%99-%d7%9e%d7%96%d7%92%d7%a0%d7%99%d7%9d-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי פילטר מזגן",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a4%d7%99%d7%9c%d7%98%d7%a8-%d7%9e%d7%96%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "המזגן לא מקרר",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%94%d7%9e%d7%96%d7%92%d7%9f-%d7%9c%d7%90-%d7%9e%d7%a7%d7%a8%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "המזגן לא מחמם",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%94%d7%9e%d7%96%d7%92%d7%9f-%d7%9c%d7%90-%d7%9e%d7%97%d7%9e%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מילוי גז למזגן",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%9e%d7%99%d7%9c%d7%95%d7%99-%d7%92%d7%96-%d7%9c%d7%9e%d7%96%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "דליפת גז",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%93%d7%9c%d7%99%d7%a4%d7%aa-%d7%92%d7%96/",
+        "pageCategory": null
+      },
+      {
+        "text": "תמונות מעבודות תיקון",
+        "href": "https://www.yadhakor.co.il/%d7%aa%d7%9e%d7%95%d7%a0%d7%95%d7%aa-%d7%9e%d7%a2%d7%91%d7%95%d7%93%d7%95%d7%aa-%d7%aa%d7%99%d7%a7%d7%95%d7%9f/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "להפוך כל מזגן לחכם WIFI",
+        "href": "https://www.yadhakor.co.il/%d7%9c%d7%94%d7%a4%d7%95%d7%9a-%d7%9b%d7%9c-%d7%9e%d7%96%d7%92%d7%9f-%d7%9c%d7%97%d7%9b%d7%9d-wifi/",
+        "pageCategory": null
+      },
+      {
+        "text": "קצת עלינו",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%a7%d7%a6%d7%aa-%d7%a2%d7%9c%d7%99%d7%a0%d7%95/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "התקנת מזגן",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%9e%d7%96%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מזגן VRF",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%94%d7%aa%d7%a7%d7%a0%d7%aa-%d7%9e%d7%96%d7%92%d7%9f-vrf/",
+        "pageCategory": null
+      },
+      {
+        "text": "מתקין מזגנים",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%9e%d7%aa%d7%a7%d7%99%d7%9f-%d7%9e%d7%96%d7%92%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי בפריסה ארצית",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%98%d7%9b%d7%a0%d7%90%d7%99-%d7%9e%d7%96%d7%92%d7%a0%d7%99%d7%9d-%d7%91%d7%a4%d7%a8%d7%99%d7%a1%d7%94-%d7%90%d7%a8%d7%a6%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "בלוג",
+        "href": "https://www.yadhakor.co.il/%d7%91%d7%9c%d7%95%d7%92/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.yadhakor.co.il/%d7%93%d7%a3-%d7%94%d7%91%d7%99%d7%aa/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "תקנון שירות ומכירה",
+        "href": "https://www.yadhakor.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f-%d7%a9%d7%99%d7%a8%d7%95%d7%aa-%d7%95%d7%9e%d7%9b%d7%99%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://www.yadhakor.co.il/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מדיניות הפרטיות",
+        "href": "https://www.yadhakor.co.il/privacy-policy/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "מחירון",
+      "גלריה",
+      "אודות",
+      "בלוג",
+      "צור קשר",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 74,
+    "slugs": [
+      "/איך-אפשר-לצנן-את-חדר-השינה",
+      "/יתרונות-של-מזגן-vrf",
+      "/מזגן-מרעיש-בבית",
+      "/מזגן-מפסיק-לעבוד-אחרי-כמה-דקות",
+      "/מזגן-מקצר-מקפיץ-פחת",
+      "/מזגן-מטפטף-אחרי-כיבוי",
+      "/מזגן-מרעיש-יחידה-חיצונית",
+      "/מזגן-מטפטף-יחידה-חיצונית",
+      "/מהן-הסיבות-לכך-שהמזגן-מקצר",
+      "/מזגן-נוזל-בתוך-הבית",
+      "/מזגן-לא-מוציא-אוויר",
+      "/מזגן-לא-נדלק",
+      "/מזגן-לא-נדלק-אחרי-הפסקת-חשמל",
+      "/מזגן-לא-נדלק-עם-שעון-שבת",
+      "/",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בהוד-השרון",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בירושלים",
+      "/דף-הבית/דליפת-גז",
+      "/דף-הבית/התקנת-מזגן/התקנת-מזגן-מחיר",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-ברחובות",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בראשון-לציון",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-ברמת-גן",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-במרכז",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בגבעתיים",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-הרצליה",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בחולון",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית",
+      "/דף-הבית/מתקין-מזגנים/מתקין-מזגנים-מורשה-פמלי",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-במודיעין",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בפתח-תקווה",
+      "/דף-הבית/מתקין-מזגנים/מתקין-מזגנים-מורשה-תדיראן",
+      "/דף-הבית/קצת-עלינו/תקנון-יד-הקור",
+      "/דף-הבית/המזגן-לא-מקרר",
+      "/שלט-מזגן-מילון-מונחים",
+      "/דף-הבית/המזגן-לא-מחמם",
+      "/דף-הבית/ניקוי-פילטר-מזגן",
+      "/דף-הבית/שימוש-חסכוני-במזגן-בקיץ",
+      "/דף-הבית/התקנת-מזגן/מזגן-כולל-התקנה",
+      "/דף-הבית/מתקין-מזגנים/מתקין-מזגנים-מורשה-אלקטרה",
+      "/דף-הבית/מתקין-מזגנים/מתקין-מזגנים-מורשה-טורנדו",
+      "/דף-הבית/טכנאי-מזגנים-אלקטרה",
+      "/דף-הבית/טכנאי-מזגנים-טורנדו",
+      "/דף-הבית/המזגן-נתקע-על-מצב-השהיה",
+      "/דף-הבית/בדיקת-שלט-למזגן",
+      "/דף-הבית/טיפים-לחסכון-במזגן-בחורף",
+      "/דף-הבית/טכנאי-מזגנים-תדיראן",
+      "/דף-הבית/טכנאי-מזגנים-פמילי",
+      "/דף-הבית/טכנאי-מזגנים-lg",
+      "/דף-הבית/טכנאי-מזגני-אינוורטר",
+      "/דף-הבית/מזגן-מרעיש",
+      "/דף-הבית/מילוי-גז-למזגן",
+      "/דף-הבית/מתקין-מזגנים",
+      "/מזגן-מיני-מרכזי-או-בכל-חדר-מה-יותר-עדיף",
+      "/דף-הבית/התקנת-מזגן/התקנת-מזגן-עילי",
+      "/להפוך-כל-מזגן-לחכם-wifi",
+      "/טיפים-ומאמרים",
+      "/דף-הבית/קצת-עלינו",
+      "/תמונות-מעבודות-תיקון",
+      "/דף-הבית/התקנת-מזגן",
+      "/דף-הבית/התקנת-מזגן/התקנת-מזגן-מיני-מרכזי",
+      "/דף-הבית",
+      "/my-account",
+      "/shop",
+      "/תקנון-שירות-ומכירה",
+      "/cart",
+      "/checkout",
+      "/דף-הבית/התקנת-מזגן/מחירון-התקנת-מזגנים",
+      "/דף-הבית/צור-קשר",
+      "/המלצות",
+      "/דף-הבית/טכנאי-מזגנים-בפריסה-ארצית/טכנאי-מזגנים-בתל-אביב",
+      "/הצהרת-נגישות",
+      "/בלוג",
+      "/דף-הבית/התקנת-מזגן-vrf",
+      "/uncategorized"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/yadhakor.co.il/mobile_fold.png",
+    "mobileFull": "emergency/yadhakor.co.il/mobile_full.png",
+    "desktopFold": "emergency/yadhakor.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 8383
+}

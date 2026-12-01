@@ -1,0 +1,149 @@
+{
+  "target": {
+    "placeId": "ChIJ_657lf9LHRUREv23qK9WAV0",
+    "businessName": "ג׳נטלמנס מספרת גברים - Gentleman's Barber Shop",
+    "category": "appointments",
+    "subNiche": "barbers",
+    "searchQuery": "מספרת גברים בתל אביב",
+    "websiteUri": "https://calmark.co.il/p/NFouD?source=maps",
+    "normalizedDomain": "calmark.co.il",
+    "rating": 4.9,
+    "userRatingCount": 756,
+    "formattedAddress": "דיזנגוף 237, תל אביב-יפו, 63116",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://calmark.co.il/p/NFouD?source=maps",
+  "scrapedAt": "2026-12-01T13:24:33.837Z",
+  "scrapeDurationMs": 6826,
+  "seo": {
+    "title": "Calmark - מספרת ג׳נטלמנס",
+    "metaDescription": "קבעו תור למספרת ג׳נטלמנס דרך קלמארק! בכתובת דיזנגוף 237, תל אביב. עם שירותי תספורת וזקן - Haircut & Beard, תספורת וזקן קצר-haircut and Short beard ועוד.",
+    "h1": {
+      "text": "מספרת ג׳נטלמנס",
+      "fontSizePx": 22
+    },
+    "h1Count": 7,
+    "h2Texts": [
+      "דיזנגוף 237, תל אביב"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness"
+    ],
+    "htmlLang": null,
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 250
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "מספרת ג׳נטלמנס",
+      "topOffsetPx": 250,
+      "heightPx": 188
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 458,
+      "heightPx": 150
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "בחירת שירותים",
+      "topOffsetPx": 679,
+      "heightPx": 532
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 1283,
+      "heightPx": 683
+    }
+  ],
+  "callsToAction": [],
+  "floatingElements": [
+    {
+      "description": "a",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://accessibility-widget.pages.dev/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 8,
+    "totalImageCount": 10,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 1,
+        "fieldTypes": [
+          "select"
+        ],
+        "placeholders": [],
+        "isLeadForm": false,
+        "isAboveTheFold": true
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f6f6f6",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "NotoSansHebrew"
+    ],
+    "bodyFontFamilies": [
+      "NotoSansHebrew"
+    ],
+    "fontFamilies": [
+      "NotoSansHebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "appointments/calmark.co.il/mobile_fold.png",
+    "mobileFull": "appointments/calmark.co.il/mobile_full.png",
+    "desktopFold": "appointments/calmark.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 844
+}

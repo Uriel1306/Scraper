@@ -1,0 +1,543 @@
+{
+  "target": {
+    "placeId": "ChIJkbRfc7W0AhURRMhh9-rayRM",
+    "businessName": "גבי מנעולים",
+    "category": "emergency",
+    "subNiche": "locksmiths",
+    "searchQuery": "מנעולן בתל אביב",
+    "websiteUri": "http://www.car-keys.org/",
+    "normalizedDomain": "car-keys.org",
+    "rating": 4.9,
+    "userRatingCount": 280,
+    "formattedAddress": "הפלד 6, חולון",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://car-keys.org/",
+  "scrapedAt": "2026-12-01T13:23:39.255Z",
+  "scrapeDurationMs": 11949,
+  "seo": {
+    "title": "שכפול מפתח לרכב - גבי מנעולים שכפול מפתחות ושלטים לרכבים",
+    "metaDescription": "שכפול מפתח לרכב במחיר הטוב ביותר מנעולן מקצועי באישור משטרה, שכפול מפתחות לרכב חסכו בפערי התיווך, שכפול שלטים ומפתחות לכולם.",
+    "h1": {
+      "text": "שכפול מפתח לרכב",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [],
+    "h3Texts": [
+      "יצירת מפתחות ושלטים בתוך דקות"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "שכפול מפתח לרכב",
+      "topOffsetPx": 78,
+      "heightPx": 534
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "יצירת מפתחות ושלטים בתוך דקות",
+      "topOffsetPx": 612,
+      "heightPx": 11733
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "לחצו עלי למעבר לטופס יצירת קשר",
+      "href": "https://car-keys.org/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Call Now Button",
+      "href": "tel:052-2644472",
+      "backgroundColor": "#009900",
+      "textColor": "#e02b20",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "Call Now Button",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:052-2644472",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0522644472"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "WordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 40,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#666666",
+    "primaryCtaBackgroundColor": "#009900",
+    "headingFontFamilies": [
+      "Alef Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "Alef Hebrew"
+    ],
+    "fontFamilies": [
+      "Alef Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח לרכב",
+        "href": "https://car-keys.org/",
+        "pageCategory": null
+      },
+      {
+        "text": "חדשות",
+        "href": "https://car-keys.org/%d7%97%d7%93%d7%a9%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוגי הרכבים",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתחות א-ה",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח אאודי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%90%d7%90%d7%95%d7%93%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח אופל",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%90%d7%95%d7%a4%d7%9c/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח אינפיניטי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%90%d7%99%d7%a0%d7%a4%d7%99%d7%a0%d7%99%d7%98%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח איסוזו",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%90%d7%99%d7%a1%d7%95%d7%96%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח אלפא",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%90%d7%9c%d7%a4%d7%90/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח ביואיק",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%91%d7%99%d7%95%d7%90%d7%99%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח במוו",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%91%d7%9e%d7%95%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח גיפ",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%92%d7%99%d7%a4/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח גלי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%92%d7%9c%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח דודג",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%93%d7%95%d7%93%d7%92/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח הונדה",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%94%d7%95%d7%a0%d7%93%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתחות ו-ל",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח וולוו",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%95%d7%95%d7%9c%d7%95%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח טויוטה",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח יונדאי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%99%d7%95%d7%a0%d7%93%d7%90%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח למבורגיני",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%9e%d7%91%d7%95%d7%a8%d7%92%d7%99%d7%a0%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח לנד רובר",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a0%d7%93-%d7%a8%d7%95%d7%91%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח לקסוס",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a7%d7%a1%d7%95%d7%a1/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתחות מ-ס",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח מאזדה",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9e%d7%90%d7%96%d7%93%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח מוסטנג",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9e%d7%95%d7%a1%d7%98%d7%a0%d7%92/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח מזראטי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9e%d7%96%d7%a8%d7%90%d7%98%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח מיני קופר",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9e%d7%99%d7%a0%d7%99-%d7%a7%d7%95%d7%a4%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח מיצובישי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9e%d7%99%d7%a6%d7%95%d7%91%d7%99%d7%a9%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח מרצדס",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9e%d7%a8%d7%a6%d7%93%d7%a1/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח ניסאן",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a0%d7%99%d7%a1%d7%90%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח סובארו",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a1%d7%95%d7%91%d7%90%d7%a8%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח סיאט",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a1%d7%99%d7%90%d7%98/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח סוזוקי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a1%d7%95%d7%96%d7%95%d7%a7%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח סקודה",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a1%d7%a7%d7%95%d7%93%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתחות פ-ת",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח פגו",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%92%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח פולקסווגן",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%95%d7%9c%d7%a7%d7%a1%d7%95%d7%95%d7%92%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח פורש",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%95%d7%a8%d7%a9/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח פיאט",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%99%d7%90%d7%98/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח פרארי",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%a8%d7%90%d7%a8%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח קאדילק",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a7%d7%90%d7%93%d7%99%d7%9c%d7%a7/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח קיה",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a7%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח קרייזלר",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a7%d7%a8%d7%99%d7%99%d7%96%d7%9c%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח רנו",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a8%d7%a0%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח שברולט",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%a9%d7%91%d7%a8%d7%95%d7%9c%d7%98/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתחות לטרקטורונים",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97%d7%95%d7%aa-%d7%9c%d7%98%d7%a8%d7%a7%d7%98%d7%95%d7%a8%d7%95%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שרותי מנעולן",
+        "href": "https://car-keys.org/#",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתח שעון לרכב",
+        "href": "https://car-keys.org/%d7%9e%d7%a4%d7%aa%d7%97-%d7%a9%d7%a2%d7%95%d7%9f-%d7%9c%d7%a8%d7%9b%d7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח לרכב בבת ים",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a8%d7%9b%d7%91-%d7%91%d7%91%d7%aa-%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח בחולון",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%91%d7%97%d7%95%d7%9c%d7%95%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתח לאופנוע ים",
+        "href": "https://car-keys.org/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%90%d7%95%d7%a4%d7%a0%d7%95%d7%a2-%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "המלצות לקוחות",
+        "href": "https://car-keys.org/%d7%94%d7%9e%d7%9c%d7%a6%d7%95%d7%aa-%d7%9c%d7%a7%d7%95%d7%97%d7%95%d7%aa/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://car-keys.org/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://car-keys.org/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "תקנון שימוש",
+        "href": "https://car-keys.org/terms-of-use/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות פרטיות ושימוש בקוקיות",
+        "href": "https://car-keys.org/privacy-policy/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "המלצות",
+      "צור קשר",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 60,
+    "slugs": [
+      "/פורד-מוסטנג-החדשה-יצירת-מפתח-נוסף",
+      "/למבורגיני-בשני-מיליון-שקל-אצלנו",
+      "/סתם-3",
+      "/סתם-2",
+      "/סתם-1",
+      "/",
+      "/שכפול-מפתח-אלפא",
+      "/שכפול-מפתח-ביואיק",
+      "/מפתח-שעון-לרכב",
+      "/שכפול-מפתח-בחולון",
+      "/שכפול-מפתח-פרארי",
+      "/שכפול-מפתח-קאדילק",
+      "/שכפול-מפתח-סקודה",
+      "/שכפול-מפתח-מזראטי",
+      "/שכפול-מפתח-מיצובישי",
+      "/שכפול-מפתח-ניסאן",
+      "/שכפול-מפתח-למבורגיני",
+      "/שכפול-מפתח-לקסוס",
+      "/שכפול-מפתח-מאזדה",
+      "/שכפול-מפתח-גיפ",
+      "/שכפול-מפתח-דודג",
+      "/שכפול-מפתח-וולוו",
+      "/שכפול-מפתח-אופל",
+      "/שכפול-מפתח-אינפיניטי",
+      "/שכפול-מפתח-איסוזו",
+      "/שכפול-מפתח-קרייזלר",
+      "/שכפול-מפתח-רנו",
+      "/שכפול-מפתח-פיאט",
+      "/שכפול-מפתח-מרצדס",
+      "/שכפול-מפתח-יונדאי",
+      "/שכפול-מפתח-טויוטה",
+      "/שכפול-מפתח-סובארו",
+      "/שכפול-מפתח-סיאט",
+      "/שכפול-מפתח-אאודי",
+      "/שכפול-מפתח-סוזוקי",
+      "/שכפול-מפתח-mg",
+      "/שכפול-מפתח-במוו",
+      "/שכפול-מפתח-פורש",
+      "/הצהרת-נגישות",
+      "/שכפול-מפתח-לנד-רובר",
+      "/שכפול-מפתח-גלי",
+      "/שכפול-מפתח-שברולט",
+      "/שכפול-מפתח-פגו",
+      "/שכפול-מפתח-פולקסווגן",
+      "/שכפול-מפתחות-לטרקטורונים",
+      "/שכפול-מפתח-לאופנוע-ים",
+      "/שכפול-מפתח-מוסטנג",
+      "/שכפול-מפתח-הונדה",
+      "/המלצות-לקוחות",
+      "/שכפול-מפתח-לרכב-בבת-ים",
+      "/שכפול-מפתח-קיה",
+      "/learning-car-locksmithing",
+      "/שכפול-מפתח-מיני-קופר",
+      "/צור-קשר",
+      "/terms-of-use",
+      "/privacy-policy",
+      "/tag/יצירת-מפתח-ללא-מפתח-ללמבורגיני",
+      "/tag/יצירת-מפתח-לרכב-פורד-מוסטנג-חדשה",
+      "/tag/למבורגיני-בשני-מיליון-שקל-אצלנו",
+      "/author/fich6sv9tb"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/car-keys.org/mobile_fold.png",
+    "mobileFull": "emergency/car-keys.org/mobile_full.png",
+    "desktopFold": "emergency/car-keys.org/desktop_fold.png"
+  },
+  "pageHeightPx": 15091
+}

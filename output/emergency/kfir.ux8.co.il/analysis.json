@@ -1,0 +1,243 @@
+{
+  "target": {
+    "placeId": "ChIJ-TyGbNJYFCwRu2szD5xfAeE",
+    "businessName": "כפיר ברכה חשמלאי מוסמך בתל אביב",
+    "category": "emergency",
+    "subNiche": "electricians",
+    "searchQuery": "חשמלאי בתל אביב",
+    "websiteUri": "http://kfir.ux8.co.il/",
+    "normalizedDomain": "kfir.ux8.co.il",
+    "rating": 5,
+    "userRatingCount": 45,
+    "formattedAddress": "הרב יצחק ידידיה פרנקל 19, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://kfir.ux8.co.il/",
+  "scrapedAt": "2026-12-01T13:24:02.201Z",
+  "scrapeDurationMs": 9219,
+  "seo": {
+    "title": "כפיר ברכה",
+    "metaDescription": null,
+    "h1": {
+      "text": "כפיר ברכה",
+      "fontSizePx": 23.4
+    },
+    "h1Count": 2,
+    "h2Texts": [
+      "המלצות מאנשים שעבדתי אצלם",
+      "השירותים שאני מספק",
+      "מה מקבלים בפועל",
+      "חשמלאי מוסמך, לא נחשמלאי",
+      "רוצים לדעת לפני שמתקשרים",
+      "נהניתם מהשירות שלנו?",
+      "שתפו את החוויה שלכם"
+    ],
+    "h3Texts": [
+      "תיקון תקלות וקצרים",
+      "שדרוג לוח חשמל",
+      "תאורה, שקעים ומתגים",
+      "עמדת טעינה לרכב חשמלי ומאווררים",
+      "מוסמך ומבוטח",
+      "אזור תל אביב",
+      "עבודה נקייה",
+      "יש תקלה? בואו נסדר את זה."
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "כפיר ברכה",
+      "topOffsetPx": 0,
+      "heightPx": 685
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "המלצות מאנשים שעבדתי אצלם",
+      "topOffsetPx": 685,
+      "heightPx": 1236
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שאני מספק",
+      "topOffsetPx": 1921,
+      "heightPx": 1365
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "מה מקבלים בפועל",
+      "topOffsetPx": 3286,
+      "heightPx": 994
+    },
+    {
+      "sectionType": "About",
+      "headingText": "חשמלאי מוסמך, לא נחשמלאי",
+      "topOffsetPx": 4280,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "רוצים לדעת לפני שמתקשרים",
+      "topOffsetPx": 5124,
+      "heightPx": 1276
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 6400,
+      "heightPx": 116
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "חייגו עכשיו 055-507-8177",
+      "href": "tel:+972555078177",
+      "backgroundColor": "#fcb720",
+      "textColor": "#141414",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שלחו וואטסאפ",
+      "href": "https://wa.me/972522227667",
+      "backgroundColor": "#12a04a",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "דברו איתנו",
+      "href": "https://kfir.ux8.co.il/#contact",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "כתבו לנו ביקורת בגוגל",
+      "href": "https://kfir.ux8.co.il/review",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שליחת וואטסאפ",
+      "href": "https://wa.me/972522227667",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חיוג טלפוני",
+      "href": "tel:+972555078177",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "חייגו עכשיו 055-507-8177",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:+972555078177",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    },
+    {
+      "description": "שליחת וואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972522227667",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    },
+    {
+      "description": "div#NagishLiBar",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "http://www.nagish.li/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0555078177"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972522227667"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "NagishLi"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 31,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#555555",
+    "primaryCtaBackgroundColor": "#fcb720",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 7,
+    "slugs": [
+      "/hello-world",
+      "/sample-page",
+      "/",
+      "/accessibility-statement",
+      "/terms-and-privacy-policy",
+      "/category/uncategorized",
+      "/author/kfirbracha86_pwcozvxl"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/kfir.ux8.co.il/mobile_fold.png",
+    "mobileFull": "emergency/kfir.ux8.co.il/mobile_full.png",
+    "desktopFold": "emergency/kfir.ux8.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 6630
+}

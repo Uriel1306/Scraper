@@ -1,0 +1,780 @@
+{
+  "target": {
+    "placeId": "ChIJcQ913ShKHRURpFxHMncB7wE",
+    "businessName": "שיר נקש",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בתל אביב",
+    "websiteUri": "https://www.shirnakache.com/",
+    "normalizedDomain": "shirnakache.com",
+    "rating": 4.6,
+    "userRatingCount": 364,
+    "formattedAddress": "רח’ מנחם בגין 7, רמת גן",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.shirnakache.com/",
+  "scrapedAt": "2026-12-01T13:25:15.539Z",
+  "scrapeDurationMs": 13315,
+  "seo": {
+    "title": "שיר נקש | אקדמיה וטיפולים לעיצוב גבות",
+    "metaDescription": "הכירו את האקדמיה של שיר נקש לעיצוב גבות. כאן תלמדו שיטות מתקדמות לעיצוב הגבות ותעברו מגוון טיפולים בשיטות ייחודיות לתוצאות טבעיות ביותר. לפרטים ומגוון נוסף לחצו כאן",
+    "h1": {
+      "text": "שיר נקש - אקדמיה לעיצוב גבות",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "תאמינו שאתם יכולים, ואתם כבר בחצי הדרך",
+      "YOU'RE ABOUT TO FALL IN LOVE",
+      "מחט מקצועית 1RL 0.25 MM",
+      "מחט מקצועית 1RL 0.35 MM",
+      "MEDIUM BROWN 11 – HYBRID PIGMENT",
+      "SUPER DARK 10 – HYBRID PIGMENT",
+      "PERFECT EYEBROW SHAPING KIT",
+      "פינצטה שפיצית לגבות",
+      "חותמת גבות",
+      "עיפרון הארה",
+      "קצף ניקוי עדין לפנים ולגבות",
+      "עיפרון דק לגבות",
+      "סט עפרונות לגבות",
+      "צללית כפולה לגבות",
+      "מסקרה סיבים מיקרוסקופיים לגבות",
+      "צללית ג׳ל לגבות",
+      "עיפרון עיצוב לגבות",
+      "מסקרה שקופה לגבות",
+      "Medium brown 11 – hybrid pigment",
+      "Super dark 10 – hybrid pigment",
+      "Perfect eyebrow shaping kit",
+      "מערבב פיגמנט",
+      "קרם בוסטר משקם לגבות",
+      "סרום מצמיח שיער בגבות ובריסים",
+      "10U מחט",
+      "סרגל דיגיטלי",
+      "תיק איפור ״שיר נקש״",
+      "עיפרון דק לגבות & 5 שבלונות",
+      "פינצטה זוויתית רוז גולד",
+      "Eyebrows kit",
+      "להב שיידינג 17R",
+      "להב שיידינג 15M",
+      "ידית זהב נטענת",
+      "להב 12 0.18",
+      "גלגלת 10mm",
+      "להב 16",
+      "שבלונות לגבות",
+      "סט פיגמנטים לגבות",
+      "דפי לטקס לאימון",
+      "חדרי טיפול יוקרתיים"
+    ],
+    "h3Texts": [
+      "הבוגרים שלנו",
+      "האקדמיה שלנו",
+      "המוצרים שלנו",
+      "חדרי הטיפול שלנו",
+      "עקבו אחרינו באינסטגרם",
+      "אל תפספסו!"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "BreadcrumbList",
+      "Organization",
+      "WebPage",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 119,
+      "heightPx": 503
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 622,
+      "heightPx": 561
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "תאמינו שאתם יכולים, ואתם כבר בחצי הדרך",
+      "topOffsetPx": 1261,
+      "heightPx": 474
+    },
+    {
+      "sectionType": "About",
+      "headingText": "YOU'RE ABOUT TO FALL IN LOVE",
+      "topOffsetPx": 1813,
+      "heightPx": 918
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "המוצרים שלנו",
+      "topOffsetPx": 2771,
+      "heightPx": 3131
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 5932,
+      "heightPx": 1955
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "אל תפספסו!",
+      "topOffsetPx": 7972,
+      "heightPx": 504
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "03-6009532",
+      "href": "tel:036009532",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "מפה",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוויין",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#565656",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "החלפה של מצב תצוגה למסך מלא",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מקשי קיצור",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "האקדמיה שלנו",
+      "href": "https://www.shirnakache.com/%d7%90%d7%a7%d7%93%d7%9e%d7%99%d7%94/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/%d7%97%d7%95%d7%aa%d7%9e%d7%aa-%d7%92%d7%91%d7%95%d7%aa/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/highlight/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/slim-eyebrow-pencil-%d7%94%d7%a2%d7%aa%d7%a7/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/eyebrowset/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/eyebrow-powder-duo/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/fiber-eyebrow-mascara/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/eyebrow-gel/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "בחר אפשרויות",
+      "href": "https://www.shirnakache.com/product/eyebrow-styles-pencil/",
+      "backgroundColor": null,
+      "textColor": "#231f20",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פיגמנטים",
+      "href": "https://www.shirnakache.com/product-category/%d7%a4%d7%99%d7%92%d7%9e%d7%a0%d7%98%d7%99%d7%9d/",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פנים",
+      "href": "https://www.shirnakache.com/product-category/%d7%a4%d7%a0%d7%99%d7%9d/",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אביזרים",
+      "href": "https://www.shirnakache.com/product-category/%d7%90%d7%91%d7%99%d7%96%d7%a8%d7%99%d7%9d/",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שפתיים",
+      "href": "https://www.shirnakache.com/product-category/%d7%a9%d7%a4%d7%aa%d7%99%d7%99%d7%9d/",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "סרגל",
+      "href": "https://www.shirnakache.com/product-category/%d7%a1%d7%a8%d7%92%d7%9c/",
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להזמנת טיפול",
+      "href": "https://www.shirnakache.com/%d7%a6%d7%a8%d7%95-%d7%a7%d7%a9%d7%a8/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הירשמו עכשיו",
+      "href": null,
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "אקדמיה קורסים טיפולים חנות מהתקשורת אודות שיר מאמרים צרו קשר התחבר 03-6009532",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.shirnakache.com/%D7%A2%D7%92%D7%9C%D7%94",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "span#68F64D96-D575-47E3-9DD5-BFD828FB3C20",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#ht-ctc-chat",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "036009532"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://maps.google.com/maps?ll=32.156235,34.90225&z=9&t=m&hl=iw-IL&gl=US&mapclient=apiv3",
+      "https://www.google.com/maps/@32.156235,34.90225,9z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 431,
+    "totalImageCount": 457,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 2,
+        "fieldTypes": [
+          "email",
+          "text"
+        ],
+        "placeholders": [
+          "name@yourmail.co.il",
+          "s6y6udn67e7c"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f3f0f1",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#000000",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo",
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://www.shirnakache.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישותהצהרת נגישות",
+        "href": "https://www.shirnakache.com/accessibility/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "אקדמיה",
+        "href": "https://www.shirnakache.com/%d7%90%d7%a7%d7%93%d7%9e%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קורסים",
+        "href": "https://www.shirnakache.com/%d7%94%d7%a7%d7%95%d7%a8%d7%a1%d7%99%d7%9d-%d7%a9%d7%9c%d7%a0%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולים",
+        "href": "https://www.shirnakache.com/%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חנות",
+        "href": "https://www.shirnakache.com/%d7%9e%d7%95%d7%a6%d7%a8%d7%99%d7%9d-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "מהתקשורת",
+        "href": "https://www.shirnakache.com/%d7%9e%d7%94%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות שיר",
+        "href": "https://www.shirnakache.com/%d7%90%d7%95%d7%93%d7%95%d7%aa-%d7%a9%d7%99%d7%a8/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://www.shirnakache.com/%d7%9e%d7%90%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "צרו קשר",
+        "href": "https://www.shirnakache.com/%d7%a6%d7%a8%d7%95-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "רשימת משאלות",
+        "href": "https://www.shirnakache.com/%d7%a8%d7%a9%d7%99%d7%9e%d7%aa-%d7%9e%d7%a9%d7%90%d7%9c%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "עגלה",
+        "href": "https://www.shirnakache.com/%d7%a2%d7%92%d7%9c%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "התחבר",
+        "href": "https://www.shirnakache.com/%D7%94%D7%97%D7%A9%D7%91%D7%95%D7%9F-%D7%A9%D7%9C%D7%99/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "נגישות",
+      "אודות",
+      "בלוג",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 254,
+    "slugs": [
+      "/מילוי-גבות-במיקרופיגמנטציה",
+      "/לימודי-איפור-קבוע-לשפתיים",
+      "/קורס-הסרת-איפור-קבוע",
+      "/קורס-עיצוב-גבות-במרכז",
+      "/עיצוב-גבות-דקות",
+      "/עיבוי-השפתיים-במיקרופיגמנטציה",
+      "/מיקרופיגמנטציה-לתיחום-השפתיים",
+      "/מיקרופיגמנטציה-להדגשת-השפתיים",
+      "/הלחמת-גבות-בשיטת-השערה",
+      "/איפור-קבוע-לגבות-בשיטת-הפודרה",
+      "/קורס-מיקרופיגמנטציה",
+      "/לימודי-מיקרופיגמנטציה",
+      "/",
+      "/אקדמיה",
+      "/about",
+      "/הקורסים-שלנו",
+      "/דף-הבית-6",
+      "/דף-הבית-5",
+      "/דף-הבית-4",
+      "/terms-and-conditions",
+      "/privacy-policy",
+      "/accessibility",
+      "/ליין-מקצועי",
+      "/דף-ראשי-1-2",
+      "/דף-ראשי-1-3",
+      "/academy-2",
+      "/מהתקשורת-2",
+      "/אודות-שיר",
+      "/דף-הבית-2",
+      "/contact-us",
+      "/צרו-קשר",
+      "/מוצרים-2",
+      "/קורסים",
+      "/מאמרים",
+      "/טיפולים",
+      "/courses-page",
+      "/סטודנטים",
+      "/students",
+      "/our-courses",
+      "/treatments",
+      "/products",
+      "/checkout",
+      "/from-the-press",
+      "/שאלות-ותשובות",
+      "/questions-and-answers",
+      "/תנאי-שימוש",
+      "/רשימת-משאלות",
+      "/courses",
+      "/wishlist",
+      "/shop",
+      "/location/עדן-בראל",
+      "/location/safi-el-hay",
+      "/location/ספי-אל-חי",
+      "/location/elian-amsalem",
+      "/location/yarden-azaria",
+      "/location/ירדן-עזריה",
+      "/location/orly-abu-musa",
+      "/location/אורלי-אבו-מוסא",
+      "/location/sharon-mermelshtein",
+      "/location/שרון-מרמלשטיין",
+      "/location/einat-ohayon",
+      "/location/עינת-אוחיון",
+      "/location/tali-gamliel",
+      "/location/טלי-גמליאל",
+      "/location/רחלי-בדש",
+      "/location/raheli-badash",
+      "/location/תהילה-גרין",
+      "/location/tehila-green",
+      "/location/linoy-ben-ishai",
+      "/location/לינוי-בן-ישי",
+      "/location/חלי-אליס-ברונר",
+      "/location/heli-elis-broner",
+      "/location/bar-kuba",
+      "/location/ortal-sharon",
+      "/location/ספיר-עמיר",
+      "/location/sapir-amir",
+      "/location/hani-amir",
+      "/location/חני-עמיר",
+      "/location/elor-zilberglet",
+      "/location/shir-shimler",
+      "/location/shlomit-kefala",
+      "/location/שלומית-קפלה",
+      "/location/heya-peres",
+      "/location/yasmin-bitton",
+      "/location/oshrat-vazna",
+      "/location/mor-ben-shimol",
+      "/location/noa-besman",
+      "/location/gefen-ohana",
+      "/location/dana-gali-aharon",
+      "/location/almog-erlich",
+      "/location/inbal-avigail",
+      "/location/moran-peri",
+      "/location/shirel-haham",
+      "/location/chen-elimelech",
+      "/location/sapir-dagan",
+      "/location/irit-elhyani",
+      "/location/hofit-buchbut",
+      "/location/bar-wilkormisky",
+      "/location/mor-ohayon",
+      "/location/shirel-raviv",
+      "/location/ruti-haim",
+      "/location/rivka-tokov",
+      "/location/elias-roen",
+      "/location/ana-lishansky",
+      "/location/nadin-mazwi",
+      "/location/sharon-yehezkel",
+      "/location/dina-sidi",
+      "/location/hofit-davasha",
+      "/location/amalya-edri",
+      "/location/shani-yosef",
+      "/location/rozen-masrawa",
+      "/location/zohad-taha",
+      "/location/linoy-tawil",
+      "/location/lia-amit",
+      "/location/meital-levy",
+      "/location/revital-varisov",
+      "/location/almito-kabada",
+      "/location/maayan-knafo",
+      "/location/moran-elbaz",
+      "/location/miri-frister",
+      "/location/limor-hassan",
+      "/location/sara-vahava",
+      "/location/mor-hen",
+      "/location/sarit-nahmias",
+      "/location/rona-buchnik",
+      "/location/vered-buzaglo",
+      "/location/ilana-briskman",
+      "/location/sigal-matayev",
+      "/location/anabel-mahmali",
+      "/location/noa-droish",
+      "/location/linoy-gerebi",
+      "/location/yuli-aviv-berman",
+      "/location/dina-gomel",
+      "/location/gal-yanklov",
+      "/location/yana-shitlend",
+      "/location/karin-ohayon",
+      "/location/אילנה-בריסקמן",
+      "/location/ורד-בוזגלו",
+      "/location/יאנה-שיטלנד",
+      "/location/שיר-נקש",
+      "/location/גל-יענקלוב",
+      "/location/דינה-גומל",
+      "/location/יולי-אביב-ברמן",
+      "/location/לינוי-גרבי",
+      "/location/נועה-דרויש",
+      "/location/אנאבל-מחמלי",
+      "/location/סיגל-מאטייב",
+      "/location/קארין-אוחיון",
+      "/location/רונה-בוחניק",
+      "/location/ליליה-אלאייב",
+      "/location/ליבנת-אלישע-ביטון",
+      "/location/לורן-אלקיים",
+      "/location/liat-danino",
+      "/location/shir-nakache",
+      "/location/livnat-elisheva-bitton",
+      "/location/loren-elkayam",
+      "/location/lilia-elayev",
+      "/location/גפן-אוחנה",
+      "/location/דנה-גלי-אהרון",
+      "/location/נועה-בסמן",
+      "/location/מור-בן-שימול",
+      "/location/אושרת-ואזנה",
+      "/location/יסמין-ביטון",
+      "/location/שיר-שימלר",
+      "/location/אלאור-זילברגלט",
+      "/location/בר-קובה",
+      "/location/אורטל-שרון",
+      "/location/אליאן-אמסלם",
+      "/location/הייא-פארס",
+      "/location/ליאת-דנינו",
+      "/location/אלמוג-ארליך",
+      "/location/עינב-אביגייל-דאזאידה",
+      "/location/מורן-פרי",
+      "/location/שיראל-חכם",
+      "/location/חן-אלמליך",
+      "/location/ספיר-דגן",
+      "/location/אירית-אלחיאני",
+      "/location/חופית-בוחבוט",
+      "/location/בר-וילקורמיסקי",
+      "/location/שיראל-רביב",
+      "/location/מור-אוחיון",
+      "/location/רותי-חיים",
+      "/location/רבקה-טוקוב",
+      "/location/אליאס-רואן",
+      "/location/אנה-לישנסקי",
+      "/location/נדין-מזאוי",
+      "/location/שרון-יחזקאל",
+      "/location/דינה-סידי",
+      "/location/חופית-דבשה",
+      "/location/עמליה-אדרי",
+      "/location/שני-יוסף",
+      "/location/רוזן-מסארווה",
+      "/location/זוהאד-טאהא",
+      "/location/לינוי-טואוויל",
+      "/location/מיטל-לוי",
+      "/location/ליה-עמית",
+      "/location/מירי-פריסטר",
+      "/location/לימור-חסן",
+      "/location/רויטל-וריסוב",
+      "/location/ruth-ohayon",
+      "/location/רות-אוחיון",
+      "/location/liron-ben-david",
+      "/location/לירון-בן-דוד",
+      "/location/meital-asher",
+      "/location/מיטל-אשר",
+      "/location/natalie-hasky",
+      "/location/נטלי-חסקי",
+      "/location/מעיין-קנאפו",
+      "/location/אלמיטו-קבדה",
+      "/location/מורן-אלבז",
+      "/location/שרה-והבה",
+      "/location/מור-חן",
+      "/location/שרית-נחמיאס",
+      "/location/noam-inbar",
+      "/location/noy-yehezkel",
+      "/location/rely-nahman",
+      "/location/shiran-vazna",
+      "/product/eyebrow-styles-pencil",
+      "/product/clear-eyebrow-mascara",
+      "/product/rose-gold-slanted-tweezer",
+      "/product/eyebrow-growth-serum",
+      "/product/פינצטה-שפיצית-לגבות",
+      "/product/קצף-ניקוי-עדין-לפנים-ולגבות-העתק",
+      "/product/super-dark-10-hybrid-pigment",
+      "/product/medium-brown-11-hybrid-pigment",
+      "/product/מחט-מקצועית",
+      "/product/eyebrowset",
+      "/product/מחט-מקצועית-1rl-0-25-mm",
+      "/product/slim-eyebrow-pencil-העתק",
+      "/product/eyebrow-powder-duo",
+      "/product/perfect-eyebrow-shaping-kit",
+      "/product/stencils",
+      "/product/חותמת-גבות",
+      "/product/eyebrow-gel",
+      "/product/fiber-eyebrow-mascara",
+      "/product/highlight",
+      "/product/גלגלת-10mm",
+      "/product/stencilspencil",
+      "/product/eyebrow-booster-cream",
+      "/product/eyebrows-digital-ruler",
+      "/product/לטקס-לתרגול",
+      "/product/סט-פיגמנטים-לגבות",
+      "/product/להב-16",
+      "/product/להב-12",
+      "/product/ידית-זהב-נטענת",
+      "/product/להב-שיידינג-15m",
+      "/product/להב-שיידינג-17r",
+      "/product/eyebrows-kit",
+      "/product/shir-nakache-makeup-bag",
+      "/product/10u-cartridge-needle",
+      "/product/pigment-mixer",
+      "/course/השתלמות-למתקדמות-מיקרובליידינג-מיקר",
+      "/course/קורס-עיצוב-גבות-05-03-2024-1000-עד-1300",
+      "/course/קורס-טריפל-28-02-2024-6-מקומות"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/shirnakache.com/mobile_fold.png",
+    "mobileFull": "appointments/shirnakache.com/mobile_full.png",
+    "desktopFold": "appointments/shirnakache.com/desktop_fold.png"
+  },
+  "pageHeightPx": 8491
+}

@@ -1,0 +1,609 @@
+{
+  "target": {
+    "placeId": "ChIJrVsM2uc5HRUR2GZDURj5RiQ",
+    "businessName": "גוטליב אלומיניום",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בתל אביב",
+    "websiteUri": "http://www.gotlieb.co.il/",
+    "normalizedDomain": "gotlieb.co.il",
+    "rating": 4.8,
+    "userRatingCount": 198,
+    "formattedAddress": "רחבעם זאבי 8, ברקן, 44820",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.gotlieb.co.il/",
+  "scrapedAt": "2026-12-01T13:25:52.360Z",
+  "scrapeDurationMs": 10305,
+  "seo": {
+    "title": "גדרות לגינה, לבית ולחצר באיכות גבוהה ללא תחרות - גוטליב",
+    "metaDescription": "חברת גוטליב בעלת ניסיון רב בתכנון, עיצוב וייצור של מגוון סוגי גדרות לבית ולחצר באיכות גבוהה. צפו בקטלוג וקבלו פרטים נוספים אודות החברה.",
+    "h1": {
+      "text": "גוטליב",
+      "fontSizePx": 70
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "לקביעת פגישת ייעוץ ללא עלות",
+      "השאירו פרטים או התקשרו 077-9978007",
+      "עיצוב באלומיניום",
+      "השירותים שלנו",
+      "שערים",
+      "גדרות",
+      "פרגולות אלומיניום",
+      "מעקות אלומיניום",
+      "פרגולות חשמליות",
+      "שערים חשמליים",
+      "מהו שער חשמלי?",
+      "פרוייקטים",
+      "פרוייקט החודש",
+      "למה לבחור בנו?",
+      "התקנה ושירות",
+      "ליווי‭ ‬ויחס‭ ‬אישי‭ ‬לכל‭ ‬אורך‭ ‬התהליך",
+      "הערכים שלנו",
+      "לפרטים נוספים וקבלת הצעת מחיר השאר פרטייך",
+      "מעקות",
+      "פרגולות"
+    ],
+    "h3Texts": [
+      "פרויקט עומר",
+      "פרויקט פלאחים ברמת גן",
+      "פרויקט דרוקר",
+      "פרויקט ברמת השרון",
+      "פרויקט ווינגיט",
+      "פרויקט גלעדי",
+      "לקוחות ממליצים"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 258
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "לקביעת פגישת ייעוץ ללא עלות",
+      "topOffsetPx": 258,
+      "heightPx": 472
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "גוטליב",
+      "topOffsetPx": 730,
+      "heightPx": 847
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 1577,
+      "heightPx": 172
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "שערים",
+      "topOffsetPx": 1749,
+      "heightPx": 1910
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 3659,
+      "heightPx": 152
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "שערים חשמליים",
+      "topOffsetPx": 3811,
+      "heightPx": 1242
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "פרוייקטים",
+      "topOffsetPx": 5053,
+      "heightPx": 2921
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "למה לבחור בנו?",
+      "topOffsetPx": 7974,
+      "heightPx": 1353
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "לקוחות ממליצים",
+      "topOffsetPx": 9327,
+      "heightPx": 1734
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "לפרטים נוספים וקבלת הצעת מחיר השאר פרטייך",
+      "topOffsetPx": 11061,
+      "heightPx": 652
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "שערים",
+      "topOffsetPx": 11713,
+      "heightPx": 815
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "077-9978007",
+      "href": "tel:0779978007",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.gotlieb.co.il/%D7%A9%D7%A2%D7%A8%D7%99%D7%9D",
+      "backgroundColor": null,
+      "textColor": "#1c2b2e",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.gotlieb.co.il/%D7%92%D7%93%D7%A8%D7%95%D7%AA",
+      "backgroundColor": null,
+      "textColor": "#1c2b2e",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.gotlieb.co.il/%D7%A4%D7%A8%D7%92%D7%95%D7%9C%D7%95%D7%AA-%D7%90%D7%9C%D7%95%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%9D",
+      "backgroundColor": null,
+      "textColor": "#1c2b2e",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.gotlieb.co.il/%D7%9E%D7%A2%D7%A7%D7%95%D7%AA-%D7%90%D7%9C%D7%95%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%9D",
+      "backgroundColor": null,
+      "textColor": "#1c2b2e",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קראו עוד",
+      "href": "https://www.gotlieb.co.il/electric-pergola/",
+      "backgroundColor": null,
+      "textColor": "#1c2b2e",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל הפרוייקטים",
+      "href": "https://www.gotlieb.co.il/%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%D7%99%D7%9D",
+      "backgroundColor": "#332f30",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "shay@gotlieb.co.il",
+      "href": "mailto:shay@gotlieb.co.il",
+      "backgroundColor": null,
+      "textColor": "#333333",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "למידע נוסף על המוצרים שלחו הודעה",
+      "href": null,
+      "backgroundColor": "#25d366",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "❯ ייעוץ ללא עלות",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0779978007"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [
+      "shay@gotlieb.co.il"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 10,
+    "formCount": 3,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text",
+          "select"
+        ],
+        "placeholders": [
+          "שם מלא*",
+          "טלפון*",
+          "עיר",
+          "אני מתעניין ב..."
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      },
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text",
+          "select"
+        ],
+        "placeholders": [
+          "שם מלא*",
+          "טלפון*",
+          "עיר",
+          "form_fields[interested]"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text",
+          "select"
+        ],
+        "placeholders": [
+          "שם מלא*",
+          "טלפון*",
+          "עיר",
+          "form_fields[interested]"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#1abc9c",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#25d366",
+    "headingFontFamilies": [
+      "Assistant",
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "Rubik",
+      "Open Sans"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "בית",
+        "href": "https://www.gotlieb.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערים",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערי אלומיניום",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%9e%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערים חשמליים",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%99%d7%9d-%d7%9e%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שער כניסה לבית פרטי",
+        "href": "https://www.gotlieb.co.il/entrance-gate/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערים מתרוממים",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%9e%d7%aa%d7%a8%d7%95%d7%9e%d7%9e%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות אלומיניום",
+        "href": "https://www.gotlieb.co.il/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות לגינה ולחצר",
+        "href": "https://www.gotlieb.co.il/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%9c%d7%92%d7%99%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדר למרפסת",
+        "href": "https://www.gotlieb.co.il/fence-for-balcony/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות הייטק",
+        "href": "https://www.gotlieb.co.il/high-tech-fence/",
+        "pageCategory": null
+      },
+      {
+        "text": "מעקות אלומיניום",
+        "href": "https://www.gotlieb.co.il/%d7%9e%d7%a2%d7%a7%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מעקה למרפסת",
+        "href": "https://www.gotlieb.co.il/%d7%9e%d7%a2%d7%a7%d7%94-%d7%9c%d7%9e%d7%a8%d7%a4%d7%a1%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מעקה וסבכה לחצר אנגלית",
+        "href": "https://www.gotlieb.co.il/grate-railing-for-english-courtyard/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות",
+        "href": "https://www.gotlieb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה תלויה",
+        "href": "https://www.gotlieb.co.il/hanging-pergola/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה לגינה",
+        "href": "https://www.gotlieb.co.il/garden-pergola/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה לחניה",
+        "href": "https://www.gotlieb.co.il/parking-pergola/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה למרפסת",
+        "href": "https://www.gotlieb.co.il/balcony-pergola/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה חשמלית",
+        "href": "https://www.gotlieb.co.il/electric-pergola/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.gotlieb.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "שאלות נפוצות",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%a0%d7%a4%d7%95%d7%a6%d7%95%d7%aa/",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "פרוייקטים של גוטליב",
+        "href": "https://www.gotlieb.co.il/%d7%a4%d7%a8%d7%95%d7%99%d7%99%d7%a7%d7%98%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "המלצות",
+        "href": "https://www.gotlieb.co.il/reviews/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "דרושים",
+        "href": "https://www.gotlieb.co.il/%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.gotlieb.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "שער לבית",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערים מאלומיניום",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%9e%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שער חשמלי",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%99%d7%9d-%d7%9e%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "שערים נגררים",
+        "href": "https://www.gotlieb.co.il/%d7%a9%d7%a2%d7%a8%d7%99%d7%9d-%d7%a0%d7%92%d7%a8%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות מאלומיניום",
+        "href": "https://www.gotlieb.co.il/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרות לחצרות",
+        "href": "https://www.gotlieb.co.il/%d7%92%d7%93%d7%a8%d7%95%d7%aa-%d7%9c%d7%92%d7%99%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "מעקות חוץ",
+        "href": "https://www.gotlieb.co.il/%d7%9e%d7%a2%d7%a7%d7%95%d7%aa-%d7%97%d7%95%d7%a5/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום",
+        "href": "https://www.gotlieb.co.il/%d7%a4%d7%a8%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%90%d7%9c%d7%95%d7%9e%d7%99%d7%a0%d7%99%d7%95%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפת אתר",
+        "href": "https://www.gotlieb.co.il/site-map/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות האתר",
+        "href": "https://www.gotlieb.co.il/accessibility/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "בלוג",
+        "href": "https://www.gotlieb.co.il/category/blog/",
+        "pageCategory": "בלוג"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "שאלות נפוצות",
+      "המלצות",
+      "צור קשר",
+      "נגישות",
+      "בלוג"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 77,
+    "slugs": [
+      "/מקום-לטעם-ולבחירה-אישית",
+      "/התקנת-פרגולות-אלומיניום-לבית",
+      "/שערים-חשמליים-במרכז",
+      "/שערים-לבית",
+      "/tips-for-keeping-an-aluminum-gate-how-to",
+      "/design-fence-for-home",
+      "/5-יתרונות-של-שערים-אוטומטיים-לבית",
+      "/התקנת-גדרות-לבית-כל-מה-שצריך-לדעת",
+      "/5-יתרונות-של-שערים-אוטומטיים",
+      "/",
+      "/blog",
+      "/project-in-bat-yam",
+      "/גדרות",
+      "/gate-to-the-house",
+      "/מעקות-חוץ",
+      "/site-map",
+      "/thank-you",
+      "/ynet",
+      "/project-in-hod-hasharon",
+      "/project-in-raanana",
+      "/project-in-raanana2",
+      "/project-in-tel-aviv-2",
+      "/project-in-tel-aviv",
+      "/reviews",
+      "/פרוייקטים",
+      "/אודות",
+      "/שאלות-נפוצות",
+      "/פרויקט-דרוקר",
+      "/פרויקט-ברמת-השרון",
+      "/פרויקט-עומר",
+      "/project-kokhav-yair",
+      "/פרויקט-ווינגיט",
+      "/project-ashkelon",
+      "/project-hod-hasharon2",
+      "/פרויקט-גלעדי",
+      "/project-in-beit-aryeh",
+      "/project-in-center",
+      "/project-in-rishon-lezion",
+      "/project-petah-tikva",
+      "/project-ramat-efaal",
+      "/שערים-נגררים",
+      "/פרויקט-פלאחים-ברמת-גן",
+      "/aluminum-straps-project",
+      "/shop",
+      "/checkout",
+      "/my-account",
+      "/שערים-מאלומיניום",
+      "/entrance-gate",
+      "/שערים-מתרוממים",
+      "/fence-for-balcony",
+      "/מעקות-אלומיניום",
+      "/מעקה-למרפסת",
+      "/grate-railing-for-english-courtyard",
+      "/hanging-pergola",
+      "/garden-pergola",
+      "/parking-pergola",
+      "/balcony-pergola",
+      "/electric-pergola",
+      "/cart",
+      "/צור-קשר",
+      "/פרגולות-אלומיניום",
+      "/שערים",
+      "/שערים-חשמליים-מאלומיניום",
+      "/high-tech-fence",
+      "/דרושים",
+      "/גדרות-אלומיניום",
+      "/גדרות-לגינה",
+      "/product/גדר-חיפוי-אלומיניום",
+      "/product/גדרות-דגם-אטום-קלאסי",
+      "/product/גדרות-דגם-אורנית",
+      "/product/גדר-דגם-מתן",
+      "/product/גדר-דגם-הייטק-פרופיל-מקור-תוכי",
+      "/product/גדר-דגם-הייטק-צף-קלאסי",
+      "/product/גדרות-דגם-הייטק-מרותך-אלכסונית",
+      "/product/גדרות-דגם-הייטק-פרופילים-עומדים",
+      "/product-category/גדרות-הייטק",
+      "/product-category/דגמי-גדרות"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/gotlieb.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/gotlieb.co.il/mobile_full.png",
+    "desktopFold": "portfolio/gotlieb.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 12528
+}

@@ -1,0 +1,459 @@
+{
+  "target": {
+    "placeId": "ChIJgRj3gKBKHRUR0gpWLRSzVcw",
+    "businessName": "נגריית אבי",
+    "category": "portfolio",
+    "subNiche": "carpenters",
+    "searchQuery": "נגר בתל אביב",
+    "websiteUri": "http://navi.co.il/",
+    "normalizedDomain": "navi.co.il",
+    "rating": 5,
+    "userRatingCount": 83,
+    "formattedAddress": "מעלה החומה 10, אור יהודה",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://navi.co.il/",
+  "scrapedAt": "2026-12-01T13:25:24.746Z",
+  "scrapeDurationMs": 9197,
+  "seo": {
+    "title": "נגריית אבי (אבי נגר) - נגריה ונגר מומלץ באור יהודה ☎ 050-7250066",
+    "metaDescription": "נגריית אבי ☎ 050-7250066 - נגר מומלץ באור יהודה, קרית אונו, יהוד וגני תקווה. מטבחים, ארונות קיר, ארונות אמבטיה ונגר תיקונים. 55 שנות ניסיון, הצעת מחיר חינם!",
+    "h1": {
+      "text": "נגריית אבי - נגר באור יהודה, קרית אונו, יהוד, גני תקווה ותל אביב | מטבחים, ארונות, רהיטים בהזמנה ונגר תיקונים",
+      "fontSizePx": 16
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "על החברה",
+      "גלריית עבודות",
+      "מה הלקוחות שלנו אומרים",
+      "צור קשר"
+    ],
+    "h3Texts": [
+      "איכות מעולה",
+      "שירות מקצועי, אמין ומהיר",
+      "55 שנות ניסיון",
+      "תשוקה ליצירה",
+      "אזורי שירות",
+      "תחומי התמחות",
+      "שירותי נגרות בערים נוספות",
+      "מטבח מודרני מעוצב",
+      "ארון כיור באלון טבעי",
+      "ארון כיור מעץ אגוז",
+      "ספרייה מובנית מעוצבת",
+      "שולחן עבודה זוגי",
+      "חדר ילדים מעוצב",
+      "ארון קיר גבוה",
+      "ארון קיר מודרני",
+      "חדר שירות מעוצב",
+      "ארון מתחת למדרגות",
+      "ארון כיור מודרני",
+      "ארון כיור קומפקטי",
+      "קונסולה מעוצבת",
+      "קונסולה תלויה",
+      "יחידת קיר מודולרית",
+      "מטבח עם אי",
+      "מטבח לבן עם חיפוי מעוצב",
+      "מטבח עץ טבעי",
+      "מטבח לבן קלאסי",
+      "מגירות מטבח איכותיות",
+      "מטבח צהוב ולבן",
+      "מטבח עם פינת אוכל",
+      "ארון אמבטיה תלוי",
+      "ארון אמבטיה עם תאורה",
+      "ארון אמבטיה רחב",
+      "ארון אמבטיה מודרני",
+      "חדר רחצה מודרני",
+      "ארון סלון צבעוני",
+      "קונסולת כניסה צהובה",
+      "מזנון טלוויזיה מעוצב",
+      "שידת מגירות לילדים",
+      "משרד ביתי מעוצב",
+      "טלפון",
+      "כתובת",
+      "שעות פעילות",
+      "מיקום הסדנה",
+      "שלח הודעה בווטסאפ!",
+      "התקשרו עכשיו לייעוץ חינמי!",
+      "נגריית אבי"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "LocalBusiness",
+      "WebSite",
+      "Service",
+      "FAQPage",
+      "BreadcrumbList",
+      "Review"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "נגריית אבי - נגר באור יהודה, קרית אונו, יהוד, גני תקווה ותל אביב | מטבחים, ארונות, רהיטים בהזמנה ונגר תיקונים",
+      "topOffsetPx": 0,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "על החברה",
+      "topOffsetPx": 844,
+      "heightPx": 2356
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "גלריית עבודות",
+      "topOffsetPx": 3248,
+      "heightPx": 234
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מטבח מודרני מעוצב",
+      "topOffsetPx": 3554,
+      "heightPx": 2480
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "חדר שירות מעוצב",
+      "topOffsetPx": 6222,
+      "heightPx": 310
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ארון מתחת למדרגות",
+      "topOffsetPx": 6556,
+      "heightPx": 7130
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "מה הלקוחות שלנו אומרים",
+      "topOffsetPx": 14250,
+      "heightPx": 1537
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "צור קשר",
+      "topOffsetPx": 15787,
+      "heightPx": 1626
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "נגריית אבי",
+      "topOffsetPx": 17412,
+      "heightPx": 929
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "צור קשר עכשיו",
+      "href": null,
+      "backgroundColor": "#563c29",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ווטסאפ",
+      "href": null,
+      "backgroundColor": "#22c55e",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אור יהודה",
+      "href": "https://navi.co.il/or-yehuda",
+      "backgroundColor": "#fbfaf9",
+      "textColor": "#2c2521",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרית אונו",
+      "href": "https://navi.co.il/kiryat-ono",
+      "backgroundColor": "#fbfaf9",
+      "textColor": "#2c2521",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "יהוד",
+      "href": "https://navi.co.il/yehud",
+      "backgroundColor": "#fbfaf9",
+      "textColor": "#2c2521",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גני תקווה",
+      "href": "https://navi.co.il/ganey-tikva",
+      "backgroundColor": "#fbfaf9",
+      "textColor": "#2c2521",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תל אביב",
+      "href": "https://navi.co.il/tel-aviv",
+      "backgroundColor": "#fbfaf9",
+      "textColor": "#2c2521",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פתח תקווה",
+      "href": "https://navi.co.il/petah-tikva",
+      "backgroundColor": "#fbfaf9",
+      "textColor": "#2c2521",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הכל",
+      "href": null,
+      "backgroundColor": "#563c29",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מטבחים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חדרי אמבט",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ארונות קיר",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חדרי ילדים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ספריות",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "רהיטי משרד",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "רהיטי סלון",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פתרונות אחסון",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#563c29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "יאיר משהיוף - 050-7250066",
+      "href": "tel:0507250066",
+      "backgroundColor": null,
+      "textColor": "#8c7d73",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "מעלה חומה 10",
+      "href": "https://maps.google.com/",
+      "backgroundColor": null,
+      "textColor": "#8c7d73",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "שלח הודעה בווטסאפ",
+      "href": null,
+      "backgroundColor": "#e2dacf",
+      "textColor": "#403126",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "050-7250066",
+      "href": null,
+      "backgroundColor": "#e2dacf",
+      "textColor": "#403126",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חייג לנגריית אבי - 0507250066",
+      "href": "tel:0507250066",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "פתח מיקום נגריית אבי במפות Google",
+      "href": "https://maps.google.com/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "ol",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "נגריית אבי",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://navi.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "צור קשר בווטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972507250066?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%93%D7%A2%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%A0%D7%92%D7%A8%D7%99%D7%99%D7%AA%20%D7%90%D7%91%D7%99",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0507250066"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972507250066?text=%D7%A9%D7%9C%D7%95%D7%9D,%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%93%D7%A2%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%A0%D7%92%D7%A8%D7%99%D7%99%D7%AA%20%D7%90%D7%91%D7%99",
+      "https://wa.me/972507250066?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%93%D7%A2%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%A0%D7%92%D7%A8%D7%99%D7%99%D7%AA%20%D7%90%D7%91%D7%99"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://maps.google.com/"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 34,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f9f8f6",
+    "cardSurfaceColor": "#fbfaf9",
+    "primaryTextColor": "#8c7d73",
+    "primaryCtaBackgroundColor": "#fbfaf9",
+    "headingFontFamilies": [
+      "ui-sans-serif"
+    ],
+    "bodyFontFamilies": [
+      "ui-sans-serif"
+    ],
+    "fontFamilies": [
+      "ui-sans-serif"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "נגריית אבי",
+        "href": "https://navi.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "על החברה",
+        "href": "https://navi.co.il/#about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "גלריה",
+        "href": "https://navi.co.il/#gallery",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://navi.co.il/#contact",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "גלריה",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 7,
+    "slugs": [
+      "/",
+      "/or-yehuda",
+      "/kiryat-ono",
+      "/yehud",
+      "/ganey-tikva",
+      "/tel-aviv",
+      "/petah-tikva"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/navi.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/navi.co.il/mobile_full.png",
+    "desktopFold": "portfolio/navi.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 18341
+}

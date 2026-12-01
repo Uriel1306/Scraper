@@ -1,0 +1,113 @@
+{
+  "target": {
+    "placeId": "ChIJZajENgRLHRURH_lsY4qPTbs",
+    "businessName": "Tania nails studio",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בתל אביב",
+    "websiteUri": "https://ezbz.me/yB2wbyDswu1g",
+    "normalizedDomain": "ezbz.me",
+    "rating": 5,
+    "userRatingCount": 110,
+    "formattedAddress": "שלמה אבן גבירול 188, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://schedule.easybizy.net/?base_url=https://app.easybizy.net/&token=3xgvugwwbyrcwff95x9duvtvga",
+  "scrapedAt": "2026-12-01T13:24:53.955Z",
+  "scrapeDurationMs": 5346,
+  "seo": {
+    "title": "הזמינו תור ללין סויסה",
+    "metaDescription": null,
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 844
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "הזמינו תור",
+      "href": null,
+      "backgroundColor": "#1aa8ff",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 2,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#eff1f7",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#363636",
+    "primaryCtaBackgroundColor": "#1aa8ff",
+    "headingFontFamilies": [],
+    "bodyFontFamilies": [
+      "Arimo"
+    ],
+    "fontFamilies": [
+      "Arimo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "appointments/ezbz.me/mobile_fold.png",
+    "mobileFull": "appointments/ezbz.me/mobile_full.png",
+    "desktopFold": "appointments/ezbz.me/desktop_fold.png"
+  },
+  "pageHeightPx": 844
+}

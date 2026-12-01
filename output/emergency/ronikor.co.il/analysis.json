@@ -1,0 +1,604 @@
+{
+  "target": {
+    "placeId": "ChIJB8LkWrpMHRURJGewM7GaO6M",
+    "businessName": "רוניקור",
+    "category": "emergency",
+    "subNiche": "ac-technicians",
+    "searchQuery": "טכנאי מזגנים בתל אביב",
+    "websiteUri": "http://ronikor.co.il/",
+    "normalizedDomain": "ronikor.co.il",
+    "rating": 4.8,
+    "userRatingCount": 165,
+    "formattedAddress": "יהודה הימית 1, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.ronikor.co.il/",
+  "scrapedAt": "2026-12-01T13:23:49.299Z",
+  "scrapeDurationMs": 16902,
+  "seo": {
+    "title": "רוניקור - התקנת מזגנים ומערכות מיזוג | מעל 20 שנות ניסיון",
+    "metaDescription": "מומחים בהתקנת מזגנים, מערכות VRF, מיני מרכזי וצ'ילרים. מעל 20 שנות ניסיון בשירות לקוחות פרטיים ועסקים. לייעוץ מקצועי והצעת מחיר לחצו.",
+    "h1": {
+      "text": "רוניקור - מתקין מזגנים",
+      "fontSizePx": 28.8
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "השירותים שלנו",
+      "התקנת כל סוגי המזגנים",
+      "בין לקוחותינו",
+      "מתקין מזגנים מקצועי - הבחירה החכמה לבית שלכם",
+      "מתקינים מורשים של מגוון החברות",
+      "תיקון מזגנים באיכות הגבוהה ביותר",
+      "אזורי שירות"
+    ],
+    "h3Texts": [
+      "תיקון מזגנים",
+      "צ'ילרים",
+      "מערכת מיזוג VRF לבית, לעסק ולמבנים גדולים",
+      "מזגנים מפוצלים",
+      "התקנת מזגן מיני מרכזי",
+      "קניית מזגן כולל התקנה",
+      "למה לבחור ברוניקור?",
+      "פרויקטים",
+      "שאלות תשובות"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "רוניקור - מתקין מזגנים",
+      "topOffsetPx": 80,
+      "heightPx": 390
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "תיקון מזגנים",
+      "topOffsetPx": 555,
+      "heightPx": 1894
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 2563,
+      "heightPx": 366
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "התקנת כל סוגי המזגנים",
+      "topOffsetPx": 2961,
+      "heightPx": 796
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "בין לקוחותינו",
+      "topOffsetPx": 3789,
+      "heightPx": 920
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "למה לבחור ברוניקור?",
+      "topOffsetPx": 4741,
+      "heightPx": 1534
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 6383,
+      "heightPx": 469
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 6937,
+      "heightPx": 2538
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "מתקינים מורשים של מגוון החברות",
+      "topOffsetPx": 9647,
+      "heightPx": 399
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "תיקון מזגנים באיכות הגבוהה ביותר",
+      "topOffsetPx": 10078,
+      "heightPx": 1360
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "אזורי שירות",
+      "topOffsetPx": 11470,
+      "heightPx": 1928
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 13446,
+      "heightPx": 358
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות תשובות",
+      "topOffsetPx": 13896,
+      "heightPx": 773
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 14701,
+      "heightPx": 280
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 15013,
+      "heightPx": 980
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 16009,
+      "heightPx": 879
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": null,
+      "topOffsetPx": 16887,
+      "heightPx": 424
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 17311,
+      "heightPx": 186
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 17513,
+      "heightPx": 87
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "055-4543987",
+      "href": "tel:055-4543987",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "לשירותי החברה >>",
+      "href": "https://www.ronikor.co.il/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%96%d7%95%d7%92-%d7%90%d7%95%d7%95%d7%99%d7%a8/",
+      "backgroundColor": "#e2364e",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "055-4543987",
+      "href": "tel:0554543987",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://api.whatsapp.com/send?phone=9720543421111",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חייגו עכשיו",
+      "href": "tel:055-4543987",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "כְּלֵי נְגִישׁוּת",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.ronikor.co.il/%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "Toggle navigation",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.ronikor.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "וואטסאפ חייגו עכשיו השאירו פרטים",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:055-4543987",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0554543987"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=9720543421111"
+    ],
+    "emailLinks": [
+      "roni3421111@gmail.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "WordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "player.vimeo.com",
+      "google.com"
+    ],
+    "accessibilityWidgets": [
+      "AccessiBe"
+    ],
+    "galleryImageCount": 26,
+    "totalImageCount": 118,
+    "formCount": 2,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "text",
+          "email"
+        ],
+        "placeholders": [
+          "*שם מלא",
+          "*טלפון",
+          "דואר אלקטרוני"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "text",
+          "email",
+          "textarea"
+        ],
+        "placeholders": [
+          "*שם מלא",
+          "*טלפון",
+          "דואר אלקטרוני",
+          "נושא"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#eef3f8",
+    "primaryTextColor": "#212529",
+    "primaryCtaBackgroundColor": "#e2364e",
+    "headingFontFamilies": [
+      "almoni-neue"
+    ],
+    "bodyFontFamilies": [
+      "almoni-neue",
+      "Arial"
+    ],
+    "fontFamilies": [
+      "almoni-neue",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "לָחֲצוּ עַל מַקָּשׁ ESCAPE לִפְתִיחַת כְּלֵי נְגִישׁוּת",
+        "href": "https://www.ronikor.co.il/#vplugin",
+        "pageCategory": null
+      },
+      {
+        "text": "דִּילּוּג אֶל הַתֹּוכֶן",
+        "href": "https://www.ronikor.co.il/#content",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://www.ronikor.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותי מיזוג אוויר",
+        "href": "https://www.ronikor.co.il/%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%96%D7%95%D7%92-%D7%90%D7%95%D7%95%D7%99%D7%A8/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מזגן",
+        "href": "https://www.ronikor.co.il/%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%96%D7%95%D7%92-%D7%90%D7%95%D7%95%D7%99%D7%A8/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA-%D7%9E%D7%96%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון מזגנים",
+        "href": "https://www.ronikor.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון מזגנים בתל אביב",
+        "href": "https://www.ronikor.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מזגן מיני מרכזי",
+        "href": "https://www.ronikor.co.il/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%99%D7%A0%D7%99-%D7%9E%D7%A8%D7%9B%D7%96%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי מזגן מיני מרכזי",
+        "href": "https://www.ronikor.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%99%D7%A0%D7%99-%D7%9E%D7%A8%D7%9B%D7%96%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי פילטר מזגן מרכזי",
+        "href": "https://www.ronikor.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%A8%D7%9B%D7%96%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי מזגנים מקצועי",
+        "href": "https://www.ronikor.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "צ’ילרים",
+        "href": "https://www.ronikor.co.il/%D7%A6%D7%99%D7%9C%D7%A8%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "מזגנים מפוצלים",
+        "href": "https://www.ronikor.co.il/%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%9E%D7%A4%D7%95%D7%A6%D7%9C%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "קניית מזגן כולל התקנה",
+        "href": "https://www.ronikor.co.il/%D7%A7%D7%A0%D7%99%D7%99%D7%AA-%D7%9E%D7%96%D7%92%D7%9F-%D7%9B%D7%95%D7%9C%D7%9C-%D7%94%D7%AA%D7%A7%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://www.ronikor.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA/",
+        "pageCategory": "אזורי שירות"
+      },
+      {
+        "text": "טכנאי מזגנים בתל אביב",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בחולון",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%97%D7%95%D7%9C%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בבת ים",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%91%D7%AA-%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בגבעתיים",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%92%D7%91%D7%A2%D7%AA%D7%99%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בהרצליה",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים ברעננה",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%A8%D7%A2%D7%A0%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים נס ציונה",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%A0%D7%A1-%D7%A6%D7%99%D7%95%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים ביבנה",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%99%D7%91%D7%A0%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בראשון לציון",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בפתח תקווה",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים ברמת גן",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%A8%D7%9E%D7%AA-%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים בבאר יעקב",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%91%D7%90%D7%A8-%D7%99%D7%A2%D7%A7%D7%91/",
+        "pageCategory": null
+      },
+      {
+        "text": "טכנאי מזגנים ברחובות",
+        "href": "https://www.ronikor.co.il/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%9E%D7%96%D7%92%D7%A0%D7%99%D7%9D-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "מערכת מיזוג VRF לבית, לעסק ולמבנים גדולים",
+        "href": "https://www.ronikor.co.il/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9E%D7%99%D7%96%D7%95%D7%92-vrf/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מערכת vrf",
+        "href": "https://www.ronikor.co.il/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-vrf/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון מערכת VRF",
+        "href": "https://www.ronikor.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-vrf/",
+        "pageCategory": null
+      },
+      {
+        "text": "תקלות נפוצות במזגן",
+        "href": "https://www.ronikor.co.il/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA-%D7%91%D7%9E%D7%96%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת קבל במזגן",
+        "href": "https://www.ronikor.co.il/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A7%D7%91%D7%9C-%D7%91%D7%9E%D7%96%D7%92%D7%9F/",
+        "pageCategory": null
+      },
+      {
+        "text": "צינור ניקוז מזגן סתום",
+        "href": "https://www.ronikor.co.il/%D7%A6%D7%99%D7%A0%D7%95%D7%A8-%D7%A0%D7%99%D7%A7%D7%95%D7%96-%D7%9E%D7%96%D7%92%D7%9F-%D7%A1%D7%AA%D7%95%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "המזגן מטפטף מים",
+        "href": "https://www.ronikor.co.il/%D7%94%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%98%D7%A4%D7%98%D7%A3-%D7%9E%D7%99%D7%9D/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://www.ronikor.co.il/%D7%90%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%97%D7%91%D7%A8%D7%94/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.ronikor.co.il/%D7%A6%D7%95%D7%A8-%D7%A7%D7%A9%D7%A8/",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אזורי שירות",
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 71,
+    "slugs": [
+      "/תפוקת-קירור-המזגן",
+      "/התקנת-מזגן-בחדר-ממד",
+      "/גובה-התקנת-מזגן-עילי",
+      "/התקנת-מזגן-במרפסת-שמש",
+      "/התקנת-מנוע-מזגן",
+      "/מערכת-מיזוג-מולטי-מפוצלת",
+      "/סוגי-מערכות-מיזוג-אוויר",
+      "/תכנון-מערכות-מיזוג-אוויר",
+      "/מה-זה-טכנולוגיה-אינוורטר",
+      "/מה-זה-מזגן-מולטי-בוקס",
+      "/התאמת-גודל-המזגן",
+      "/השוואה-מקיפה-בין-יצרני-מזגנים-מובילים",
+      "/איך-מטפחים-את-המזגן-כדי-להאריך-את-חייו",
+      "/טכנאי-מזגנים-ניידים",
+      "/תיקון-מזגן-ביתי",
+      "/עובש-במזגן-עילי",
+      "/מערכת-vrf-חסרונות",
+      "/שירות-תיקון-מזגנים-מיצובישי",
+      "/מתקין-מיזוג-אוויר",
+      "/מזגן-נייד-הכי-חזק",
+      "/למה-המזגן-לא-מקרר",
+      "/ניקוי-מזגן-עילי",
+      "/מהו-מזגן-עילי",
+      "/מהו-מזגן-מרכזי",
+      "/מה-זה-df-במזגן",
+      "/החלפת-עינית-למזגן",
+      "/מזגן-נסתר-לסלון",
+      "/איך-בוחרים-מזגן-לפי-גודל-החדר",
+      "/",
+      "/תיקון-מזגנים",
+      "/תיקון-מזגנים-בתל-אביב",
+      "/החלפת-קבל-במזגן",
+      "/התקנת-מערכת-vrf",
+      "/אזורי-שירות",
+      "/טכנאי-מזגנים-בתל-אביב",
+      "/טכנאי-מזגנים-בחולון",
+      "/תיקון-מערכת-vrf",
+      "/מערכות-מיזוג-אוויר/התקנת-מזגן",
+      "/הצהרת-נגישות",
+      "/גלריית-וידאו",
+      "/התקנת-מזגן-מיני-מרכזי",
+      "/מערכות-מיזוג-אוויר",
+      "/צינור-ניקוז-מזגן-סתום",
+      "/טכנאי-מזגנים-בראשון-לציון",
+      "/טכנאי-מזגנים-בפתח-תקווה",
+      "/ניקוי-מזגן-מיני-מרכזי",
+      "/המזגן-מטפטף-מים",
+      "/מערכת-מיזוג-vrf",
+      "/צילרים",
+      "/ניקוי-פילטר-מזגן-מרכזי",
+      "/טכנאי-מזגנים-בבת-ים",
+      "/מזגנים-מפוצלים",
+      "/טכנאי-מזגנים-נס-ציונה",
+      "/קניית-מזגן-כולל-התקנה",
+      "/טכנאי-מזגנים-ברעננה",
+      "/תקלות-נפוצות-במזגן",
+      "/טכנאי-מזגנים-ביבנה",
+      "/ניקוי-מזגנים-מקצועי",
+      "/טכנאי-מזגנים-בהרצליה",
+      "/טכנאי-מזגנים-בגבעתיים",
+      "/פרויקטים",
+      "/טכנאי-מזגנים-ברחובות",
+      "/אודות-החברה",
+      "/טכנאי-מזגנים-בבאר-יעקב",
+      "/צור-קשר",
+      "/טכנאי-מזגנים-ברמת-גן",
+      "/מאמרים",
+      "/מדיניות-פרטיות",
+      "/דף-תודה",
+      "/מפת-אתר",
+      "/testimonials/אלי-כהן"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/ronikor.co.il/mobile_fold.png",
+    "mobileFull": "emergency/ronikor.co.il/mobile_full.png",
+    "desktopFold": "emergency/ronikor.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 17600
+}

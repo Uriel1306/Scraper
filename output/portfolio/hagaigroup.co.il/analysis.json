@@ -1,0 +1,371 @@
+{
+  "target": {
+    "placeId": "ChIJ9Vv3EG2xAhURt11UGbeqrb0",
+    "businessName": "קבוצת חגי בע\"מ",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בתל אביב",
+    "websiteUri": "https://hagaigroup.co.il/",
+    "normalizedDomain": "hagaigroup.co.il",
+    "rating": 4.9,
+    "userRatingCount": 258,
+    "formattedAddress": "גונן 23, פתח תקווה",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://hagaigroup.co.il/",
+  "scrapedAt": "2026-12-01T13:25:40.011Z",
+  "scrapeDurationMs": 7123,
+  "seo": {
+    "title": "קבוצת חגי - סורגים שקופים, רשתות, הגבהת מעקות, ועבודות אלומיניום",
+    "metaDescription": "סורגים שקופים, רשתות נגד יתושים, הגבהת מעקות, מעקות זכוכית, חלונות בלגים, סגירת מרפסות, פרגולות אלומיניום כל עבודות אלומיניום",
+    "h1": {
+      "text": "סורגים שקופים",
+      "fontSizePx": 34.1
+    },
+    "h1Count": 7,
+    "h2Texts": [
+      "בין לקוחותינו"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "סורגים שקופים",
+      "topOffsetPx": 0,
+      "heightPx": 913
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "1700-7​00-825",
+      "href": "tel:1700-700-825",
+      "backgroundColor": null,
+      "textColor": "#846300",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "צור קשר",
+      "href": "https://hagaigroup.co.il/contactus",
+      "backgroundColor": "#efc631",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/soreg",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/makothigh",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/nets",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/laundry",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/balcony-close",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/makot",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/pergola",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גלה עוד",
+      "href": "https://hagaigroup.co.il/aluminum",
+      "backgroundColor": "#efc631",
+      "textColor": "#000814",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "1700-700-825",
+      "href": "tel:1700-700-825",
+      "backgroundColor": null,
+      "textColor": "#bd9400",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "info@hagaigroup.co.il",
+      "href": "mailto:info@hagaigroup.co.il",
+      "backgroundColor": null,
+      "textColor": "#bd9400",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "Open toolbar כלי נגישות הגדל טקסט הקטן טקסט מונוכרום ניגודיות גבוהה ניגודיות נמו",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "1700700825"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [
+      "info@hagaigroup.co.il"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 23,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "text",
+          "text",
+          "text"
+        ],
+        "placeholders": [
+          "שם:",
+          "טלפון:",
+          "מייל *",
+          "נושא:"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#51596c",
+    "primaryCtaBackgroundColor": "#efc631",
+    "headingFontFamilies": [
+      "Roboto"
+    ],
+    "bodyFontFamilies": [
+      "Roboto"
+    ],
+    "fontFamilies": [
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "כלי נגישות",
+        "href": "https://hagaigroup.co.il/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "הגדל טקסט",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסט",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "מונוכרום",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוהה",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות נמוכה",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיר",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישורים",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גופן קריא",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשי",
+        "href": "https://hagaigroup.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "המוצרים שלנו",
+        "href": "https://hagaigroup.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "סורגים שקופים",
+        "href": "https://hagaigroup.co.il/soreg",
+        "pageCategory": null
+      },
+      {
+        "text": "רשתות נגד יתושים",
+        "href": "https://hagaigroup.co.il/nets",
+        "pageCategory": null
+      },
+      {
+        "text": "הגבעת מעקות",
+        "href": "https://hagaigroup.co.il/makothigh",
+        "pageCategory": null
+      },
+      {
+        "text": "מעקות",
+        "href": "https://hagaigroup.co.il/makot",
+        "pageCategory": null
+      },
+      {
+        "text": "מסתורי כביסה",
+        "href": "https://hagaigroup.co.il/laundry",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירת מרפסות",
+        "href": "https://hagaigroup.co.il/balcony-close",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות אלומיניום",
+        "href": "https://hagaigroup.co.il/pergola",
+        "pageCategory": null
+      },
+      {
+        "text": "עבודות אלומיניום",
+        "href": "https://hagaigroup.co.il/aluminum",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "ליצירת קשר",
+        "href": "https://hagaigroup.co.il/contactus",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "לקוחות ממליצים",
+        "href": "https://hagaigroup.co.il/recommend",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "גלריית עבודות",
+        "href": "https://hagaigroup.co.il/gallery",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://hagaigroup.co.il/contactus",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "נגישות",
+      "גלריה",
+      "צור קשר",
+      "המלצות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 12,
+    "slugs": [
+      "/",
+      "/contactus",
+      "/aluminum",
+      "/gallery",
+      "/makothigh",
+      "/recommend",
+      "/laundry",
+      "/makot",
+      "/balcony-close",
+      "/soreg",
+      "/pergola",
+      "/nets"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/hagaigroup.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/hagaigroup.co.il/mobile_full.png",
+    "desktopFold": "portfolio/hagaigroup.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 844
+}

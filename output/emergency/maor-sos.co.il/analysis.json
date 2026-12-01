@@ -1,0 +1,529 @@
+{
+  "target": {
+    "placeId": "ChIJfVzBj1Y3HRURVuVi1X8GXow",
+    "businessName": "מאור - אינסטלטור בתל אביב",
+    "category": "emergency",
+    "subNiche": "plumbers",
+    "searchQuery": "אינסטלטור בתל אביב",
+    "websiteUri": "https://maor-sos.co.il/",
+    "normalizedDomain": "maor-sos.co.il",
+    "rating": 5,
+    "userRatingCount": 315,
+    "formattedAddress": "ויצמן‬ 7, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://maor-sos.co.il/",
+  "scrapedAt": "2026-12-01T13:23:09.905Z",
+  "scrapeDurationMs": 11744,
+  "seo": {
+    "title": "אינסטלטור מומחה וטכנאי דודים - שירותי אינסטלציה 24H | מאור SOS",
+    "metaDescription": "מאור SOS - שירותי אינסטלציה מסביב לשעון. אם אתם מחפשים אינסטלטור מומחה או טכנאי דודים אנו זמינים עבורכם 24 שעות ביממה. לתיאום ביקור>",
+    "h1": {
+      "text": "מאור SOS - אינסטלטור מומחה וטכנאי דודים",
+      "fontSizePx": 27
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "אינסטלטור מומחה מקצועי וטכנאי דודים בתל אביב והמרכז",
+      "חייבים מים חמים הרגע?",
+      "צריכים אינסטלטור עכשיו?",
+      "זמינות סביב היממה בכל ארוע חרום",
+      "אינסטלציה",
+      "טכנאי דודים",
+      "לקוחות ממליצים",
+      "שירותי אינסטלציה בשעות היום והלילה בכל אזור גוש דן והמרכז",
+      "צרו קשר ונגיע מיד"
+    ],
+    "h3Texts": [
+      "אמינות",
+      "מקצועיות",
+      "זמינות",
+      "מהירות",
+      "עבודה נקייה",
+      "צפו בסרטונים ובמה שאומרים עלינו"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "חייבים מים חמים הרגע?",
+      "topOffsetPx": 100,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 945,
+      "heightPx": 132
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מאור SOS - אינסטלטור מומחה וטכנאי דודים",
+      "topOffsetPx": 1088,
+      "heightPx": 2640
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "לקוחות ממליצים",
+      "topOffsetPx": 3738,
+      "heightPx": 518
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 4256,
+      "heightPx": 5996
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "שירותי אינסטלציה בשעות היום והלילה בכל אזור גוש דן והמרכז",
+      "topOffsetPx": 10293,
+      "heightPx": 402
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 10695,
+      "heightPx": 170
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "052-7058008 מאור",
+      "href": "tel:+9720527058008",
+      "backgroundColor": null,
+      "textColor": "#204487",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "חיוג מהיר",
+      "href": "tel:0545070928",
+      "backgroundColor": "#008cd6",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://api.whatsapp.com/send?phone=972545070928",
+      "backgroundColor": "#09547c",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Phone",
+      "href": "tel:+972545070928",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://wa.me/972545070928?text=",
+      "backgroundColor": null,
+      "textColor": "#cc3366",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Open chaty",
+      "href": null,
+      "backgroundColor": "#a886cd",
+      "textColor": "#cc3366",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "חיוג מהיר וואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:0545070928",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0545070928",
+      "0527058008"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972545070928",
+      "https://api.whatsapp.com/send?phone=972545070928",
+      "https://wa.me/972545070928?text="
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "Ally",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 30,
+    "totalImageCount": 52,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#ba1d1f",
+    "primaryTextColor": "#7a7a7a",
+    "primaryCtaBackgroundColor": "#008cd6",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ראשי",
+        "href": "https://maor-sos.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "אינסטלטור חירום בלילה",
+        "href": "https://maor-sos.co.il/emergency-plumbing-services-at-night/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אינסטלציה",
+        "href": "https://maor-sos.co.il/#what",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימות",
+        "href": "https://maor-sos.co.il/pipe-unclogging/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימה באסלה",
+        "href": "https://maor-sos.co.il/toilet-unclogging/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימות בכיור",
+        "href": "https://maor-sos.co.il/sink-unclogging/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימות באמבטיה ובמקלחת",
+        "href": "https://maor-sos.co.il/unclog-shower-drain/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימות בביוב",
+        "href": "https://maor-sos.co.il/unclog-sewer-line/",
+        "pageCategory": null
+      },
+      {
+        "text": "מומחה לניאגרות סמויות",
+        "href": "https://maor-sos.co.il/hidden-niagara-specialist-services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "תיקון ניאגרה סמויה גיבריט (Geberit)",
+        "href": "https://maor-sos.co.il/geberit-concealed-cistern-repair/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון ניאגרה סמויה שוואב (Schwab)",
+        "href": "https://maor-sos.co.il/schwab-hidden-niagara-repair/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון ניאגרה סמויה פלאסון (Plasson)",
+        "href": "https://maor-sos.co.il/plasson-hidden-niagara-repair/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון ניאגרה סמויה גרואה (Grohe)",
+        "href": "https://maor-sos.co.il/grohe-hidden-niagara-repair/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון ניאגרה סמויה סניט (SANIT)",
+        "href": "https://maor-sos.co.il/sanit-concealed-cistern-repair/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון ניאגרה סמויה ג'ומו (JOMO)",
+        "href": "https://maor-sos.co.il/jomo-concealed-cistern-repair/",
+        "pageCategory": null
+      },
+      {
+        "text": "דודי שמש וחשמל",
+        "href": "https://maor-sos.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת דוד שמש",
+        "href": "https://maor-sos.co.il/%d7%94%d7%97%d7%9c%d7%a4%d7%aa-%d7%93%d7%95%d7%93-%d7%a9%d7%9e%d7%a9/",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת קולטי שמש",
+        "href": "https://maor-sos.co.il/%d7%94%d7%97%d7%9c%d7%a4%d7%aa-%d7%a7%d7%95%d7%9c%d7%98%d7%99-%d7%a9%d7%9e%d7%a9/",
+        "pageCategory": null
+      },
+      {
+        "text": "שטיפטף",
+        "href": "https://maor-sos.co.il/shtiftaf/",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מושב בידה בניאגרה סמויה",
+        "href": "https://maor-sos.co.il/bidet-seat-installation-concealed-cistern/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי שירות",
+        "href": "https://maor-sos.co.il/service-areas/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מחירון שירותי אינסטלציה",
+        "href": "https://maor-sos.co.il/plumber-prices/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "למה כדאי לכם?",
+        "href": "https://maor-sos.co.il/#why",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://maor-sos.co.il/#con",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "בלוג",
+        "href": "http://maor-sos.co.il/%D7%98%D7%99%D7%A4%D7%99%D7%9D-%D7%95%D7%A4%D7%AA%D7%A8%D7%95%D7%9F-%D7%91%D7%A2%D7%99%D7%95%D7%AA/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "לקוחות ממליצים",
+        "href": "https://maor-sos.co.il/#tes",
+        "pageCategory": "המלצות"
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "מחירון",
+      "צור קשר",
+      "בלוג",
+      "המלצות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 163,
+    "slugs": [
+      "/טיפים-ופתרון-בעיות",
+      "/שחרור-סתימה-בכיור-במהירות-וביעילות-מת",
+      "/גלה-איך-לתקן-צינור-מים-בקלות-ובמהירות",
+      "/טכנאי-דודים-בתל-אביב-תיקון-דודי-שמש",
+      "/טכנאי-דודים-בפתח-תקווה-תיקון-דוד-שמש",
+      "/אינסטלטור-לילה-באזור-המרכז-בזמינות-מי",
+      "/התקנת-ברז-בניאגרה-סמויה-ללא-בידה-בקלות",
+      "/גלה-את-מחיר-החלפת-גוף-חימום-ותרמוסטט-בד",
+      "/תיקון-סתימה-באסלה-עם-ספירלה-חשמלית-מדר",
+      "/איך-עובד-דוד-שמש-בבניין-משותף-בצורה-חכמ",
+      "/גלה-איך-לתקן-נזילה-מתחת-למתקן-השירותים",
+      "/מדריך-מקצועי-למניעת-הצפה-במערכת-הביוב",
+      "/שיטות-פשוטות-לשיפור-זרימת-המים-בצנרת-ה",
+      "/החלפת-פלאנג-בדוד-מחיר-כל-מה-שצריך-לדעת",
+      "/דוד-לא-מחמם-לאחר-החלפת-גוף-חימום-גלה-מה",
+      "/דוד-מקפיץ-פחת-של-החשמל-בבית-מה-עושים-כדי",
+      "/דוד-מקצר-בהדלקה-מה-המחיר-של-חיסכון-בזמן",
+      "/בוילר-לא-מחמם-מים-פתרונות-שיפתרו-את-הבע",
+      "/מתי-נדרש-להחליף-צנרת-ביוב-ישנה-ואיך-תדע",
+      "/שיטות-יעילות-לפתיחת-סתימה-בצנרת-של-שיר",
+      "/תיקון-פיצוץ-בצינור-מים-ראשי-כל-מה-שצריך",
+      "/תיקון-דודי-שמש-תל-אביב-כל-מה-שדרוש-לדעת",
+      "/10-טיפים-חיוניים-לתחזוקת-מערכת-ביוב-עם-ש",
+      "/דוד-חשמל-מקפיץ-את-הפיוז-הראשי-מדוע-זה-ק",
+      "/תיקון-נזילה-מהצנרת-של-דוד-מים-בקלות-ובמ",
+      "/דוד-שמש-לא-מחמם-בקיץ-כל-מה-שצריך-לדעת",
+      "/החלפת-אסלה-וניאגרה-מחיר-איך-לחסוך-בכסף",
+      "/למה-דוד-שמש-לא-מחמם-אחרי-התקנת-קולט-חדש",
+      "/נזילה-מהשסתום-העליון-של-דוד-חשמל-פתרונ",
+      "/גלה-איך-לאתר-נזילה-מתחת-לריצוף-בקלות",
+      "/החלפת-נקודת-מים-במקלחת-כך-תעשו-זאת-בקלו",
+      "/מחיר-החלפת-צנרת-ישנה-בבית-פרטי-מה-לדעת",
+      "/הכל-על-מחיר-התקנת-מערכת-מים-אפורים-בבית",
+      "/נזילה-במקלחת-איך-לתקן-לבד-בקלות-ובמהיר",
+      "/כיצד-לתקן-פיצוץ-בצנרת-הביוב-הראשית-בקל",
+      "/איך-לדעת-כמה-עולה-פתיחת-סתימה-בכיור-אמב",
+      "/לגלות-איך-למנוע-נזילות-חוזרות-מניאגרה",
+      "/המדריך-המושלם-לתיקון-גוף-חימום-לדוד-150-ל",
+      "/עלות-פתיחת-סתימה-עם-מצלמה-תרמית-מה-כדאי",
+      "/ניקוי-צנרת-ביוב-ביתית-משורשים-טיפים-חש",
+      "/שדרגו-את-מערכת-המים-התקנה-עצמית-של-שסתו",
+      "/התחזוקה-השנתית-לדוד-שמש-ומה-היא-כוללת",
+      "/פתרונות-יעילים-לסתימה-חוזרת-במערכת-בי",
+      "/החלפת-צנרת-מתחת-לריצוף-בקלות-ובמהירות",
+      "/סודות-לניקוי-אבנית-מדוד-חשמל-בקלות-ואפ",
+      "/דוד-מים-עם-נזילה-בתחתית-גלו-את-הסיבות",
+      "/הכל-על-התקנת-ניאגרה-סמויה-מחיר-כולל-עבו",
+      "/תיקון-צנרת-ברזל-ישנה-לבית-פרטי-בהצלחה-מ",
+      "/כיצד-לזהות-בעיות-במערכת-סולארית-לדוד-ש",
+      "/מהו-מחיר-תיקון-קולט-שמש-לדוד-וכיצד-להוז",
+      "/איך-לבחור-ברז-לניאגרה-סמויה-בצורה-קלה",
+      "/פתרונות-מתקדמים-להחלפת-ברז-בניאגרה-סמ",
+      "/תחזוקה-ותיקון-ברז-בניאגרה-סמויה-בקלות",
+      "/לגלות-את-היתרונות-של-ברז-פנימי-לניאגרה",
+      "/התקנת-ברז-בניאגרה-סמויה-בקלות-וללא-שבי",
+      "/כיצד-לבצע-תחזוקה-שוטפת-למערכת-הביוב-הב",
+      "/עלות-החלפת-מערכת-מים-בבניין-משותף-מה-צר",
+      "/למדריך-המלא-מה-זה-פלאנג-לדוד-שמש-ואיך-מ",
+      "/גלה-את-השיטות-המתקדמות-לניקוי-סתימות-ש",
+      "/כמה-זמן-לוקח-להחליף-גוף-חימום-לדוד-גלה",
+      "/תיקון-צנרת-מתחת-לכיור-במטבח-בקלות-ובמה",
+      "/גלה-את-הפתרונות-המומלצים-להתחממות-יתר",
+      "/מתי-צריך-להחליף-את-מערכת-החשמל-של-הדוד",
+      "/הכינו-את-עצמכם-מחיר-החלפת-מנגנון-אסלה-ס",
+      "/עלות-התקנת-ברז-חדש-במטבח-והטיפים-לחיסכ",
+      "/תיקן-לחץ-מים-נמוך-בצנרת-הביתית-בקלות",
+      "/השוואת-פתרונות-לתיקון-והחלפת-ברזים-בנ",
+      "/התקנת-ברז-חדש-בניאגרה-סמויה-כל-מה-שצריך",
+      "/טיפים-מנצחים-למניעת-נזילות-בשירותים-ש",
+      "/שדרוג-ברז-בניאגרה-סמויה-בלי-לשבור-קרמי",
+      "/תיקון-דוד-חשמל-שלא-מחמם-מים-בקלות-ובמהי",
+      "/אילו-טיפים-לפתרון-סתימה-בכיור-עשה-זאת-ב",
+      "/כמה-עולה-להחליף-גוף-חימום-וטרמוסטט-לדו",
+      "/אינסטלטור-24-שעות-בפתח-תקווה-זמינות-שאסו",
+      "/שיטות-פשוטות-איך-לשחרר-סתימה-בשירותים",
+      "/דוד-מקצר",
+      "/המדריך-להחלפת-קולטי-שמש-לדוד-בגג-רעפים",
+      "/הדברים-שאתם-חייבים-לדעת-על-החלפת-קולטי",
+      "/גלה-מתי-כדאי-להחליף-את-קולט-השמש-הישן",
+      "/שחרור-סתימה-קשה-בשירותים-בקלות-וללא-כי",
+      "/איך-להתמודד-עם-בדיקת-לחץ-מים-נמוך-בברזי",
+      "/נזילה-במטבח",
+      "/איך-לתקן-צינור-מים-שהתפוצץ-מתחת-לבלטות",
+      "/לגלות-איך-לתקן-נזילה-מניאגרה-סמויה-בשי",
+      "/בדיקת-לחץ-מים-בעזרת-מכשור-מתקדם-בשיטות",
+      "/תיקון-נזילה-במערכת-מים-חמים-בבניין-בקל",
+      "/אינסטלטור-מעכשיו-לעכשיו",
+      "/המדריך-המלא-למחיר-תיקון-נזילה-בדירה-שכ",
+      "/איך-לשחרר-סתימה-באמבטיה-בקלות-וביעילו",
+      "/דוד-לא-מחמם",
+      "/החלפת-צנרת-מים-ביתית",
+      "/תיקון-דוד-שמש-ישן-למה-זה-משתלם-כל-כך",
+      "/איך-לבחור-קולט-שמש-חדש-לדוד-מים-בצורה-חכ",
+      "/תיקון-דוד-שמש-מחיר-הדרכים-לחסוך-ולשדרג",
+      "/איך-לתקן-נזילה-בצינור-חיצוני-בגינה-בקל",
+      "/אינסטלטור-24-שעות-בפתח-תקווה-שהופך-הכל-פ",
+      "/טכנאי-דודים-רמת-גן",
+      "/פתרונות-לנזילות-חוזרות-במקלחת-שיחליפ",
+      "/המדריך-המלא-לבחירת-אינסטלטור-לתיקון-נ",
+      "/כמה-עולה-התקנת-דוד-שמש-חדש-והטיפים-לחסו",
+      "/טכנאי-דודי-שמש-בגבעתיים-מתקין-דודים",
+      "/פתיחת-סתימות-בצנרת-ברמת-גן-טיפים-וטר",
+      "/שחרור-סתימה-עקשנית-במיוחד-בכיור-המטבח",
+      "/מהי-עלות-פתיחת-סתימה-באמבטיה-עם-מכשור-מ",
+      "/חדשנות-ניאגרות-סמויות-איך-מערכות-לל",
+      "/כיצד-לפתור-בעיות-הצפה-במערכת-הביוב-העי",
+      "/תיקון-נזילה-בניאגרה-סמויה-בקלות-ובמהי",
+      "/אינסטלטור-ברמת-גן-24-שעות",
+      "/ניקוי-מערכת-סולארית-לדוד-שמש-לחיסכון-ב",
+      "/החלפת-דוד-חשמל-120-ליטר-מחיר-והתקנה-מפתיע",
+      "/גלה-איך-לזהות-נזילה-בצנרת-מבלי-לשבור-קי",
+      "/אינסטלטור-לילה-מומלץ-במרכז-לתקלות-דחו",
+      "/urgent-pipe-repair",
+      "/הפתרון-המושלם-לפתיחת-סתימה-באסלה-עם-חו",
+      "/plumber-in-givatayim",
+      "/plumber-in-the-center",
+      "/אינסטלטור-בפתח-תקווה",
+      "/אינסטלטור-בהרצליה",
+      "/תיקון-נזילה-בניאגרה-סמויה-מחיר-שאסור-ל",
+      "/wall-hung-toilet-leak-repair",
+      "/לפתוח-סתימה-בכיור-מטבח-בקלות-ובמהירות",
+      "/איך-לפתוח-סתימה-בכיור-פתיחת-סתימה",
+      "/ניאגרה-סמויה-תיקון-אסלה-סמויה",
+      "/תיקון-צינור-מים-בגינה-שנשבר-בקלות-ובמה",
+      "/repairing-water-leaks",
+      "/plumber-in-hod-hasharon",
+      "/plumber-in-ramat-hasharon",
+      "/plumber-in-givat-shmuel",
+      "/plumber-in-ganei-tikva",
+      "/plumber-in-rosh-haayin",
+      "/concealed-cistern-repair-guide",
+      "/תיקון-נזילה-בשירותים",
+      "/אינסטלטור-24-שעות",
+      "/אינסטלטור-בתל-אביב-אינסטלטור-חירום",
+      "/how-to-connect-bidet-hidden-toilet",
+      "/התקנת-ברז-ניאגרה-סמויה-מעוצב-בקלות-ולל",
+      "/מניעת-נזילה-מהשירותים-בתחתית-האסלה-בק",
+      "/גלה-מה-ההבדל-בין-דוד-חשמל-לדוד-שמש",
+      "/",
+      "/recommendations",
+      "/accessibility-statement",
+      "/טכנאי-דודים",
+      "/מדיניות-פרטיות",
+      "/תקנון-אתר",
+      "/toilet-unclogging",
+      "/pipe-unclogging",
+      "/unclog-sewer-line",
+      "/unclog-shower-drain",
+      "/hidden-niagara-specialist-services",
+      "/bidet-seat-installation-concealed-cistern",
+      "/service-areas",
+      "/geberit-concealed-cistern-repair",
+      "/schwab-hidden-niagara-repair",
+      "/plasson-hidden-niagara-repair",
+      "/grohe-hidden-niagara-repair",
+      "/sanit-concealed-cistern-repair",
+      "/jomo-concealed-cistern-repair",
+      "/sink-unclogging",
+      "/emergency-plumbing-services-at-night",
+      "/plumber-prices",
+      "/החלפת-דוד-שמש",
+      "/החלפת-קולטי-שמש",
+      "/shtiftaf"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/maor-sos.co.il/mobile_fold.png",
+    "mobileFull": "emergency/maor-sos.co.il/mobile_full.png",
+    "desktopFold": "emergency/maor-sos.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 10914
+}

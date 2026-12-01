@@ -1,0 +1,1001 @@
+{
+  "target": {
+    "placeId": "ChIJLS1tUV81HRURunSGp9KGRcE",
+    "businessName": "סוככי שקד",
+    "category": "portfolio",
+    "subNiche": "aluminum-pergolas",
+    "searchQuery": "מתקין פרגולות אלומיניום בתל אביב",
+    "websiteUri": "http://www.shaked-awnings.co.il/",
+    "normalizedDomain": "shaked-awnings.co.il",
+    "rating": 4.9,
+    "userRatingCount": 183,
+    "formattedAddress": "העבודה 20, אור יהודה, 6037320",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://shaked-awnings.co.il/",
+  "scrapedAt": "2026-12-01T13:25:56.777Z",
+  "scrapeDurationMs": 16759,
+  "seo": {
+    "title": "סוככים: פרגולות איכותיות ומגוון פתרונות הצללה לכל מטרה | סוככי שקד",
+    "metaDescription": "מגוון סוככים לבית, למרפסת, לגינה ולעסק. עבודות לבית ולעסק עושים רק עם סוככי שקד, חברה מובילה ורבת ניסיון המציעה מגוון מוצרי הצללה בהתאמה אישית. למידע לחצו",
+    "h1": {
+      "text": "סוככי שקד",
+      "fontSizePx": 54.4
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "ב\"סוככי שקד\" לוקחים אתכם אל הדור החדש של פרגולות. הדור החדש של סוככים. הדור החדש של מוצרי הצללה.",
+      "ב\"סוככי שקד\" לוקחים אתכם אל הדור החדש של פרגולות, סוככים ומוצרי הצללה.",
+      "הירשמו עכשיו וקבלו את מבצע החודש",
+      "אינספור לקוחות מרוצים ממליצים על \"סוככי שקד\"",
+      "לקוחות ממליצים",
+      "יש לכם שאלה? רוצים לדבר עם נציג בוואטצאפ?",
+      "רוצים לראות מה חושבים עלינו הלקוחות שלנו?",
+      "רוצים לספר לנו מה אתם חושבים עלינו?",
+      "צרו קשר עוד היום",
+      "מפת האתר",
+      "המוצרים שלנו"
+    ],
+    "h3Texts": [
+      "בגלל האמינות",
+      "בגלל האיכות",
+      "בגלל החדשנות",
+      "בגלל היכולות הטכניות",
+      "בגלל השירות",
+      "מחיר ללא תחרות",
+      "בואו לראות המספרים שלנו מה מלמדים עלינו",
+      "המוצרים המובילים בחדשנות של סוככי שקד",
+      "פרגולות אלומיניום חשמליות",
+      "חלונות אלומיניום גרמושקה",
+      "סוככי זרועות",
+      "מסכי זיפ ZIP",
+      "פרגולות נאספות מאלומיניום",
+      "אולם התצוגה פתוח למבקרים",
+      "כל הדגמים המתקדמים מוצגים באולם התצוגה.",
+      "רצוי להגיע בתיאום מראש עם נציג מכירות.",
+      "המותגים שלנו המובילים בעולם"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "סוככי שקד",
+      "topOffsetPx": 0,
+      "heightPx": 12216
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "רוצה להישאר מעודכן",
+      "href": null,
+      "backgroundColor": "#0c1124",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "צור קשר",
+      "href": "https://shaked-awnings.co.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQ1IiwidG9nZ2xlIjpmYWxzZX0%3D",
+      "backgroundColor": "#0c1124",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "http://shaked-awnings.co.il/pergolas/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "http://shaked-awnings.co.il/rising-windows/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "http://shaked-awnings.co.il/awnings/armrest-awning/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "http://shaked-awnings.co.il/zip-screens/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קרא עוד",
+      "href": "http://shaked-awnings.co.il/pergola-collected-rising/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לתיאום הגעה חייגו - 072-396-9406",
+      "href": "tel:072-396-9406",
+      "backgroundColor": null,
+      "textColor": "#0e9dc7",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "קטלוג סוככי שקד",
+      "href": "http://shaked-awnings.co.il/files/2020/01/shaked-awnings_Catalog.pdf",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קטלוג RAL",
+      "href": "http://shaked-awnings.co.il/files/2019/11/RAL-colour-chart.pdf",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "המלצות",
+      "href": "https://shaked-awnings.co.il/recommendations/",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "072-396-9406",
+      "href": "tel:072-396-9406",
+      "backgroundColor": null,
+      "textColor": "#0e9dc7",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "אולם תצוגה: דרך העצמאות 2, יהוד",
+      "href": "https://waze.com/ul?q=%D7%93%D7%A8%D7%9A%20%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA%202,%20%D7%99%D7%94%D7%95%D7%93&z=10&navigate=yes",
+      "backgroundColor": null,
+      "textColor": "#0e9dc7",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "לצפייה בביקורות עלינו בגוגל- לחצו כאן",
+      "href": "https://www.google.com/search?q=%D7%A1%D7%95%D7%9B%D7%9B%D7%99+%D7%A9%D7%A7%D7%93+%E2%AD%90%D7%A4%D7%A8%D7%92%D7%95%D7%9C%D7%95%D7%AA+%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%95%D7%AA+%D7%91%D7%9E%D7%91%D7%A6%D7%A2%E2%AD%90%D7%A4%D7%A8%D7%92%D7%95%D7%9C%D7%95%D7%AA+%D7%A0%D7%90%D7%A1%D7%A4%D7%95%D7%AA+%D7%91%D7%9E%D7%91%D7%A6%D7%A2%E2%AD%90%D7%A1%D7%95%D7%9B%D7%9B%D7%99%D7%9D+%D7%9C%D7%9E%D7%A8%D7%A4%D7%A1%D7%95%D7%AA+%D7%90%D7%95+%D7%9C%D7%92%D7%99%D7%A0%D7%94.&stick=H4sIAAAAAAAA_-NgU1I1qDA0NUwxNjVNMzU0SzECQiuDimRDE1MLIC_R3MLM3CQpcRHrVMbrC69PvT4bCGcqXF95ffn1yQqP1k64vuT6iuuTgBJzgHiVwvXpQKl5QM5MCHcikDPx-rLri7AoXXB9AtDIJVgUwi26PlcBqHoeUN8SsCBQ4YTrU0Fik4CSC65P0QMAOul-2cIAAAA&hl=iw&mat=CRyNVp4V97L0ElYBNqvzOqWBasbUnYc0PLThosaEzmaT09CrKw4yR2PNYuGi4i0bNtnK2qikHj9fBaia0hylK1fwapcsMkAeEo8zynqa0WOu5pmOZb1RNJ7vArySwnv-WQ&authuser=3#lrd=0x151d355f516d2d2d:0xc14586d2a78674ba,1,,,",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "תנו לנו ביקורת בגוגל- לחצו כאן",
+      "href": "https://g.page/r/Cbp0hqfShkXBEAg/review",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שלח פרטים",
+      "href": null,
+      "backgroundColor": "#0c1124",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Essential Addons Toggle Menu",
+      "href": null,
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "להורדת הקטלוג 'סוככי שקד'",
+      "href": "http://shaked-awnings.co.il/files/2020/01/shaked-awnings_Catalog.pdf",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קטלוג RAL - צבעי אלומיניום",
+      "href": "http://shaked-awnings.co.il/files/2019/11/RAL-colour-chart.pdf",
+      "backgroundColor": "#0e9dc7",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "קטלוג סוככי שקד",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "http://shaked-awnings.co.il/files/2020/01/shaked-awnings_Catalog.pdf",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "קטלוג RAL",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "http://shaked-awnings.co.il/files/2019/11/RAL-colour-chart.pdf",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "המלצות",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "https://shaked-awnings.co.il/recommendations/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "https://api.whatsapp.com/send?phone=972502011130",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "tel:072-396-9406",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://shaked-awnings.co.il/#",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "ESC סגירה ביטול הבהובים Shift+B מונוכרום Shift+C ספיה Shift+D ניגודיות גבוהה Shi",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://www.enable.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#enable-toast",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0723969406"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972502011130"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://waze.com/ul?q=%D7%93%D7%A8%D7%9A%20%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA%202,%20%D7%99%D7%94%D7%95%D7%93&z=10&navigate=yes"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [
+      "Enable",
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 37,
+    "totalImageCount": 37,
+    "formCount": 3,
+    "forms": [
+      {
+        "fieldCount": 5,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text",
+          "text",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם מלא",
+          "טלפון",
+          "עיר מגורים",
+          "מוצר מבוקש",
+          "מאשר/ת קבלת עדכון מבצעים בדיוור ומסרונים"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 2,
+        "fieldTypes": [
+          "text",
+          "tel"
+        ],
+        "placeholders": [
+          "שם",
+          "טלפון"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      },
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text"
+        ],
+        "placeholders": [
+          "שם מלא *",
+          "טלפון *",
+          "עיר מגורים *"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f7f7f7",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#0e9dc7",
+    "headingFontFamilies": [
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Assistant",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "כל סוגי הסוככים",
+        "href": "http://shaked-awnings.co.il/awnings/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככי זרועות",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awnings/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות אוסטריה Elegant",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/elegant_woundwo/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות צרפת Monobloc 510 Mitjavila",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/monobloc-510-mitjavila/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות צרפת Monobloc 600 Mitjavila",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/monobloc-600-mitjavila/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות צרפת Monobloc 5000 Mitjavula",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/monobloc-5000-mitjavula/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות מוצלבות צרפת Monobloc 530 Mitjavula",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/mitjavila-monobloc-530/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות צרפת Monobloc 1450- v- Mitjavula",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/monobloc-1450-v-mitjavila/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות לד Rizing Moonlight Articulated",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/rizing-moonlight-articulated/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך זרועות Twins Articulated Awning Rising",
+        "href": "https://shaked-awnings.co.il/awnings/armrest-awning/rising-twins/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככי זרועות קסטה",
+        "href": "https://shaked-awnings.co.il/awnings/cassette-awnings/",
+        "pageCategory": null
+      },
+      {
+        "text": "זרועות קסטה מלאה אוסטריה Topline",
+        "href": "https://shaked-awnings.co.il/awnings/cassette-awnings/topline-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "זרועות קסטה מלאה Rising Pars Plus",
+        "href": "https://shaked-awnings.co.il/awnings/cassette-awnings/rising-pars-plus/",
+        "pageCategory": null
+      },
+      {
+        "text": "זרועות קסטה מלאה Pars cassette",
+        "href": "https://shaked-awnings.co.il/awnings/cassette-awnings/pars-cassette/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככי מסילות",
+        "href": "https://shaked-awnings.co.il/awnings/rail-awnings/",
+        "pageCategory": null
+      },
+      {
+        "text": "מסילות אוסטרי & צרפתי",
+        "href": "https://shaked-awnings.co.il/awnings/rail-awnings/austrian-french-rails/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך מסילות ורנדה דגם Mitjavila 6000",
+        "href": "https://shaked-awnings.co.il/awnings/rail-awnings/mitjavila-6000/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככי חלון",
+        "href": "https://shaked-awnings.co.il/awnings/window-awnings/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך חלון צרפת דגם 1010 קסטה Mitjavila",
+        "href": "https://shaked-awnings.co.il/awnings/window-awnings/1010-mitjavila-cassette/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך חלון דגם קסטה Janela Rising",
+        "href": "https://shaked-awnings.co.il/awnings/window-awnings/janela-rising/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך חלון צרפת דגם 605 Eco Mitjavila",
+        "href": "https://shaked-awnings.co.il/awnings/window-awnings/605-eco-mitjavila/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככים קבועים",
+        "href": "https://shaked-awnings.co.il/awnings/permanent-awnings/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוכך קבוע קשתי Rainbow",
+        "href": "https://shaked-awnings.co.il/awnings/permanent-awnings/rainbow/",
+        "pageCategory": null
+      },
+      {
+        "text": "סוככים מעוצבים",
+        "href": "https://shaked-awnings.co.il/awnings/permanent-awnings/designed/",
+        "pageCategory": null
+      },
+      {
+        "text": "מרקיזות",
+        "href": "https://shaked-awnings.co.il/awnings/marquise/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות",
+        "href": "https://shaked-awnings.co.il/pergolas/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה חשמלית נאספת – חברת RISING",
+        "href": "https://shaked-awnings.co.il/pergolas/pergola-cloth-collected/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה נאספת BCube Classic",
+        "href": "https://shaked-awnings.co.il/pergolas/pergola-cloth-collected/bcube-classic/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה נאספת BCube Urban",
+        "href": "https://shaked-awnings.co.il/pergolas/pergola-cloth-collected/bcube-urban/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה נאספת BCube Infinity",
+        "href": "https://shaked-awnings.co.il/pergolas/pergola-cloth-collected/bcube-infinity/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה נאספת BCube Freedom",
+        "href": "https://shaked-awnings.co.il/pergolas/pergola-cloth-collected/bcube-freedom/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה חשמלית כחול לבן דגם 1250",
+        "href": "https://shaked-awnings.co.il/pergolas/blue-and-white-1250/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה קבועה דגם 960",
+        "href": "https://shaked-awnings.co.il/pergolas/pergola-permanent-960/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולות נאספות",
+        "href": "http://shaked-awnings.co.il/pergola-collected-rising/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה משופע עם עמודים Subulate Minima",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/subulate-minima/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה משופע עם עמודים Subulate Tectona",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/subulate-tectona/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולת תליה משופע R2 Subulate",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/r2-subulate/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה קשתי – משופע R3-R4 SUBULATE",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/r3-r4-subulate/",
+        "pageCategory": null
+      },
+      {
+        "text": "פרגולה קשתי תליה R2 Falcate",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/r2-falcate/",
+        "pageCategory": null
+      },
+      {
+        "text": "צמודות משופע R1 Subulate",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/r1-subulate/",
+        "pageCategory": null
+      },
+      {
+        "text": "צמודות קשתי R1 Falcate",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/r1-falcate/",
+        "pageCategory": null
+      },
+      {
+        "text": "תליה תחתונה מעוצבת R4 Falcate",
+        "href": "https://shaked-awnings.co.il/pergola-collected-rising/r4-falcate/",
+        "pageCategory": null
+      },
+      {
+        "text": "בחירת בדים",
+        "href": "http://shaked-awnings.co.il/fabric/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדי דראלון חלקים ספרד",
+        "href": "https://shaked-awnings.co.il/fabric/dralon-smooth/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדי דראלון עם דוגמאות ספרד",
+        "href": "https://shaked-awnings.co.il/fabric/dralon-model/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדי רשת Ferrari Soltis צרפת",
+        "href": "https://shaked-awnings.co.il/fabric/ferrari-soltis-recasens/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדי רשת ספרד Recasens 5000-p",
+        "href": "https://shaked-awnings.co.il/fabric/recasens-5000-p/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדי PVC העוגן פלסט כחול לבן",
+        "href": "https://shaked-awnings.co.il/fabric/pvc-haogenplast/",
+        "pageCategory": null
+      },
+      {
+        "text": "בדי Recasens PVC 610 ספרד",
+        "href": "https://shaked-awnings.co.il/fabric/recasens-pvc-610/",
+        "pageCategory": null
+      },
+      {
+        "text": "חלונות זכוכית",
+        "href": "https://shaked-awnings.co.il/rising-windows/",
+        "pageCategory": null
+      },
+      {
+        "text": "Guillotine Glazing System",
+        "href": "https://shaked-awnings.co.il/rising-windows/guillotine-glazing-system/",
+        "pageCategory": null
+      },
+      {
+        "text": "Sliding Glass System",
+        "href": "https://shaked-awnings.co.il/rising-windows/sliding-glass-system/",
+        "pageCategory": null
+      },
+      {
+        "text": "Sliding Door System",
+        "href": "https://shaked-awnings.co.il/rising-windows/sliding-door-system/",
+        "pageCategory": null
+      },
+      {
+        "text": "Folding Door System",
+        "href": "https://shaked-awnings.co.il/rising-windows/folding-door-system/",
+        "pageCategory": null
+      },
+      {
+        "text": "מסכי זיפ zip",
+        "href": "https://shaked-awnings.co.il/zip-screens/",
+        "pageCategory": null
+      },
+      {
+        "text": "מסך אנכי ZIP screen",
+        "href": "https://shaked-awnings.co.il/zip-screens/zip-permisan-turkey/",
+        "pageCategory": null
+      },
+      {
+        "text": "מסך Die Zipline Von-120 Woundwo אוסטריה",
+        "href": "https://shaked-awnings.co.il/zip-screens/die-zipline-von-120-woundwo/",
+        "pageCategory": null
+      },
+      {
+        "text": "מסך בנט כבלי נירוסטה אוסטריה WOWO",
+        "href": "https://shaked-awnings.co.il/zip-screens/screen-woundwo-openline/",
+        "pageCategory": null
+      },
+      {
+        "text": "מסך זיפ",
+        "href": "https://shaked-awnings.co.il/zip-screens/zip/",
+        "pageCategory": null
+      },
+      {
+        "text": "סגירות חורף",
+        "href": "https://shaked-awnings.co.il/winter-closing/",
+        "pageCategory": null
+      },
+      {
+        "text": "תקרת אלומיניום קבועה",
+        "href": "https://shaked-awnings.co.il/winter/fixed-aluminum-ceiling/",
+        "pageCategory": null
+      },
+      {
+        "text": "Sky Light בשילוב חלונות",
+        "href": "https://shaked-awnings.co.il/winter/sky-light/",
+        "pageCategory": null
+      },
+      {
+        "text": "נופלות ומסכים בשילוב שקוף",
+        "href": "https://shaked-awnings.co.il/winter/awning-fall/",
+        "pageCategory": null
+      },
+      {
+        "text": "אביזרים ומנועי Somfy",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/",
+        "pageCategory": null
+      },
+      {
+        "text": "מערכת בית חכם טהומה Tahoma",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/tahoma-system/",
+        "pageCategory": null
+      },
+      {
+        "text": "מיני בית חכם קונקסון Connexoon",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/connexoon/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנוע אלחוטי עם גיבוי ידני לתריסים וסוככים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/engine-with-remote/",
+        "pageCategory": null
+      },
+      {
+        "text": "תמונת מנוע SOMFY",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/somfy-image/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיישן אור חיצוני סאניס אלחוטי",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/sensor-light-outdoor-sanis-wireless/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיישן תנועה אלחוטי 3D אאוליס – לבן",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/wireless-sensor-3d-white-eolis/",
+        "pageCategory": null
+      },
+      {
+        "text": "חיישן רוח ושמש אלחוטי סוליריס",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/soliris-rts-sun-wind-sensor/",
+        "pageCategory": null
+      },
+      {
+        "text": "שבשבת רוח אאוליס מחווטת 5 מטר",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/wind-vane-5-meters-eolis/",
+        "pageCategory": null
+      },
+      {
+        "text": "שבשבת רוח אלחוטית אאוליס",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/wireless-wind-vane-eolis/",
+        "pageCategory": null
+      },
+      {
+        "text": "מנועי Somfy Rts רדיו שלטים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/engine-somfy-rts/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלטי סמוב Smoove",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-smoove/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי טליס פטיו Somfy 4 מוגן מים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-telis-4-rts/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי Somfy Situo",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-situo/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי טליס פיור 4 לשליטה ב-5 ערוצים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-telis-4-rts-5-channel-control/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי כרוניס 6 פיור כולל טיימר שלט",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-chronis-6-rts/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי טליס פיור 16 ערוצים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-telis-16-rts/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי טליס פטיו ומוגן מים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-telis/",
+        "pageCategory": null
+      },
+      {
+        "text": "שלט סומפי טליס פיור 1 לשליטה בערוץ אחד",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-somfy-telis-4-rts-1-channel-control/",
+        "pageCategory": null
+      },
+      {
+        "text": "בקר שמש / רוח סולריס IB",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/solar-and-wind-device-soliris-ib/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפסק שעון כרוניס למנוע קווי יחיד",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/clock-switch-chronis/",
+        "pageCategory": null
+      },
+      {
+        "text": "מפסק מקלט סנטרליס אונו",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/receiver-switch-centralis-uno/",
+        "pageCategory": null
+      },
+      {
+        "text": "מקלט מגע יבש",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/dry-contact-transmitter/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "מקלט אוניברסלי חיצוני מוגן מים",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/outdoor-receiver/",
+        "pageCategory": null
+      },
+      {
+        "text": "בחירת צבעים מסגרות של שלטי סמוב Smoove",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/remote-smoove-color/",
+        "pageCategory": null
+      },
+      {
+        "text": "אאוליס בוקס – פיקוד עבור שבשבת מחווטת",
+        "href": "https://shaked-awnings.co.il/control-systems-somfy/aavlis-box/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://shaked-awnings.co.il/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://shaked-awnings.co.il/contact/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "ייעוץ עם מומחה",
+        "href": "https://shaked-awnings.co.il/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQ1IiwidG9nZ2xlIjpmYWxzZX0%3D",
+        "pageCategory": null
+      },
+      {
+        "text": "המלצות",
+        "href": "https://shaked-awnings.co.il/recommendations/",
+        "pageCategory": "המלצות"
+      }
+    ],
+    "pageCategories": [
+      "צור קשר",
+      "אודות",
+      "המלצות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 107,
+    "slugs": [
+      "/pergolas/electric-pergolas-blue-and-white",
+      "/pergola-collected-rising/r1-falcate",
+      "/pergolas/pergola-permanent-960",
+      "/pergola-collected-rising/r2-falcate",
+      "/fabric/recasens-pvc-610",
+      "/fabric/pvc-haogenplast",
+      "/fabric/recasens-5000-p",
+      "/zip-screens/screen-woundwo-openline",
+      "/zip-screens/zip",
+      "/pergola-collected-rising/r1-subulate",
+      "/awnings/permanent-awnings/rainbow",
+      "/awnings/rail-awnings/mitjavila-6000",
+      "/winter/awning-fall",
+      "/winter/fixed-aluminum-ceiling",
+      "/winter/sky-light",
+      "/control-systems-somfy/tahoma-system",
+      "/control-systems-somfy/connexoon",
+      "/control-systems-somfy/engine-with-remote",
+      "/control-systems-somfy/somfy-image",
+      "/control-systems-somfy/wireless-sensor-3d-white-eolis",
+      "/control-systems-somfy/soliris-rts-sun-wind-sensor",
+      "/control-systems-somfy/wireless-wind-vane-eolis",
+      "/control-systems-somfy/wind-vane-5-meters-eolis",
+      "/control-systems-somfy/engine-somfy-rts",
+      "/control-systems-somfy/remote-smoove",
+      "/control-systems-somfy/remote-somfy-telis",
+      "/control-systems-somfy/remote-somfy-telis-4-rts",
+      "/control-systems-somfy/remote-somfy-telis-4-rts-5-channel-control",
+      "/control-systems-somfy/remote-somfy-telis-4-rts-1-channel-control",
+      "/control-systems-somfy/remote-somfy-chronis-6-rts",
+      "/control-systems-somfy/remote-somfy-telis-16-rts",
+      "/control-systems-somfy/solar-and-wind-device-soliris-ib",
+      "/control-systems-somfy/clock-switch-chronis",
+      "/control-systems-somfy/receiver-switch-centralis-uno",
+      "/control-systems-somfy/dry-contact-transmitter",
+      "/control-systems-somfy/aavlis-box",
+      "/control-systems-somfy/outdoor-receiver",
+      "/control-systems-somfy/sensor-light-outdoor-sanis-wireless",
+      "/control-systems-somfy/remote-smoove-color",
+      "/zip-screens/die-zipline-von-120-woundwo",
+      "/awnings/window-awnings/1010-mitjavila-cassette",
+      "/awnings/window-awnings/janela-rising",
+      "/awnings/rail-awnings/austrian-french-rails",
+      "/pergolas/pergola-cloth-collected/bcube-infinity",
+      "/pergolas/pergola-cloth-collected/bcube-classic",
+      "/pergolas/pergola-cloth-collected/bcube-freedom",
+      "/pergolas/pergola-cloth-collected/bcube-urban",
+      "/pergola-collected-rising/subulate-tectona",
+      "/pergola-collected-rising/r3-r4-subulate",
+      "/pergola-collected-rising/r2-subulate",
+      "/pergola-collected-rising/r4-falcate",
+      "/rising-windows/folding-door-system",
+      "/rising-windows/sliding-glass-system",
+      "/rising-windows/sliding-door-system",
+      "/control-systems-somfy/remote-somfy-situo",
+      "/awnings/cassette-awnings/pars-cassette",
+      "/awnings/armrest-awning",
+      "/pergola-collected-rising/subulate-minima",
+      "/awnings/armrest-awning/rising-twins",
+      "/fabric/dralon-smooth",
+      "/awnings/armrest-awning/elegant_woundwo",
+      "/awnings/window-awnings/605-eco-mitjavila",
+      "/awnings/armrest-awning/monobloc-510-mitjavila",
+      "/awnings/armrest-awning/monobloc-600-mitjavila",
+      "/awnings/armrest-awning/mitjavila-monobloc-530",
+      "/awnings/armrest-awning/rizing-moonlight-articulated",
+      "/awnings/cassette-awnings/rising-pars-plus",
+      "/awnings/cassette-awnings/topline-2",
+      "/rising-windows/guillotine-glazing-system",
+      "/fabric/dralon-model",
+      "/pergolas/blue-and-white-1250",
+      "/awnings/armrest-awning/monobloc-5000-mitjavula",
+      "/awnings/armrest-awning/monobloc-1450-v-mitjavila",
+      "/fabric/ferrari-soltis-recasens",
+      "/awnings/marquise",
+      "/awnings/permanent-awnings/designed",
+      "/zip-screens/zip-permisan-turkey",
+      "/",
+      "/thanks",
+      "/rising",
+      "/woundwo",
+      "/permisan",
+      "/recasens",
+      "/mitjavila",
+      "/awnings",
+      "/awnings/cassette-awnings",
+      "/awnings/rail-awnings",
+      "/fabric",
+      "/control-systems-somfy",
+      "/somfy",
+      "/recommendations",
+      "/about",
+      "/awnings/permanent-awnings",
+      "/awnings/window-awnings",
+      "/pergolas",
+      "/awnings/armrest-awnings",
+      "/pergolas/pergola-cloth-collected",
+      "/winter-closing",
+      "/test",
+      "/rising-windows",
+      "/pergola-collected-rising",
+      "/zip-screens",
+      "/privacy-policy",
+      "/contact",
+      "/winter",
+      "/tag/בדי-רשת",
+      "/tag/בדים-לסוככים"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/shaked-awnings.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/shaked-awnings.co.il/mobile_full.png",
+    "desktopFold": "portfolio/shaked-awnings.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 12216
+}

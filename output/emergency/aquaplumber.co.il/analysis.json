@@ -1,0 +1,420 @@
+{
+  "target": {
+    "placeId": "ChIJUUT4mU43HRURGFpxw1gWEcA",
+    "businessName": "קובי שירותי אינסטלציה",
+    "category": "emergency",
+    "subNiche": "plumbers",
+    "searchQuery": "אינסטלטור בתל אביב",
+    "websiteUri": "https://aquaplumber.co.il/",
+    "normalizedDomain": "aquaplumber.co.il",
+    "rating": 5,
+    "userRatingCount": 215,
+    "formattedAddress": "אסירי ציון 25, פתח תקווה, 4951939",
+    "collectedAt": "2026-12-01T13:11:06.251Z"
+  },
+  "finalUrl": "https://aquaplumber.co.il/",
+  "scrapedAt": "2026-12-01T13:12:00.494Z",
+  "scrapeDurationMs": 9601,
+  "seo": {
+    "title": "קובי שירותי אינסטלציה",
+    "metaDescription": null,
+    "h1": {
+      "text": "קובי שירותי אינסטלציה",
+      "fontSizePx": 24
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "השירותים שלי",
+      "תיקון מערכת סולארית לחימום מים",
+      "פתיחת סתימות",
+      "טיפול במשאבות ביוב טבולות",
+      "איתור נזילות",
+      "אני בשטח",
+      "אינסטלטור מקצועי ואמין",
+      "קובי האינסטלטור - אינסטלטור מקצועי",
+      "שירות מהיר במרכז והשרון",
+      "אינסטלטור במרכז",
+      "אינסטלטור בשרון",
+      "© COPYRIGHT - קובי שירותי אינסטלציה"
+    ],
+    "h3Texts": [
+      "הודעה לדיירים על ניתוק מים – מה לכתוב, מתי לשלוח ואיך מנסחים נוסח ברור לפני תיקון מערכת סולארית בבניין",
+      "קבלת מערכת סולארית חדשה מהקבלן בבניין חדש – רשימת בדיקות למסירה, אילו מסמכים לדרוש ואיך כותבים דוח ליקויים",
+      "גישה לגג בבניין משותף לטכנאי – מי מחזיק מפתח לחדר המערכת ואיך מתאמים כניסה בלי לעצור את התיקון",
+      "תיק מערכת סולארית לבניין משותף – אילו מסמכים ותיעוד לשמור, איך מנהלים יומן תחזוקה ומה עושים כשאין תיק בכלל",
+      "עבודה בטוחה על גג בניין – מה ועד הבית צריך לדרוש מטכנאי המערכת הסולארית ואיך נראית עבודה נכונה בגובה",
+      "שיפוץ גג או איטום בבניין עם מערכת סולארית – איך מפרקים ומחזירים את הקולטים בלי נזק, מי עושה מה ומי אחראי על הרטיבות",
+      "התנתקות דייר ממערכת סולארית משותפת – האם מותר, מה המשמעות לשאר הבניין ומי משלם אם מתנתקים",
+      "פאנלים פוטו-וולטאיים וקולטים סולאריים על אותו גג בבניין משותף – איך מחלקים את המקום בלי צל, ומי מחליט ומי משלם",
+      "חובת מערכת סולארית לחימום מים בבנייה בישראל – מה החוק דורש מבניין משותף, מה חל על בניין חדש ומי אחראי על המערכת אחרי ההתקנה",
+      "משאבת חום כגיבוי למערכת סולארית בבניין משותף – מתי זה משתלם, מה לבדוק לפני שמחליטים ומה משאבת חום לא פותרת",
+      "תמ״א 38 ופינוי בינוי – מה קורה למערכת הסולארית המשותפת בזמן הפרויקט, מי מפרק ומחבר אותה מחדש ומה כדאי לכתוב בהסכם",
+      "החלפת דוד דירתי במערכת סולארית מרכזית – איך מחליפים בלי לפגוע בשכנים, מה בודקים בברזי ההפרדה ומה אסור לעשות לבד",
+      "קונים דירה בבניין עם מערכת סולארית משותפת – מה לבדוק לפני החתימה, מי בודק את הגג וכמה עולה בדיקה כזו",
+      "מיכל אגירה מרכזי בבניין – סימנים שהגיע הזמן להחליף, מי מחליט בוועד ואיך מתכננים את ההחלפה בלי להשאיר דיירים בלי מים חמים",
+      "דיירים חדשים בבניין עם מערכת סולארית מרכזית – מה שואלים את ועד הבית ביום הראשון, מי משלם על התחזוקה ומה בודקים בדירה לפני שיש תקלה",
+      "החלפת קולטים סולאריים בבניין משותף – מתי מחליפים קולט אחד ומתי את כל השדה, איך מאבחנים תקלה ומי מחליט בוועד",
+      "בדיקת עיגון קולטים אחרי סערה – מה רואים מלמטה, מה בודק בעל מקצוע על הגג ומי אחראי בבניין משותף",
+      "כתב אחריות על עבודה במערכת הסולארית של הבניין – אילו פרטים כדאי שיופיעו בו, מה צריכה הבדיקה אחרי התיקון להראות ואיך שומרים את המסמך",
+      "דירת גג ומערכת סולארית משותפת מעליה – גישה לגג, רעשים ואיטום, ושאלות שכדאי לברר מול הוועד",
+      "אסיפת דיירים על תיקון מערכת סולארית – איך מקבלים החלטה, מי משלם לפי החוק ומה כדאי שיירשם בפרוטוקול",
+      "יומן תקלות של מערכת סולארית בבניין – מה רושמים, איך מזהים תקלות חוזרות ולמה זה חוסך כסף לוועד",
+      "ביטוח בניין ונזקי מים ממערכת סולארית משותפת – מה צריך לברר בפוליסה, מה עושים בשעות הראשונות ומה כדאי לתעד",
+      "מים עכורים אחרי עבודה במערכת המרכזית של הבניין – האם זה נורמלי, איזה צבע אומר מה, ומתי צריך לקרוא לבעל מקצוע",
+      "קרן תחזוקה למערכת סולארית בבניין משותף – מה היא צריכה לכסות, איך מחליטים כמה לשים בצד בלי לנחש סכום ומי משלם בפועל",
+      "מה למסור לטכנאי מערכת סולארית משותפת – איזה מידע הוועד צריך לאסוף לפני הביקור, אילו מסמכים מחפשים ומה לא עושים עד שהטכנאי מגיע",
+      "הצעת מחיר לתיקון מערכת סולארית בבניין משותף – איך משווים בין הצעות, אילו שאלות שואלים ומה חייב להיות כתוב בהצעה",
+      "רתיחה וקיטור במערכת סולארית בקיץ – למה זה קורה כשהבניין ריק בחופשות, מה עושים כשהשסתום פורק ואיך מונעים את זה מראש",
+      "דייר שמסרב לשלם על תיקון המערכת הסולארית המשותפת – מה הוועד יכול לעשות, איך מוכיחים שהתיקון נחוץ ומתי פונים לעורך דין",
+      "חשבון חשמל משותף שקפץ במערכת סולארית עם גיבוי חשמלי – איך בודקים אם הגיבוי עובד יותר מדי, מתי הבעיה בצד הסולארי ומה עושה אינסטלטור ומה חשמלאי",
+      "חוזה שירות למערכת סולארית בבניין משותף – מה חייב להיות כתוב בו, איך מגדירים זמן תגובה ומה לבדוק לפני שחותמים",
+      "נזילה מהגג מתחת לקולטים – איך מבדילים בין תקלה בקולטים לאיטום פגום, איך מאתרים בלי לפרק את המערכת, ומי משלם על הנזק לדירה העליונה",
+      "אחריות על מערכת סולארית בבניין משותף – מי אחראי עליה, מי משלם על התיקון ומה תפקיד הוועד מול חברת הניהול",
+      "ערכת חירום אינסטלציה לחורף – מה חייב להיות בבית, איפה נמצא ברז הניתוק הראשי ומה עושים בעשר הדקות הראשונות עד שהאינסטלטור מגיע",
+      "בדיקת אטימות שנתית למערכת גז – למה זה חובה, מה מד לחץ הגז בודק ומה עושים אם מריחים גז בבית",
+      "למה המים מתחממים לאט בחורף – כמה מים מתבזבזים בזמן ההמתנה ואיזה פתרון באמת מקצר אותה",
+      "צנרת גז בבית תקנים וחומרים – איזה סוג צנרת מותר להשתמש בו ומי מוסמך להתקין ולבדוק אותה",
+      "רטיבות בחורף נזילה או חדירת מים – איך בודקים עם מונה המים ומי משלם על הנזק בפועל",
+      "הסבה לגז טבעי בבית – איך מתבצע התהליך בפועל, מי אחראי על כל שלב, ומה חובה לדעת מבחינת בטיחות לפני שמתחילים",
+      "ברזי גינה וצנרת חיצונית בחורף – איך מנתקים ומרוקנים אותם נכון, ומתי צריך גם לבודד את הקטע שנשאר בחוץ",
+      "דוד גז בטיחות אוורור ותחזוקה – איך מזהים דליפת גז ליד הדוד, למה אוורור לא מספיק מסוכן ומתי חובה להזעיק טכנאי גז מוסמך",
+      "ניקוז גגות ומרפסות לפני הגשם – איך מזהים פיית ניקוז סתומה, למה הצטברות מים על הגג מסוכנת ומה קורה כשהמים לא יודעים לאן לרדת",
+      "גז טבעי מול גז בישול בבלון – מה ההבדל הבטיחותי בין השניים, וכמה עולה כל אחד בחודש?",
+      "באיזו טמפרטורה להגדיר את הדוד – למה 60 מעלות הורגות לגיונלה אבל שורפות בברז, ואיך שומרים על שניהם בטוחים",
+      "הכנת האינסטלציה לפני הגשם הראשון – מה בודקים 30 יום לפני, מה מתקנים שבועיים לפני ומה עושים בבוקר שבו כבר יורד גשם",
+      "פחמן חד-חמצני מדוד גז ומתנור – איך ארובה סתומה גורמת להרעלה, אילו תסמינים אסור לפספס ומתי חובה גלאי בבית",
+      "דוד המים בחורף עומס ותקלות – למה הדוד עובד שעות נוספות כשקר בחוץ, ואיזה תקלות זה חושף שבקיץ לא הרגשתם",
+      "גלאי גז וגלאי פחמן חד-חמצני איפה מתקינים – למה גז בישול צריך גלאי נמוך וגז טבעי צריך גלאי גבוה, ומה עושים כשהגלאי מתריע",
+      "איך מזהים דליפת גז בבית – אילו סימנים חוץ מריח יש לב, ומתי חובה להזעיק טכנאי גז מוסמך",
+      "תכנון צנרת בשיפוץ כללי – מה לסגור לפני הריצוף, איזו צנרת לבחור ואיך בודקים לחץ מים לפני שסוגרים קירות",
+      "שדרוג תשתית מים בבית פרטי ישן – איך יודעים שהגיע הזמן, כמה זה עולה ומה חייבים להחליף קודם"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "קובי שירותי אינסטלציה",
+      "topOffsetPx": 0,
+      "heightPx": 896
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלי",
+      "topOffsetPx": 896,
+      "heightPx": 178
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "תיקון מערכת סולארית לחימום מים",
+      "topOffsetPx": 1074,
+      "heightPx": 1440
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "אני בשטח",
+      "topOffsetPx": 2514,
+      "heightPx": 946
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "אינסטלטור מקצועי ואמין",
+      "topOffsetPx": 3460,
+      "heightPx": 15096
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "חוזה שירות למערכת סולארית בבניין משותף – מה חייב להיות כתוב בו, איך מגדירים זמן תגובה ומה לבדוק לפני שחותמים",
+      "topOffsetPx": 19661,
+      "heightPx": 463
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נזילה מהגג מתחת לקולטים – איך מבדילים בין תקלה בקולטים לאיטום פגום, איך מאתרים בלי לפרק את המערכת, ומי משלם על הנזק לדיר",
+      "topOffsetPx": 20159,
+      "heightPx": 9356
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "השירותים שלי",
+      "topOffsetPx": 30231,
+      "heightPx": 557
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "התקשרו עכשיו לייעוץ ללא עלות",
+      "href": "tel:0545349322",
+      "backgroundColor": "#d4353c",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "למידע נוסף",
+      "href": "https://aquaplumber.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%91%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%a1%d7%95%d7%9c%d7%90%d7%a8%d7%99%d7%95%d7%aa-%d7%9c%d7%97%d7%99%d7%9e%d7%95%d7%9d-%d7%9e%d7%99%d7%9d/",
+      "backgroundColor": "#d4353c",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למידע נוסף",
+      "href": "https://aquaplumber.co.il/%D7%A4%D7%AA%D7%99%D7%97%D7%AA-%D7%A1%D7%AA%D7%99%D7%9E%D7%95%D7%AA/",
+      "backgroundColor": "#d4353c",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למידע נוסף",
+      "href": "https://aquaplumber.co.il/%d7%9e%d7%a9%d7%90%d7%91%d7%95%d7%aa-%d7%91%d7%99%d7%95%d7%91-%d7%98%d7%91%d7%95%d7%9c%d7%95%d7%aa/",
+      "backgroundColor": "#d4353c",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "למידע נוסף",
+      "href": "https://aquaplumber.co.il/%D7%90%D7%99%D7%AA%D7%95%D7%A8-%D7%A0%D7%96%D7%99%D7%9C%D7%95%D7%AA/",
+      "backgroundColor": "#d4353c",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לחצו כאן לשיחת ווצאפ",
+      "href": "https://aquaplumber.co.il/#",
+      "backgroundColor": "#008112",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "WhatsApp Chat Button",
+      "href": "whatsapp://send?phone=+972545349322&text",
+      "backgroundColor": "#25d366",
+      "textColor": "#046bd2",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "פתח סרגל נגישות כלי נגישות הגדל טקסט הקטן טקסט גווני אפור ניגודיות גבוהה ניגודיו",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "javascript:void(0);",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "WhatsApp Chat Button",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "whatsapp://send?phone=+972545349322&text",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0545349322"
+    ],
+    "whatsappLinks": [
+      "whatsapp://send?phone=+972545349322&text"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "OneClickAccessibility"
+    ],
+    "galleryImageCount": 10,
+    "totalImageCount": 78,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f5f5f5",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#d4353c",
+    "headingFontFamilies": [
+      "Rubik",
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Roboto",
+      "Rubik"
+    ],
+    "fontFamilies": [
+      "Rubik",
+      "Assistant",
+      "-apple-system",
+      "Roboto"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הגדל טקסטהגדל טקסט",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הקטן טקסטהקטן טקסט",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "גווני אפורגווני אפור",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות גבוההניגודיות גבוהה",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניגודיות הפוכהניגודיות הפוכה",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "רקע בהיררקע בהיר",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "הדגשת קישוריםהדגשת קישורים",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "פונט קריאפונט קריא",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "איפוס איפוס",
+        "href": "https://aquaplumber.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://aquaplumber.co.il/%d7%99%d7%a6%d7%99%d7%a8%d7%aa-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "שירותים",
+        "href": "https://aquaplumber.co.il/services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "איתור נזילות",
+        "href": "https://aquaplumber.co.il/%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת סתימות",
+        "href": "https://aquaplumber.co.il/%d7%a4%d7%aa%d7%99%d7%97%d7%aa-%d7%a1%d7%aa%d7%99%d7%9e%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול במשאבות ביוב טבולות",
+        "href": "https://aquaplumber.co.il/%D7%9E%D7%A9%D7%90%D7%91%D7%95%D7%AA-%D7%91%D7%99%D7%95%D7%91-%D7%98%D7%91%D7%95%D7%9C%D7%95%D7%AA/",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון מערכות סולאריות בבניינים משותפים",
+        "href": "https://aquaplumber.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%91%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%a1%d7%95%d7%9c%d7%90%d7%a8%d7%99%d7%95%d7%aa-%d7%9c%d7%97%d7%99%d7%9e%d7%95%d7%9d-%d7%9e%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים מקצועיים",
+        "href": "https://aquaplumber.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "אודות",
+        "href": "https://aquaplumber.co.il/about/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "מדיניות הפרטיות",
+        "href": "https://aquaplumber.co.il/privacy-policy/",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://aquaplumber.co.il/accessibility/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מדיניות עוגיות",
+        "href": "https://aquaplumber.co.il/cookies/",
+        "pageCategory": null
+      },
+      {
+        "text": "תקנון האתר ותנאי שימוש",
+        "href": "https://aquaplumber.co.il/termsofservice/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "אינסטלטור בפתח תקווה",
+        "href": "https://aquaplumber.co.il/%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8-%d7%91%d7%a4%d7%aa%d7%97-%d7%aa%d7%a7%d7%95%d7%95%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "איתור נזילות בפתח תקווה",
+        "href": "https://aquaplumber.co.il/%D7%90%D7%99%D7%AA%D7%95%D7%A8-%D7%A0%D7%96%D7%99%D7%9C%D7%95%D7%AA-%D7%91%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94-%D7%94%D7%9E%D7%95%D7%9E%D7%97%D7%94-%D7%94%D7%9E%D7%95%D7%91%D7%99%D7%9C/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "צור קשר",
+      "שירותים",
+      "בלוג",
+      "אודות",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "emergency/aquaplumber.co.il/mobile_fold.png",
+    "mobileFull": "emergency/aquaplumber.co.il/mobile_full.png",
+    "desktopFold": null
+  },
+  "pageHeightPx": 30787
+}

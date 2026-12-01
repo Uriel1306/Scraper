@@ -1,0 +1,178 @@
+{
+  "target": {
+    "placeId": "ChIJ7Z7L2WpJHRURJuFL0PimY74",
+    "businessName": "טכנאי מקררים בתל אביב",
+    "category": "emergency",
+    "subNiche": "ac-technicians",
+    "searchQuery": "טכנאי מזגנים בתל אביב",
+    "websiteUri": "http://www.amkoron.co.il/",
+    "normalizedDomain": "amkoron.co.il",
+    "rating": 5,
+    "userRatingCount": 197,
+    "formattedAddress": "אבא אחימאיר 4, תל אביב-יפו, 6912604",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://www.amkoron.co.il/",
+  "scrapedAt": "2026-12-01T13:23:32.393Z",
+  "scrapeDurationMs": 3599,
+  "seo": {
+    "title": "אור-קור - תיקון מקררירם",
+    "metaDescription": "אור-קור",
+    "h1": {
+      "text": "אור-קור שירותי קירור",
+      "fontSizePx": 35
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "ניסים מומחה לתיקון כל סוגי המקררים"
+    ],
+    "h3Texts": [
+      "יצא צדיק!"
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "en",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "אור-קור שירותי קירור",
+      "topOffsetPx": 20,
+      "heightPx": 239
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ניסים מומחה לתיקון כל סוגי המקררים",
+      "topOffsetPx": 284,
+      "heightPx": 2462
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 2845,
+      "heightPx": 60
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "052-2509404",
+      "href": "tel:0522509404",
+      "backgroundColor": null,
+      "textColor": "#337ab7",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "תפריט ORKOR",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.amkoron.co.il/mobile/index.php",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0522509404"
+    ],
+    "whatsappLinks": [],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "youtube.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 7,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans Hebrew"
+    ],
+    "fontFamilies": [
+      "Open Sans Hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ORKOR",
+        "href": "https://www.amkoron.co.il/mobile/index.php",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשי",
+        "href": "https://www.amkoron.co.il/mobile/index.php",
+        "pageCategory": null
+      },
+      {
+        "text": "אזורי מתן שירות",
+        "href": "https://www.amkoron.co.il/mobile/locations.php",
+        "pageCategory": null
+      },
+      {
+        "text": "סוגי מקררים",
+        "href": "https://www.amkoron.co.il/mobile/services.php",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "לקוחות ממליצים",
+        "href": "https://www.amkoron.co.il/mobile/testimonials.php",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "טיפים לפני שמתקשרים",
+        "href": "https://www.amkoron.co.il/mobile/tips.php",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://www.amkoron.co.il/mobile/contact.php",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "המלצות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "emergency/amkoron.co.il/mobile_fold.png",
+    "mobileFull": "emergency/amkoron.co.il/mobile_full.png",
+    "desktopFold": "emergency/amkoron.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 2905
+}

@@ -1,0 +1,341 @@
+{
+  "target": {
+    "placeId": "ChIJpUPABJK7HRUR9x84720d5jo",
+    "businessName": "מרכז המצברים - חיפה. מצבר עד הבית",
+    "category": "emergency",
+    "subNiche": "electricians",
+    "searchQuery": "חשמלאי בחיפה",
+    "websiteUri": "https://www.msrbatteries.com/",
+    "normalizedDomain": "msrbatteries.com",
+    "rating": 4.8,
+    "userRatingCount": 563,
+    "formattedAddress": "יד לבנים 23, חיפה",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://www.msr-cars.com/",
+  "scrapedAt": "2026-12-01T12:30:50.245Z",
+  "scrapeDurationMs": 8221,
+  "seo": {
+    "title": "msr-cars | מצבר עד הרכב | Yad LaBanim Road 23, Haifa, Israel",
+    "metaDescription": "החלפת מצבר עד הבית והרכב, שכפול שלטים ומפתחות לרכב",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "בוא לבקר אותנו היום ביד לבנים 23, חיפה"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebSite"
+    ],
+    "htmlLang": "en",
+    "htmlDir": null
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 693
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 693
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 124,
+      "heightPx": 1845
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "בוא לבקר אותנו היום ביד לבנים 23, חיפה",
+      "topOffsetPx": 1969,
+      "heightPx": 481
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 2450,
+      "heightPx": 250
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "צור קשר בווטסאפ.jpg",
+      "href": "https://wa.me/972525409581",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "טלפון.jpg",
+      "href": "tel:+972733746774",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "חנות אביזרי רכב.jpg",
+      "href": "https://www.msr-cars.com/%D7%A9%D7%9B%D7%A4%D7%95%D7%9C-%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA-%D7%95%D7%A9%D7%9C%D7%98%D7%99%D7%9D",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0000ee",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "צור קשר בווטסאפ.jpg",
+      "href": "https://wa.me/972524008234",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "טלפון.jpg",
+      "href": "tel:+972733746771",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "תמונת AI לגבי סוללות רכב.jpg",
+      "href": "https://www.msr-cars.com/%D7%90%D7%95%D7%93%D7%95%D7%AA",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0000ee",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חנות מרכז המצברים",
+      "href": "http://google.com/maps/place/%D7%9E%D7%A8%D7%9B%D7%96+%D7%94%D7%9E%D7%A6%D7%91%D7%A8%D7%99%D7%9D+-+%D7%97%D7%99%D7%A4%D7%94.+%D7%9E%D7%A6%D7%91%D7%A8+%D7%A2%D7%93+%D7%94%D7%91%D7%99%D7%AA%E2%80%AD/data=!4m2!3m1!1s0x0:0x3ae61d6def381ff7?sa=X&ved=1t:2428&hl=iw&ictx=111",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "חנות אביזר וחלק",
+      "href": "https://www.google.com/maps/place/%D7%9E%D7%A1%D7%A8+%D7%91%D7%A2%D7%B4%D7%9E+-+%D7%90%D7%91%D7%99%D7%96%D7%A8+%D7%95%D7%97%D7%9C%D7%A7+%D7%9C%D7%A8%D7%9B%D7%91+,+%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F+%D7%A8%D7%9B%D7%91+%D7%95%D7%A9%D7%9B%D7%A4%D7%95%D7%9C+%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA%E2%80%AD/@32.8002327,35.01469,17z/data=!3m1!4b1!4m6!3m5!1s0x151dbb4ed1d98571:0xc05c2715d209ea0c!8m2!3d32.8002282!4d35.0121151!16s%2Fg%2F11j3rn2ssb?hl=iw&entry=ttu&g_ep=EgoyMDI2MDIwMS4wIKXMDSoASAFQAw%3D%3D",
+      "backgroundColor": null,
+      "textColor": "#0000ee",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "טל' מרכז המצברים",
+      "href": "tel:+972733746771",
+      "backgroundColor": null,
+      "textColor": "#891519",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "לחנות אביזר וחלק",
+      "href": "tel:+972733746774",
+      "backgroundColor": null,
+      "textColor": "#891519",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "Chat",
+      "href": null,
+      "backgroundColor": "#000000",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div#pageBackground_c1dmp",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#comp-jgf01vxy-pinned-layer",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#QUICK_ACTION_BAR",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0733746774",
+      "0733746771"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972525409581",
+      "https://wa.me/972524008234"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "http://google.com/maps/place/%D7%9E%D7%A8%D7%9B%D7%96+%D7%94%D7%9E%D7%A6%D7%91%D7%A8%D7%99%D7%9D+-+%D7%97%D7%99%D7%A4%D7%94.+%D7%9E%D7%A6%D7%91%D7%A8+%D7%A2%D7%93+%D7%94%D7%91%D7%99%D7%AA%E2%80%AD/data=!4m2!3m1!1s0x0:0x3ae61d6def381ff7?sa=X&ved=1t:2428&hl=iw&ictx=111",
+      "https://www.google.com/maps/place/%D7%9E%D7%A1%D7%A8+%D7%91%D7%A2%D7%B4%D7%9E+-+%D7%90%D7%91%D7%99%D7%96%D7%A8+%D7%95%D7%97%D7%9C%D7%A7+%D7%9C%D7%A8%D7%9B%D7%91+,+%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F+%D7%A8%D7%9B%D7%91+%D7%95%D7%A9%D7%9B%D7%A4%D7%95%D7%9C+%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA%E2%80%AD/@32.8002327,35.01469,17z/data=!3m1!4b1!4m6!3m5!1s0x151dbb4ed1d98571:0xc05c2715d209ea0c!8m2!3d32.8002282!4d35.0121151!16s%2Fg%2F11j3rn2ssb?hl=iw&entry=ttu&g_ep=EgoyMDI2MDIwMS4wIKXMDSoASAFQAw%3D%3D"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Wix",
+    "bookingSystems": [
+      "WixBookings"
+    ],
+    "thirdPartyIframeHosts": [
+      "engage.wixapps.net"
+    ],
+    "accessibilityWidgets": [
+      "Ally"
+    ],
+    "galleryImageCount": 7,
+    "totalImageCount": 13,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#2f2e2e",
+    "primaryCtaBackgroundColor": "#000000",
+    "headingFontFamilies": [
+      "avenir-lt-w01_35-light1475496"
+    ],
+    "bodyFontFamilies": [
+      "Arial",
+      "avenir-lt-w01_35-light1475496"
+    ],
+    "fontFamilies": [
+      "avenir-lt-w01_35-light1475496",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "עמוד הבית",
+        "href": "https://www.msr-cars.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "\" מרכז המצברים של מ.ס.ר\"",
+        "href": "https://www.msr-cars.com/%D7%90%D7%95%D7%93%D7%95%D7%AA",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "אחריות מורחבת לשנתיים - וורטה",
+        "href": "https://www.msr-cars.com/copy-of-%D7%90%D7%95%D7%93%D7%95%D7%AA",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "הגעה עד הרכב או לחנות",
+        "href": "https://www.msr-cars.com/copy-of-%D7%90%D7%97%D7%A8%D7%99%D7%95%D7%AA-%D7%9E%D7%95%D7%A8%D7%97%D7%91%D7%AA-%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "מצברים לרכבים היברידיים",
+        "href": "https://www.msr-cars.com/copy-of-%D7%A2%D7%93-%D7%94%D7%91%D7%99%D7%AA-%D7%94%D7%A8%D7%9B%D7%91-%D7%90%D7%95-%D7%94%D7%97%D7%A0%D7%95%D7%AA-%D7%91%D7%99%D7%93-%D7%9C%D7%91%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "למה מ.ס.ר ?",
+        "href": "https://www.msr-cars.com/copy-of-%D7%A9%D7%9B%D7%A4%D7%95%D7%9C-%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA-%D7%95%D7%A9%D7%9C%D7%98%D7%99%D7%9D-1",
+        "pageCategory": null
+      },
+      {
+        "text": "שכפול מפתחות ושלטים",
+        "href": "https://www.msr-cars.com/%D7%A9%D7%9B%D7%A4%D7%95%D7%9C-%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA-%D7%95%D7%A9%D7%9C%D7%98%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "קודנים לרכב",
+        "href": "https://www.msr-cars.com/copy-of-%D7%A9%D7%9B%D7%A4%D7%95%D7%9C-%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA-%D7%95%D7%A9%D7%9C%D7%98%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתח נתקע בסוויץ",
+        "href": "https://www.msr-cars.com/copy-of-%D7%A7%D7%95%D7%93%D7%A0%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול במזגן הרכב",
+        "href": "https://www.msr-cars.com/copy-of-%D7%9E%D7%A4%D7%AA%D7%97-%D7%A0%D7%AA%D7%A7%D7%A2-%D7%91%D7%A1%D7%95%D7%95%D7%99%D7%A5",
+        "pageCategory": null
+      },
+      {
+        "text": "מערכת מיגון לרכב STARLINE",
+        "href": "https://www.msr-cars.com/copy-of-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%9E%D7%96%D7%92%D7%9F-%D7%94%D7%A8%D7%9B%D7%91",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת משכפל מפתח",
+        "href": "https://www.msr-cars.com/copy-of-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%9C%D7%A8%D7%9B%D7%91-starline",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 21,
+    "slugs": [
+      "/service-page/battery-installation",
+      "/service-page/lock-replacement",
+      "/service-page/multimedia-system-installation",
+      "/pricing-plans/list",
+      "/copy-of-צור-קשר",
+      "/",
+      "/אודות",
+      "/שכפול-מפתחות-ושלטים",
+      "/copy-of-מפתח-נתקע-בסוויץ",
+      "/צור-קשר",
+      "/copy-of-עד-הבית-הרכב-או-החנות-ביד-לבנים",
+      "/copy-of-אודות",
+      "/copy-of-מערכת-מיגון-לרכב-starline",
+      "/copy-of-טיפול-במזגן-הרכב",
+      "/book-online",
+      "/inquiry-services-page",
+      "/copy-of-קודנים-לרכב",
+      "/copy-of-אחריות-מורחבת-לשנתיים",
+      "/book-your-visit",
+      "/copy-of-שכפול-מפתחות-ושלטים",
+      "/copy-of-שכפול-מפתחות-ושלטים-1"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/msrbatteries.com/mobile_fold.png",
+    "mobileFull": "emergency/msrbatteries.com/mobile_full.png",
+    "desktopFold": "emergency/msrbatteries.com/desktop_fold.png"
+  },
+  "pageHeightPx": 2700
+}

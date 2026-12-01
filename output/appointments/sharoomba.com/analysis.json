@@ -1,0 +1,744 @@
+{
+  "target": {
+    "placeId": "ChIJvdVZ6WJLHRURMwkV-keffBc",
+    "businessName": "שרומבה קוסמטיקה",
+    "category": "appointments",
+    "subNiche": "cosmeticians",
+    "searchQuery": "קוסמטיקאית בתל אביב",
+    "websiteUri": "http://sharoomba.com/",
+    "normalizedDomain": "sharoomba.com",
+    "rating": 4.8,
+    "userRatingCount": 205,
+    "formattedAddress": "החשמל 12, תל אביב-יפו, 6618906",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://sharoomba.com/",
+  "scrapedAt": "2026-12-01T13:24:48.605Z",
+  "scrapeDurationMs": 4709,
+  "seo": {
+    "title": "שרומבה קוסמטיקה sharoomba cosmeticshttps",
+    "metaDescription": null,
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "SMARTFISH",
+      "תפריט נגישות"
+    ],
+    "h3Texts": [
+      "למה שרומבה?",
+      "ייעוץ אונליין או אופליין"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "BreadcrumbList",
+      "Organization",
+      "WebPage",
+      "WebSite",
+      "ImageObject"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 206,
+      "heightPx": 725
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "למה שרומבה?",
+      "topOffsetPx": 931,
+      "heightPx": 2033
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": null,
+      "topOffsetPx": 2963,
+      "heightPx": 518
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "SMARTFISH",
+      "topOffsetPx": 3481,
+      "heightPx": 334
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "Whatsapp",
+      "href": "https://wa.me/972547506557",
+      "backgroundColor": "#ffffff",
+      "textColor": "#818a91",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "מחירונים",
+      "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%a0%d7%99%d7%9d/",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לקביעת תורים",
+      "href": "https://schedule.easybizy.net/?base_url=https://app.easybizy.net/&token=lzl9myc6x5drwaz23jdqa8ruaw",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "קופה בשירות עצמי",
+      "href": "https://sharoomba.com/product/%d7%a9%d7%95%d7%91%d7%a8-%d7%a4%d7%aa%d7%95%d7%97-%d7%9c%d7%a8%d7%9b%d7%99%d7%a9%d7%94/",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שרומבה ברשת",
+      "href": "https://sharoomba.com/%d7%a9%d7%a8%d7%95%d7%9e%d7%91%d7%94-%d7%91%d7%a8%d7%a9%d7%aa/",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "יעוץ לשדרוג העור",
+      "href": "https://api.whatsapp.com/send/?phone=972547506557&text&app_absent=0",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "הסרת שיער בלייזר",
+      "href": "https://sharoomba.com/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8-12-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d/",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מוצרים",
+      "href": "https://sharoomba.com/%d7%9e%d7%95%d7%a6%d7%a8%d7%99%d7%9d/",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "כרטיסיית 1000",
+      "href": "https://sharoomba.com/product/%d7%9b%d7%a8%d7%98%d7%99%d7%a1%d7%99%d7%99%d7%aa-%d7%94%d7%a0%d7%97%d7%95%d7%aa-%d7%9c%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d-%d7%9b%d7%a8%d7%98%d7%99%d7%a1%d7%99%d7%aa-%d7%941000-%d7%94%d7%9e/",
+      "backgroundColor": "#ebd0cd",
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חוות דעת בגוגל",
+      "href": "https://www.google.co.il/maps/place/%D7%A9%D7%A8%D7%95%D7%9E%D7%91%D7%94+%D7%A7%D7%95%D7%A1%D7%9E%D7%98%D7%99%D7%A7%D7%94%E2%80%AD/@32.0611825,34.778297,17z/data=!3m1!4b1!4m6!3m5!1s0x151d4b62e959d5bd:0x177c9f47fa150933!8m2!3d32.061178!4d34.7757221!16s%2Fg%2F11c5h39kcf?hl=iw&entry=ttu",
+      "backgroundColor": "#fbbc04",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "054-7506557",
+      "href": "tel:0547506557",
+      "backgroundColor": null,
+      "textColor": "#374045",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "054-7506557",
+      "href": "https://wa.me/972547506557",
+      "backgroundColor": null,
+      "textColor": "#374045",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "תקנון אתר",
+      "href": "https://sharoomba.com/site-policy/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#899c7f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "מדיניות החזרת מוצרים",
+      "href": "https://sharoomba.com/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%97%d7%96%d7%a8%d7%aa-%d7%9e%d7%95%d7%a6%d7%a8%d7%99%d7%9d/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#899c7f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "0",
+      "position": "fixed",
+      "pinnedEdge": "right",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "פתיחת תפריט נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0547506557"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972547506557",
+      "https://api.whatsapp.com/send/?phone=972547506557&text&app_absent=0"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://www.google.co.il/maps/place/%D7%A9%D7%A8%D7%95%D7%9E%D7%91%D7%94+%D7%A7%D7%95%D7%A1%D7%9E%D7%98%D7%99%D7%A7%D7%94%E2%80%AD/@32.0611825,34.778297,17z/data=!3m1!4b1!4m6!3m5!1s0x151d4b62e959d5bd:0x177c9f47fa150933!8m2!3d32.061178!4d34.7757221!16s%2Fg%2F11c5h39kcf?hl=iw&entry=ttu"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 6,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#899c7f",
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": "#ebd0cd",
+    "headingFontFamilies": [
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Assistant"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "צרי קשר",
+        "href": "https://sharoomba.com/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "דברי איתנו",
+        "href": "https://sharoomba.com/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשי",
+        "href": "https://sharoomba.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "יעוץ אונליין",
+        "href": "https://sharoomba.com/%d7%99%d7%a2%d7%95%d7%a5-%d7%90%d7%95%d7%a0%d7%9c%d7%99%d7%99%d7%9f/",
+        "pageCategory": null
+      },
+      {
+        "text": "תוצאות נוצצות",
+        "href": "https://sharoomba.com/%d7%aa%d7%95%d7%a6%d7%90%d7%95%d7%aa-%d7%a0%d7%95%d7%a6%d7%a6%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר",
+        "href": "https://sharoomba.com/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8-12-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרים",
+        "href": "https://sharoomba.com/%d7%9e%d7%95%d7%a6%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירונים",
+        "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%a0%d7%99%d7%9d/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "כרטיסיות",
+        "href": "https://sharoomba.com/%d7%9b%d7%a8%d7%98%d7%99%d7%a1%d7%99%d7%95%d7%aa-6-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://sharoomba.com/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "<img width=\"917\" height=\"599\" src=\"https://sharoomba.com/wp-content/uploads/2019/09/sharoomba.png\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://sharoomba.com/wp-content/uploads/2019/09/sharoomba.png 917w, https://sharoomba.com/wp-content/uploads/2019/09/sharoomba-300x196.png 300w, https://sharoomba.com/wp-content/uploads/2019/09/sharoomba-768x502.png 768w, https://sharoomba.com/wp-content/uploads/2019/09/sharoomba-600x392.png 600w\" sizes=\"(max-width: 917px) 100vw, 917px\" />",
+        "href": "https://sharoomba.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "12 % הנחה",
+        "href": "https://sharoomba.com/20-%d7%94%d7%a0%d7%97%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "Elementor #21849",
+        "href": "https://sharoomba.com/elementor-21849/",
+        "pageCategory": null
+      },
+      {
+        "text": "English price",
+        "href": "https://sharoomba.com/english-price/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "Wishlist",
+        "href": "https://sharoomba.com/wishlist/",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור",
+        "href": "https://sharoomba.com/%d7%90%d7%99%d7%a4%d7%95%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "אנטי אייג’ינג",
+        "href": "https://sharoomba.com/%d7%90%d7%a0%d7%98%d7%99-%d7%90%d7%99%d7%99%d7%92%d7%99%d7%a0%d7%92/",
+        "pageCategory": null
+      },
+      {
+        "text": "אקנה",
+        "href": "https://sharoomba.com/%d7%90%d7%a7%d7%a0%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://sharoomba.com/",
+        "pageCategory": null
+      },
+      {
+        "text": "בשמים",
+        "href": "https://sharoomba.com/%d7%91%d7%a9%d7%9e%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "החשבון שלי",
+        "href": "https://sharoomba.com/my-account/",
+        "pageCategory": null
+      },
+      {
+        "text": "המלצות נוצצות",
+        "href": "https://sharoomba.com/%d7%94%d7%9e%d7%9c%d7%a6%d7%95%d7%aa-%d7%a0%d7%95%d7%a6%d7%a6%d7%95%d7%aa/",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "הסרת קעקועים",
+        "href": "https://sharoomba.com/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a7%d7%a2%d7%a7%d7%95%d7%a2%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר",
+        "href": "https://sharoomba.com/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר – 12 טיפולים",
+        "href": "https://sharoomba.com/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8-12-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "חנות",
+        "href": "https://sharoomba.com/shop/",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים",
+        "href": "https://sharoomba.com/%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99-%d7%a4%d7%a0%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "כרטיסיות 6 טיפולים",
+        "href": "https://sharoomba.com/%d7%9b%d7%a8%d7%98%d7%99%d7%a1%d7%99%d7%95%d7%aa-6-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות החזרת מוצרים",
+        "href": "https://sharoomba.com/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%94%d7%97%d7%96%d7%a8%d7%aa-%d7%9e%d7%95%d7%a6%d7%a8%d7%99%d7%9d/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרי ביופפטיקס",
+        "href": "https://sharoomba.com/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%91%d7%99%d7%95%d7%a4%d7%a4%d7%98%d7%99%d7%a7%d7%a1/",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרי דרמלוסופי",
+        "href": "https://sharoomba.com/%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%93%d7%a8%d7%9e%d7%9c%d7%95%d7%a1%d7%95%d7%a4%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירון טיפולי פנים",
+        "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%98%d7%99%d7%a4%d7%95%d7%9c%d7%99-%d7%a4%d7%a0%d7%99%d7%9d/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "מחירון לייזר | IPL | SHR",
+        "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%9c%d7%99%d7%99%d7%96%d7%a8-ipl-shr/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "מחירון מניקור",
+        "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%9e%d7%a0%d7%99%d7%a7%d7%95%d7%a8-%d7%95%d7%a4%d7%93%d7%99%d7%a7%d7%95%d7%a8/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "מחירון פדיקור",
+        "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%a4%d7%93%d7%99%d7%a7%d7%95%d7%a8/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "מחירון שעוות",
+        "href": "https://sharoomba.com/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%a9%d7%a2%d7%95%d7%95%d7%aa/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "עגלת קניות",
+        "href": "https://sharoomba.com/cart/",
+        "pageCategory": null
+      },
+      {
+        "text": "עמוד תודה",
+        "href": "https://sharoomba.com/%d7%a2%d7%9e%d7%95%d7%93-%d7%aa%d7%95%d7%93%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "פיגמנטציה והבהרה",
+        "href": "https://sharoomba.com/%d7%a4%d7%99%d7%92%d7%9e%d7%a0%d7%98%d7%a6%d7%99%d7%94-%d7%95%d7%94%d7%91%d7%94%d7%a8%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://sharoomba.com/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8-2/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "תקנון האתר",
+        "href": "https://sharoomba.com/site-policy/",
+        "pageCategory": null
+      },
+      {
+        "text": "תשלום",
+        "href": "https://sharoomba.com/checkout/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "מחירון",
+      "אודות",
+      "המלצות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 261,
+    "slugs": [
+      "/אקנה",
+      "/הסרת-שיער-בלייזר",
+      "/מוצרי-דרמלוסופי",
+      "/מוצרי-ביופפטיקס",
+      "/פיגמנטציה-והבהרה",
+      "/אנטי-אייגינג",
+      "/אקנה-למה-ומתי-איך-מטפלות",
+      "/על-פיגמנטציה",
+      "/שרומבה-ברשת",
+      "/איך-אני-מרימה-את-העור-בלחי-ניתוח-על-אנט",
+      "/",
+      "/מחירונים",
+      "/מחירון-טיפולי-פנים",
+      "/מחירון-לייזר-ipl-shr",
+      "/מחירון-פדיקור",
+      "/מחירון-מניקור-ופדיקור",
+      "/מחירון-שעוות",
+      "/הסרת-שיער-בלייזר-12-טיפולים",
+      "/כרטיסיות-6-טיפולים",
+      "/יעוץ-אונליין",
+      "/אודות",
+      "/english-price",
+      "/הסרת-קעקועים",
+      "/טיפולי-פנים",
+      "/site-policy",
+      "/מדיניות-החזרת-מוצרים",
+      "/צור-קשר-2",
+      "/מוצרים",
+      "/המלצות-נוצצות",
+      "/תוצאות-נוצצות",
+      "/elementor-21849",
+      "/בשמים",
+      "/איפור",
+      "/20-הנחה",
+      "/wishlist",
+      "/shop",
+      "/עמוד-תודה",
+      "/מחירון-לייזר-ipl-shr/לייזר-פנג",
+      "/מחירון-טיפולי-פנים/טיפולי-פנים-פנג",
+      "/מחירון-פדיקור/פדיקור-פנג",
+      "/מחירון-מניקור-ופדיקור/ידיים-פנג",
+      "/מחירון-שעוות/שעוות-פנג",
+      "/מחירון-שעוות/מחירון-שעוות-23-9-26-4",
+      "/מחירון-שעוות/מחירון-שעוות-23-9-26-3",
+      "/מחירון-שעוות/מחירון-שעוות-23-9-26-2",
+      "/מחירון-שעוות/מחירון-שעוות-23-9-26",
+      "/מחירון-טיפולי-פנים/טיפולי-פנים_page-0001",
+      "/מחירון-פדיקור/פדיקור_page-0001",
+      "/מחירון-מניקור-ופדיקור/מניקור_page-0001",
+      "/מחירון-לייזר-ipl-shr/לייזר_page-0001-2",
+      "/מחירון-שעוות/שעוות_page-0001",
+      "/מחירון-פדיקור/whatsapp-image-2024-12-30-at-12-24-07",
+      "/מחירון-מניקור-ופדיקור/whatsapp-image-2024-12-30-at-12-24-08",
+      "/מחירון-שעוות/whatsapp-image-2024-12-30-at-12-24-09",
+      "/מחירון-טיפולי-פנים/whatsapp-image-2024-12-30-at-12-24-08-1",
+      "/בית/screencapture-instagram-sharoomba-2024-06-24-10_40_07",
+      "/מחירון-פדיקור/whatsapp-image-2024-06-24-at-10-01-50",
+      "/מחירון-מניקור-ופדיקור/whatsapp-image-2024-05-30-at-15-25-02",
+      "/מאי-4",
+      "/מאי-3",
+      "/תמונה-מספר-4",
+      "/תמונה-מספר-3",
+      "/בית/תמונה-מספר-2",
+      "/בית/תמונה-מספר-1",
+      "/בית/נעדנד",
+      "/אקנה/מוצרי-אקנה-2",
+      "/הסרת-שיער-בלייזר/הסרת-שיער-בלייזר-3",
+      "/מוצרי-דרמלוסופי/מוצרי-דרמלוסופי-3",
+      "/מוצרי-ביופפטיקס/מוצרי-ביופפטיקס-3",
+      "/פיגמנטציה-והבהרה/פיגמנטציה-והבהרה-3",
+      "/english-price/אנגלית3",
+      "/english-price/אנגלית2",
+      "/english-price/אנגלית1",
+      "/אנטי-אייגינג/אנטי-אייגינג-4",
+      "/מחירונים/חיצוני-מחירוני-לייזר",
+      "/מחירונים/חיצוני-טיפולי-פנים-מחירון",
+      "/מחירונים/חיצוני-מניקור-פדיקור",
+      "/מחירונים/חיצוני-שעווה",
+      "/בית/פיקדון",
+      "/אקנה-למה-ומתי-איך-מטפלות/פיגמנטציה",
+      "/על-פיגמנטציה/על-פיכמנטציה",
+      "/שרומבה-ברשת/שרומבה-ברשת-2",
+      "/הסרת-קעקועים/מחירון-הסרת-קעקועים-נובמבר-2022",
+      "/טיפולי-פנים/מחירון-טיפולים-טיפולי-פנים-נובמבר-2022",
+      "/בית/תמונת-פתיחה-מובייל-מרץ-2022",
+      "/שרומבה-ברשת/xnet",
+      "/שרומבה-ברשת/mako",
+      "/שרומבה-ברשת/t5-2",
+      "/שרומבה-ברשת/ishawa",
+      "/שרומבה-ברשת/godis",
+      "/שרומבה-ברשת/t5",
+      "/שרומבה-ברשת/9instyle",
+      "/שרומבה-ברשת/onlife",
+      "/שרומבה-ברשת/copyof_timeout",
+      "/שרומבה-ברשת/ori",
+      "/שרומבה-ברשת/at",
+      "/בית/באנר-עמוד-בית-מרץ-2022",
+      "/ib20220131_343",
+      "/valentine-3925928_640-jpg",
+      "/soon-873316_640",
+      "/3c4aae16-3506-4408-bc1a-2ee796950484-2",
+      "/53ed3234-82c2-41b7-af17-88f0311a5003-3",
+      "/2-1",
+      "/3-2",
+      "/5",
+      "/6",
+      "/7",
+      "/8-2",
+      "/10-1",
+      "/12-1",
+      "/13",
+      "/14-1",
+      "/15",
+      "/16",
+      "/17",
+      "/18",
+      "/19",
+      "/20",
+      "/22",
+      "/23",
+      "/24",
+      "/25",
+      "/26",
+      "/27",
+      "/28",
+      "/29",
+      "/30",
+      "/31",
+      "/אנטי-אייגינג/lf30_editor_hknttepl",
+      "/אנטי-אייגינג/lf30_editor_slo1wd41",
+      "/אנטי-אייגינג/lf30_editor_wfcjvdn8",
+      "/woocommerce-placeholder",
+      "/עיפרון-לעיצוב-גבות-ברנדה-כריסטיאן-מות-3",
+      "/ציפורנית-שמן-טיפולי-לציפורן-חודרנית-kart-1-2",
+      "/רגליים-שלמות-כולל-מפשעות-צדדים-בלבד-ס-5",
+      "/סרום-24-דרמלוסופי-לחות-וברק-לעור-יבש-24moist-glow-serum-1",
+      "/cropped-0001-scaled-1-jpg",
+      "/product/חצי-ידיים-כולל-כף-יד",
+      "/product/ידיים-מלאות-כולל-כף-יד",
+      "/product/טיפול-לייזר-רגליים-מלאות",
+      "/product/טיפול-לייזר-רגליים-מלאות-העתק",
+      "/product/טיפול-לייזר-מפשעות-קו-ביקיני",
+      "/product/טיפול-לייזר-מפשעות-ברזילאית-לא-כולל-יש",
+      "/product/טיפול-לייזר-בטן-מלאה",
+      "/product/טיפול-לייזר-פס-בטן",
+      "/product/סדרת-לייזר-חצי-גב",
+      "/product/סדרת-לייזר-גב-מלא",
+      "/product/סדרת-לייזר-פאות",
+      "/product/סדרת-לייזר-שפם",
+      "/product/סדרת-לייזר-בתי-שחי",
+      "/product/סדרת-לייזר-פנים-מלאות",
+      "/product/סדרת-לייזר-ישבן-חיצוני",
+      "/product/סדרת-לייזר-לחיים",
+      "/product/סדרת-לייזר-אוזניים",
+      "/product/סדרת-לייזר-צוואר",
+      "/product/סדרת-לייזר-עורף",
+      "/product/סדרת-כתפיים-גבר",
+      "/product/כרטיסיית-ניקובים-פדיקור-רגיל-כולל-לק-א",
+      "/product/כרטיסיית-ניקובים-פדיקור-רפואי-אישה-גב",
+      "/product/כרטיסיית-ניקובים-מיני-פדיקור-רפואי-גב",
+      "/product/כרטיסיית-ניקובים-מיני-פדיקור-רגיל-לא-כ",
+      "/product/כרטיסיית-ניקובים-שיוף-ולק-רגליים",
+      "/product/כרטיסית-ניקובים-מניקור-מלא-עם-לק-רגיל",
+      "/product/כרטיסיית-ניקובים-גל-בלי-מניקור-לציפור",
+      "/product/כרטיסיית-ניקובים-מניקור-גל-קצרות",
+      "/product/כרטיסיית-ניקובים-מניקור-גל-בינוני",
+      "/product/פדיקור",
+      "/product/מניקור-גל",
+      "/product/מניקור-אנטומי",
+      "/product/טיפול-פנים-קלאסי",
+      "/product/כרטיסיית-מילוי-ציפורניים",
+      "/product/כרטיסית-טיפול-פנים-קלאסי",
+      "/product/כרטיסית-טיפול-אקנה",
+      "/product/כרטיסיית-אפילציה-12-טיפולים",
+      "/product/טיפול-לייזר-כף-יד-בלבד",
+      "/product/סדרת-לייזר-פטמות",
+      "/product/סדרת-לייזר-ישבן-פנימי",
+      "/product/סדרת-חזה-מלא-גבר",
+      "/product/סדרת-חזה-מלא-אישה",
+      "/product/סדרת-כתפיים-אישה",
+      "/product/סדרת-לייזר-סנטר-12-טיפולים",
+      "/product/כרטיסיית-הנחות-לטיפולים-כרטיסית-ה1000-המ",
+      "/product/כרטיסית-טיפול-אקנה-העתק",
+      "/product/כרטיסית-ניקובים-מניקור-אקספרס",
+      "/product/ערכת-הבהרה-מחוזקת-5-מוצרים-דרמלוסופי",
+      "/product/טרי-וויט-דרמלוסופי",
+      "/product/קצף-ניקוי-מסדרת-bwhite-דרמלוסופי-לניקוי-העו",
+      "/product/בלוק-50-דרמלוסופי-עם-מקדם-הגנה-שקוף",
+      "/product/לחות-עם-spf25-דרמלוסופי-לעור-שמן-עד-רגיל",
+      "/product/קרם-לחות-והגנה-block-spf50-בתוספת-דמי-מייק-אפ",
+      "/product/קרם-לחות-והגנה-block-spf50",
+      "/product/בי-וויא-קרם-דרמלוסופי",
+      "/product/בי-וויט-גל-דרמלוסופי",
+      "/product/קצף-ניקוי-מסדרת-cleanser-דרמלוסופי-לניקוי-העו",
+      "/product/סרום-שיקום-וטיפול-בקמטים-דרמלוסופי-wrinkle-serum",
+      "/product/סרום-24-דרמלוסופי-לחות-וברק-לעור-יבש-24moist-glow-serum",
+      "/product/סרום-hydrate-plus-דרמלוסופי-עם-חומצה-הילראונית-י",
+      "/product/סרום-מחדש-מולטי-ויטמין-c-ואנטי-אוקסידנט",
+      "/product/מיקרופיל-קרם-דרמלוסופי-micropeel-cream-לחידוש-וחיו",
+      "/product/ערכת-אנטי-אייגינג-לעור-רגיל-עד-יבש",
+      "/product/ערכת-אנטי-אייגינג-פורטה-לעור",
+      "/product/ערכת-אנטי-אייגינג-חידוש-עור-לקיץ",
+      "/product/טוטאל-ריפר-דרמלוסופי-total-repair-rx-חידוש-עור",
+      "/product/גאלה-קרם-דרמלוסופי-עם-חומצה-הילראונית-ga",
+      "/product/סבו-קרם-דרמלוסופי",
+      "/product/רוזה-גל-דרמלוסופי-לטיפול-ברוזיציאה-וא",
+      "/product/קרם-לחות-הידרטור-אקטיב-דרמלוסופי-לעור",
+      "/product/מסכה-מלטשת-דרמלוסופי-בעלת-פעולה-לכל-סו",
+      "/product/מסיכה-לחותית-להקניית-לחות-דרמלוסופי-מ",
+      "/product/אקנה-ביו-דרמלוסופי-acne-bio-לטיפול-באקנה-דלקת",
+      "/product/אקנה-טריפל-גל-דרמלוסופי-acne-triple-gel-לטיפול-באק",
+      "/product/אקנה-סופר-ליקוויד-דרמלוסופי-acne-siper-liquid-לטיפו",
+      "/product/אקנה-ריפייר-ליקוויד-דרמלוסופי-לטיפול",
+      "/product/ערכה-לטיפול-באקנה-דלקתי-חזק-נודולות-ופ",
+      "/product/ערכת-אקנה-קומבו-משולבת-6-מוצרים-הטיפול",
+      "/product/מלנו-פרוטקט-melano-protect-דיכוי-מלנין-טוטאלי-והבה",
+      "/product/קצף-ניקוי-anti-aig-דרמלוסופי",
+      "/product/ערכה-טיפולית-לפוסט-אקנה-מסוג-כתמים-5-מו",
+      "/product/קרם-עיניים-מתקן-קמטים-וכהויות-דרמלוסו",
+      "/product/סדרת-פילינג-זכוכיות-מחיר-מבצע-לפני-העל",
+      "/product/חצי-רגל-כולל-ברכיים-או-שוקיים-שלמות-סד",
+      "/product/טיפול-לייזר-כף-יד-בלבד-6-טיפולים",
+      "/product/ישבן-כולל-הכל-סדרת-6-טיפולי-הסרת-שיער-בל",
+      "/product/סדרת-לייזר-פטמות-6-טיפולים",
+      "/product/סדרת-לייזר-חזה-מלא-גבר-6-טיפולים",
+      "/product/סדרת-לייזר-חזה-מלא-אישה-6-טיפולים",
+      "/product/סדרת-לייזר-עורף-6-טיפולים",
+      "/product/סדרת-לייזר-צוואר-6-טיפולים",
+      "/product/סדרת-לייזר-אוזניים-6-טיפולים",
+      "/product/סדרת-לייזר-לחיים-6-טיפולים",
+      "/product/סדרת-לייזר-כתפיים-גבר-12-טיפולים-העתק",
+      "/product/סדרת-לייזר-כתפיים-אישה-6-טיפולים",
+      "/product/פס-בטן-סדרת-6-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/שפם-סדרת-12-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/מפשעות-קו-ביקיני-סדרת-12-טיפולי-הסרת-שיע",
+      "/product/חצי-ידיים-כולל-מרפק-ובכף-היד-סדרת-6-טיפו",
+      "/product/רגליים-שלמות-ללא-מפשעות-סדרת-6-טיפולי-ה",
+      "/product/ישבן-פנימי-סדרת-6-טיפולי-הסרת-שיער-בליי",
+      "/product/בתי-השחי-סדרת-12-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/גב-מלא-סדרת-6-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/חצי-גב-תחתון-או-עליון-סדרת-6-טיפולי-הסרת",
+      "/product/בטן-מלאה-סדרת-6-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/סנטר-סדרת-6-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/פיאות-סדרת-6-טיפולי-הסרת-שיער-בלייזר-ipl",
+      "/product/פנים-מלא-כולל-שפם-סדרת-12-טיפולי-הסרת-שיע",
+      "/product/מפשעות-מלא-ברזילאית-סדרת-12-טיפולי-הסרת",
+      "/product/ידיים-שלמות-סדרת-6-טיפולי-הסרת-שיער-בלי",
+      "/product/מקדמה-לטיפול-בשרומבה",
+      "/product/שובר-פתוח-לרכישה",
+      "/product/טונר-מי-פנים-דרמלוסופי-יומי-לעור-מושלם",
+      "/product/אקנה-סופר-ליקוויד-פורטה-דרמלוסופי-לפצ",
+      "/product/ערכה-לטיפול-באקנה-דלקתי-5-מוצרים-דרמלוס",
+      "/product/מסכה-מקצועית-לעור-בעייתי-דרמלוסופי-mask-for-proble",
+      "/product/ערכה-לטיפול-באקנה-קומודוגני-שחורים-ול",
+      "/product/לחות-אולטרה-לעור-שמן-דרמלוסופי",
+      "/product/ערכת-טיפול-בפוסט-אקנה-מסוג-צלקות-דרמלו",
+      "/product/ערכת-הבהרת-פיגמנטציה-תואמת-להריון-והנ",
+      "/product/ערכת-אנטי-אייגינג-vip",
+      "/product/ערכת-חידוש-עור-ועיכוב-הליכי-הזדקנות-הע",
+      "/product/שובר-מתנה-מושלם-ליום-טוב",
+      "/product/כל-מוצרי-ביופפטיקס-אצלי-בשרומבה"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/sharoomba.com/mobile_fold.png",
+    "mobileFull": "appointments/sharoomba.com/mobile_full.png",
+    "desktopFold": "appointments/sharoomba.com/desktop_fold.png"
+  },
+  "pageHeightPx": 3815
+}

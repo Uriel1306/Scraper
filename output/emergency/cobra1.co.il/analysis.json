@@ -1,0 +1,970 @@
+{
+  "target": {
+    "placeId": "ChIJkQHk73tLHRURIiZWr1cC_gE",
+    "businessName": "קוברה - הדברה ירוקה",
+    "category": "emergency",
+    "subNiche": "pest-control",
+    "searchQuery": "מדביר בתל אביב",
+    "websiteUri": "https://cobra1.co.il/",
+    "normalizedDomain": "cobra1.co.il",
+    "rating": 5,
+    "userRatingCount": 1195,
+    "formattedAddress": "שדרות המעפילים 31, תל אביב-יפו, 6706914",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://cobra1.co.il/",
+  "scrapedAt": "2026-12-01T13:24:10.806Z",
+  "scrapeDurationMs": 9763,
+  "seo": {
+    "title": "קוברה הדברה — חברת הדברה ירוקה בתל אביב והמרכז, 24 שעות, אחריות בכתב",
+    "metaDescription": "הדברה ירוקה ודלת-רעילות בתל אביב וגוש דן — 5.0★ מ-1,194 ביקורות בגוגל. ג׳וקים, חולדות, טרמיטים, פשפש המיטה. חברה מורשית, זמינות גבוהה. חייגו 050-213-8028 | English-speaking pest control in Tel Aviv & Central Israel — call 050-213-8028",
+    "h1": {
+      "text": "חברת הדברה מקצועית - מענה אנושי תוך 60 שניות",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "חברת הדברה מקצועית במרכז הארץ ובגוש דן",
+      "איך נראה טיפול הדברה מקצועי: מהשיחה הראשונה ועד האחריות בכתב",
+      "איך נראה ביקור הדברה? עברו בדירה, חדר אחרי חדר",
+      "השירותים שלנו",
+      "המזיקים שאנחנו פוגשים הכי הרבה בבתים בגוש דן",
+      "פתרונות הדברה מתמחים",
+      "חדש: מזהה מזיקים — האפליקציה שלנו 📱",
+      "מגדיר המזיקים — זיהוי לפי תמונות וסימנים",
+      "מזיקים לפי עונה: למה לצפות בכל חודש במרכז הארץ",
+      "איך זה עובד?",
+      "מקרים שטיפלנו בהם",
+      "מה הלקוחות שלנו אומרים",
+      "שאלות נפוצות",
+      "לפני הטיפול ואחריו: מה חשוב לדעת",
+      "איפה אנחנו",
+      "שירותי הדברה בערים",
+      "שירותי הדברה",
+      "הדברה לעסקים ומוסדות",
+      "צור קשר"
+    ],
+    "h3Texts": [
+      "שיחה ראשונה וזיהוי ראשוני",
+      "אבחון בשטח: המזיק ומקור ההדבקה",
+      "בחירת שיטת הטיפול",
+      "הנחיות ברורות לפני ואחרי",
+      "אחריות בכתב ומעקב",
+      "לוכד עכברים",
+      "נמלי אש",
+      "לוכד חולדות",
+      "ריסוס לבית",
+      "פשפש המיטה",
+      "צרעות",
+      "פינוי פגרים",
+      "כיני יונים",
+      "הדברת טרמיטים",
+      "הדברת פרעושים",
+      "הדברת דג הכסף",
+      "הדברת תיקן גרמני (ג'ל)",
+      "הדברת יתושים",
+      "הדברת עש (מזון ובגדים)",
+      "הדברת נמלים",
+      "הדברת ג'וקים",
+      "הדברת פסוקאים (חרקי עובש)",
+      "ג׳וקים ותיקנים",
+      "נמלים ונמלי אש",
+      "עכברים וחולדות",
+      "צרעות ודבורים",
+      "טרמיטים",
+      "יתושים",
+      "פרעושים",
+      "עש המזון ועש הבגדים",
+      "דג הכסף ופסוקאים",
+      "ריסוס תקופתי לבית",
+      "הדברה ירוקה",
+      "הדברה למסעדות",
+      "הדברה למשרדים",
+      "הדברה לבניין משותף",
+      "אביב",
+      "קיץ",
+      "סתיו",
+      "חורף",
+      "מתקשרים או שולחים הודעה",
+      "מדביר מורשה בדרך אליכם",
+      "הבית נקי — עם אחריות",
+      "תולעים לבנות על התקרה",
+      "נמלים ברכב",
+      "ג'וקים בבר מים (תמי 4)",
+      "עכבר במזגן",
+      "פינוי יונה מתה",
+      "חולדה באסלה",
+      "ג'וקים במזגן",
+      "קן צרעות בארגז תריס",
+      "נמלי אש במיטה",
+      "עכברים בקירות גבס",
+      "פרעושים בספה",
+      "חרקים לבנים קטנים (פסוקאים)",
+      "רימות במטבח",
+      "ג'וקים קטנים במטבח (תיקן גרמני)",
+      "ג'וקים במכונת קפה",
+      "מתקפת יתושים בגינה",
+      "פרפרים בארון המטבח (עש המזון)",
+      "הדברה מותאמת לבתים עם תינוקות ובעלי חיים",
+      "Merav Attar",
+      "טמיר גומיטקס",
+      "Noa Kalishov",
+      "Efrat Mishali",
+      "ליחן ישר",
+      "Libi Shmueli"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "Organization",
+      "HomeAndConstructionBusiness",
+      "Person",
+      "WebPage",
+      "WebSite",
+      "Brand",
+      "FAQPage"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "חברת הדברה מקצועית - מענה אנושי תוך 60 שניות",
+      "topOffsetPx": 66,
+      "heightPx": 478
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 552,
+      "heightPx": 876
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "איך נראה טיפול הדברה מקצועי: מהשיחה הראשונה ועד האחריות בכתב",
+      "topOffsetPx": 1516,
+      "heightPx": 1632
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "איך נראה ביקור הדברה? עברו בדירה, חדר אחרי חדר",
+      "topOffsetPx": 3180,
+      "heightPx": 523
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 3735,
+      "heightPx": 241
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "המזיקים שאנחנו פוגשים הכי הרבה בבתים בגוש דן",
+      "topOffsetPx": 4008,
+      "heightPx": 6377
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "מקרים שטיפלנו בהם",
+      "topOffsetPx": 10578,
+      "heightPx": 351
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "מה הלקוחות שלנו אומרים",
+      "topOffsetPx": 10961,
+      "heightPx": 627
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות נפוצות",
+      "topOffsetPx": 11612,
+      "heightPx": 1101
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "לפני הטיפול ואחריו: מה חשוב לדעת",
+      "topOffsetPx": 12737,
+      "heightPx": 646
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "איפה אנחנו",
+      "topOffsetPx": 13414,
+      "heightPx": 632
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "שירותי הדברה בערים",
+      "topOffsetPx": 14078,
+      "heightPx": 317
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "שירותי הדברה",
+      "topOffsetPx": 14515,
+      "heightPx": 1061
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "התקשרו עכשיו",
+      "href": "tel:0502138028",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "מצא מדביר",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוכד עכברים החל מ-450 ₪",
+      "href": "https://cobra1.co.il/lochad-akbarim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "נמלי אש החל מ-450 ₪",
+      "href": "https://cobra1.co.il/namlei-esh",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לוכד חולדות החל מ-480 ₪",
+      "href": "https://cobra1.co.il/lochad-chuldot",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ריסוס לבית החל מ-360 ₪",
+      "href": "https://cobra1.co.il/risus-labayit",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פשפש המיטה החל מ-600 ₪",
+      "href": "https://cobra1.co.il/pishpesh-hamita",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "צרעות החל מ-450 ₪",
+      "href": "https://cobra1.co.il/tzraot",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פינוי פגרים החל מ-350 ₪",
+      "href": "https://cobra1.co.il/pinuy-pgarim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "כיני יונים החל מ-380 ₪",
+      "href": "https://cobra1.co.il/kinei-yonim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת טרמיטים החל מ-400 ₪",
+      "href": "https://cobra1.co.il/hadbarat-termitim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת פרעושים החל מ-450 ₪",
+      "href": "https://cobra1.co.il/hadbarat-paroshim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת דג הכסף החל מ-380 ₪",
+      "href": "https://cobra1.co.il/dag-hakesef",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת תיקן גרמני (ג'ל) החל מ-450 ₪",
+      "href": "https://cobra1.co.il/tikan-germani",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת יתושים החל מ-700 ₪",
+      "href": "https://cobra1.co.il/hadbarat-yatushem",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת עש (מזון ובגדים) החל מ-380 ₪",
+      "href": "https://cobra1.co.il/hadbarat-ash",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת נמלים החל מ-360 ₪",
+      "href": "https://cobra1.co.il/hadbarat-nemalim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת ג'וקים החל מ-360 ₪",
+      "href": "https://cobra1.co.il/hadbarat-gokim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הדברת פסוקאים (חרקי עובש) החל מ-400 ₪",
+      "href": "https://cobra1.co.il/hadbarat-psokaim",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0f172a",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "התקשרו עכשיו — 050-2138028",
+      "href": "tel:0502138028",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "צפייה ב-Google Maps",
+      "href": "https://maps.app.goo.gl/sqC6aQ6bECkgzAHFA",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "פתיחה ב-Google Maps ←",
+      "href": "https://www.google.com/maps/search/?api=1&query=32.0588038,34.7891706&query_place_id=ChIJkQHk73tLHRURIiZWr1cC_gE",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "הוראות הגעה",
+      "href": "https://www.google.com/maps/dir/?api=1&destination=32.0588038,34.7891706&destination_place_id=ChIJkQHk73tLHRURIiZWr1cC_gE",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "ניווט ב-Waze",
+      "href": "https://waze.com/ul?ll=32.0588038,34.7891706&navigate=yes",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "050-2138028",
+      "href": "tel:0502138028",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972502138028?text=%D7%94%D7%99%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%94%D7%93%D7%91%D7%A8%D7%94.",
+      "backgroundColor": "#ffffff",
+      "textColor": null,
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "WhatsApp",
+      "href": "https://wa.me/972502138028",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "מפה והוראות הגעה ←",
+      "href": "https://www.google.com/maps/search/?api=1&query=32.0588038,34.7891706&query_place_id=ChIJkQHk73tLHRURIiZWr1cC_gE",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "קוברה הדברה",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://www.gov.il/he/departments/dynamiccollectors/madbirim?skip=0&LicenseNumber=3042",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "התקשרו עכשיו וואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "tel:0502138028",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0502138028"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972502138028?text=%D7%94%D7%99%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%94%D7%93%D7%91%D7%A8%D7%94.",
+      "https://wa.me/972502138028"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://maps.app.goo.gl/sqC6aQ6bECkgzAHFA",
+      "https://www.google.com/maps/search/?api=1&query=32.0588038,34.7891706&query_place_id=ChIJkQHk73tLHRURIiZWr1cC_gE",
+      "https://www.google.com/maps/dir/?api=1&destination=32.0588038,34.7891706&destination_place_id=ChIJkQHk73tLHRURIiZWr1cC_gE",
+      "https://waze.com/ul?ll=32.0588038,34.7891706&navigate=yes"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "google.com"
+    ],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 18,
+    "totalImageCount": 43,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": true,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f8fafc",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#0f172a",
+    "primaryCtaBackgroundColor": "#ffffff",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "קוברה הדברההדברה מקצועית",
+        "href": "https://cobra1.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "צרעות",
+        "href": "https://cobra1.co.il/tzraot",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת ג'וקים",
+        "href": "https://cobra1.co.il/hadbarat-gokim",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת נמלים",
+        "href": "https://cobra1.co.il/hadbarat-nemalim",
+        "pageCategory": null
+      },
+      {
+        "text": "לוכד חולדות",
+        "href": "https://cobra1.co.il/lochad-chuldot",
+        "pageCategory": null
+      },
+      {
+        "text": "סיור בדירה",
+        "href": "https://cobra1.co.il/siyur-hadbara",
+        "pageCategory": null
+      },
+      {
+        "text": "לוכד עכברים",
+        "href": "https://cobra1.co.il/lochad-akbarim",
+        "pageCategory": null
+      },
+      {
+        "text": "נמלי אש",
+        "href": "https://cobra1.co.il/namlei-esh",
+        "pageCategory": null
+      },
+      {
+        "text": "ריסוס לבית",
+        "href": "https://cobra1.co.il/risus-labayit",
+        "pageCategory": null
+      },
+      {
+        "text": "פשפש המיטה",
+        "href": "https://cobra1.co.il/pishpesh-hamita",
+        "pageCategory": null
+      },
+      {
+        "text": "פינוי פגרים",
+        "href": "https://cobra1.co.il/pinuy-pgarim",
+        "pageCategory": null
+      },
+      {
+        "text": "כיני יונים",
+        "href": "https://cobra1.co.il/kinei-yonim",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת טרמיטים",
+        "href": "https://cobra1.co.il/hadbarat-termitim",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת פרעושים",
+        "href": "https://cobra1.co.il/hadbarat-paroshim",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת דג הכסף",
+        "href": "https://cobra1.co.il/dag-hakesef",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת תיקן גרמני",
+        "href": "https://cobra1.co.il/tikan-germani",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת יתושים",
+        "href": "https://cobra1.co.il/hadbarat-yatushem",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת עש",
+        "href": "https://cobra1.co.il/hadbarat-ash",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברת פסוקאים",
+        "href": "https://cobra1.co.il/hadbarat-psokaim",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לעסקים ומוסדות",
+        "href": "https://cobra1.co.il/commercial",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למשרדים",
+        "href": "https://cobra1.co.il/commercial/office",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה למסעדות",
+        "href": "https://cobra1.co.il/commercial/restaurant",
+        "pageCategory": null
+      },
+      {
+        "text": "הדברה לבניין משותף/ועד בית",
+        "href": "https://cobra1.co.il/commercial/building",
+        "pageCategory": null
+      },
+      {
+        "text": "מדריך זיהוי מזיקים ←",
+        "href": "https://cobra1.co.il/pest-id",
+        "pageCategory": null
+      },
+      {
+        "text": "מדריכי הדברה ועקיצות ←",
+        "href": "https://cobra1.co.il/guides",
+        "pageCategory": null
+      },
+      {
+        "text": "📱 מזהה מזיקים — האפליקציה שלנו ←",
+        "href": "https://cobra1.co.il/app",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://cobra1.co.il/about",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "הדברה ירוקה",
+        "href": "https://cobra1.co.il/hadbara-yeruka",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירון",
+        "href": "https://cobra1.co.il/mehiron",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "שאלות ותשובות",
+        "href": "https://cobra1.co.il/faq",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "המלצות",
+        "href": "https://cobra1.co.il/reviews",
+        "pageCategory": "המלצות"
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://cobra1.co.il/privacy",
+        "pageCategory": null
+      },
+      {
+        "text": "תנאי שימוש",
+        "href": "https://cobra1.co.il/terms",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://cobra1.co.il/accessibility",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מפת האתר",
+        "href": "https://cobra1.co.il/site-map",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "מחירון",
+      "שאלות נפוצות",
+      "המלצות",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 265,
+    "slugs": [
+      "/",
+      "/about",
+      "/privacy",
+      "/terms",
+      "/accessibility",
+      "/site-map",
+      "/pest-id",
+      "/reviews",
+      "/hadbara-yeruka",
+      "/mehiron",
+      "/faq",
+      "/app",
+      "/press",
+      "/siyur-hadbara",
+      "/lochad-akbarim",
+      "/namlei-esh",
+      "/lochad-chuldot",
+      "/risus-labayit",
+      "/pishpesh-hamita",
+      "/tzraot",
+      "/pinuy-pgarim",
+      "/kinei-yonim",
+      "/hadbarat-termitim",
+      "/hadbarat-paroshim",
+      "/dag-hakesef",
+      "/tikan-germani",
+      "/hadbarat-yatushem",
+      "/hadbarat-ash",
+      "/hadbarat-nemalim",
+      "/hadbarat-gokim",
+      "/hadbarat-psokaim",
+      "/hadbara/ramla",
+      "/hadbara/bat-yam",
+      "/hadbara/tel-aviv",
+      "/hadbara/holon",
+      "/hadbara/petah-tikva",
+      "/hadbara/ashdod",
+      "/hadbara/rishon-lezion",
+      "/hadbara/gedera",
+      "/hadbara/beer-yaakov",
+      "/hadbara/lod",
+      "/hadbara/elad",
+      "/hadbara/rehovot",
+      "/hadbara/kiryat-ono",
+      "/hadbara/ramat-gan",
+      "/hadbara/shoham",
+      "/hadbara/yavne",
+      "/hadbara/ness-ziona",
+      "/hadbara/rosh-haayin",
+      "/hadbara/yehud-monosson",
+      "/hadbara/or-yehuda",
+      "/hadbara/kfar-yona",
+      "/hadbara/mazkeret-batya",
+      "/hadbara/herzliya",
+      "/hadbara/raanana",
+      "/hadbara/kfar-saba",
+      "/hadbara/hod-hasharon",
+      "/hadbara/givat-shmuel",
+      "/hadbara/savyon",
+      "/hadbara/bnei-brak",
+      "/lochad-akbarim/ramla",
+      "/lochad-akbarim/bat-yam",
+      "/lochad-akbarim/tel-aviv",
+      "/lochad-akbarim/holon",
+      "/lochad-akbarim/petah-tikva",
+      "/lochad-akbarim/ashdod",
+      "/lochad-akbarim/rishon-lezion",
+      "/lochad-akbarim/lod",
+      "/lochad-akbarim/yavne",
+      "/lochad-akbarim/rosh-haayin",
+      "/lochad-akbarim/raanana",
+      "/namlei-esh/ramla",
+      "/namlei-esh/bat-yam",
+      "/namlei-esh/tel-aviv",
+      "/namlei-esh/holon",
+      "/namlei-esh/petah-tikva",
+      "/namlei-esh/ashdod",
+      "/namlei-esh/rishon-lezion",
+      "/namlei-esh/lod",
+      "/namlei-esh/yavne",
+      "/namlei-esh/rosh-haayin",
+      "/namlei-esh/raanana",
+      "/lochad-chuldot/ramla",
+      "/lochad-chuldot/bat-yam",
+      "/lochad-chuldot/tel-aviv",
+      "/lochad-chuldot/holon",
+      "/lochad-chuldot/petah-tikva",
+      "/lochad-chuldot/ashdod",
+      "/lochad-chuldot/rishon-lezion",
+      "/lochad-chuldot/lod",
+      "/lochad-chuldot/yavne",
+      "/lochad-chuldot/rosh-haayin",
+      "/lochad-chuldot/raanana",
+      "/risus-labayit/ramla",
+      "/risus-labayit/bat-yam",
+      "/risus-labayit/tel-aviv",
+      "/risus-labayit/holon",
+      "/risus-labayit/petah-tikva",
+      "/risus-labayit/ashdod",
+      "/risus-labayit/rishon-lezion",
+      "/risus-labayit/lod",
+      "/risus-labayit/yavne",
+      "/risus-labayit/rosh-haayin",
+      "/risus-labayit/raanana",
+      "/pishpesh-hamita/ramla",
+      "/pishpesh-hamita/bat-yam",
+      "/pishpesh-hamita/tel-aviv",
+      "/pishpesh-hamita/holon",
+      "/pishpesh-hamita/petah-tikva",
+      "/pishpesh-hamita/ashdod",
+      "/pishpesh-hamita/rishon-lezion",
+      "/pishpesh-hamita/lod",
+      "/pishpesh-hamita/yavne",
+      "/pishpesh-hamita/rosh-haayin",
+      "/pishpesh-hamita/raanana",
+      "/tzraot/ramla",
+      "/tzraot/bat-yam",
+      "/tzraot/tel-aviv",
+      "/tzraot/holon",
+      "/tzraot/petah-tikva",
+      "/tzraot/ashdod",
+      "/tzraot/rishon-lezion",
+      "/tzraot/lod",
+      "/tzraot/yavne",
+      "/tzraot/rosh-haayin",
+      "/tzraot/raanana",
+      "/pinuy-pgarim/ramla",
+      "/pinuy-pgarim/bat-yam",
+      "/pinuy-pgarim/tel-aviv",
+      "/pinuy-pgarim/holon",
+      "/pinuy-pgarim/petah-tikva",
+      "/pinuy-pgarim/ashdod",
+      "/pinuy-pgarim/rishon-lezion",
+      "/pinuy-pgarim/lod",
+      "/pinuy-pgarim/yavne",
+      "/pinuy-pgarim/rosh-haayin",
+      "/pinuy-pgarim/raanana",
+      "/kinei-yonim/ramla",
+      "/kinei-yonim/bat-yam",
+      "/kinei-yonim/tel-aviv",
+      "/kinei-yonim/holon",
+      "/kinei-yonim/petah-tikva",
+      "/kinei-yonim/ashdod",
+      "/kinei-yonim/rishon-lezion",
+      "/kinei-yonim/lod",
+      "/kinei-yonim/yavne",
+      "/kinei-yonim/rosh-haayin",
+      "/kinei-yonim/raanana",
+      "/hadbarat-termitim/ramla",
+      "/hadbarat-termitim/bat-yam",
+      "/hadbarat-termitim/tel-aviv",
+      "/hadbarat-termitim/holon",
+      "/hadbarat-termitim/petah-tikva",
+      "/hadbarat-termitim/ashdod",
+      "/hadbarat-termitim/rishon-lezion",
+      "/hadbarat-termitim/lod",
+      "/hadbarat-termitim/yavne",
+      "/hadbarat-termitim/rosh-haayin",
+      "/hadbarat-termitim/raanana",
+      "/hadbarat-paroshim/ramla",
+      "/hadbarat-paroshim/bat-yam",
+      "/hadbarat-paroshim/tel-aviv",
+      "/hadbarat-paroshim/holon",
+      "/hadbarat-paroshim/petah-tikva",
+      "/hadbarat-paroshim/ashdod",
+      "/hadbarat-paroshim/rishon-lezion",
+      "/hadbarat-paroshim/lod",
+      "/hadbarat-paroshim/yavne",
+      "/hadbarat-paroshim/rosh-haayin",
+      "/hadbarat-paroshim/raanana",
+      "/dag-hakesef/ramla",
+      "/dag-hakesef/bat-yam",
+      "/dag-hakesef/tel-aviv",
+      "/dag-hakesef/holon",
+      "/dag-hakesef/petah-tikva",
+      "/dag-hakesef/ashdod",
+      "/dag-hakesef/rishon-lezion",
+      "/dag-hakesef/lod",
+      "/dag-hakesef/yavne",
+      "/dag-hakesef/rosh-haayin",
+      "/dag-hakesef/raanana",
+      "/tikan-germani/ramla",
+      "/tikan-germani/bat-yam",
+      "/tikan-germani/tel-aviv",
+      "/tikan-germani/holon",
+      "/tikan-germani/petah-tikva",
+      "/tikan-germani/ashdod",
+      "/tikan-germani/rishon-lezion",
+      "/tikan-germani/lod",
+      "/tikan-germani/yavne",
+      "/tikan-germani/rosh-haayin",
+      "/tikan-germani/raanana",
+      "/hadbarat-yatushem/ramla",
+      "/hadbarat-yatushem/bat-yam",
+      "/hadbarat-yatushem/tel-aviv",
+      "/hadbarat-yatushem/holon",
+      "/hadbarat-yatushem/petah-tikva",
+      "/hadbarat-yatushem/ashdod",
+      "/hadbarat-yatushem/rishon-lezion",
+      "/hadbarat-yatushem/lod",
+      "/hadbarat-yatushem/yavne",
+      "/hadbarat-yatushem/rosh-haayin",
+      "/hadbarat-yatushem/raanana",
+      "/hadbarat-ash/ramla",
+      "/hadbarat-ash/bat-yam",
+      "/hadbarat-ash/tel-aviv",
+      "/hadbarat-ash/holon",
+      "/hadbarat-ash/petah-tikva",
+      "/hadbarat-ash/ashdod",
+      "/hadbarat-ash/rishon-lezion",
+      "/hadbarat-ash/lod",
+      "/hadbarat-ash/yavne",
+      "/hadbarat-ash/rosh-haayin",
+      "/hadbarat-ash/raanana",
+      "/hadbarat-nemalim/ramla",
+      "/hadbarat-nemalim/bat-yam",
+      "/hadbarat-nemalim/tel-aviv",
+      "/hadbarat-nemalim/holon",
+      "/hadbarat-nemalim/petah-tikva",
+      "/hadbarat-nemalim/ashdod",
+      "/hadbarat-nemalim/rishon-lezion",
+      "/hadbarat-nemalim/lod",
+      "/hadbarat-nemalim/yavne",
+      "/hadbarat-nemalim/rosh-haayin",
+      "/hadbarat-nemalim/raanana",
+      "/hadbarat-gokim/ramla",
+      "/hadbarat-gokim/bat-yam",
+      "/hadbarat-gokim/tel-aviv",
+      "/hadbarat-gokim/holon",
+      "/hadbarat-gokim/petah-tikva",
+      "/hadbarat-gokim/ashdod",
+      "/hadbarat-gokim/rishon-lezion",
+      "/hadbarat-gokim/lod",
+      "/hadbarat-gokim/yavne",
+      "/hadbarat-gokim/rosh-haayin",
+      "/hadbarat-gokim/raanana",
+      "/hadbarat-psokaim/ramla",
+      "/hadbarat-psokaim/bat-yam",
+      "/hadbarat-psokaim/tel-aviv",
+      "/hadbarat-psokaim/holon",
+      "/hadbarat-psokaim/petah-tikva",
+      "/hadbarat-psokaim/ashdod",
+      "/hadbarat-psokaim/rishon-lezion",
+      "/hadbarat-psokaim/lod",
+      "/hadbarat-psokaim/yavne",
+      "/hadbarat-psokaim/rosh-haayin",
+      "/hadbarat-psokaim/raanana",
+      "/pest-id/german-cockroach",
+      "/pest-id/american-cockroach",
+      "/pest-id/bed-bug",
+      "/pest-id/roof-rat",
+      "/pest-id/sewer-rat",
+      "/pest-id/pigeon-mites",
+      "/pest-id/fire-ant",
+      "/pest-id/oriental-hornet",
+      "/pest-id/plaster-bagworm",
+      "/pest-id/booklice",
+      "/pest-id/silverfish",
+      "/pest-id/drain-fly",
+      "/pest-id/mosquito",
+      "/pest-id/pantry-moth",
+      "/pest-id/clothes-moth",
+      "/pest-id/house-mouse",
+      "/pest-id/flea",
+      "/pest-id/termites"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/cobra1.co.il/mobile_fold.png",
+    "mobileFull": "emergency/cobra1.co.il/mobile_full.png",
+    "desktopFold": "emergency/cobra1.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 15576
+}

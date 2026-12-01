@@ -1,0 +1,1091 @@
+{
+  "target": {
+    "placeId": "ChIJE-0taLTXAhURWVVxiUB8P0U",
+    "businessName": "נטלי טיפולי אסתטיקה מתקדמים",
+    "category": "appointments",
+    "subNiche": "brow-artists",
+    "searchQuery": "עיצוב גבות בירושלים",
+    "websiteUri": "https://nataliecosmetics.com/page/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95",
+    "normalizedDomain": "nataliecosmetics.com",
+    "rating": 4.8,
+    "userRatingCount": 364,
+    "formattedAddress": "הכפיר 87, ירושלים",
+    "collectedAt": "2026-12-01T12:28:43.005Z"
+  },
+  "finalUrl": "https://www.nataliecosmetics.com/page/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95",
+  "scrapedAt": "2026-12-01T12:32:46.151Z",
+  "scrapeDurationMs": 14772,
+  "seo": {
+    "title": "קוסמטיקאית בירושלים - קוסמטיקאית מומלצת בירושלים - צפו בהמלצות - נטלי קוסמטיקה",
+    "metaDescription": "קוסמטיקאית פרא רפואית רב מערכתית מוסמכת, בוגרת חוה זינגבוים. בקרו באתר למידע על קוסמטיקאית מומלצת בירושלים, צפו במוצרים וקבעו תור.",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "אודותינו"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 0,
+      "heightPx": 374
+    },
+    {
+      "sectionType": "About",
+      "headingText": "אודותינו",
+      "topOffsetPx": 374,
+      "heightPx": 149
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 533,
+      "heightPx": 1559
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 2027,
+      "heightPx": 332
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": null,
+      "topOffsetPx": 2359,
+      "heightPx": 127
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "02-6446926 :לקביעת תור התקשרו עכשיו",
+      "href": "tel:02-6446926",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "פנייה בוואצאפ",
+      "href": "http://wa.me/972545229742",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "div#fix_ur_web_side_icon",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "0 נטלי טיפולי אסתטיקה מתקדמים",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.nataliecosmetics.com/page/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95#",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "a",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "tel:026446926",
+      "isWhatsapp": false,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "026446926",
+      "0545229742"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972545229742",
+      "http://wa.me/972545229742"
+    ],
+    "emailLinks": [
+      "info@cashcow.co.il",
+      "ohananatli@gmail.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 6,
+    "totalImageCount": 10,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": null,
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "open sans hebrew"
+    ],
+    "bodyFontFamilies": [
+      "open sans hebrew"
+    ],
+    "fontFamilies": [
+      "open sans hebrew"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "מותגים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%95%D7%AA%D7%92%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "אולפלקס - OLAPLEX",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%95%D7%9C%D7%A4%D7%9C%D7%A7%D7%A1",
+        "pageCategory": null
+      },
+      {
+        "text": "באלי בודי - BALIBODY",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%90%D7%9C%D7%99_%D7%91%D7%95%D7%93%D7%99_-_BALIBODY",
+        "pageCategory": null
+      },
+      {
+        "text": "ביופור -BIOFOR",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%99%D7%95%D7%A4%D7%95%D7%A8_-BIOFOR",
+        "pageCategory": null
+      },
+      {
+        "text": "בי יו פרופישנל - B YOU",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%99_%D7%99%D7%95_%D7%A4%D7%A8%D7%95%D7%A4%D7%99%D7%A9%D7%A0%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "ג'רנטיק - gernetic",
+        "href": "https://www.nataliecosmetics.com/c/%D7%92_%D7%A8%D7%A0%D7%98%D7%99%D7%A7_-_gernetic",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת הבהרה וטיפול בכתמים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%91%D7%94%D7%A8%D7%94_%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%91%D7%9B%D7%AA%D7%9E%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת הטיפוח אנטי-אייג’ מארין",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%90%D7%A0%D7%98%D7%99-%D7%90%D7%99%D7%99%D7%92%E2%80%99_%D7%9E%D7%90%D7%A8%D7%99%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת המושלמים ג'רנטיק",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%9E%D7%95%D7%A9%D7%9C%D7%9E%D7%99%D7%9D_%D7%92_%D7%A8%D7%A0%D7%98%D7%99%D7%A7",
+        "pageCategory": null
+      },
+      {
+        "text": "עיניים ג'רנטיק",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D_%D7%92_%D7%A8%D7%A0%D7%98%D7%99%D7%A7",
+        "pageCategory": null
+      },
+      {
+        "text": "פנים ג'רנטיק",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A4%D7%A0%D7%99%D7%9D_%D7%92_%D7%A8%D7%A0%D7%98%D7%99%D7%A7",
+        "pageCategory": null
+      },
+      {
+        "text": "גוף ג'רנטיק",
+        "href": "https://www.nataliecosmetics.com/c/%D7%92%D7%95%D7%A3_%D7%92%D7%A8%D7%A0%D7%98%D7%99%D7%A7",
+        "pageCategory": null
+      },
+      {
+        "text": "דו פרו - Do Pro",
+        "href": "https://www.nataliecosmetics.com/c/%D7%93%D7%95_%D7%A4%D7%A8%D7%95_-_Do_Pro",
+        "pageCategory": null
+      },
+      {
+        "text": "דר כדיר - DR Kadir",
+        "href": "https://www.nataliecosmetics.com/c/%D7%93%D7%A8_%D7%9B%D7%93%D7%99%D7%A8_-_DR_Kadir",
+        "pageCategory": null
+      },
+      {
+        "text": "הרמוני - Harmony",
+        "href": "https://www.nataliecosmetics.com/c/Harmony",
+        "pageCategory": null
+      },
+      {
+        "text": "טופ סאן - TOP SUN",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%95%D7%A4_%D7%A1%D7%90%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "טרינד - TRIND",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%A8%D7%99%D7%A0%D7%93",
+        "pageCategory": null
+      },
+      {
+        "text": "יאנסן קוסמטיקס",
+        "href": "https://www.nataliecosmetics.com/c/%D7%99%D7%90%D7%A0%D7%A1%D7%9F_%D7%A7%D7%95%D7%A1%D7%9E%D7%98%D7%99%D7%A7%D7%A1",
+        "pageCategory": null
+      },
+      {
+        "text": "לה בוטה - LA BEAUTE",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9C%D7%94_%D7%91%D7%95%D7%98%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "ליברלקס - LIBERALEX",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9C%D7%99%D7%91%D7%A8%D7%9C%D7%A7%D7%A1",
+        "pageCategory": null
+      },
+      {
+        "text": "בושם אינטימי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%95%D7%A9%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "היגיינה נשית",
+        "href": "https://www.nataliecosmetics.com/c/%D7%94%D7%99%D7%92%D7%99%D7%99%D7%A0%D7%94_%D7%A0%D7%A9%D7%99%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "מעוררי תשוקה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A2%D7%95%D7%A8%D7%A8%D7%99_%D7%AA%D7%A9%D7%95%D7%A7%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "הבהרה אינטימית",
+        "href": "https://www.nataliecosmetics.com/c/librelex-intimate-lightening",
+        "pageCategory": null
+      },
+      {
+        "text": "מיני ורסיות",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%95%D7%A8%D7%A1%D7%99%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "ליפ בוסטר -LIP BOOSTER",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9C%D7%99%D7%A4_%D7%91%D7%95%D7%A1%D7%98%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מאלו ווילז Malu Wilz",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%90%D7%9C%D7%95_%D7%95%D7%95%D7%99%D7%9C%D7%96_Malu_Wilz",
+        "pageCategory": null
+      },
+      {
+        "text": "מור ממן Mor Maman",
+        "href": "https://www.nataliecosmetics.com/c/Mor_Maman",
+        "pageCategory": null
+      },
+      {
+        "text": "מיי שמן - My Shemen",
+        "href": "https://www.nataliecosmetics.com/c/My_Shemen",
+        "pageCategory": null
+      },
+      {
+        "text": "שמן פלג'ר |My Shemen Pleasure| Shemen Pleasure",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%9E%D7%9F_%D7%90%D7%9E%D7%95%D7%A8__Shemen_Amor",
+        "pageCategory": null
+      },
+      {
+        "text": "מיקה -MIKA",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%99%D7%A7%D7%94_-MIKA",
+        "pageCategory": null
+      },
+      {
+        "text": "סנסיקה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%A0%D7%A1%D7%99%D7%A7%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "עדה לזורגן - ADAH LAZORGAN",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%93%D7%94_%D7%9C%D7%96%D7%95%D7%A8%D7%92%D7%9F_-_ADAH_LAZORGAN",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרי חוה זינגבוים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%95%D7%A6%D7%A8%D7%99_%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%97%D7%95%D7%95%D7%94_%D7%96%D7%99%D7%A0%D7%92%D7%91%D7%95%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "קרמים ללחות",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9E%D7%99%D7%9D_%D7%9C%D7%9C%D7%97%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "מסכות לפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%9B%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "מקדמי הגנה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A7%D7%93%D7%9E%D7%99_%D7%94%D7%92%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם עיניים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סבון פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%91%D7%95%D7%9F_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סרומים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%A8%D7%95%D7%9E%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "פצעי אקנה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%A7%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "פיגמנטציה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A4%D7%99%D7%92%D7%9E%D7%A0%D7%98%D7%A6%D7%99%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "ערכות ומבצעים מיוחדים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%A8%D7%9B%D7%95%D7%AA_%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "שילובים מנצחים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%9D_%D7%9E%D7%A0%D7%A6%D7%97%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת פרופסי החדשה - חוה זינגבוים New Prophecy",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%99_%D7%94%D7%97%D7%93%D7%A9%D7%94_%D7%97%D7%95%D7%94_%D7%96%D7%99%D7%A0%D7%92%D7%91%D7%95%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת פרופסי PROPHECY",
+        "href": "https://www.nataliecosmetics.com/c/hava-zingboim-prophecy-2",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת UV חוה זינגבוים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%93%D7%A8%D7%AA_UV_%D7%97%D7%95%D7%94_%D7%96%D7%99%D7%A0%D7%92%D7%91%D7%95%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סדרת רמיקרונייזד קולגן REMICRONIZED",
+        "href": "https://www.nataliecosmetics.com/c/remicronized-collagen",
+        "pageCategory": null
+      },
+      {
+        "text": "GREEN LAB23 הסדרה הירוקה",
+        "href": "https://www.nataliecosmetics.com/c/GREEN%C2%A0LAB23_%D7%94%D7%A1%D7%93%D7%A8%D7%94_%D7%94%D7%99%D7%A8%D7%95%D7%A7%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "תכשירי אנטי אייג'ינג לעור צעיר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%AA%D7%9B%D7%A9%D7%99%D7%A8%D7%99_%D7%90%D7%A0%D7%98%D7%99_%D7%90%D7%99%D7%99%D7%92_%D7%99%D7%A0%D7%92_%D7%9C%D7%A2%D7%95%D7%A8_%D7%A6%D7%A2%D7%99%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "תכשירי אנטי אייג'ינג לעור בוגר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%AA%D7%9B%D7%A9%D7%99%D7%A8%D7%99_%D7%90%D7%A0%D7%98%D7%99_%D7%90%D7%99%D7%99%D7%92_%D7%99%D7%A0%D7%92_%D7%9C%D7%A2%D7%95%D7%A8_%D7%91%D7%95%D7%92%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "תכשירים לצוואר ומחשוף",
+        "href": "https://www.nataliecosmetics.com/c/%D7%AA%D7%9B%D7%A9%D7%99%D7%A8%D7%99%D7%9D_%D7%9C%D7%A6%D7%95%D7%95%D7%90%D7%A8_%D7%95%D7%9E%D7%97%D7%A9%D7%95%D7%A3",
+        "pageCategory": null
+      },
+      {
+        "text": "קובי ברוך -KB PURE",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%95%D7%91%D7%99_%D7%91%D7%A8%D7%95%D7%9A_-KB_PURE",
+        "pageCategory": null
+      },
+      {
+        "text": "תכשירי XYZ",
+        "href": "https://www.nataliecosmetics.com/c/%D7%AA%D7%9B%D7%A9%D7%99%D7%A8%D7%99_XYZ",
+        "pageCategory": null
+      },
+      {
+        "text": "מראה עור צעיר מוצרים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A8%D7%90%D7%94_%D7%A2%D7%95%D7%A8_%D7%A6%D7%A2%D7%99%D7%A8_%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "הבהרת כתמי עור ופיגמנטציה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%A0%D7%98%D7%99_%D7%90%D7%99%D7%99%D7%92_%D7%99%D7%A0%D7%92_%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "אנטיאייגינג -Anti aging קובי ברוך",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%A0%D7%98%D7%99%D7%90%D7%99%D7%99%D7%92%D7%99%D7%A0%D7%92_-Anti_aging_%D7%A7%D7%95%D7%91%D7%99_%D7%91%D7%A8%D7%95%D7%9A",
+        "pageCategory": null
+      },
+      {
+        "text": "שיקום והרגעת העור",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A7%D7%95%D7%9D_%D7%95%D7%94%D7%A8%D7%92%D7%A2%D7%AA_%D7%94%D7%A2%D7%95%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "אקנה ועור בעייתי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%A7%D7%A0%D7%94_%D7%95%D7%A2%D7%95%D7%A8_%D7%91%D7%A2%D7%99%D7%99%D7%AA%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "קווה קווה -KAVA KAVA",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%95%D7%95%D7%94_%D7%A7%D7%95%D7%95%D7%94_-KAVA_KAVA",
+        "pageCategory": null
+      },
+      {
+        "text": "קטרינה טיפוח אורגני",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%98%D7%A8%D7%99%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח פנים ואנטי אייג׳ינג",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%A4%D7%A0%D7%99%D7%9D_%D7%95%D7%90%D7%A0%D7%98%D7%99_%D7%90%D7%99%D7%99%D7%92%D7%B3%D7%99%D7%A0%D7%92",
+        "pageCategory": null
+      },
+      {
+        "text": "ערכות טיפוח ומארזים קטרינה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%A8%D7%9B%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%A7%D7%98%D7%A8%D7%99%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A0%D7%99%D7%A7%D7%95%D7%99_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "קלירנס - CLEARANCE",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%9C%D7%99%D7%A8%D7%A0%D7%A1",
+        "pageCategory": null
+      },
+      {
+        "text": "רויאל קאר - ROYAL CARE",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A8%D7%95%D7%99%D7%90%D7%9C_%D7%A7%D7%90%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "הבהרה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%94%D7%91%D7%94%D7%A8%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "זוהר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%96%D7%95%D7%94%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "בוסט",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%95%D7%A1%D7%98",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול באקנה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%91%D7%90%D7%A7%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "רוביס - RUBIS",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A8%D7%95%D7%91%D7%99%D7%A1",
+        "pageCategory": null
+      },
+      {
+        "text": "JEZ V - שטיפה אינטימית",
+        "href": "https://www.nataliecosmetics.com/c/JEZ_V",
+        "pageCategory": null
+      },
+      {
+        "text": "סטאלקס - STALEKS",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%98%D7%90%D7%9C%D7%A7%D7%A1",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרי חוה זינגבוים",
+        "href": "https://nataliecosmetics.com/c/%D7%9E%D7%95%D7%A6%D7%A8%D7%99_%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%97%D7%95%D7%95%D7%94_%D7%96%D7%99%D7%A0%D7%92%D7%91%D7%95%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח לפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי הפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A0%D7%99%D7%A7%D7%95%D7%99_%D7%94%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "סבון ותרחיץ פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%91%D7%95%D7%9F_%D7%95%D7%AA%D7%A8%D7%97%D7%99%D7%A5_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "מסיר איפור לעיניים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%99%D7%A8_%D7%90%D7%99%D7%A4%D7%95%D7%A8_%D7%9C%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "מסיר איפור לפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%99%D7%A8_%D7%90%D7%99%D7%A4%D7%95%D7%A8_%D7%9C%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "פילינג לפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A4%D7%99%D7%9C%D7%99%D7%A0%D7%92_%D7%9C%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "מסכת פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%9B%D7%AA_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם הבהרה לפיגמנטציה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%94%D7%91%D7%94%D7%A8%D7%94_%D7%9C%D7%A4%D7%99%D7%92%D7%9E%D7%A0%D7%98%D7%A6%D7%99%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם צוואר ומחשוף",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%A6%D7%95%D7%95%D7%90%D7%A8_%D7%95%D7%9E%D7%97%D7%A9%D7%95%D7%A3",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם לחות לפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%9C%D7%97%D7%95%D7%AA_%D7%9C%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח שפתיים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%A9%D7%A4%D7%AA%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם לילה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%9C%D7%99%D7%9C%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "סרום",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%A8%D7%95%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "אמפולות",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%9E%D7%A4%D7%95%D7%9C%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח עיניים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם הגנה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%94%D7%92%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "מקדם הגנה לפנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A7%D7%93%D7%9D_%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "בעיות עור פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%A2%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%A8_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "פיגמנטציהה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A4%D7%99%D7%92%D7%9E%D7%A0%D7%98%D7%A6%D7%99%D7%94%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "עור מגורה/אדמומי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%95%D7%A8_%D7%9E%D7%92%D7%95%D7%A8%D7%94_%D7%90%D7%93%D7%9E%D7%95%D7%9E%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "עור יבש",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%95%D7%A8_%D7%99%D7%91%D7%A9",
+        "pageCategory": null
+      },
+      {
+        "text": "עור שמן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%95%D7%A8_%D7%A9%D7%9E%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "אקנה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%A7%D7%A0%D7%94%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח פנים לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%A4%D7%A0%D7%99%D7%9D_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח הגוף לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%94%D7%92%D7%95%D7%A3_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח זקן לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%96%D7%A7%D7%9F_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם שיזוף",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%A9%D7%99%D7%96%D7%95%D7%A3",
+        "pageCategory": null
+      },
+      {
+        "text": "שיזוף למקלחון",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%96%D7%95%D7%A3_%D7%9C%D7%9E%D7%A7%D7%9C%D7%97%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "שיזוף עצמי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%96%D7%95%D7%A3_%D7%A2%D7%A6%D7%9E%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "SALE",
+        "href": "https://www.nataliecosmetics.com/c/SALE",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח הגוף",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%94%D7%92%D7%95%D7%A3",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח רגליים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%A8%D7%92%D7%9C%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח ידיים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%99%D7%93%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח העור",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%94%D7%A2%D7%95%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח אינטימי לאישה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99_%D7%9C%D7%90%D7%99%D7%A9%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "בושם אינטימה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%95%D7%A9%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "סבון אינטימי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%91%D7%95%D7%9F_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם/דאודורנט אינטימי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "שטיפה אינטימית",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%98%D7%99%D7%A4%D7%94_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "מגבונים אינטימים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%92%D7%91%D7%95%D7%A0%D7%99%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%99%D7%A4%D7%95%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "עזרים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%96%D7%A8%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור גבות",
+        "href": "https://www.nataliecosmetics.com/c/%D7%92%D7%91%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור שפתיים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%A4%D7%AA%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור עיניים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%99%D7%A4%D7%95%D7%A8%20%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור פנים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%99%D7%A4%D7%95%D7%A8_%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "ריסים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A8%D7%99%D7%A1%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "פלטות",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A4%D7%9C%D7%98%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "JEZ V - שטיפה אינטימית",
+        "href": "https://www.nataliecosmetics.com/page/%D7%A7%D7%A8%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "מיכשור קוסמטי ביתי",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%95%D7%A6%D7%A8%D7%99_%D7%97%D7%A9%D7%9E%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "WELLNESS",
+        "href": "https://www.nataliecosmetics.com/c/WELLNESS",
+        "pageCategory": null
+      },
+      {
+        "text": "בשמים",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%A9%D7%9E%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "בשמים לאישה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%A9%D7%9E%D7%99%D7%9D_%D7%9C%D7%90%D7%99%D7%A9%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "בשמים לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%A9%D7%9E%D7%99%D7%9D_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "בשמים אינטימיים לאישה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%91%D7%A9%D7%9E%D7%99%D7%9D_%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99%D7%99%D7%9D_%D7%9C%D7%90%D7%99%D7%A9%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפוח לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב וטיפוח השיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%99%D7%A6%D7%95%D7%91_%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%97_%D7%94%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "סיבי שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%99%D7%91%D7%99_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם לחות לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%9C%D7%97%D7%95%D7%AA_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב השיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A2%D7%99%D7%A6%D7%95%D7%91_%D7%94%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "ספריי לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%A4%D7%A8%D7%99%D7%99_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "סרום/שמן לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%A8%D7%95%D7%9D_%D7%A9%D7%9E%D7%9F_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מסכה לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%9B%D7%94_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "שמפו ומרכך שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%9E%D7%A4%D7%95_%D7%95%D7%9E%D7%A8%D7%9B%D7%9A_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "שמפו",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%9E%D7%A4%D7%95",
+        "pageCategory": null
+      },
+      {
+        "text": "מרכך שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A8%D7%9B%D7%9A_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "אביזרים לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מברשת לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%91%D7%A8%D7%A9%D7%AA_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מסלסל שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%9C%D7%A1%D7%9C_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מחליק שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%97%D7%9C%D7%99%D7%A7_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מייבש שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%99%D7%99%D7%91%D7%A9_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מוצרים לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "שמפו לגבר",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%9E%D7%A4%D7%95_%D7%9C%D7%92%D7%91%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "מרכך לזקן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A8%D7%9B%D7%9A_%D7%9C%D7%96%D7%A7%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "שמפו לזקן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%9E%D7%A4%D7%95_%D7%9C%D7%96%D7%A7%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "קרם לזקן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%A8%D7%9D_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "וקס לזקן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%95%D7%A7%D7%A1_%D7%9C%D7%96%D7%A7%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "שמן לזקן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%9E%D7%9F_%D7%9C%D7%96%D7%A7%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "מסרק לזקן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%9E%D7%A1%D7%A8%D7%A7_%D7%9C%D7%96%D7%A7%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "צבע לשיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A6%D7%91%D7%A2_%D7%9C%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "צבעי שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A6%D7%91%D7%A2%D7%99_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "סוג שיער",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A1%D7%95%D7%92_%D7%A9%D7%99%D7%A2%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער שמן",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%A9%D7%9E%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער עבה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%A2%D7%91%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער שומני",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%A9%D7%95%D7%9E%D7%A0%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער לאחר החלקה",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%9C%D7%90%D7%97%D7%A8_%D7%94%D7%97%D7%9C%D7%A7%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער דק",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%93%D7%A7",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער צבוע",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%A6%D7%91%D7%95%D7%A2",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער דליל",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%93%D7%9C%D7%99%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער בלונד",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%91%D7%9C%D7%95%D7%A0%D7%93",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער מתולתל",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A9%D7%99%D7%A2%D7%A8_%D7%9E%D7%AA%D7%95%D7%9C%D7%AA%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "קוסמטיקה טבעית",
+        "href": "https://www.nataliecosmetics.com/c/%D7%A7%D7%95%D7%A1%D7%9E%D7%98%D7%99%D7%A7%D7%94_%D7%98%D7%91%D7%A2%D7%99%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "אודותינו",
+        "href": "https://www.nataliecosmetics.com/page/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "INSTAGRAM",
+        "href": "https://www.nataliecosmetics.com/page/INSTAGRAM",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://www.nataliecosmetics.com/page/%D7%91%D7%99%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולים",
+        "href": "https://www.nataliecosmetics.com/page/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפולי פנים",
+        "href": "https://www.nataliecosmetics.com/page/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%20%D7%A4%D7%A0%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול פנים לאקנה",
+        "href": "https://www.nataliecosmetics.com/page/%D7%90%D7%A7%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול פנים לספורטאים",
+        "href": "https://www.nataliecosmetics.com/page/%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%A4%D7%A0%D7%99%D7%9D_%D7%9C%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "מערכת לאבחון עור",
+        "href": "https://www.nataliecosmetics.com/page/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9C%D7%90%D7%91%D7%97%D7%95%D7%9F_%D7%A2%D7%95%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "10 טיפים לעור בריא בקיץ הישראלי",
+        "href": "https://www.nataliecosmetics.com/page/10_%D7%98%D7%99%D7%A4%D7%99%D7%9D_%D7%9C%D7%A2%D7%95%D7%A8_%D7%91%D7%A8%D7%99%D7%90_%D7%91%D7%A7%D7%99%D7%A5_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול פנים במכשור מתקדם",
+        "href": "https://www.nataliecosmetics.com/page/%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%A4%D7%A0%D7%99%D7%9D_%D7%91%D7%9E%D7%9B%D7%A9%D7%95%D7%A8_%D7%9E%D7%AA%D7%A7%D7%93%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול פנים לגבר בירושלים",
+        "href": "https://www.nataliecosmetics.com/page/%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%A4%D7%A0%D7%99%D7%9D_%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%9D_%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "טיפול פנים בירושלים",
+        "href": "https://www.nataliecosmetics.com/page/%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%A4%D7%A0%D7%99%D7%9D_%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "שיזוף עצמי",
+        "href": "https://www.nataliecosmetics.com/page/%D7%9E%D7%99%D7%98%D7%AA_%D7%A9%D7%99%D7%96%D7%95%D7%A3",
+        "pageCategory": null
+      },
+      {
+        "text": "צרו קשר",
+        "href": "https://www.nataliecosmetics.com/page/%D7%A6%D7%A8%D7%95_%D7%A7%D7%A9%D7%A8",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "אודות",
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": false,
+    "pageCount": 0,
+    "slugs": []
+  },
+  "screenshots": {
+    "mobileFold": "appointments/nataliecosmetics.com/mobile_fold.png",
+    "mobileFull": "appointments/nataliecosmetics.com/mobile_full.png",
+    "desktopFold": "appointments/nataliecosmetics.com/desktop_fold.png"
+  },
+  "pageHeightPx": 2486
+}

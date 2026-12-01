@@ -1,0 +1,1122 @@
+{
+  "target": {
+    "placeId": "ChIJYWMwO95NHRURmaAPbqF_gVQ",
+    "businessName": "Éclat",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בתל אביב",
+    "websiteUri": "https://www.eclatshop.co.il/",
+    "normalizedDomain": "eclatshop.co.il",
+    "rating": 4.6,
+    "userRatingCount": 86,
+    "formattedAddress": "פרישמן 18, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://eclatshop.co.il/",
+  "scrapedAt": "2026-12-01T13:25:08.087Z",
+  "scrapeDurationMs": 11692,
+  "seo": {
+    "title": "ÉCLAT Beauty Space — חנות יופי וטיפוח מקצועית בתל אביב",
+    "metaDescription": "ÉCLAT — חנות יופי וטיפוח מקצועית. מוצרי MOROCCANOIL, ZO Skin Health, Thalgo, GIGI, Milkshake ו-Revitalash. משלוח מהיר בישראל ואיסוף עצמי מפרישמן 18 תל אביב.",
+    "h1": {
+      "text": "הטיפוח המקצועי של הסלון, עכשיו גם אצלך בבית",
+      "fontSizePx": 16
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "חדש על המדף",
+      "הנמכרים ביותר",
+      "הסלון בפרישמן 18",
+      "חנות",
+      "שירות לקוחות",
+      "בקרו אותנו",
+      "סל הקניות"
+    ],
+    "h3Texts": [],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "BeautySalon",
+      "Store"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": null,
+      "topOffsetPx": 153,
+      "heightPx": 420
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "הטיפוח המקצועי של הסלון, עכשיו גם אצלך בבית",
+      "topOffsetPx": 573,
+      "heightPx": 168
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 741,
+      "heightPx": 665
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "חדש על המדף",
+      "topOffsetPx": 1405,
+      "heightPx": 966
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 2371,
+      "heightPx": 230
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "הנמכרים ביותר",
+      "topOffsetPx": 2601,
+      "heightPx": 2303
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": null,
+      "topOffsetPx": 4960,
+      "heightPx": 723
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "הסלון בפרישמן 18",
+      "topOffsetPx": 5739,
+      "heightPx": 813
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "חנות",
+      "topOffsetPx": 6608,
+      "heightPx": 1235
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "חיפוש מוצרים ומותגים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1a3d36",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "רשימת משאלות, 0 פריטים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1a3d36",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "BLACK FRIDAY",
+      "href": "https://eclatshop.co.il/shop/black-friday",
+      "backgroundColor": "#def842",
+      "textColor": "#11251f",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הסלון",
+      "href": "https://eclatshop.co.il/beauty-space",
+      "backgroundColor": "#def842",
+      "textColor": "#11251f",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באנר 1 מתוך 6",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באנר 2 מתוך 6",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באנר 3 מתוך 6",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באנר 4 מתוך 6",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באנר 5 מתוך 6",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "באנר 6 מתוך 6",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ייעוץ מהמטפלות בוואטסאפ, בלי התחייבות",
+      "href": "https://wa.me/972544717084",
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "BLACK FRIDAY עד 30% הנחה",
+      "href": "https://eclatshop.co.il/shop/black-friday",
+      "backgroundColor": "#11251f",
+      "textColor": "#1f2d29",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "פנים",
+      "href": "https://eclatshop.co.il/shop/face",
+      "backgroundColor": "#f6f3ee",
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שיער",
+      "href": "https://eclatshop.co.il/shop/hair",
+      "backgroundColor": "#f6f3ee",
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "גוף",
+      "href": "https://eclatshop.co.il/shop/body",
+      "backgroundColor": "#f6f3ee",
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אקססוריז",
+      "href": "https://eclatshop.co.il/shop/accessories",
+      "backgroundColor": "#f6f3ee",
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הוספה לווישליסט",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לסל",
+      "href": null,
+      "backgroundColor": "#1a3d36",
+      "textColor": "#f1efec",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל המוצרים",
+      "href": "https://eclatshop.co.il/shop/all",
+      "backgroundColor": "#1f2d29",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לביקורות בגוגל",
+      "href": "https://search.google.com/local/reviews?placeid=ChIJYWMwO95NHRURmaAPbqF_gVQ",
+      "backgroundColor": "#1f2d29",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לקביעת תור",
+      "href": "https://wa.me/972544717084?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8",
+      "backgroundColor": "#def842",
+      "textColor": "#11251f",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "הגדלת התמונה",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "1 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "2 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "3 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "4 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "5 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "6 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "7 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "8 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "9 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "10 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "11 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "12 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "13 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "14 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "15 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "16 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "17 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "18 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "19 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "20 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "21 / 21",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#1f2d29",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "WhatsApp",
+      "href": "https://wa.me/972544717084",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Email",
+      "href": "mailto:eclatshoptlv@gmail.com",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Email"
+    },
+    {
+      "text": "העדפות עוגיות",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ÉCLAT פרישמן 18, תל אביב",
+      "href": "https://www.google.com/maps?q=Frishman%2018%2C%20Tel%20Aviv",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "054-471-7084",
+      "href": "tel:+972544717084",
+      "backgroundColor": null,
+      "textColor": null,
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "שיחה בוואטסאפ",
+      "href": "https://wa.me/972544717084",
+      "backgroundColor": "#1a3d36",
+      "textColor": "#2b2b2b",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "משלוח חינם מ-500 ₪ איסוף עצמי מפרישמן 18 ת״א עב ÉCLAT shop BLACK FRIDAY מותגים פ",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://eclatshop.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "שיחה בוואטסאפ",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972544717084",
+      "isWhatsapp": true,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0544717084"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972544717084",
+      "https://wa.me/972544717084?text=%D7%94%D7%99%D7%99!%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8"
+    ],
+    "emailLinks": [
+      "eclatshoptlv@gmail.com"
+    ],
+    "navigationLinks": [
+      "https://www.google.com/maps?q=Frishman%2018%2C%20Tel%20Aviv"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 31,
+    "totalImageCount": 44,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f1efec",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#1f2d29",
+    "primaryCtaBackgroundColor": "#def842",
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ÉCLATshop",
+        "href": "https://eclatshop.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "BLACK FRIDAY",
+        "href": "https://eclatshop.co.il/shop/black-friday",
+        "pageCategory": null
+      },
+      {
+        "text": "מותגים",
+        "href": "https://eclatshop.co.il/brands",
+        "pageCategory": null
+      },
+      {
+        "text": "פנים",
+        "href": "https://eclatshop.co.il/shop/face",
+        "pageCategory": null
+      },
+      {
+        "text": "שיער",
+        "href": "https://eclatshop.co.il/shop/hair",
+        "pageCategory": null
+      },
+      {
+        "text": "גוף",
+        "href": "https://eclatshop.co.il/shop/body",
+        "pageCategory": null
+      },
+      {
+        "text": "אקססוריז",
+        "href": "https://eclatshop.co.il/shop/accessories",
+        "pageCategory": null
+      },
+      {
+        "text": "חדש",
+        "href": "https://eclatshop.co.il/shop/all?filter=new",
+        "pageCategory": null
+      },
+      {
+        "text": "מבצעים",
+        "href": "https://eclatshop.co.il/shop/all",
+        "pageCategory": null
+      },
+      {
+        "text": "בשבילו",
+        "href": "https://eclatshop.co.il/for-him",
+        "pageCategory": null
+      },
+      {
+        "text": "הסלון",
+        "href": "https://eclatshop.co.il/beauty-space",
+        "pageCategory": null
+      },
+      {
+        "text": "הכל",
+        "href": "https://eclatshop.co.il/shop/face",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ופילינג",
+        "href": "https://eclatshop.co.il/shop/face?sub=face-cleanse",
+        "pageCategory": null
+      },
+      {
+        "text": "סרומים",
+        "href": "https://eclatshop.co.il/shop/face?sub=face-serum",
+        "pageCategory": null
+      },
+      {
+        "text": "קרמים",
+        "href": "https://eclatshop.co.il/shop/face?sub=face-moisturizer",
+        "pageCategory": null
+      },
+      {
+        "text": "עיניים, ריסים וגבות",
+        "href": "https://eclatshop.co.il/shop/face?sub=lash-brow-care",
+        "pageCategory": null
+      },
+      {
+        "text": "מסכות פנים",
+        "href": "https://eclatshop.co.il/shop/face?sub=face-mask",
+        "pageCategory": null
+      },
+      {
+        "text": "הגנה מהשמש",
+        "href": "https://eclatshop.co.il/shop/face?sub=face-sun",
+        "pageCategory": null
+      },
+      {
+        "text": "איפור",
+        "href": "https://eclatshop.co.il/shop/face?sub=eye-makeup",
+        "pageCategory": null
+      },
+      {
+        "text": "ערכות",
+        "href": "https://eclatshop.co.il/shop/face?sub=face-kits",
+        "pageCategory": null
+      },
+      {
+        "text": "הכל",
+        "href": "https://eclatshop.co.il/shop/hair",
+        "pageCategory": null
+      },
+      {
+        "text": "שמפו",
+        "href": "https://eclatshop.co.il/shop/hair?sub=shampoo",
+        "pageCategory": null
+      },
+      {
+        "text": "מרכך",
+        "href": "https://eclatshop.co.il/shop/hair?sub=conditioner",
+        "pageCategory": null
+      },
+      {
+        "text": "מסכות וטיפולים",
+        "href": "https://eclatshop.co.il/shop/hair?sub=hair-mask",
+        "pageCategory": null
+      },
+      {
+        "text": "שמנים וסרומים",
+        "href": "https://eclatshop.co.il/shop/hair?sub=hair-oil",
+        "pageCategory": null
+      },
+      {
+        "text": "עיצוב",
+        "href": "https://eclatshop.co.il/shop/hair?sub=styling",
+        "pageCategory": null
+      },
+      {
+        "text": "קרקפת ועיבוי",
+        "href": "https://eclatshop.co.il/shop/hair?sub=scalp",
+        "pageCategory": null
+      },
+      {
+        "text": "הכל",
+        "href": "https://eclatshop.co.il/shop/body",
+        "pageCategory": null
+      },
+      {
+        "text": "רחצה ופילינג",
+        "href": "https://eclatshop.co.il/shop/body?sub=body-wash",
+        "pageCategory": null
+      },
+      {
+        "text": "קרמי גוף",
+        "href": "https://eclatshop.co.il/shop/body?sub=body-cream",
+        "pageCategory": null
+      },
+      {
+        "text": "שמנים ובישום",
+        "href": "https://eclatshop.co.il/shop/body?sub=body-oil",
+        "pageCategory": null
+      },
+      {
+        "text": "ידיים ורגליים",
+        "href": "https://eclatshop.co.il/shop/body?sub=hands",
+        "pageCategory": null
+      },
+      {
+        "text": "הגנה מהשמש",
+        "href": "https://eclatshop.co.il/shop/body?sub=body-sun",
+        "pageCategory": null
+      },
+      {
+        "text": "עברית",
+        "href": "https://eclatshop.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "English",
+        "href": "https://eclatshop.co.il/en",
+        "pageCategory": null
+      },
+      {
+        "text": "Русский",
+        "href": "https://eclatshop.co.il/ru",
+        "pageCategory": null
+      },
+      {
+        "text": "GIGI",
+        "href": "https://eclatshop.co.il/brand/GIGI",
+        "pageCategory": null
+      },
+      {
+        "text": "ZO Skin Health",
+        "href": "https://eclatshop.co.il/brand/ZO%20Skin%20Health",
+        "pageCategory": null
+      },
+      {
+        "text": "Milkshake",
+        "href": "https://eclatshop.co.il/brand/Milkshake",
+        "pageCategory": null
+      },
+      {
+        "text": "Revitalash",
+        "href": "https://eclatshop.co.il/brand/Revitalash",
+        "pageCategory": null
+      },
+      {
+        "text": "MOROCCANOIL",
+        "href": "https://eclatshop.co.il/brand/MOROCCANOIL",
+        "pageCategory": null
+      },
+      {
+        "text": "Biologique Recherche",
+        "href": "https://eclatshop.co.il/brand/Biologique%20Recherche",
+        "pageCategory": null
+      },
+      {
+        "text": "KART",
+        "href": "https://eclatshop.co.il/brand/KART",
+        "pageCategory": null
+      },
+      {
+        "text": "Kérastase",
+        "href": "https://eclatshop.co.il/brand/K%C3%A9rastase",
+        "pageCategory": null
+      },
+      {
+        "text": "Thalgo",
+        "href": "https://eclatshop.co.il/brand/Thalgo",
+        "pageCategory": null
+      },
+      {
+        "text": "La Sultane de Saba",
+        "href": "https://eclatshop.co.il/brand/La%20Sultane%20de%20Saba",
+        "pageCategory": null
+      },
+      {
+        "text": "Janeke",
+        "href": "https://eclatshop.co.il/brand/Janeke",
+        "pageCategory": null
+      },
+      {
+        "text": "Renew",
+        "href": "https://eclatshop.co.il/brand/Renew",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": []
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 1089,
+    "slugs": [
+      "/",
+      "/en",
+      "/ru",
+      "/shop/all",
+      "/en/shop/all",
+      "/ru/shop/all",
+      "/brands",
+      "/en/brands",
+      "/ru/brands",
+      "/for-him",
+      "/en/for-him",
+      "/ru/for-him",
+      "/black-friday",
+      "/en/black-friday",
+      "/ru/black-friday",
+      "/beauty-space",
+      "/en/beauty-space",
+      "/ru/beauty-space",
+      "/shop/face",
+      "/en/shop/face",
+      "/ru/shop/face",
+      "/shop/hair",
+      "/en/shop/hair",
+      "/ru/shop/hair",
+      "/shop/body",
+      "/en/shop/body",
+      "/ru/shop/body",
+      "/shop/accessories",
+      "/en/shop/accessories",
+      "/ru/shop/accessories",
+      "/terms",
+      "/en/terms",
+      "/ru/terms",
+      "/privacy",
+      "/en/privacy",
+      "/ru/privacy",
+      "/accessibility",
+      "/en/accessibility",
+      "/ru/accessibility",
+      "/about",
+      "/en/about",
+      "/ru/about",
+      "/contact",
+      "/en/contact",
+      "/ru/contact",
+      "/shipping-returns",
+      "/en/shipping-returns",
+      "/ru/shipping-returns",
+      "/faq",
+      "/en/faq",
+      "/ru/faq",
+      "/product/biologique-recherche-creme-grand-millesime",
+      "/en/product/biologique-recherche-creme-grand-millesime",
+      "/ru/product/biologique-recherche-creme-grand-millesime",
+      "/product/biologique-recherche-creme-iso-placenta",
+      "/en/product/biologique-recherche-creme-iso-placenta",
+      "/ru/product/biologique-recherche-creme-iso-placenta",
+      "/product/milkshake-everlasting-bonds-mask",
+      "/en/product/milkshake-everlasting-bonds-mask",
+      "/ru/product/milkshake-everlasting-bonds-mask",
+      "/product/gigi-vitamin-e-eye-cream",
+      "/en/product/gigi-vitamin-e-eye-cream",
+      "/ru/product/gigi-vitamin-e-eye-cream",
+      "/product/gigi-new-age-g4-polish-scrub",
+      "/en/product/gigi-new-age-g4-polish-scrub",
+      "/ru/product/gigi-new-age-g4-polish-scrub",
+      "/product/biologique-recherche-liposmose",
+      "/en/product/biologique-recherche-liposmose",
+      "/ru/product/biologique-recherche-liposmose",
+      "/product/gigi-sun-care-daily-moisture-spf-50",
+      "/en/product/gigi-sun-care-daily-moisture-spf-50",
+      "/ru/product/gigi-sun-care-daily-moisture-spf-50",
+      "/product/gigi-ester-c-mild-cleanser",
+      "/en/product/gigi-ester-c-mild-cleanser",
+      "/ru/product/gigi-ester-c-mild-cleanser",
+      "/product/gigi-nutri-peptide-night-cream",
+      "/en/product/gigi-nutri-peptide-night-cream",
+      "/ru/product/gigi-nutri-peptide-night-cream",
+      "/product/gigi-3d-hyalu-fill-lip-treatment-balm",
+      "/en/product/gigi-3d-hyalu-fill-lip-treatment-balm",
+      "/ru/product/gigi-3d-hyalu-fill-lip-treatment-balm",
+      "/product/gigi-3d-hyalu-fill-multi-power-h-a-booster",
+      "/en/product/gigi-3d-hyalu-fill-multi-power-h-a-booster",
+      "/ru/product/gigi-3d-hyalu-fill-multi-power-h-a-booster",
+      "/product/gigi-new-age-g4-night-cream",
+      "/en/product/gigi-new-age-g4-night-cream",
+      "/ru/product/gigi-new-age-g4-night-cream",
+      "/product/gigi-ester-c-daily-rice-exfoliator",
+      "/en/product/gigi-ester-c-daily-rice-exfoliator",
+      "/ru/product/gigi-ester-c-daily-rice-exfoliator",
+      "/product/gigi-ester-c-sebotherapy",
+      "/en/product/gigi-ester-c-sebotherapy",
+      "/ru/product/gigi-ester-c-sebotherapy",
+      "/product/zo-skin-health-smart-tone-spf-50",
+      "/en/product/zo-skin-health-smart-tone-spf-50",
+      "/ru/product/zo-skin-health-smart-tone-spf-50",
+      "/product/gigi-nutri-peptide-intense-cold-cream",
+      "/en/product/gigi-nutri-peptide-intense-cold-cream",
+      "/ru/product/gigi-nutri-peptide-intense-cold-cream",
+      "/product/gigi-new-age-g4-neck-decollete-cream",
+      "/en/product/gigi-new-age-g4-neck-decollete-cream",
+      "/ru/product/gigi-new-age-g4-neck-decollete-cream",
+      "/product/gigi-bioplasma-night-cream-supreme",
+      "/en/product/gigi-bioplasma-night-cream-supreme",
+      "/ru/product/gigi-bioplasma-night-cream-supreme",
+      "/product/biologique-recherche-biomagic-mask",
+      "/en/product/biologique-recherche-biomagic-mask",
+      "/ru/product/biologique-recherche-biomagic-mask",
+      "/product/zo-skin-health-sunscreen-primer-spf-30",
+      "/en/product/zo-skin-health-sunscreen-primer-spf-30",
+      "/ru/product/zo-skin-health-sunscreen-primer-spf-30",
+      "/product/zo-skin-health-wrinkle-texture-repair-0-5-retinol",
+      "/en/product/zo-skin-health-wrinkle-texture-repair-0-5-retinol",
+      "/ru/product/zo-skin-health-wrinkle-texture-repair-0-5-retinol",
+      "/product/gigi-bioplasma-azelaic-cream-15",
+      "/en/product/gigi-bioplasma-azelaic-cream-15",
+      "/ru/product/gigi-bioplasma-azelaic-cream-15",
+      "/product/gigi-acnon-treatment-set",
+      "/en/product/gigi-acnon-treatment-set",
+      "/ru/product/gigi-acnon-treatment-set",
+      "/product/gigi-new-age-g4-day-cream-spf-20",
+      "/en/product/gigi-new-age-g4-day-cream-spf-20",
+      "/ru/product/gigi-new-age-g4-day-cream-spf-20",
+      "/product/zo-skin-health-ossential-skin-brightening-sheet-masque",
+      "/en/product/zo-skin-health-ossential-skin-brightening-sheet-masque",
+      "/ru/product/zo-skin-health-ossential-skin-brightening-sheet-masque",
+      "/product/zo-skin-health-firming-serum",
+      "/en/product/zo-skin-health-firming-serum",
+      "/ru/product/zo-skin-health-firming-serum",
+      "/product/gigi-acnon-cover-stick",
+      "/en/product/gigi-acnon-cover-stick",
+      "/ru/product/gigi-acnon-cover-stick",
+      "/product/gigi-vitamin-e-night-lifting-cream-normal-to-dry-skin",
+      "/en/product/gigi-vitamin-e-night-lifting-cream-normal-to-dry-skin",
+      "/ru/product/gigi-vitamin-e-night-lifting-cream-normal-to-dry-skin",
+      "/product/gigi-pdrn-pure-serum-lumine",
+      "/en/product/gigi-pdrn-pure-serum-lumine",
+      "/ru/product/gigi-pdrn-pure-serum-lumine",
+      "/product/gigi-nutri-peptide-10-glycolic-cream",
+      "/en/product/gigi-nutri-peptide-10-glycolic-cream",
+      "/ru/product/gigi-nutri-peptide-10-glycolic-cream",
+      "/product/gigi-new-age-g4-nutritious-mousse-mask",
+      "/en/product/gigi-new-age-g4-nutritious-mousse-mask",
+      "/ru/product/gigi-new-age-g4-nutritious-mousse-mask",
+      "/product/zo-skin-health-peptide-facial-refining-concentrate",
+      "/en/product/zo-skin-health-peptide-facial-refining-concentrate",
+      "/ru/product/zo-skin-health-peptide-facial-refining-concentrate",
+      "/product/gigi-new-age-g4-powerful-eye-cream",
+      "/en/product/gigi-new-age-g4-powerful-eye-cream",
+      "/ru/product/gigi-new-age-g4-powerful-eye-cream",
+      "/product/gigi-ester-c-total-serum",
+      "/en/product/gigi-ester-c-total-serum",
+      "/ru/product/gigi-ester-c-total-serum",
+      "/product/zo-skin-health-anti-aging-high-potency-retinol-program",
+      "/en/product/zo-skin-health-anti-aging-high-potency-retinol-program",
+      "/ru/product/zo-skin-health-anti-aging-high-potency-retinol-program",
+      "/product/zo-skin-health-body-smoothing-creme",
+      "/en/product/zo-skin-health-body-smoothing-creme",
+      "/ru/product/zo-skin-health-body-smoothing-creme",
+      "/product/gigi-vitamin-e-hydratant-spf-20-normal-to-dry",
+      "/en/product/gigi-vitamin-e-hydratant-spf-20-normal-to-dry",
+      "/ru/product/gigi-vitamin-e-hydratant-spf-20-normal-to-dry",
+      "/product/zo-skin-health-exfoliating-polish",
+      "/en/product/zo-skin-health-exfoliating-polish",
+      "/ru/product/zo-skin-health-exfoliating-polish",
+      "/product/zo-skin-health-eye-brightening-creme",
+      "/en/product/zo-skin-health-eye-brightening-creme",
+      "/ru/product/zo-skin-health-eye-brightening-creme",
+      "/product/zo-skin-health-gentle-cleanser-all-skin-types",
+      "/en/product/zo-skin-health-gentle-cleanser-all-skin-types",
+      "/ru/product/zo-skin-health-gentle-cleanser-all-skin-types",
+      "/product/zo-skin-health-hydrating-cleanser-normal-to-dry-skin",
+      "/en/product/zo-skin-health-hydrating-cleanser-normal-to-dry-skin",
+      "/ru/product/zo-skin-health-hydrating-cleanser-normal-to-dry-skin",
+      "/product/milkshake-integrity-strength-nourishing-shampoo-1000ml",
+      "/en/product/milkshake-integrity-strength-nourishing-shampoo-1000ml",
+      "/ru/product/milkshake-integrity-strength-nourishing-shampoo-1000ml",
+      "/product/milkshake-silver-shine-shampoo",
+      "/en/product/milkshake-silver-shine-shampoo",
+      "/ru/product/milkshake-silver-shine-shampoo",
+      "/product/milkshake-moisture-more-lotion-12-12-ml",
+      "/en/product/milkshake-moisture-more-lotion-12-12-ml",
+      "/ru/product/milkshake-moisture-more-lotion-12-12-ml",
+      "/product/milkshake-integrity-strength-nourishing-conditioner-1000ml",
+      "/en/product/milkshake-integrity-strength-nourishing-conditioner-1000ml",
+      "/ru/product/milkshake-integrity-strength-nourishing-conditioner-1000ml",
+      "/product/milkshake-integrity-incredible-oil-100ml",
+      "/en/product/milkshake-integrity-incredible-oil-100ml",
+      "/ru/product/milkshake-integrity-incredible-oil-100ml",
+      "/product/milkshake-energizing-blend-shampoo-300ml",
+      "/en/product/milkshake-energizing-blend-shampoo-300ml",
+      "/ru/product/milkshake-energizing-blend-shampoo-300ml",
+      "/product/zo-skin-health-anti-aging-program",
+      "/en/product/zo-skin-health-anti-aging-program",
+      "/ru/product/zo-skin-health-anti-aging-program",
+      "/product/milkshake-everlasting-bonds-leave-in-100ml",
+      "/en/product/milkshake-everlasting-bonds-leave-in-100ml",
+      "/ru/product/milkshake-everlasting-bonds-leave-in-100ml",
+      "/product/milkshake-moisture-more-conditioner-1000ml",
+      "/en/product/milkshake-moisture-more-conditioner-1000ml",
+      "/ru/product/milkshake-moisture-more-conditioner-1000ml",
+      "/product/zo-skin-health-complexion-clarifying-serum",
+      "/en/product/zo-skin-health-complexion-clarifying-serum",
+      "/ru/product/zo-skin-health-complexion-clarifying-serum",
+      "/product/zo-skin-health-complexion-renewal-pads",
+      "/en/product/zo-skin-health-complexion-renewal-pads",
+      "/ru/product/zo-skin-health-complexion-renewal-pads",
+      "/product/milkshake-incredible-milk",
+      "/en/product/milkshake-incredible-milk",
+      "/ru/product/milkshake-incredible-milk",
+      "/product/milkshake-conditioning-direct-colour",
+      "/en/product/milkshake-conditioning-direct-colour",
+      "/ru/product/milkshake-conditioning-direct-colour",
+      "/product/milkshake-integrity-leave-in",
+      "/en/product/milkshake-integrity-leave-in",
+      "/ru/product/milkshake-integrity-leave-in",
+      "/product/zo-skin-health-enzymatic-peel",
+      "/en/product/zo-skin-health-enzymatic-peel",
+      "/ru/product/zo-skin-health-enzymatic-peel",
+      "/product/zo-skin-health-10-vitamin-c-self-activating",
+      "/en/product/zo-skin-health-10-vitamin-c-self-activating",
+      "/ru/product/zo-skin-health-10-vitamin-c-self-activating",
+      "/product/zo-skin-health-radical-night-repair-1-retinol",
+      "/en/product/zo-skin-health-radical-night-repair-1-retinol",
+      "/ru/product/zo-skin-health-radical-night-repair-1-retinol",
+      "/product/zo-skin-health-complexion-smoothing-clarifying-program",
+      "/en/product/zo-skin-health-complexion-smoothing-clarifying-program",
+      "/ru/product/zo-skin-health-complexion-smoothing-clarifying-program",
+      "/product/moroccanoil-treatment-purple",
+      "/en/product/moroccanoil-treatment-purple",
+      "/ru/product/moroccanoil-treatment-purple",
+      "/product/moroccanoil-volumizing-mousse",
+      "/en/product/moroccanoil-volumizing-mousse",
+      "/ru/product/moroccanoil-volumizing-mousse",
+      "/product/moroccanoil-weightless-hydrating-mask",
+      "/en/product/moroccanoil-weightless-hydrating-mask",
+      "/ru/product/moroccanoil-weightless-hydrating-mask",
+      "/product/zo-skin-health-daily-power-defense",
+      "/en/product/zo-skin-health-daily-power-defense",
+      "/ru/product/zo-skin-health-daily-power-defense",
+      "/product/zo-skin-health-growth-factor-eye-serum",
+      "/en/product/zo-skin-health-growth-factor-eye-serum",
+      "/ru/product/zo-skin-health-growth-factor-eye-serum",
+      "/product/biologique-recherche-colostrum-vg-8-ml",
+      "/en/product/biologique-recherche-colostrum-vg-8-ml",
+      "/ru/product/biologique-recherche-colostrum-vg-8-ml",
+      "/product/zo-skin-health-daily-gsr-skin-barrier-defense-program",
+      "/en/product/zo-skin-health-daily-gsr-skin-barrier-defense-program",
+      "/ru/product/zo-skin-health-daily-gsr-skin-barrier-defense-program",
+      "/product/zo-skin-health-intense-eye-creme",
+      "/en/product/zo-skin-health-intense-eye-creme",
+      "/ru/product/zo-skin-health-intense-eye-creme",
+      "/product/zo-skin-health-retinol-skin-brightener-1",
+      "/en/product/zo-skin-health-retinol-skin-brightener-1",
+      "/ru/product/zo-skin-health-retinol-skin-brightener-1",
+      "/product/zo-skin-health-instant-pore-refiner",
+      "/en/product/zo-skin-health-instant-pore-refiner",
+      "/ru/product/zo-skin-health-instant-pore-refiner",
+      "/product/milkshake-silver-shine-conditioner",
+      "/en/product/milkshake-silver-shine-conditioner",
+      "/ru/product/milkshake-silver-shine-conditioner",
+      "/product/milkshake-silver-shine-whipped-cream",
+      "/en/product/milkshake-silver-shine-whipped-cream",
+      "/ru/product/milkshake-silver-shine-whipped-cream",
+      "/product/zo-skin-health-growth-factor-serum",
+      "/en/product/zo-skin-health-growth-factor-serum",
+      "/ru/product/zo-skin-health-growth-factor-serum",
+      "/product/gigi-sun-care-daily-moisture-spf-30-for-normal-to-oily-skin",
+      "/en/product/gigi-sun-care-daily-moisture-spf-30-for-normal-to-oily-skin",
+      "/ru/product/gigi-sun-care-daily-moisture-spf-30-for-normal-to-oily-skin",
+      "/product/moroccanoil-luminous-hairspray-extra-strong",
+      "/en/product/moroccanoil-luminous-hairspray-extra-strong",
+      "/ru/product/moroccanoil-luminous-hairspray-extra-strong",
+      "/product/moroccanoil-all-in-one-leave-in-conditioner",
+      "/en/product/moroccanoil-all-in-one-leave-in-conditioner",
+      "/ru/product/moroccanoil-all-in-one-leave-in-conditioner",
+      "/product/moroccanoil-intense-smoothing-serum",
+      "/en/product/moroccanoil-intense-smoothing-serum",
+      "/ru/product/moroccanoil-intense-smoothing-serum",
+      "/product/moroccanoil-scalp-balancing-conditioner",
+      "/en/product/moroccanoil-scalp-balancing-conditioner",
+      "/ru/product/moroccanoil-scalp-balancing-conditioner",
+      "/product/milkshake-energizing-blend-scalp-treatment-4-12-ml",
+      "/en/product/milkshake-energizing-blend-scalp-treatment-4-12-ml",
+      "/ru/product/milkshake-energizing-blend-scalp-treatment-4-12-ml",
+      "/product/moroccanoil-thickening-lotion",
+      "/en/product/moroccanoil-thickening-lotion",
+      "/ru/product/moroccanoil-thickening-lotion",
+      "/product/moroccanoil-body-souffle",
+      "/en/product/moroccanoil-body-souffle",
+      "/ru/product/moroccanoil-body-souffle",
+      "/product/milkshake-energizing-blend-shampoo-1000ml",
+      "/en/product/milkshake-energizing-blend-shampoo-1000ml",
+      "/ru/product/milkshake-energizing-blend-shampoo-1000ml",
+      "/product/moroccanoil-dry-shampoo-dark-tones",
+      "/en/product/moroccanoil-dry-shampoo-dark-tones",
+      "/ru/product/moroccanoil-dry-shampoo-dark-tones",
+      "/product/moroccanoil-curl-enhancing-shampoo",
+      "/en/product/moroccanoil-curl-enhancing-shampoo",
+      "/ru/product/moroccanoil-curl-enhancing-shampoo"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/eclatshop.co.il/mobile_fold.png",
+    "mobileFull": "appointments/eclatshop.co.il/mobile_full.png",
+    "desktopFold": "appointments/eclatshop.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 7843
+}

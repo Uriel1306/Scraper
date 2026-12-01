@@ -1,0 +1,393 @@
+{
+  "target": {
+    "placeId": "ChIJO2CVB-lLHRURtZoaxsmMA8A",
+    "businessName": "hair couture nyc המספרה הניו-יורקית",
+    "category": "appointments",
+    "subNiche": "barbers",
+    "searchQuery": "מספרת גברים בתל אביב",
+    "websiteUri": "https://masperanyc.co.il/",
+    "normalizedDomain": "masperanyc.co.il",
+    "rating": 4.8,
+    "userRatingCount": 944,
+    "formattedAddress": "יהודה המכבי 87, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://masperanyc.co.il/",
+  "scrapedAt": "2026-12-01T13:24:35.456Z",
+  "scrapeDurationMs": 9862,
+  "seo": {
+    "title": "המספרה הניו-יורקית Hair Couture NYC | מספרה ביהודה המכבי 87, תל אביב",
+    "metaDescription": "המספרה הניו-יורקית בניהולו של רוני פולטוב, יהודה המכבי 87 תל אביב. החלקות קרטין, החלקה אורגנית, תוספות שיער ותסרוקות אופנה. הזמינו תור או קנו מוצרי טיפוח לשיער.",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "המספרה הניו יורקית",
+      "By Roni Polatov",
+      "נעים להכיר רוני פולטוב",
+      "המוצרים הכי פופולרים",
+      "שמפו קרטין ופרוטאין",
+      "130.00 ₪",
+      "מסיכת קרטין ללא שטיפה",
+      "150.00 ₪",
+      "סירום לשיער",
+      "140.00 ₪",
+      "מסיכת קראטין ופרוטאין טיפולית ללא מלחים",
+      "160.00 ₪",
+      "קרם לחות לשיער",
+      "השירותים שלנו",
+      "הזמנת תור און ליין",
+      "קורס עיצוב שיער",
+      "להפוך את זה לעברית ״תחלמי על השיער שאת רוצה ואנחנו נגשים לך אותו״",
+      "Follow us on Instagram",
+      "עקבו אחרינו גם ב"
+    ],
+    "h3Texts": [
+      "השירותים שלנו"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization",
+      "HairSalon"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "המספרה הניו יורקית",
+      "topOffsetPx": 1,
+      "heightPx": 844
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נעים להכיר רוני פולטוב",
+      "topOffsetPx": 845,
+      "heightPx": 3055
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 4061,
+      "heightPx": 802
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "הזמנת תור און ליין",
+      "topOffsetPx": 4850,
+      "heightPx": 1610
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "להפוך את זה לעברית ״תחלמי על השיער שאת רוצה ואנחנו נגשים לך אותו״",
+      "topOffsetPx": 6460,
+      "heightPx": 515
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "Follow us on Instagram",
+      "topOffsetPx": 6975,
+      "heightPx": 802
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 7776,
+      "heightPx": 1931
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "בוא נדבר בווצאפ ←",
+      "href": "https://bit.ly/2LoRit6",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אני רוצה לקבוע תור ←",
+      "href": "https://customers.kavanu.co/#!/companyBusinessPage/c9f221ab67f04c8c91075f3884b8d207",
+      "backgroundColor": "#ffffff",
+      "textColor": "#3a3a3c",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "לכל המוצרים ←",
+      "href": "https://masperanyc.co.il/#",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה ←",
+      "href": "https://masperanyc.co.il/?add-to-cart=748&quantity=1&e-redirect=https://masperanyc.co.il/product/%d7%a9%d7%9e%d7%a4%d7%95-%d7%a7%d7%a8%d7%98%d7%99%d7%9f-%d7%95%d7%a4%d7%a8%d7%95%d7%98%d7%90%d7%99%d7%9f/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה ←",
+      "href": "https://masperanyc.co.il/?add-to-cart=746&quantity=1&e-redirect=https://masperanyc.co.il/product/%d7%9e%d7%a1%d7%99%d7%9b%d7%aa-%d7%a7%d7%a8%d7%98%d7%99%d7%9f-%d7%9c%d7%9c%d7%90-%d7%a9%d7%98%d7%99%d7%a4%d7%94/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה ←",
+      "href": "https://masperanyc.co.il/?add-to-cart=557&quantity=1&e-redirect=https://masperanyc.co.il/product/%d7%a1%d7%99%d7%a8%d7%95%d7%9d-%d7%9c%d7%a9%d7%99%d7%a2%d7%a8/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה ←",
+      "href": "https://masperanyc.co.il/?add-to-cart=556&quantity=1&e-redirect=https://masperanyc.co.il/product/%d7%9e%d7%a1%d7%9b%d7%aa-%d7%a7%d7%a8%d7%98%d7%99%d7%9f/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לרכישה ←",
+      "href": "https://masperanyc.co.il/?add-to-cart=554&quantity=1&e-redirect=https://masperanyc.co.il/product/%d7%a7%d7%a8%d7%9d-%d7%9c%d7%97%d7%95%d7%aa-%d7%9c%d7%a9%d7%99%d7%a2%d7%a8/",
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לסיליבוס ←",
+      "href": "https://masperanyc.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%a9%d7%99%d7%a2%d7%a8/",
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://api.whatsapp.com/send?phone=972722487048",
+      "backgroundColor": "#25d366",
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "Phone",
+      "href": "tel:0722487048",
+      "backgroundColor": "#2899f3",
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "צרו איתי קשר ←",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "Youtube Tiktok Instagram Facebook Whatsapp Phone",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": "https://www.youtube.com/@Hair_couture_nyc",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0722487048"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send?phone=972722487048"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 7,
+    "totalImageCount": 25,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "email"
+        ],
+        "placeholders": [
+          "שם:",
+          "טלפון:",
+          "אימייל:"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#f5f5f5",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#2899f3",
+    "headingFontFamilies": [
+      "Heebo",
+      "Roboto"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "Roboto",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "אזור אישי",
+        "href": "https://masperanyc.co.il/my-account/",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://masperanyc.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותים שלנו",
+        "href": "https://masperanyc.co.il/%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d-%d7%a9%d7%9c%d7%a0%d7%95/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "המוצרים שלנו",
+        "href": "https://masperanyc.co.il/%d7%94%d7%9e%d7%95%d7%a6%d7%a8%d7%99%d7%9d-%d7%a9%d7%9c%d7%a0%d7%95/",
+        "pageCategory": null
+      },
+      {
+        "text": "מאמרים",
+        "href": "https://masperanyc.co.il/%d7%9e%d7%90%d7%9e%d7%a8%d7%99%d7%9d/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "0.00 ₪ 0 עגלת קניות",
+        "href": "https://masperanyc.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "בית",
+        "href": "https://masperanyc.co.il/%d7%91%d7%99%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "אודות",
+        "href": "https://masperanyc.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "איזור אישי",
+        "href": "https://masperanyc.co.il/my-account/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "בלוג",
+      "אודות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 50,
+    "slugs": [
+      "/בחירת-המספרה-הנכונה-להחלקות-ותוספות-ש",
+      "/החלקות-שיער-יתרונות-והשקעה-משתלמת",
+      "/תוספות-שיער-יתרונות-והשקעה-משתלמת",
+      "/",
+      "/sample-page",
+      "/המלצות",
+      "/אודות",
+      "/בית",
+      "/החלקה-אורגנית",
+      "/תוספות-שיער",
+      "/my-account",
+      "/תקנון",
+      "/cart",
+      "/checkout",
+      "/המוצרים-שלנו",
+      "/טסט",
+      "/שירותים-שלנו",
+      "/לוח-בקרה",
+      "/רישום-תלמיד",
+      "/רישום-מדריך",
+      "/cart-2",
+      "/checkout-2",
+      "/courses",
+      "/memberships",
+      "/purchase",
+      "/dashboard",
+      "/תוספת-שיער",
+      "/מאמרים",
+      "/עמוד-נחיתה-תוספות-שיער",
+      "/טיויטא-תוספות-שיער",
+      "/user-account",
+      "/wishlist",
+      "/instructor-public-account",
+      "/student-public-account",
+      "/קורס-עיצוב-שיער",
+      "/תוספות-שיער-טיוטא",
+      "/checkout-3",
+      "/registration",
+      "/registration-success",
+      "/reset-password",
+      "/פרופיל",
+      "/קורסים",
+      "/קורס-און-ליין-עיצוב-שיער",
+      "/product/קרם-לחות-לשיער",
+      "/product/שמפו-קרטין-ופרוטאין",
+      "/product/סירום-לשיער",
+      "/product/מסכת-קרטין",
+      "/product/קורס-עיצוב-שיער",
+      "/product/מסיכת-קרטין-ללא-שטיפה",
+      "/category/uncategorized"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/masperanyc.co.il/mobile_fold.png",
+    "mobileFull": "appointments/masperanyc.co.il/mobile_full.png",
+    "desktopFold": "appointments/masperanyc.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 9708
+}

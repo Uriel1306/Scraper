@@ -1,0 +1,226 @@
+{
+  "target": {
+    "placeId": "ChIJB6rsGxpLHRURrJ8XLB8ooaI",
+    "businessName": "מפה לשם הובלות",
+    "category": "portfolio",
+    "subNiche": "moving-companies",
+    "searchQuery": "חברת הובלות בתל אביב",
+    "websiteUri": "https://moving-mipo-lesham.co.il/",
+    "normalizedDomain": "moving-mipo-lesham.co.il",
+    "rating": 4.9,
+    "userRatingCount": 426,
+    "formattedAddress": "אבולעפיה 17, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://moving-mipo-lesham.co.il/",
+  "scrapedAt": "2026-12-01T13:26:18.944Z",
+  "scrapeDurationMs": 7405,
+  "seo": {
+    "title": "הובלות קטנות באזור המרכז, הובלת דירות, הובלות משרדים, שירות מגדרה עד חדרה",
+    "metaDescription": "הובלות קטנות באזור המרכז, הובלת דירות - עד 3-4 חדרים, הובלות משרדים - קטנים בינוניים ועסקים קטנים, שירות מעולה ונדיב. אזור גדרה עד חדרה",
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "072-3341157",
+      "הובלות מגדרה עד חדרה",
+      "התקשרו עכשיו לקבלת הצעת מחיר מיידית",
+      "הובלות קטנות",
+      "0723341157",
+      "הובלות דירה",
+      "הובלות משרדים",
+      "כמה סיבות טובות לבחור בנו",
+      "מקצועיות",
+      "מהירות",
+      "מחירים מעולים",
+      "שרות נהדר",
+      "שריינו תאריך להזמנת הובלה עוד היום!",
+      "לקוחות מרוצים וממליצים",
+      "כותבים עלינו",
+      "שרית גלאס",
+      "דנה רוזן",
+      "רוי הררי",
+      "מפה לשם הובלות קטנות"
+    ],
+    "h3Texts": [
+      "הובלות דירה",
+      "הובלות משרדים",
+      "הובלות קטנות"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "WebPage",
+      "ContactPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite",
+      "Organization"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Unknown",
+      "headingText": "הובלות מגדרה עד חדרה",
+      "topOffsetPx": 825,
+      "heightPx": 3312
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "0723341157",
+      "topOffsetPx": 4228,
+      "heightPx": 1036
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "מפה לשם הובלות קטנות",
+      "topOffsetPx": 5313,
+      "heightPx": 711
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "072-3341157",
+      "href": "tel:0723341157",
+      "backgroundColor": null,
+      "textColor": "#ff8c1e",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "יצירת קשר",
+      "href": "tel:0723341157",
+      "backgroundColor": null,
+      "textColor": "#64cfe7",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [],
+  "contacts": {
+    "phoneNumbers": [
+      "0723341157",
+      "0723969956"
+    ],
+    "whatsappLinks": [
+      "https://api.whatsapp.com/send/?phone=972545903903&text&app_absent=0",
+      "https://wa.me/972545903903"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJB6rsGxpLHRURrJ8XLB8ooaI"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [],
+    "galleryImageCount": 0,
+    "totalImageCount": 83,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#e9e9e9",
+    "cardSurfaceColor": "#000000",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Bamberger",
+      "Assistant"
+    ],
+    "bodyFontFamilies": [
+      "Open Sans",
+      "Arial",
+      "Bamberger"
+    ],
+    "fontFamilies": [
+      "Bamberger",
+      "Assistant",
+      "Open Sans",
+      "Arial"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "הובלות קטנות",
+        "href": "https://moving-mipo-lesham.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "הובלות דירה",
+        "href": "https://moving-mipo-lesham.co.il/apartment-movers/",
+        "pageCategory": null
+      },
+      {
+        "text": "יצירת קשר",
+        "href": "https://moving-mipo-lesham.co.il/%d7%99%d7%a6%d7%99%d7%a8%d7%aa-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      }
+    ],
+    "pageCategories": [
+      "צור קשר"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 36,
+    "slugs": [
+      "/hello-world",
+      "/הובלות-קטנות-בבני-ברק",
+      "/הובלות-קטנות-באשדוד",
+      "/הובלות-קטנות-מחיר",
+      "/",
+      "/הובלת-דירה-בפתח-תקווה",
+      "/הובלת-דירה-בהוד-השרון",
+      "/הובלת-דירה-בפרדס-כץ",
+      "/הובלת-דירה-בנס-ציונה-2",
+      "/הובלת-דירה-בנתניה-2",
+      "/הובלות-קטנות-בחולון",
+      "/הובלות-קטנות-בנס-ציונה",
+      "/הובלות-קטנות-בפתח-תקווה",
+      "/הובלות-קטנות-בראש-העין",
+      "/הובלות-קטנות-בראשון-לציון",
+      "/הובלות-קטנות-ברחובות",
+      "/הובלות-קטנות-בבת-ים",
+      "/הובלות-קטנות-בגבעתיים",
+      "/הובלת-דירה-בנתניה",
+      "/הובלת-דירה-בבת-ים",
+      "/הובלת-דירה-בראש-העין",
+      "/הובלת-דירה-בתל-אביב",
+      "/הובלת-דירה-ברמלה-2",
+      "/הובלת-דירה-ברמלה",
+      "/יצירת-קשר",
+      "/apartment-movers",
+      "/הובלת-דירה-בנס-ציונה",
+      "/הובלת-דירה-ברחובות",
+      "/הובלת-דירה-בחולון",
+      "/הובלת-דירה-בבני-ברק",
+      "/הובלות-קטנות-בתל-אביב",
+      "/הובלת-דירה-בראשון-לציון",
+      "/הובלת-דירה-בגבעתיים",
+      "/category/uncategorized",
+      "/author/eli",
+      "/author/admin"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/moving-mipo-lesham.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/moving-mipo-lesham.co.il/mobile_full.png",
+    "desktopFold": "portfolio/moving-mipo-lesham.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 6045
+}

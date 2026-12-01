@@ -1,0 +1,1181 @@
+{
+  "target": {
+    "placeId": "ChIJTyxMc63XAhURVLteNzVJdCE",
+    "businessName": "שירותי ניקוי ספות על ידי חברת Master Clean",
+    "category": "portfolio",
+    "subNiche": "cleaning-companies",
+    "searchQuery": "חברת ניקיון בתל אביב",
+    "websiteUri": "https://www.cleansofa.co.il/",
+    "normalizedDomain": "cleansofa.co.il",
+    "rating": 4.8,
+    "userRatingCount": 302,
+    "formattedAddress": "דרך השלום 7א, תל אביב-יפו, 6789208",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://cleansofa.co.il/",
+  "scrapedAt": "2026-12-01T13:26:08.215Z",
+  "scrapeDurationMs": 11429,
+  "seo": {
+    "title": "ניקוי ספות מקצועי עם טכנולוגיה ייחודית - 2+3 החל החל מ-280 ₪",
+    "metaDescription": "ניקוי ספות מקצועי עד הבית בשירות מהיר עד כ-60 דק הגעה מהיום להיום עם מאסטר קלין: מכונות ניקוי ידידותיות לילדים וחיות ניקוי עם ייבוש והסרת כתמים במהירות >>",
+    "h1": {
+      "text": "ניקוי ספות מקצועי",
+      "fontSizePx": 40
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "בואו נעשה את הסלון שלכם חדש!",
+      "שירותי ניקוי ספות",
+      "לקוחות ממליצים",
+      "אודות מאסטר קלין ניקוי ספות",
+      "מחירון ניקוי ספות",
+      "דוגמאות לתוצאות",
+      "חברת ניקיון ספות בפריסה ארצית",
+      "לקוחות ממליצים ומרגשים!",
+      "מאסטר קלין בשטח!",
+      "חווית השירות חשובה לנו ולא פחות התוצאות :)",
+      "שיטת עבודה יסודית ואיכותית",
+      "הסרת כל סוגי הכתמים מהספות",
+      "למה לנקות איתנו את הספות?",
+      "שאלות ותשובות על שירותי ניקוי ספות",
+      "אזורי שירות",
+      "טיפים ומדריכים לניקוי ספות, בדים, שטיחים"
+    ],
+    "h3Texts": [
+      "ניקוי ספות בד",
+      "ניקוי ספות קטיפה",
+      "ניקוי ספות עור",
+      "ניקוי ספות כותנה",
+      "ניקוי ספות פשתן",
+      "ניקוי ספות דמוי עור",
+      "סרטון של ניקוי ספות בד",
+      "וידאו בניקוי ספת אימפלה לפני/אחרי",
+      "04. להנות מהספה הנקייה",
+      "03. שבו לאחור והרגעו",
+      "02. הגיע המועד",
+      "01. קבעו תור",
+      "הסרת כתמי יין מספות",
+      "ניקוי כתמי דיו מספות",
+      "ניקוי כתמי זיעה מספות",
+      "ניקוי והסרת כתמי שתן מספה בד/עור",
+      "הסרת כתם בספת קטיפה",
+      "3 טיפים לניקוי כתם קפה מהספה",
+      "המדריך השלם להסרת כתמי שמן מהספה",
+      "חומרים אורגניים",
+      "לקוחות מרוצים",
+      "זמינות",
+      "הסרת הכתמים",
+      "הרגישו בנוח גם לחייג ולשאול",
+      "מה ההבדל בין מאסטר קלין למתחרים?",
+      "יש התחייבות לתוצאות?",
+      "כמה אנשי צוות מגיעים לנקות את הספה?",
+      "כמה זמן לוקח הייבוש לאחר התהליך?",
+      "כמה זמן לאחר הניקוי אסור לשבת על הספה?",
+      "כל כמה זמן רצוי לבצע ניקוי?",
+      "איך לבחור חברת ניקוי ספות מומלצת?",
+      "איך לדעת שאפשר להסיר את הכתמים באופן וודאי?",
+      "מה כולל ניקוי ספה בהתאמה אישית?",
+      "תוך כמה זמן הספה מתייבשת לאחר ניקוי באמצעות קיטור?",
+      "איך אנחנו נדאג לכך שהספה שלכם תהיה נקייה יותר מתמיד",
+      "2 יתרונות בהזמנת מנקה ספות מקצועי לבית מחברת מאסטר קלין",
+      "מה הסוגי ספות שאותם אנו מנקים?",
+      "איתנו הספה שלכם בידיים טובות – האני מאמין שלנו",
+      "חכו למומחים – אל תפעלו לבד (אל תעשה)",
+      "מאסטר קלין - חברת ניקוי ספות בכל רחבי הארץ!",
+      "ניקוי ספה עם חומץ",
+      "ניקוי מזרון מכל כתם אפשרי – המדריך השלם",
+      "איך מנקים מזרון מפיפי",
+      "איך מנקים ספה מבד רחיץ?",
+      "מעדיפים שנחזור אליכם?"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "Product"
+    ],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": true,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "ניקוי ספות מקצועי",
+      "topOffsetPx": 60,
+      "heightPx": 1457
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "לקוחות ממליצים",
+      "topOffsetPx": 1517,
+      "heightPx": 599
+    },
+    {
+      "sectionType": "About",
+      "headingText": "אודות מאסטר קלין ניקוי ספות",
+      "topOffsetPx": 2116,
+      "heightPx": 884
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "מחירון ניקוי ספות",
+      "topOffsetPx": 2999,
+      "heightPx": 941
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "דוגמאות לתוצאות",
+      "topOffsetPx": 3940,
+      "heightPx": 1551
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "חברת ניקיון ספות בפריסה ארצית",
+      "topOffsetPx": 5531,
+      "heightPx": 1541
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "חווית השירות חשובה לנו ולא פחות התוצאות :)",
+      "topOffsetPx": 7073,
+      "heightPx": 646
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "שיטת עבודה יסודית ואיכותית",
+      "topOffsetPx": 7719,
+      "heightPx": 2033
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות ותשובות על שירותי ניקוי ספות",
+      "topOffsetPx": 9772,
+      "heightPx": 1297
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": null,
+      "topOffsetPx": 11118,
+      "heightPx": 196
+    },
+    {
+      "sectionType": "ServiceAreas",
+      "headingText": "אזורי שירות",
+      "topOffsetPx": 11319,
+      "heightPx": 548
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "טיפים ומדריכים לניקוי ספות, בדים, שטיחים",
+      "topOffsetPx": 11867,
+      "heightPx": 602
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": null,
+      "topOffsetPx": 12469,
+      "heightPx": 699
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "תחזרו אליי",
+      "href": null,
+      "backgroundColor": "#0377c4",
+      "textColor": "#fefbf0",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי ספות בד",
+      "href": "https://www.cleansofa.co.il/cleaning-sofas/cleaning-cloth-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי ספות קטיפה",
+      "href": "https://www.cleansofa.co.il/cleaning-sofas/cleaning-velvet-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי ספות עור",
+      "href": "https://www.cleansofa.co.il/wp-content/uploads/2020/10/05-services_09.jpg",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי ספות כותנה",
+      "href": "https://www.cleansofa.co.il/cleaning-sofas/cleaning-cotton-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי ספות פשתן",
+      "href": "https://www.cleansofa.co.il/cleaning-linen-sofa/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי ספות דמוי עור",
+      "href": "https://www.cleansofa.co.il/cleaning-of-leather-like-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל השירותים",
+      "href": "https://cleansofa.co.il/our-services/",
+      "backgroundColor": "#0377c4",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "עופר קול",
+      "href": "https://www.google.com/maps/contrib/108175095592538602363/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Neta Dor",
+      "href": "https://www.google.com/maps/contrib/107867844860071392078/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "משה דבדה",
+      "href": "https://www.google.com/maps/contrib/111800577493146613000/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Lynn Danilov",
+      "href": "https://www.google.com/maps/contrib/113059986507237399870/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "נועה הר ציון",
+      "href": "https://www.google.com/maps/contrib/115571267824687191099/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "תומר זר",
+      "href": "https://www.google.com/maps/contrib/107767596504004501289/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "גחכחםעחעח םכחכל",
+      "href": "https://www.google.com/maps/contrib/103924943580521007402/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Moria Avrahamy",
+      "href": "https://www.google.com/maps/contrib/105118572991191508406/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "ulya bakman",
+      "href": "https://www.google.com/maps/contrib/101010773452028170374/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Michelle Shnider",
+      "href": "https://www.google.com/maps/contrib/111532091624962075488/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "J O",
+      "href": "https://www.google.com/maps/contrib/109353528642657238695/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "ישראל זאבי",
+      "href": "https://www.google.com/maps/contrib/100147697565948116192/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "udi rotenberg",
+      "href": "https://www.google.com/maps/contrib/100940298627911132952/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Adi Roei",
+      "href": "https://www.google.com/maps/contrib/110468195640340754324/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "גלית חדד",
+      "href": "https://www.google.com/maps/contrib/108664768286106534856/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Doron Ekstein",
+      "href": "https://www.google.com/maps/contrib/117319449390082239492/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Nirit Maidenberg",
+      "href": "https://www.google.com/maps/contrib/102624000091792985048/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "michael macwan",
+      "href": "https://www.google.com/maps/contrib/110649393918340585629/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "דור לב",
+      "href": "https://www.google.com/maps/contrib/112303156954209469141/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "amit baram",
+      "href": "https://www.google.com/maps/contrib/106336430776351951193/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "ספיר וקנין",
+      "href": "https://www.google.com/maps/contrib/106986548167597086035/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "esty weber",
+      "href": "https://www.google.com/maps/contrib/116990313780427297379/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "ניצן טובול",
+      "href": "https://www.google.com/maps/contrib/104780617855203183973/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "דביר יזדי",
+      "href": "https://www.google.com/maps/contrib/101721809217133100810/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "נדב דרוקר",
+      "href": "https://www.google.com/maps/contrib/103567524047701220210/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Aviv Gete",
+      "href": "https://www.google.com/maps/contrib/100052991857689949472/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "מעיין חזן",
+      "href": "https://www.google.com/maps/contrib/117375539595953110230/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "elias semu",
+      "href": "https://www.google.com/maps/contrib/104483626987916896880/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "יעל סיתי",
+      "href": "https://www.google.com/maps/contrib/101870863525545793588/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "gal biniamini",
+      "href": "https://www.google.com/maps/contrib/110594138604119673796/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Dan B",
+      "href": "https://www.google.com/maps/contrib/110910884591526993128/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Shirel Hadad",
+      "href": "https://www.google.com/maps/contrib/106392927640694712656/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "guy dolinko",
+      "href": "https://www.google.com/maps/contrib/113691171896297842565/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "atara bok",
+      "href": "https://www.google.com/maps/contrib/106465460513681523191/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "טל עציוני",
+      "href": "https://www.google.com/maps/contrib/110269847658275557893/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Ofir Meron",
+      "href": "https://www.google.com/maps/contrib/111357386038267097843/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Leon Magar",
+      "href": "https://www.google.com/maps/contrib/113911711432443664846/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "אוהד אדרי",
+      "href": "https://www.google.com/maps/contrib/103349201514716536411/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "mia berman",
+      "href": "https://www.google.com/maps/contrib/113752492241997266610/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "א.ל מיזוג אויר",
+      "href": "https://www.google.com/maps/contrib/104734507594017667205/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Iolanda Ionescu",
+      "href": "https://www.google.com/maps/contrib/118151002318399355159/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "שמעון אלבז",
+      "href": "https://www.google.com/maps/contrib/102299638118400870738/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Hadas Shehory",
+      "href": "https://www.google.com/maps/contrib/116178687089724244958/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Irina LiteD",
+      "href": "https://www.google.com/maps/contrib/104354505828640527549/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "ness Tube",
+      "href": "https://www.google.com/maps/contrib/102611944494775627788/reviews",
+      "backgroundColor": null,
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "למחירון המלא",
+      "href": "https://cleansofa.co.il/",
+      "backgroundColor": "#0377c4",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל התמונות",
+      "href": "https://www.cleansofa.co.il/before-after/",
+      "backgroundColor": "#0377c4",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Free Instagram Feed Widget",
+      "href": "https://elfsight.com/instagram-feed-instashow/?utm_source=websites&utm_medium=clients&utm_content=instashow&utm_term=cleansofa.co.il&utm_campaign=free-widget",
+      "backgroundColor": "#eeeeee",
+      "textColor": "#111111",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הסרת כתמי יין מספות קרא עוד",
+      "href": "https://cleansofa.co.il/removing-wine-stains-from-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי כתמי דיו מספות קרא עוד",
+      "href": "https://cleansofa.co.il/clean-ink-stains-from-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי כתמי זיעה מספות קרא עוד",
+      "href": "https://cleansofa.co.il/clean-sweat-stains-from-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקוי והסרת כתמי שתן מספה בד/עור קרא עוד",
+      "href": "https://cleansofa.co.il/cleaning-urine-stains-from-sofas/",
+      "backgroundColor": "#ffffff",
+      "textColor": "#0377c4",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "ניקוי ספות שירותי ניקוי ספות ניקוי שטיחים שירותים נוספים אזור אישי",
+      "position": "fixed",
+      "pinnedEdge": "top",
+      "href": "https://www.cleansofa.co.il/blog/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "לייעוץ ראשוני תחזרו אליי וואטסאפ",
+      "position": "sticky",
+      "pinnedEdge": "bottom",
+      "href": "tel: 052-9128619",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    },
+    {
+      "description": "div",
+      "position": "fixed",
+      "pinnedEdge": "left",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0529128619"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972507831020?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%A0%D7%95%D7%9F%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A0%D7%A7%D7%95%D7%AA%20"
+    ],
+    "emailLinks": [
+      "mastercleanisr@gmail.com"
+    ],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "WordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 136,
+    "totalImageCount": 181,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 3,
+        "fieldTypes": [
+          "text",
+          "tel",
+          "text"
+        ],
+        "placeholders": [
+          "שם מלא *",
+          "טלפון *",
+          "Alternative:"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": true
+      }
+    ],
+    "hasVisiblePricing": true,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f3f8fc",
+    "cardSurfaceColor": "#ffffff",
+    "primaryTextColor": "#293142",
+    "primaryCtaBackgroundColor": "#ffffff",
+    "headingFontFamilies": [
+      "Open Sans Hebrew Center"
+    ],
+    "bodyFontFamilies": [
+      "Times New Roman",
+      "Open Sans Hebrew Center",
+      "Ploni"
+    ],
+    "fontFamilies": [
+      "Open Sans Hebrew Center",
+      "Times New Roman",
+      "Ploni"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "בלוג",
+        "href": "https://www.cleansofa.co.il/blog/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "לפני ואחרי",
+        "href": "https://cleansofa.co.il/before-after/",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירון",
+        "href": "https://cleansofa.co.il/prices-cleaning-sofas/",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "אודות",
+        "href": "https://cleansofa.co.il/about-us/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צרו קשר",
+        "href": "https://cleansofa.co.il/contact/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "ניקוי ספות",
+        "href": "https://cleansofa.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות בד",
+        "href": "https://www.cleansofa.co.il/cleaning-cloth-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות עור",
+        "href": "https://www.cleansofa.co.il/cleaning-of-leather-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות עור הפוך (זמש)",
+        "href": "https://www.cleansofa.co.il/cleaning-reverse-leather-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות קטיפה",
+        "href": "https://www.cleansofa.co.il/cleaning-velvet-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות כותנה",
+        "href": "https://www.cleansofa.co.il/cleaning-cotton-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות בד אימפלה",
+        "href": "https://www.cleansofa.co.il/cleaning-impala-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי ספות אלקנטרה",
+        "href": "https://www.cleansofa.co.il/cleaning-of-alcantara-sofas/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיחים",
+        "href": "https://cleansofa.co.il/#",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיחים",
+        "href": "https://www.cleansofa.co.il/carpet-cleaning/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיחים מקיר לקיר",
+        "href": "https://www.cleansofa.co.il/wall-to-wall-carpet-cleaning-full-guide/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיח צמר",
+        "href": "https://www.cleansofa.co.il/cleaning-carpet-wool/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיח חבל",
+        "href": "https://www.cleansofa.co.il/rope-carpet-cleaning-by-a-cleaning-company/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיח אפגני",
+        "href": "https://www.cleansofa.co.il/carpet-cleaning-afghan/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיח פרסי",
+        "href": "https://www.cleansofa.co.il/cleaning-persian-carpets/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיח שאגי",
+        "href": "https://www.cleansofa.co.il/%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a9%d7%98%d7%99%d7%97-%d7%a9%d7%90%d7%92%d7%99/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי שטיחי רכב",
+        "href": "https://www.cleansofa.co.il/car-carpets/",
+        "pageCategory": null
+      },
+      {
+        "text": "שירותים נוספים",
+        "href": "https://www.cleansofa.co.il/our-services/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "ניקוי ריפודים לרכב",
+        "href": "https://www.cleansofa.co.il/cleaning-of-car-covers/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי מזרונים",
+        "href": "https://www.cleansofa.co.il/cleaning-of-mattresses/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי כיסאות פינת אוכל",
+        "href": "https://www.cleansofa.co.il/cleaning-sofas-and-dining-area/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי קרדית האבק",
+        "href": "https://www.cleansofa.co.il/cleaning-dust-mites/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקיון משרדים",
+        "href": "https://www.cleansofa.co.il/office-cleaning-2/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי וילונות",
+        "href": "https://www.cleansofa.co.il/cleaning-curtains/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי חלונות",
+        "href": "https://www.cleansofa.co.il/%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%97%d7%9c%d7%95%d7%a0%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "ניקוי מזגנים",
+        "href": "https://www.cleansofa.co.il/cleaning-air-conditioners/",
+        "pageCategory": null
+      },
+      {
+        "text": "אזור אישי",
+        "href": "https://cleansofa.co.il/signin/",
+        "pageCategory": null
+      },
+      {
+        "text": "להזמנות ONLINE",
+        "href": "https://cleansofa.co.il/online-form/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "בלוג",
+      "מחירון",
+      "אודות",
+      "צור קשר",
+      "שירותים"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 237,
+    "slugs": [
+      "/blog",
+      "/cleaning-wine-stains-from-sofas",
+      "/cleaning-sofas-in-kiryat-ono",
+      "/cleaning-a-moldy-air-conditioner",
+      "/cleaning-air-conditioners-netanya",
+      "/service-cleaning-air-conditioners",
+      "/air-conditioner-cleaning-bnei-brak",
+      "/cleaning-air-conditioners-kfar-saba",
+      "/cleaning-air-conditioners-ramat-hasharon",
+      "/cleaning-conditioners-raanana",
+      "/air-conditioners-cleaning-in-givatayim",
+      "/services-cleaning/tel-aviv",
+      "/carpet-cleaning-services/kiryat-haim",
+      "/carpet-cleaning-services/kiryat-ata",
+      "/carpet-cleaning-services/haifa",
+      "/carpet-cleaning-services/netanya",
+      "/carpet-cleaning-services/ashdod",
+      "/carpet-cleaning-services/yavne",
+      "/carpet-cleaning-services/petah-tikva",
+      "/carpet-cleaning-services/rosh-haayin",
+      "/carpet-cleaning-services/shoham",
+      "/carpet-cleaning-services/judah",
+      "/carpet-cleaning-services/rehovot",
+      "/carpet-cleaning-services/rishon-lezion",
+      "/carpet-cleaning-services/modiin",
+      "/carpet-cleaning-services/jerusalem",
+      "/carpet-cleaning-services/herzliya",
+      "/carpet-cleaning-services/raanana",
+      "/carpet-cleaning-services/bat-yam",
+      "/carpet-cleaning-services/holon",
+      "/carpet-cleaning-services/givatayim",
+      "/carpet-cleaning-services/ramat-gan",
+      "/cleaning-sofas-telaviv",
+      "/cleaning-sofas/cleaning-of-alcantara-sofas",
+      "/cleaning-sofas/cleaning-impala-sofas",
+      "/cleaning-sofas/cleaning-reverse-leather-sofas",
+      "/carpet-cleaning/car-carpets",
+      "/carpet-cleaning/shaggy-carpet-cleaning",
+      "/carpet-cleaning/cleaning-persian-carpets",
+      "/carpet-cleaning/carpet-cleaning-afghan",
+      "/carpet-cleaning/rope-carpet-cleaning-by-a-cleaning-company",
+      "/carpet-cleaning/cleaning-carpet-wool",
+      "/carpet-cleaning/wall-to-wall-carpet-cleaning-full-guide",
+      "/cleaning-sofas-in-modiin",
+      "/sofa-cleaning-in-ramat-hasharon",
+      "/how-to-clean-the-car-yourself",
+      "/carpet-cleaning-in-beer-sheva",
+      "/cleaning-air-conditioners-in-netanya",
+      "/carpet-cleaning-service-in-the-krayot",
+      "/mattress-cleaning-in-raanana",
+      "/carpet-cleaning-in-ashkelon",
+      "/mattress-cleaning-in-bnei-brak",
+      "/cleaning-sofas-in-kiryat-malachi",
+      "/cleaning-air-conditioners-in-tel-aviv",
+      "/cleaning-sofas-in-bat-yam",
+      "/cleaning-sofas-in-bnei-brak",
+      "/cleaning-sofas-in-ramat-gan",
+      "/cleaning-sofas-in-givatayim",
+      "/carpet-cleaning-in-maale-adumim",
+      "/air-conditioner-cleaning-in-rishon-lezion",
+      "/mattress-cleaning-in-ramat-gan",
+      "/air-conditioner-cleaning-in-jerusalem",
+      "/mattress-cleaning-in-rehovot",
+      "/mattress-cleaning-in-givatayim",
+      "/mattress-cleaning-in-rishon-lezion",
+      "/car-padding-cleaning-in-rehovot",
+      "/car-padding-cleaning-in-holon",
+      "/mattress-cleaning-in-herzliya",
+      "/mattress-cleaning-in-jerusalem",
+      "/car-padding-cleaning-in-tel-aviv",
+      "/mattress-cleaning-in-tel-aviv",
+      "/car-padding-cleaning-in-petah-tikva",
+      "/car-padding-cleaning-in-ramla",
+      "/car-padding-cleaning-in-herzliya",
+      "/air-conditioning-cleaning-in-ramla",
+      "/air-conditioners-cleaning-in-rehovot",
+      "/air-conditioners-cleaning-in-yehud",
+      "/mattress-cleaning-in-petah-tikva",
+      "/matress-cleaning-in-holon",
+      "/air-conditioner-cleaning-in-petah-tikva",
+      "/air-conditioner-cleaning-in-herzliya",
+      "/cleaning-air-conditioners-in-holon",
+      "/cleaning-sofa-for-passover",
+      "/ניקוי-ספות-עם-סודה-לשתייה",
+      "/cleaning-sofas-in-hadera",
+      "/cleaning-sofas-in-afula",
+      "/cleaning-sofas-in-kiryat-gat",
+      "/cleaning-sofas-in-elad",
+      "/cleaning-sofas-in-kiryat-ata",
+      "/cleaning-sofas-in-tel-baruch",
+      "/how-to-clean-sofas-with-vinegar",
+      "/cleaning-sofas-in-rosh-haayin",
+      "/cleaning-sofas-in-kiryat-haim",
+      "/how-to-clean-a-sofa-fabric-washable",
+      "/sofa-cleaning-rishon-lezion",
+      "/cleaning-sofas-in-eilat",
+      "/cleaning-sofas-in-haifa",
+      "/cleaning-sofas-in-kfar-saba",
+      "/cleaning-sofas-in-savyon",
+      "/cleaning-sofas-in-ramla",
+      "/cleaning-sofas-in-raanana",
+      "/cleaning-sofas-in-kiryat-bialik",
+      "/cleaning-couches-in-harish",
+      "/cleaning-sofas-in-natnia",
+      "/cleaning-sofas-in-shoham",
+      "/cleaning-sofas-in-nahria",
+      "/cleaning-sofas-in-or-yehuda",
+      "/sofa-cleaning-herzliya",
+      "/carpet-cleaning-alone",
+      "/car-cleaning-upholstery-rishon-lezion",
+      "/sofas-white-leather-the-complete-cleaning-guide",
+      "/clean-a-mattress-from-pee",
+      "/stain-removal-in-a-velvet-sofa",
+      "/sofa-renovation",
+      "/removing-blood-stains-from-a-mattress",
+      "/cleaning-sofas-in-ashkelon",
+      "/cleaning-sofas-in-beer-sheva",
+      "/cleaning-sofas-in-ashdod",
+      "/sofa-cleaning-jerusalem",
+      "/cleaning-sofas-in-petah-tikva",
+      "/sofa-cleaning-rehovot",
+      "/איך-מנקים-סלון-באופן-מקצועי",
+      "/ordering-housekeeping-services-in-corona",
+      "/clean-sweat-stains-from-sofas",
+      "/the-wall-painting-guide",
+      "/איך-להרוג-את-קרדית-האבק",
+      "/guide-for-cleaning-the-house-sofas",
+      "/removing-wine-stains-from-sofas",
+      "/ניקוי-ספה-בקיטור",
+      "/cleaning-windows-outide",
+      "/ניקוי-קליניקות",
+      "/air-conditioner-steam-cleaning",
+      "/cleaning-air-conditioners-in-haifa",
+      "/how-to-clean-rug-shaggy-alone",
+      "/cleaning-carpets-at-the-factory",
+      "/sofa-cleaning-krayot",
+      "/how-to-remove-blood-stains-from-vehicle-upholstery",
+      "/office-cleaning-for-rent",
+      "/rental-office-celaning",
+      "/cleaning-sofas-after-flooding",
+      "/cleaning-of-leather-like-sofas",
+      "/cleaning-leather-sofas-price",
+      "/do-it-yourself-leather-sofa-repair",
+      "/cleaning-upholstery-in-the-car-using-steam",
+      "/removing-oil-stains-from-the-sofa",
+      "/ניקוי-ריפודים-לרכב-עשה-זאת-בעצמך",
+      "/recommended-materials-for-cleaning-rugs-and-sofas",
+      "/cleaning-sofas-in-emek-hefer",
+      "/cleaning-sofas-in-holon",
+      "/removing-stains-from-the-mattress",
+      "/cleaning-vomit-off-the-couch",
+      "/ניקוי-ספות-ביבנה",
+      "/הסרת-כתמי-שמן-מריפודי-הרכב",
+      "/gardenlevelmattresscleaning",
+      "/cleaning-urine-stains-from-sofas",
+      "/armchairs-cleaning",
+      "/ניקוי-כריות",
+      "/cleaning-the-house-after-renovations",
+      "/ניקוי-ספות-במרכז",
+      "/cleaning-sofas-in-beer-yaakov",
+      "/cleaning-sofas-in-lod",
+      "/ניקוי-ספות-ביפו",
+      "/get-to-know-the-milk-from-an-angle-of-cleaning-sofas",
+      "/the-complete-sofa-guide",
+      "/the-best-way-to-maintain-your-seating-system",
+      "/3-tips-for-cleaning-a-coffee-stain-from-the-sofa",
+      "/how-to-neutralize-the-smell-of-cigarettes-from-the-couch",
+      "/three-steps-for-cleaning-sofas-made-of-fabric",
+      "/how-to-treat-scratches-and-remove-the-stain-from",
+      "/the-complete-guide-to-cleaning-a-car",
+      "/ניקוי-ספות-בצפון",
+      "/ניקוי-ספות-בדרום",
+      "/cleaning-car-upholstery-in-modiin",
+      "/טיפים-לניקוי-שטיחים",
+      "/טיפים-לניקוי-חלונות",
+      "/הכלב-עולה-על-הספה-כשאני-לא-בבית",
+      "/cleaningcarupholsteryinjerusalem",
+      "/8-places-that-the-bacteria-in-your-home-like-best",
+      "/removing-stickers-from-the-sofa",
+      "/enzyme-for-cleaning-sofas",
+      "/cleaningmattressesinjerusalem",
+      "/how-to-remove-fat-stains-from-the-carpet",
+      "/mattress-cleaning-in-modiin",
+      "/cleaning-car-upholstery-in-the-cente",
+      "/cleaning-mattresses-in-the-center",
+      "/dry-cleaning-for-sofas",
+      "/synthetic-grass-cleaning",
+      "/beds-and-youth-sofa",
+      "/cleaning-the-fabric-independently",
+      "/disabling-bad-odor-at-home",
+      "/cleaning-sofas-in-ness-ziona",
+      "/in-tiberias",
+      "/הסרת-כתמים-מספה-דמוי-עור",
+      "/שטיפת-ספות-ניקוי-ספות-ברמה-אחרת",
+      "/cleaning-sofas-in-carmiel",
+      "/cleaning-stains-paint-wall-masks",
+      "/5-tips-for-cleaning-sofa-after-renovation-at-home",
+      "/how-to-remove-blood-stains-from-the-carpet",
+      "/the-5-most-common-car-cleaning-stains",
+      "/clean-body-fat-from-the-couch",
+      "/clean-ink-stains-from-sofas",
+      "/",
+      "/carpet-cleaning",
+      "/cleaning-linen-sofa",
+      "/additional-services/cleaning-dust-mites",
+      "/cleaning-sofas/cleaning-cotton-sofas",
+      "/additional-services/cleaning-of-car-covers",
+      "/contact",
+      "/about-us",
+      "/cleaning-sofas/cleaning-velvet-sofas",
+      "/cleaning-sofas/cleaning-of-leather-sofas",
+      "/cleaning-sofas/cleaning-cloth-sofas",
+      "/additional-services/cleaning-of-mattresses",
+      "/privacy-policy",
+      "/sofa-cleaning-machine",
+      "/prices-cleaning-sofas",
+      "/carpet-cleaning/carpets-cleaning-prices",
+      "/cleaning-of-car-covers/car-upholstery-cleaning-prices",
+      "/cleaning-air-conditioners/ac-cleaning-prices",
+      "/cleaning-sofas-and-dining-area/dining-chairs-cleaning-prices",
+      "/window-cleaning/window-cleaning-prices",
+      "/cleaning-curtains/curtains-cleaning-prices",
+      "/cleaning-of-mattresses/mattress-cleaning-prices",
+      "/הצהרת-נגישות",
+      "/additional-services/cleaning-air-conditioners",
+      "/additional-services/window-cleaning",
+      "/additional-services/cleaning-curtains",
+      "/additional-services/office-cleaning",
+      "/additional-services/cleaning-sofas-and-dining-area",
+      "/checkout",
+      "/cart",
+      "/terms-and-conditions",
+      "/cabinet",
+      "/my-account",
+      "/shop",
+      "/cleaning-sofas-leather-natuzzi",
+      "/cleaning-sofas-leather-nicoletti"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "portfolio/cleansofa.co.il/mobile_fold.png",
+    "mobileFull": "portfolio/cleansofa.co.il/mobile_full.png",
+    "desktopFold": "portfolio/cleansofa.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 13218
+}

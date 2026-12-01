@@ -1,0 +1,363 @@
+{
+  "target": {
+    "placeId": "ChIJ3yiI9llNHRURJefDv5iFyo8",
+    "businessName": "אנדר פלאנט Another planet",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בתל אביב",
+    "websiteUri": "https://anotherplanet.co.il/",
+    "normalizedDomain": "anotherplanet.co.il",
+    "rating": 4.9,
+    "userRatingCount": 105,
+    "formattedAddress": "הרבי מבכרך 8, תל אביב-יפו",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://anotherplanet.co.il/",
+  "scrapedAt": "2026-12-01T13:25:02.968Z",
+  "scrapeDurationMs": 11216,
+  "seo": {
+    "title": "anotherplanet",
+    "metaDescription": null,
+    "h1": null,
+    "h1Count": 0,
+    "h2Texts": [
+      "לורם איפסום דולור סיט אמט קונסקטורר אדיפסינג | 50%",
+      "הסטנדרט החדש לטיפוח",
+      "השירותים שלנו",
+      "מניקור",
+      "פדיקור",
+      "למינציה",
+      "שעווה",
+      "הסרת שיער בלייזר",
+      "קוסמיטיקה",
+      "בואי להתפנק",
+      "הסיפור של הקליניקה",
+      "רוצים להתייעץ איתנו?",
+      "ניווט באתר",
+      "השירותים שלי",
+      "פרטי תקשורת",
+      "זמני פעילות",
+      "תפריט נגישות"
+    ],
+    "h3Texts": [
+      "התאמות תוכן",
+      "התאמות צבע",
+      "כלי ניווט"
+    ],
+    "hasSchemaMarkup": false,
+    "schemaTypes": [],
+    "htmlLang": "he-IL",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": false,
+    "hasClickToCallAboveFold": false,
+    "hasWhatsappAboveFold": false,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": true
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "הסטנדרט החדש לטיפוח",
+      "topOffsetPx": 0,
+      "heightPx": 632
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלנו",
+      "topOffsetPx": 632,
+      "heightPx": 94
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מניקור",
+      "topOffsetPx": 726,
+      "heightPx": 1989
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "רוצים להתייעץ איתנו?",
+      "topOffsetPx": 2715,
+      "heightPx": 624
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "ניווט באתר",
+      "topOffsetPx": 3339,
+      "heightPx": 1401
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "קביעת תור",
+      "href": "https://anotherplanet.co.il/%d7%a7%d7%91%d7%99%d7%a2%d7%aa-%d7%aa%d7%95%d7%a8-%d7%97%d7%93%d7%a9/",
+      "backgroundColor": "#743f29",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "לקביעת תור",
+      "href": "https://anotherplanet.co.il/%d7%a7%d7%91%d7%99%d7%a2%d7%aa-%d7%aa%d7%95%d7%a8-%d7%97%d7%93%d7%a9/",
+      "backgroundColor": "#aebba0",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "לקריאה נוספת",
+      "href": "https://anotherplanet.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+      "backgroundColor": "#aebba0",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Whatsapp",
+      "href": "https://wa.me/972507060147?text=%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%A0%D7%AA%20%D7%91",
+      "backgroundColor": "#aebba0",
+      "textColor": "#69727d",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "IW",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://anotherplanet.co.il/#",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "div#mv-accessibility-widget",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://morevision.ai/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0507060147"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972507060147?text=%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%A0%D7%AA%20%D7%91"
+    ],
+    "emailLinks": [],
+    "navigationLinks": []
+  },
+  "features": {
+    "cmsPlatform": "ElementorWordPress",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [
+      "maps.google.com"
+    ],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 9,
+    "formCount": 1,
+    "forms": [
+      {
+        "fieldCount": 4,
+        "fieldTypes": [
+          "text",
+          "email",
+          "textarea",
+          "checkbox"
+        ],
+        "placeholders": [
+          "שם:",
+          "כתובת אימייל",
+          "הודעה",
+          "קראתי ואני מאשר/ת את מדיניות הפרטיות של האתר, ומסכים/ה לשמירת המידע לצורך טיפול בפנייתי (חובה) *"
+        ],
+        "isLeadForm": true,
+        "isAboveTheFold": false
+      }
+    ],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": true,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#ffefdd",
+    "primaryTextColor": "#000000",
+    "primaryCtaBackgroundColor": "#743f29",
+    "headingFontFamilies": [
+      "Noto Sans Hebrew",
+      "Heebo",
+      "-apple-system"
+    ],
+    "bodyFontFamilies": [
+      "-apple-system",
+      "Noto Sans Hebrew",
+      "Heebo"
+    ],
+    "fontFamilies": [
+      "Noto Sans Hebrew",
+      "Heebo",
+      "-apple-system"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "דף הבית",
+        "href": "https://anotherplanet.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "השירותים שלנו",
+        "href": "https://anotherplanet.co.il/%d7%94%d7%a9%d7%99%d7%a8%d7%95%d7%aa%d7%99%d7%9d-%d7%a9%d7%9c%d7%99/",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "מוצרים",
+        "href": "https://anotherplanet.co.il/shop/",
+        "pageCategory": null
+      },
+      {
+        "text": "גלריה",
+        "href": "https://anotherplanet.co.il/%d7%92%d7%9c%d7%a8%d7%99%d7%94/",
+        "pageCategory": "גלריה"
+      },
+      {
+        "text": "התורים שלי",
+        "href": "https://anotherplanet.co.il/my-bookings/",
+        "pageCategory": "קביעת תור"
+      },
+      {
+        "text": "אודות",
+        "href": "https://anotherplanet.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+        "pageCategory": "אודות"
+      },
+      {
+        "text": "צור קשר",
+        "href": "https://anotherplanet.co.il/%d7%a6%d7%95%d7%a8-%d7%a7%d7%a9%d7%a8/",
+        "pageCategory": "צור קשר"
+      },
+      {
+        "text": "קביעת תור",
+        "href": "https://anotherplanet.co.il/%d7%a7%d7%91%d7%99%d7%a2%d7%aa-%d7%aa%d7%95%d7%a8-%d7%97%d7%93%d7%a9/",
+        "pageCategory": "קביעת תור"
+      },
+      {
+        "text": "בלוג",
+        "href": "https://anotherplanet.co.il/%d7%91%d7%9c%d7%95%d7%92/",
+        "pageCategory": "בלוג"
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://anotherplanet.co.il/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://anotherplanet.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%a4%d7%a8%d7%98%d7%99%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות משלוחים והחזרות",
+        "href": "https://anotherplanet.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d-%d7%95%d7%94%d7%97%d7%96%d7%a8%d7%95%d7%aa/",
+        "pageCategory": null
+      },
+      {
+        "text": "מניקור",
+        "href": "https://anotherplanet.co.il/product-category/%d7%9e%d7%a0%d7%99%d7%a7%d7%95%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "פדיקור",
+        "href": "https://anotherplanet.co.il/product-category/%d7%a4%d7%93%d7%99%d7%a7%d7%95%d7%a8/",
+        "pageCategory": null
+      },
+      {
+        "text": "שעווה",
+        "href": "https://anotherplanet.co.il/product-category/%d7%a9%d7%a2%d7%95%d7%95%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "למינציה",
+        "href": "https://anotherplanet.co.il/product-category/%d7%9c%d7%9e%d7%99%d7%a0%d7%a6%d7%99%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "קוסמטיקה",
+        "href": "https://anotherplanet.co.il/product-category/%d7%a7%d7%95%d7%a1%d7%9e%d7%98%d7%99%d7%a7%d7%94/",
+        "pageCategory": null
+      },
+      {
+        "text": "הסרת שיער בלייזר",
+        "href": "https://anotherplanet.co.il/product-category/%d7%94%d7%a1%d7%a8%d7%aa-%d7%a9%d7%99%d7%a2%d7%a8-%d7%91%d7%9c%d7%99%d7%99%d7%96%d7%a8/",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "גלריה",
+      "קביעת תור",
+      "אודות",
+      "צור קשר",
+      "בלוג",
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 38,
+    "slugs": [
+      "/פוסט",
+      "/פוסט-2",
+      "/פוסט-10",
+      "/פוסט-4",
+      "/פוסט-5",
+      "/פוסט-6",
+      "/פוסט-7",
+      "/פוסט-3",
+      "/פוסט-9",
+      "/פוסט-8",
+      "/",
+      "/אודות",
+      "/צור-קשר",
+      "/בלוג",
+      "/הצהרת-נגישות",
+      "/מדיניות-פרטיות",
+      "/shop",
+      "/checkout",
+      "/my-account",
+      "/מדיניות-משלוחים-והחזרות",
+      "/השירותים-שלי",
+      "/גלריה",
+      "/book-appointment",
+      "/my-bookings",
+      "/thank-you",
+      "/cancel-appointment",
+      "/cancel-payment",
+      "/appointment-cancellation-confirmation",
+      "/appointment-reschedule",
+      "/bookingpress-complete-payment",
+      "/קביעת-תור-חדש",
+      "/our-package",
+      "/accessibility-statement",
+      "/product/קרם-ידיים-bio-העתק",
+      "/product/קרם-גוף-zia-העתק",
+      "/product/bookingpress-appointment-product",
+      "/category/uncategorized",
+      "/product-category/קטגוריה-1"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/anotherplanet.co.il/mobile_fold.png",
+    "mobileFull": "appointments/anotherplanet.co.il/mobile_full.png",
+    "desktopFold": "appointments/anotherplanet.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 4740
+}

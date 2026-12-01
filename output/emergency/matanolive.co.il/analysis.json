@@ -1,0 +1,636 @@
+{
+  "target": {
+    "placeId": "ChIJJzukQUxKHRURnjNaKrywtts",
+    "businessName": "מתן המנעולן",
+    "category": "emergency",
+    "subNiche": "locksmiths",
+    "searchQuery": "מנעולן בתל אביב",
+    "websiteUri": "https://matanolive.co.il/?utm_source=google-business&utm_medium=referral&utm_campaign=profile",
+    "normalizedDomain": "matanolive.co.il",
+    "rating": 5,
+    "userRatingCount": 261,
+    "formattedAddress": "יהונתן 4, תל אביב-יפו, 6908172",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://matanolive.co.il/?utm_source=google-business&utm_medium=referral&utm_campaign=profile",
+  "scrapedAt": "2026-12-01T13:23:30.886Z",
+  "scrapeDurationMs": 5204,
+  "seo": {
+    "title": "מתן המנעולן - שירותי פריצה ומיגון מתקדמים 24/7 עם 25 שנות ניסיון",
+    "metaDescription": "מנעולן ופורץ מנעולים 24/7: פריצת דלתות ורכבים ללא נזק, החלפת צילינדרים, פריצת כספות והתקנת דלתות. הגעה מהירה, מחיר הוגן מראש ואחריות מלאה.",
+    "h1": {
+      "text": "נתקעתם? אני זמין עכשיו!",
+      "fontSizePx": 30
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "נעים להכיר, אני מתן.",
+      "השירותים שלי",
+      "למה איתי?",
+      "ההכשרות שלי:",
+      "לקוחות מספרים",
+      "שאלות נפוצות",
+      "אמצעי תשלום",
+      "נתקעתם? אני זמין עכשיו!",
+      "שירותים",
+      "אזורי שירות",
+      "מדריכים",
+      "מידע",
+      "כלי נגישות"
+    ],
+    "h3Texts": [
+      "שירותים נוספים:"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "FAQPage",
+      "Locksmith"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "נתקעתם? אני זמין עכשיו!",
+      "topOffsetPx": 44,
+      "heightPx": 758
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נעים להכיר, אני מתן.",
+      "topOffsetPx": 842,
+      "heightPx": 648
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "השירותים שלי",
+      "topOffsetPx": 1531,
+      "heightPx": 1084
+    },
+    {
+      "sectionType": "Gallery",
+      "headingText": "למה איתי?",
+      "topOffsetPx": 2642,
+      "heightPx": 697
+    },
+    {
+      "sectionType": "ServicesPricing",
+      "headingText": "ההכשרות שלי:",
+      "topOffsetPx": 3363,
+      "heightPx": 187
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "לקוחות מספרים",
+      "topOffsetPx": 3590,
+      "heightPx": 460
+    },
+    {
+      "sectionType": "Faq",
+      "headingText": "שאלות נפוצות",
+      "topOffsetPx": 4090,
+      "heightPx": 485
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "נתקעתם? אני זמין עכשיו!",
+      "topOffsetPx": 4659,
+      "heightPx": 343
+    },
+    {
+      "sectionType": "Footer",
+      "headingText": "שירותים",
+      "topOffsetPx": 5002,
+      "heightPx": 1493
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "שלחו הודעת וואטסאפ ונדבר!",
+      "href": "https://wa.me/972524006566",
+      "backgroundColor": "#f2b807",
+      "textColor": "#03588c",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "או חייגו: 052-400-6566",
+      "href": "tel:+972524006566",
+      "backgroundColor": null,
+      "textColor": "#f2b807",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "לעוד ביקורות ←",
+      "href": "https://maps.google.com/?cid=15832035862278452126&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "backgroundColor": null,
+      "textColor": "#03588c",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "שלחו הודעת וואטסאפ",
+      "href": "https://wa.me/972524006566",
+      "backgroundColor": "#f2b807",
+      "textColor": "#03588c",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "שליחת הודעת וואטסאפ",
+      "href": "https://wa.me/972524006566",
+      "backgroundColor": null,
+      "textColor": "#03588c",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "חייגו 052-400-6566",
+      "href": "tel:+972524006566",
+      "backgroundColor": null,
+      "textColor": "#03588c",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "header",
+      "position": "sticky",
+      "pinnedEdge": "top",
+      "href": "https://matanolive.co.il/",
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "כלי נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    },
+    {
+      "description": "צרו קשר, אני זמין עכשיו",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972524006566",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0524006566"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972524006566"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://maps.google.com/?cid=15832035862278452126&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 6,
+    "totalImageCount": 23,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": true
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#ffffff",
+    "cardSurfaceColor": "#fbfbfc",
+    "primaryTextColor": "#333333",
+    "primaryCtaBackgroundColor": null,
+    "headingFontFamilies": [
+      "Heebo"
+    ],
+    "bodyFontFamilies": [
+      "Assistant"
+    ],
+    "fontFamilies": [
+      "Heebo",
+      "Assistant"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "ראשי",
+        "href": "https://matanolive.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "כל השירותים",
+        "href": "https://matanolive.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D",
+        "pageCategory": "שירותים"
+      },
+      {
+        "text": "פריצת מנעולים",
+        "href": "https://matanolive.co.il/%D7%A4%D7%95%D7%A8%D7%A5-%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת דלתות",
+        "href": "https://matanolive.co.il/%D7%A4%D7%AA%D7%99%D7%97%D7%AA-%D7%93%D7%9C%D7%AA%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת רכב",
+        "href": "https://matanolive.co.il/%D7%A4%D7%AA%D7%99%D7%97%D7%AA-%D7%A8%D7%9B%D7%91",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת צילינדר",
+        "href": "https://matanolive.co.il/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A6%D7%99%D7%9C%D7%99%D7%A0%D7%93%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת כספות",
+        "href": "https://matanolive.co.il/%D7%A4%D7%AA%D7%99%D7%97%D7%AA-%D7%9B%D7%A1%D7%A4%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון דלת אחרי פריצה",
+        "href": "https://matanolive.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%93%D7%9C%D7%AA-%D7%90%D7%97%D7%A8%D7%99-%D7%A4%D7%A8%D7%99%D7%A6%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "התקנת מנעולים חכמים",
+        "href": "https://matanolive.co.il/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA-%D7%9E%D7%A0%D7%A2%D7%95%D7%9C-%D7%97%D7%9B%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת מנעול",
+        "href": "https://matanolive.co.il/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%9E%D7%A0%D7%A2%D7%95%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת מנגנון רב בריח",
+        "href": "https://matanolive.co.il/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%9E%D7%A0%D7%92%D7%A0%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "פתיחת דלת טרוקה",
+        "href": "https://matanolive.co.il/%D7%93%D7%9C%D7%AA-%D7%98%D7%A8%D7%95%D7%A7%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעול לכספת",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C-%D7%9C%D7%9B%D7%A1%D7%A4%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "קודן מכני (מנעול שבת)",
+        "href": "https://matanolive.co.il/%D7%A7%D7%95%D7%93%D7%9F-%D7%9E%D7%9B%D7%A0%D7%99",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון דלתות",
+        "href": "https://matanolive.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%93%D7%9C%D7%AA%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "מחסומי חניה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%97%D7%A1%D7%95%D7%9D-%D7%97%D7%A0%D7%99%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "מחזיר דלת",
+        "href": "https://matanolive.co.il/%D7%9E%D7%97%D7%96%D7%99%D7%A8-%D7%93%D7%9C%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "החלפת מנעול במעבר דירה",
+        "href": "https://matanolive.co.il/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%9E%D7%A0%D7%A2%D7%95%D7%9C-%D7%91%D7%9E%D7%A2%D7%91%D7%A8-%D7%93%D7%99%D7%A8%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "תיקון דלת ממ\"ד",
+        "href": "https://matanolive.co.il/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%93%D7%9C%D7%AA-%D7%9E%D7%9E%D7%93",
+        "pageCategory": null
+      },
+      {
+        "text": "מנעול לתיבת דואר",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C-%D7%9C%D7%AA%D7%99%D7%91%D7%AA-%D7%93%D7%95%D7%90%D7%A8",
+        "pageCategory": null
+      },
+      {
+        "text": "כל אזורי השירות וזמני ההגעה",
+        "href": "https://matanolive.co.il/%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A9%D7%99%D7%A8%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "אור יהודה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%90%D7%95%D7%A8-%D7%99%D7%94%D7%95%D7%93%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "באר יעקב",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%91%D7%90%D7%A8-%D7%99%D7%A2%D7%A7%D7%91",
+        "pageCategory": null
+      },
+      {
+        "text": "בני ברק",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%91%D7%A0%D7%99-%D7%91%D7%A8%D7%A7",
+        "pageCategory": null
+      },
+      {
+        "text": "בת ים",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%91%D7%AA-%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "גבעתיים",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%92%D7%91%D7%A2%D7%AA%D7%99%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "גדרה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%92%D7%93%D7%A8%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "הוד השרון",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%94%D7%95%D7%93-%D7%94%D7%A9%D7%A8%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "הרצליה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "חולון",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "יבנה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%99%D7%91%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "יהוד",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%99%D7%94%D7%95%D7%93",
+        "pageCategory": null
+      },
+      {
+        "text": "כפר סבא",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%9B%D7%A4%D7%A8-%D7%A1%D7%91%D7%90",
+        "pageCategory": null
+      },
+      {
+        "text": "לוד",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%9C%D7%95%D7%93",
+        "pageCategory": null
+      },
+      {
+        "text": "מודיעין",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "נס ציונה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A0%D7%A1-%D7%A6%D7%99%D7%95%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "נתניה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "סביון",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A1%D7%91%D7%99%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "פתח תקווה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "קריית אונו",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA-%D7%90%D7%95%D7%A0%D7%95",
+        "pageCategory": null
+      },
+      {
+        "text": "ראש העין",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%90%D7%A9-%D7%94%D7%A2%D7%99%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "ראשון לציון",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "רחובות",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA",
+        "pageCategory": null
+      },
+      {
+        "text": "רמלה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%9E%D7%9C%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת אביב",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%9E%D7%AA-%D7%90%D7%91%D7%99%D7%91",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת גן",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%9E%D7%AA-%D7%92%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "רמת השרון",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%9E%D7%AA-%D7%94%D7%A9%D7%A8%D7%95%D7%9F",
+        "pageCategory": null
+      },
+      {
+        "text": "רעננה",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A8%D7%A2%D7%A0%D7%A0%D7%94",
+        "pageCategory": null
+      },
+      {
+        "text": "שוהם",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%A9%D7%95%D7%94%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "תל אביב-יפו",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91",
+        "pageCategory": null
+      },
+      {
+        "text": "כל המדריכים",
+        "href": "https://matanolive.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D",
+        "pageCategory": null
+      },
+      {
+        "text": "כמה עולה להחליף צילינדר? מחירון 2026",
+        "href": "https://matanolive.co.il/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A6%D7%99%D7%9C%D7%99%D7%A0%D7%93%D7%A8-%D7%9E%D7%97%D7%99%D7%A8",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "ננעלתם בחוץ? מדריך קצר למה לעשות עכשיו",
+        "href": "https://matanolive.co.il/%D7%A0%D7%A0%D7%A2%D7%9C%D7%AA%D7%99-%D7%91%D7%97%D7%95%D7%A5",
+        "pageCategory": null
+      },
+      {
+        "text": "איך לבחור מנעול לדלת כניסה",
+        "href": "https://matanolive.co.il/%D7%90%D7%99%D7%9A-%D7%9C%D7%91%D7%97%D7%95%D7%A8-%D7%9E%D7%A0%D7%A2%D7%95%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "איך לא ליפול על מנעולן נוכל",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F-%D7%A0%D7%95%D7%9B%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "המפתח מסתובב בלי לפתוח: מה קרה ומה עושים",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A4%D7%AA%D7%97-%D7%9E%D7%A1%D7%AA%D7%95%D7%91%D7%91-%D7%91%D7%9C%D7%99-%D7%9C%D7%A4%D7%AA%D7%95%D7%97",
+        "pageCategory": null
+      },
+      {
+        "text": "מפתח תקוע או שבור במנעול: מה לעשות",
+        "href": "https://matanolive.co.il/%D7%9E%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%A2-%D7%91%D7%9E%D7%A0%D7%A2%D7%95%D7%9C",
+        "pageCategory": null
+      },
+      {
+        "text": "מחירון",
+        "href": "https://matanolive.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F",
+        "pageCategory": "מחירון"
+      },
+      {
+        "text": "שאלות נפוצות",
+        "href": "https://matanolive.co.il/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA",
+        "pageCategory": "שאלות נפוצות"
+      },
+      {
+        "text": "מי אני",
+        "href": "https://matanolive.co.il/%D7%9E%D7%99-%D7%90%D7%A0%D7%99",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "שירותים",
+      "מחירון",
+      "שאלות נפוצות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 80,
+    "slugs": [
+      "/",
+      "/מחירון",
+      "/אזורי-שירות",
+      "/שירותים",
+      "/מדריכים",
+      "/שאלות-נפוצות",
+      "/פורץ-מנעולים",
+      "/פתיחת-דלתות",
+      "/פתיחת-רכב",
+      "/החלפת-צילינדר",
+      "/פתיחת-כספות",
+      "/תיקון-דלת-אחרי-פריצה",
+      "/מנעולן-24-שעות",
+      "/התקנת-מנעול-חכם",
+      "/החלפת-מנעול",
+      "/החלפת-מנגנון",
+      "/דלת-טרוקה",
+      "/מנעול-לכספת",
+      "/קודן-מכני",
+      "/תיקון-דלתות",
+      "/מחסום-חניה",
+      "/מחזיר-דלת",
+      "/החלפת-מנעול-במעבר-דירה",
+      "/תיקון-דלת-ממד",
+      "/מנעול-לתיבת-דואר",
+      "/מנעולן-ביהוד",
+      "/מנעולן-באור-יהודה",
+      "/מנעולן-ברמת-אביב",
+      "/מנעולן-בתל-אביב",
+      "/מנעולן-ברמת-גן",
+      "/מנעולן-בגבעתיים",
+      "/מנעולן-בבני-ברק",
+      "/מנעולן-בראשון-לציון",
+      "/מנעולן-בחולון",
+      "/מנעולן-בבת-ים",
+      "/מנעולן-בפתח-תקווה",
+      "/מנעולן-בראש-העין",
+      "/מנעולן-בכפר-סבא",
+      "/מנעולן-ברעננה",
+      "/מנעולן-בהוד-השרון",
+      "/מנעולן-בהרצליה",
+      "/מנעולן-ברמת-השרון",
+      "/מנעולן-בנתניה",
+      "/מנעולן-ברחובות",
+      "/מנעולן-בנס-ציונה",
+      "/מנעולן-ביבנה",
+      "/מנעולן-ברמלה",
+      "/מנעולן-בלוד",
+      "/מנעולן-במודיעין",
+      "/מנעולן-בשוהם",
+      "/מנעולן-בקריית-אונו",
+      "/מנעולן-בסביון",
+      "/מנעולן-בגדרה",
+      "/מנעולן-בבאר-יעקב",
+      "/החלפת-צילינדר-מחיר",
+      "/ננעלתי-בחוץ",
+      "/איך-לבחור-מנעול",
+      "/מנעולן-נוכל",
+      "/מפתח-מסתובב-בלי-לפתוח",
+      "/מפתח-תקוע-במנעול",
+      "/שימון-מנעול",
+      "/איבדתי-מפתח",
+      "/מנעול-אחרי-פריצה",
+      "/מנעול-בדירה-שכורה",
+      "/דלת-לא-נסגרת",
+      "/ידית-דלת-שבורה",
+      "/החלפת-מנעול-רב-בריח",
+      "/מנעול-חכם",
+      "/שכפול-מפתחות",
+      "/מנעול-שבת",
+      "/בחירת-כספת",
+      "/אבטחת-דלת-בבניין-משותף",
+      "/מפתח-ננעל-ברכב",
+      "/תקלות-בדלת-רב-בריח",
+      "/מחזיר-לשער",
+      "/מעצור-לדלת",
+      "/תיקון-דלת-כניסה-לבניין",
+      "/איך-מונעים-פריצה",
+      "/ילד-ננעל-ברכב",
+      "/מי-אני"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "emergency/matanolive.co.il/mobile_fold.png",
+    "mobileFull": "emergency/matanolive.co.il/mobile_full.png",
+    "desktopFold": "emergency/matanolive.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 6494
+}

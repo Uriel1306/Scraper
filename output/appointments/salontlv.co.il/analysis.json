@@ -1,0 +1,511 @@
+{
+  "target": {
+    "placeId": "ChIJN5tbqWdLHRURA8RknfYAlBY",
+    "businessName": "Gorgeous",
+    "category": "appointments",
+    "subNiche": "nail-technicians",
+    "searchQuery": "בניית ציפורניים בתל אביב",
+    "websiteUri": "https://salontlv.co.il/",
+    "normalizedDomain": "salontlv.co.il",
+    "rating": 4.8,
+    "userRatingCount": 203,
+    "formattedAddress": "דיזנגוף 50, תל אביב-יפו, 6433222",
+    "collectedAt": "2026-12-01T13:22:14.073Z"
+  },
+  "finalUrl": "https://salontlv.co.il/",
+  "scrapedAt": "2026-12-01T13:24:56.391Z",
+  "scrapeDurationMs": 9448,
+  "seo": {
+    "title": "מניקור רוסי, לק ג'ל ופדיקור בתל אביב | GORGEOUS דיזנגוף סנטר",
+    "metaDescription": "מניקור רוסי, לק ג'ל, בניית ציפורניים ופדיקור בדיזנגוף סנטר, תל אביב. 4.8 בגוגל מתוך 189 ביקורות. קביעת תור בוואטסאפ או בטלפון.",
+    "h1": {
+      "text": "ציפורניים שמחזיקות עד התור הבא.",
+      "fontSizePx": 37.6
+    },
+    "h1Count": 1,
+    "h2Texts": [
+      "מה תרצי לקבוע?",
+      "מה זה מניקור רוסי?",
+      "שלוש שאלות לפני שקובעים",
+      "189 ביקורות בגוגל",
+      "ככה זה נראה אצלנו",
+      "הן כבר היו אצלנו",
+      "בתוך דיזנגוף סנטר",
+      "התור הבא שלך, בדיזנגוף סנטר.",
+      "נגישות ✕"
+    ],
+    "h3Texts": [
+      "מניקור ופדיקור בשיטה הרוסית",
+      "הסרת שיער בלייזר"
+    ],
+    "hasSchemaMarkup": true,
+    "schemaTypes": [
+      "BeautySalon"
+    ],
+    "htmlLang": "he",
+    "htmlDir": "rtl"
+  },
+  "aboveFold": {
+    "viewportHeightPx": 844,
+    "hasH1AboveFold": true,
+    "hasClickToCallAboveFold": true,
+    "hasWhatsappAboveFold": true,
+    "hasLeadFormAboveFold": false,
+    "hasHeroMediaAboveFold": false
+  },
+  "sections": [
+    {
+      "sectionType": "Hero",
+      "headingText": "ציפורניים שמחזיקות עד התור הבא.",
+      "topOffsetPx": 76,
+      "heightPx": 1291
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "מה תרצי לקבוע?",
+      "topOffsetPx": 1367,
+      "heightPx": 875
+    },
+    {
+      "sectionType": "About",
+      "headingText": "מה זה מניקור רוסי?",
+      "topOffsetPx": 2241,
+      "heightPx": 343
+    },
+    {
+      "sectionType": "Reviews",
+      "headingText": "שלוש שאלות לפני שקובעים",
+      "topOffsetPx": 2585,
+      "heightPx": 1287
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "ככה זה נראה אצלנו",
+      "topOffsetPx": 3872,
+      "heightPx": 1620
+    },
+    {
+      "sectionType": "ContactMap",
+      "headingText": "בתוך דיזנגוף סנטר",
+      "topOffsetPx": 5492,
+      "heightPx": 597
+    },
+    {
+      "sectionType": "Unknown",
+      "headingText": "התור הבא שלך, בדיזנגוף סנטר.",
+      "topOffsetPx": 6089,
+      "heightPx": 319
+    }
+  ],
+  "callsToAction": [
+    {
+      "text": "ציפורניים",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לייזר",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#6a5560",
+      "isAboveTheFold": true,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "קביעת תור בוואטסאפ",
+      "href": "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%9E%D7%A0%D7%99%D7%A7%D7%95%D7%A8%20%2F%20%D7%A4%D7%93%D7%99%D7%A7%D7%95%D7%A8",
+      "backgroundColor": "#c8156f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": true,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "הזמנת תור אונליין",
+      "href": "https://schedule.easybizy.net/gorgeous/welcome",
+      "backgroundColor": null,
+      "textColor": "#c8156f",
+      "isAboveTheFold": true,
+      "ctaKind": "Booking"
+    },
+    {
+      "text": "להתקשר לסלון",
+      "href": "tel:+972546740139",
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": true,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "פוקסיה",
+      "href": null,
+      "backgroundColor": "#c8156f",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "אדום קלאסי",
+      "href": null,
+      "backgroundColor": "#a5122b",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "יין",
+      "href": null,
+      "backgroundColor": "#7d1230",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שוקולד",
+      "href": null,
+      "backgroundColor": "#5f3020",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שזיף",
+      "href": null,
+      "backgroundColor": "#6b1d5c",
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לתור לציפורניים",
+      "href": "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%9E%D7%A0%D7%99%D7%A7%D7%95%D7%A8%20%2F%20%D7%A4%D7%93%D7%99%D7%A7%D7%95%D7%A8",
+      "backgroundColor": "#c8156f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "לתור ללייזר",
+      "href": "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%A1%D7%A8%D7%AA%20%D7%A9%D7%99%D7%A2%D7%A8%20%D7%91%D7%9C%D7%99%D7%99%D7%96%D7%A8%20%D7%95%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8",
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "הכל",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "ניקיון",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "שירות",
+      "href": null,
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "לכל הביקורות בגוגל",
+      "href": "https://www.google.com/maps/place/Gorgeous/@32.0753344,34.7750259,17z/data=!4m6!3m5!1s0x151d4b67a95b9b37:0x169400f69d64c403!8m2!3d32.0753344!4d34.7750259!16s%2Fg%2F11f7rkz2h3",
+      "backgroundColor": null,
+      "textColor": "#c8156f",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Maya Keyy 629K",
+      "href": null,
+      "backgroundColor": "#f7edf2",
+      "textColor": "#2a1220",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Anne Zivi 374K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Ella Ayalon 357K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Karin Alia 254K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Hodaya Cohen 208K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Avishag Nagar 130K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Lee Avrahami 97.7K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Stav Monsky 70.5K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Daniella Efenberg 70.5K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Dana Zikri 26.9K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Shir Ifrach 25K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Fay Jakite 20.2K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Ronnika 19.5K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Hadas Teichtal 18.8K",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#f7edf2",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הסטורי הקודם",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "הסטורי הבא",
+      "href": null,
+      "backgroundColor": null,
+      "textColor": "#000000",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "Google Maps",
+      "href": "https://www.google.com/maps/place/Gorgeous/@32.0753344,34.7750259,17z/data=!4m6!3m5!1s0x151d4b67a95b9b37:0x169400f69d64c403!8m2!3d32.0753344!4d34.7750259!16s%2Fg%2F11f7rkz2h3",
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "Waze",
+      "href": "https://waze.com/ul?ll=32.0753344,34.7750259&navigate=yes",
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "Navigation"
+    },
+    {
+      "text": "054-674-0139",
+      "href": "tel:+972546740139",
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    },
+    {
+      "text": "וואטסאפ",
+      "href": "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%9E%D7%A0%D7%99%D7%A7%D7%95%D7%A8%20%2F%20%D7%A4%D7%93%D7%99%D7%A7%D7%95%D7%A8",
+      "backgroundColor": "#c8156f",
+      "textColor": "#ffffff",
+      "isAboveTheFold": false,
+      "ctaKind": "Whatsapp"
+    },
+    {
+      "text": "תור אונליין",
+      "href": "https://schedule.easybizy.net/gorgeous/welcome",
+      "backgroundColor": null,
+      "textColor": "#c8156f",
+      "isAboveTheFold": false,
+      "ctaKind": "Generic"
+    },
+    {
+      "text": "חיוג",
+      "href": "tel:+972546740139",
+      "backgroundColor": "#ffffff",
+      "textColor": "#25131c",
+      "isAboveTheFold": false,
+      "ctaKind": "ClickToCall"
+    }
+  ],
+  "floatingElements": [
+    {
+      "description": "וואטסאפ תור אונליין חיוג",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%9E%D7%A0%D7%99%D7%A7%D7%95%D7%A8%20%2F%20%D7%A4%D7%93%D7%99%D7%A7%D7%95%D7%A8",
+      "isWhatsapp": true,
+      "isClickToCall": true
+    },
+    {
+      "description": "תפריט נגישות",
+      "position": "fixed",
+      "pinnedEdge": "bottom",
+      "href": null,
+      "isWhatsapp": false,
+      "isClickToCall": false
+    }
+  ],
+  "contacts": {
+    "phoneNumbers": [
+      "0546740139"
+    ],
+    "whatsappLinks": [
+      "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8%20%D7%9C%D7%9E%D7%A0%D7%99%D7%A7%D7%95%D7%A8%20%2F%20%D7%A4%D7%93%D7%99%D7%A7%D7%95%D7%A8",
+      "https://wa.me/972546740139?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%A1%D7%A8%D7%AA%20%D7%A9%D7%99%D7%A2%D7%A8%20%D7%91%D7%9C%D7%99%D7%99%D7%96%D7%A8%20%D7%95%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8"
+    ],
+    "emailLinks": [],
+    "navigationLinks": [
+      "https://www.google.com/maps/place/Gorgeous/@32.0753344,34.7750259,17z/data=!4m6!3m5!1s0x151d4b67a95b9b37:0x169400f69d64c403!8m2!3d32.0753344!4d34.7750259!16s%2Fg%2F11f7rkz2h3",
+      "https://waze.com/ul?ll=32.0753344,34.7750259&navigate=yes"
+    ]
+  },
+  "features": {
+    "cmsPlatform": "Custom",
+    "bookingSystems": [],
+    "thirdPartyIframeHosts": [],
+    "accessibilityWidgets": [
+      "GenericAccessibilityTrigger"
+    ],
+    "galleryImageCount": 0,
+    "totalImageCount": 7,
+    "formCount": 0,
+    "forms": [],
+    "hasVisiblePricing": false,
+    "hasMapEmbed": false,
+    "hasFaq": false
+  },
+  "designTokens": {
+    "bodyBackgroundColor": "#f8e9ed",
+    "cardSurfaceColor": "#f2dccf",
+    "primaryTextColor": "#25131c",
+    "primaryCtaBackgroundColor": "#ffffff",
+    "headingFontFamilies": [
+      "Rubik"
+    ],
+    "bodyFontFamilies": [
+      "Assistant",
+      "Rubik"
+    ],
+    "fontFamilies": [
+      "Rubik",
+      "Assistant"
+    ]
+  },
+  "navigation": {
+    "internalLinks": [
+      {
+        "text": "GORGEOUS",
+        "href": "https://salontlv.co.il/",
+        "pageCategory": null
+      },
+      {
+        "text": "מדיניות פרטיות",
+        "href": "https://salontlv.co.il/privacy.html",
+        "pageCategory": null
+      },
+      {
+        "text": "הצהרת נגישות",
+        "href": "https://salontlv.co.il/accessibility.html",
+        "pageCategory": "נגישות"
+      },
+      {
+        "text": "תנאי שימוש",
+        "href": "https://salontlv.co.il/terms.html",
+        "pageCategory": null
+      }
+    ],
+    "pageCategories": [
+      "נגישות"
+    ]
+  },
+  "sitemap": {
+    "isAvailable": true,
+    "pageCount": 2,
+    "slugs": [
+      "/",
+      "/laser"
+    ]
+  },
+  "screenshots": {
+    "mobileFold": "appointments/salontlv.co.il/mobile_fold.png",
+    "mobileFull": "appointments/salontlv.co.il/mobile_full.png",
+    "desktopFold": "appointments/salontlv.co.il/desktop_fold.png"
+  },
+  "pageHeightPx": 6525
+}

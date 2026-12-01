@@ -1,0 +1,30 @@
+{
+  "name": "israeli-site-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Market research & website benchmarking CLI for Israeli local service businesses",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "collect": "tsx src/collector.ts",
+    "scrape": "tsx src/scraper.ts",
+    "report": "tsx src/aggregator.ts",
+    "all": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "install-browser": "playwright install chromium"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "p-limit": "^6.1.0",
+    "playwright": "^1.48.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -185,14 +185,19 @@ class MockVisionClient:
                         "cluster_index": cluster_index,
                         "archetype_slug": "Mock Archetype!",
                         "archetype_title_he": f"ארכיטיפ {cluster_index}",
-                        "color_roles": [{"role": "primary", "color_description_he": "שחור וזהב", "hex": "#111111", "contrast_text_hex": "#F5D76E", "contrast_note": "טקסט בהיר על רקע כהה"}],
-                        "max_container_width_px": 1200,
-                        "mobile_ux_guardrails": ["sticky CTA bar clear of floating icons"],
-                        "layout_rules": ["max-width: 1200px", "gap: 24px"],
-                        "section_notes": [{"section_type": "HERO", "purpose_he": "פתיחה", "required_elements": ["h1", "cta"]}],
-                        "button_style_rules": ["full-width on mobile"],
-                        "h1_formula_he": "{שירות} ב{עיר} - {הבטחה}",
-                        "empirical_intersection_summary_he": "אתרים דומים.",
+                        "theme": {
+                            "primary": "#1D4ED8", "primary_text": "#FFFFFF", "background": "#FFFFFF", "surface": "#F5F7FA",
+                            "text": "#111827", "muted_text": "#4B5563", "font_family": "heebo", "border_radius": "8px",
+                        },
+                        "block_notes": [
+                            {"block_type": "pricing", "default_heading_he": "מחירון שקוף", "copy_angle_he": "להדגיש מחירים הוגנים"},
+                            {"block_type": "reviews", "default_heading_he": "לקוחות ממליצים", "copy_angle_he": "אמון חברתי"},
+                        ],
+                        "cta_label_templates_he": ["לקבלת הצעת מחיר", "חייגו לייעוץ חינם", "דברו איתנו עכשיו"],
+                        "badge_templates_he": ["דירוג {rating} ★ בגוגל", "מעל {years} שנות ניסיון"],
+                        "headline_templates_he": ["{service} ב{city} - הגעה מהירה", "{service} מקצועי ב{city}", "הפתרון שלכם ל{service}"],
+                        "subheadline_templates_he": ["צוות מנוסה ואחריות מלאה על העבודה.", "הצעת מחיר שקופה כבר בשיחה הראשונה."],
+                        "empirical_rationale_he": "אתרים דומים במבנה ובמסר.",
                     }
                     for cluster_index in cluster_indexes
                     if cluster_index not in self.skipped_cluster_indexes

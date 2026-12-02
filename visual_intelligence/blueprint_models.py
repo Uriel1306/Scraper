@@ -1,31 +1,34 @@
-"""Code-ready archetype blueprints: what a downstream website generator consumes.
+"""Archetype presets for the downstream website generator (Next.js + Zod SiteConfigSchema).
 
-Two layers:
-- ClusterFacts: exact, deterministic statistics computed in Python (0 tokens). Every number and enum of the final
-  blueprint comes from here.
-- ClusterSynthesis: the only part the LLM writes (names, Hebrew prose, concrete style directives), returned for ALL
-  clusters of a vertical in one structured call. build_cluster_blueprints() merges both into ClusterBlueprint."""
+Layers:
+- ClusterFacts: exact, deterministic statistics computed in Python (0 tokens), written to facts.json. They include the
+  OBSERVED traits (legacy bugs, non-responsive sites ...), which never reach blueprint.json.
+- ClusterSynthesis: the only part the LLM writes (names, copy, color proposals), returned for ALL clusters of a vertical
+  in one structured call.
+- ClusterBlueprint: the SDUI archetype preset (blueprint.json). The theme, features, CTA and block structures use the exact
+  field names and closed value sets of the generator's schema, so that it can be parsed without translation. Everything the
+  business owner supplies during onboarding (phone, address, hours, real reviews) and everything React already enforces
+  (responsive CSS, RTL, accessibility) is deliberately NOT part of it."""
 
 import re
-from collections.abc import Collection
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import Literal, Optional
+from typing import Annotated, Literal, Optional
 
-from pydantic import BaseModel, BeforeValidator, Field
-from typing import Annotated
+from pydantic import BaseModel, BeforeValidator, Field, field_validator, model_validator
 
-from visual_intelligence.blueprint_sanitizer import has_unparameterized_pii, parameterize_text, sanitize_template
+from visual_intelligence.blueprint_sanitizer import PLACEHOLDER_PATTERN, find_placeholder_names, has_unparameterized_pii
 from visual_intelligence.domain_models import (
     ClickFriction,
-    PipelineErrorCode,
     CtaButtonPlacement,
     ImageryAuthenticity,
     InteractiveWidgetType,
     LayoutPattern,
+    PipelineErrorCode,
     PricingTransparency,
     SectionType,
     ValuePropositionFraming,
+    VerticalCategory,
 )
 
 
@@ -47,87 +50,10 @@ class BlueprintStatus(str, Enum):
 
 
 # ---------------------------------------------------------------------------
-# Deterministic facts (Python, exact counts: each site counts once)
+# Color helpers (WCAG contrast)
 # ---------------------------------------------------------------------------
-
-
-class CountedText(BaseModel):
-    text: str
-    site_count: int
-
-
-class SectionFact(BaseModel):
-    section_type: SectionType
-    dominant_layout_pattern: LayoutPattern
-    frequency_ratio: float = Field(description="share of the cluster's sites that have this block")
-    mean_relative_position: float = Field(description="0 = top of the page, 1 = bottom")
-
-
-class TraitRatingDifference(BaseModel):
-    trait: str
-    sites_with_trait: int
-    mean_rating_with: Optional[float] = None
-    mean_rating_without: Optional[float] = None
-    mean_review_count_with: Optional[float] = None
-    mean_review_count_without: Optional[float] = None
-
-
-class ClusterFacts(BaseModel):
-    cluster_index: int
-    member_domains: list[str]
-    member_count: int
-    mean_google_rating: Optional[float] = None
-    mean_review_count: Optional[float] = None
-    theme_mode: ThemeMode
-    dark_mode_site_count: int
-    whitespace_density: BlueprintWhitespaceDensity
-    imagery_style: ImageryAuthenticity
-    mean_aesthetics_score: float
-    mean_mobile_readability_score: float
-    responsive_site_count: int
-    cluttered_site_count: int
-    accessibility_overlap_site_count: int
-    section_facts: list[SectionFact]
-    primary_cta_placement: CtaButtonPlacement
-    primary_cta_placement_counts: dict[str, int]
-    secondary_cta_placements: list[CtaButtonPlacement]
-    click_friction: ClickFriction
-    click_friction_counts: dict[str, int]
-    canonical_cta_copies: list[CountedText]
-    value_proposition_framing: ValuePropositionFraming
-    framing_counts: dict[str, int]
-    pricing_transparency: PricingTransparency
-    pricing_counts: dict[str, int]
-    widget_counts: dict[str, int]
-    required_widgets: list[InteractiveWidgetType]
-    h1_texts: list[str]
-    shared_hebrew_terms: list[CountedText]
-    trust_signals: list[CountedText]
-    color_palette_descriptions: list[str]
-    layout_bug_texts: list[CountedText]
-    rating_differences: list[TraitRatingDifference]
-
-
-# ---------------------------------------------------------------------------
-# LLM synthesis (language only; no statistics)
-# ---------------------------------------------------------------------------
-
-
-def sanitize_archetype_slug(raw_slug: object) -> str:
-    """snake_case identifier a generator can use as a key: [a-z][a-z0-9_]*."""
-    slug = re.sub(r"[^a-z0-9]+", "_", str(raw_slug).strip().lower()).strip("_")
-    if not slug:
-        return "archetype"
-    return slug if slug[0].isalpha() else f"archetype_{slug}"
-
-
-ArchetypeSlug = Annotated[str, BeforeValidator(sanitize_archetype_slug)]
-
 
 MIN_TEXT_CONTRAST_RATIO = 4.5  # WCAG AA for normal text
-MIN_CONTAINER_WIDTH_PX, MAX_CONTAINER_WIDTH_PX, DEFAULT_CONTAINER_WIDTH_PX = 960, 1440, 1200
-MIN_MOBILE_BODY_FONT_PX = 16
-FALLBACK_H1_FORMULA_HE = "{service} ב{city} - {value_proposition}"
 HEX_COLOR_PATTERN = re.compile(r"^#?([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$")
 
 
@@ -153,105 +79,34 @@ def compute_contrast_ratio(first_hex_color: str, second_hex_color: str) -> float
     return round((luminances[0] + 0.05) / (luminances[1] + 0.05), 2)
 
 
-class ColorRoleDraft(BaseModel):
-    """What the model proposes; lenient on purpose (an invalid hex drops THIS role instead of failing the whole answer)."""
-
-    role: str = Field(description="machine-readable role: background, surface, text, primary, accent, cta ...")
-    color_description_he: str
-    hex: str = Field(description="concrete CSS hex color of the role, e.g. #1A2B3C, derived from the cluster's palette descriptions")
-    contrast_text_hex: str = Field(description="hex color of text/icons placed ON this color; must reach contrast 4.5:1")
-    contrast_note: str = Field(description="how this color keeps text/buttons readable, e.g. 'dark text on light surface'")
+# ---------------------------------------------------------------------------
+# Deterministic facts (Python, exact counts: each site counts once) -> facts.json
+# ---------------------------------------------------------------------------
 
 
-class ColorRole(BaseModel):
-    role: str
-    color_description_he: str
-    hex: str
-    contrast_text_hex: str
-    contrast_ratio: float
-    was_contrast_adjusted: bool = False  # True when Python replaced the proposed text color to reach WCAG AA
-    contrast_note: str
+class CountedText(BaseModel):
+    text: str
+    site_count: int
 
 
-def build_color_role(draft: ColorRoleDraft) -> Optional[ColorRole]:
-    """Validated concrete tokens. The text color is corrected to black/white when the proposed one is below WCAG AA."""
-    background_hex = normalize_hex_color(draft.hex)
-    text_hex = normalize_hex_color(draft.contrast_text_hex)
-    if background_hex is None:
-        return None
-    was_adjusted = False
-    if text_hex is None or compute_contrast_ratio(background_hex, text_hex) < MIN_TEXT_CONTRAST_RATIO:
-        text_hex = max(("#FFFFFF", "#000000"), key=lambda candidate: compute_contrast_ratio(background_hex, candidate))
-        was_adjusted = True
-    return ColorRole(
-        role=sanitize_archetype_slug(draft.role), color_description_he=draft.color_description_he, hex=background_hex,
-        contrast_text_hex=text_hex, contrast_ratio=compute_contrast_ratio(background_hex, text_hex),
-        was_contrast_adjusted=was_adjusted, contrast_note=draft.contrast_note,
-    )
-
-
-def clamp_container_width(raw_width: object) -> int:
-    try:
-        return int(min(MAX_CONTAINER_WIDTH_PX, max(MIN_CONTAINER_WIDTH_PX, round(float(raw_width)))))
-    except (TypeError, ValueError):
-        return DEFAULT_CONTAINER_WIDTH_PX
-
-
-ContainerWidthPx = Annotated[int, BeforeValidator(clamp_container_width)]
-
-
-class SectionNote(BaseModel):
+class SectionFact(BaseModel):
     section_type: SectionType
-    purpose_he: str
-    required_elements: list[str] = Field(description="concrete UI elements the block must contain")
+    dominant_layout_pattern: LayoutPattern
+    frequency_ratio: float = Field(description="share of the cluster's sites that have this block")
+    mean_relative_position: float = Field(description="0 = top of the page, 1 = bottom")
 
 
-class ClusterSynthesis(BaseModel):
-    cluster_index: int
-    archetype_slug: ArchetypeSlug
-    archetype_title_he: str
-    color_roles: list[ColorRoleDraft]
-    max_container_width_px: ContainerWidthPx = Field(default=DEFAULT_CONTAINER_WIDTH_PX, description="page container max width, 960-1440")
-    layout_rules: list[str] = Field(description="modernized CSS / responsive directives: the cluster's winning structure, with its observed bugs fixed")
-    mobile_ux_guardrails: list[str] = Field(description="mobile rules that FIX the observed layout bugs (fluid scaling, >=16px body font, no floating-icon overlap)")
-    section_notes: list[SectionNote]
-    button_style_rules: list[str]
-    h1_formula_he: str = Field(description="structural H1 pattern in Hebrew with a placeholder per slot")
-    empirical_intersection_summary_he: str
-
-
-class VerticalSynthesisResponse(BaseModel):
-    clusters: list[ClusterSynthesis]
-
-
-# ---------------------------------------------------------------------------
-# The final, code-ready blueprint
-# ---------------------------------------------------------------------------
-
-
-MANDATORY_MOBILE_UX_GUARDRAILS = (
-    "Fluid responsive scaling: containers use max-width with %, rem and clamp(); no fixed-pixel page widths and no horizontal scroll at 320 px.",
-    f"Mobile body text is at least {MIN_MOBILE_BODY_FONT_PX}px with line-height >= 1.5; tap targets are at least 44x44 px.",
-    "Zero overlap between floating icons (accessibility, chat, WhatsApp) and the primary CTA: reserve safe-area offsets and keep floating widgets clear of CTA bars.",
-)
-
-
-class DesignTokensSpec(BaseModel):
-    """Modernized GENERATION rules: the cluster's winning conversion structure, minus its observed legacy problems."""
-
-    direction: Literal["rtl"] = "rtl"
-    theme_mode: ThemeMode
-    color_roles: list[ColorRole]
-    max_container_width_px: int = DEFAULT_CONTAINER_WIDTH_PX
-    min_mobile_body_font_px: int = MIN_MOBILE_BODY_FONT_PX
-    whitespace_density: BlueprintWhitespaceDensity
-    imagery_style: ImageryAuthenticity
-    layout_rules: list[str]
-    mobile_ux_guardrails: list[str]
+class TraitRatingDifference(BaseModel):
+    trait: str
+    sites_with_trait: int
+    mean_rating_with: Optional[float] = None
+    mean_rating_without: Optional[float] = None
+    mean_review_count_with: Optional[float] = None
+    mean_review_count_without: Optional[float] = None
 
 
 class ObservedClusterTraits(BaseModel):
-    """What the cluster's sites ACTUALLY do (exact counts). Legacy problems listed here must NOT be copied."""
+    """What the cluster's sites ACTUALLY do (exact counts), including legacy problems. Lives in facts.json only."""
 
     member_count: int
     responsive_site_count: int
@@ -262,29 +117,246 @@ class ObservedClusterTraits(BaseModel):
     observed_layout_bugs: list[str]
 
 
-class SectionBlueprintItem(BaseModel):
-    section_type: SectionType
-    layout_pattern: LayoutPattern
-    frequency_ratio: float
-    purpose_he: str
-    required_elements: list[str]
-
-
-class CtaSpecification(BaseModel):
-    primary_placement: CtaButtonPlacement
-    secondary_placements: list[CtaButtonPlacement]
+class ClusterFacts(BaseModel):
+    cluster_index: int
+    vertical_category: VerticalCategory
+    member_domains: list[str]
+    member_count: int
+    mean_google_rating: Optional[float] = None
+    mean_review_count: Optional[float] = None
+    theme_mode: ThemeMode
+    dark_mode_site_count: int
+    whitespace_density: BlueprintWhitespaceDensity
+    imagery_style: ImageryAuthenticity
+    mean_aesthetics_score: float
+    mean_mobile_readability_score: float
+    responsive_site_count: int
+    cluttered_site_count: int
+    accessibility_overlap_site_count: int
+    observed_traits: ObservedClusterTraits
+    section_facts: list[SectionFact]
+    primary_cta_placement: CtaButtonPlacement
+    primary_cta_placement_counts: dict[str, int]
+    secondary_cta_placements: list[CtaButtonPlacement]
     click_friction: ClickFriction
-    button_style_rules: list[str]
-    canonical_hebrew_cta_templates: list[str]
-
-
-class MessagingAndTrustSpec(BaseModel):
+    click_friction_counts: dict[str, int]
+    canonical_cta_copies: list[CountedText]
     value_proposition_framing: ValuePropositionFraming
+    framing_counts: dict[str, int]
     pricing_transparency: PricingTransparency
-    h1_formula_he: str
-    h1_examples_he: list[str]
-    shared_hebrew_terms: list[str]
-    required_trust_signals: list[str]
+    pricing_counts: dict[str, int]
+    widget_counts: dict[str, int]
+    required_widgets: list[InteractiveWidgetType]
+    h1_texts: list[str]
+    shared_hebrew_terms: list[CountedText]
+    trust_signals: list[CountedText]
+    color_palette_descriptions: list[str]
+    layout_bug_texts: list[CountedText]
+    rating_differences: list[TraitRatingDifference]
+
+
+# ---------------------------------------------------------------------------
+# LLM synthesis (language and color proposals only; no statistics)
+# ---------------------------------------------------------------------------
+
+
+def sanitize_archetype_slug(raw_slug: object) -> str:
+    """snake_case identifier a generator can use as a key: [a-z][a-z0-9_]*."""
+    slug = re.sub(r"[^a-z0-9]+", "_", str(raw_slug).strip().lower()).strip("_")
+    if not slug:
+        return "archetype"
+    return slug if slug[0].isalpha() else f"archetype_{slug}"
+
+
+ArchetypeSlug = Annotated[str, BeforeValidator(sanitize_archetype_slug)]
+
+
+class BlockType(str, Enum):
+    """The closed set of React block types of the generator."""
+
+    HERO = "hero"
+    PRICING = "pricing"
+    GALLERY = "gallery"
+    REVIEWS = "reviews"
+    STORY = "story"
+    CONTACT = "contact"
+    BEFORE_AFTER = "before_after"
+    DYNAMIC_FORM = "dynamic_form"
+
+
+BLOCK_VARIANTS: dict[BlockType, tuple[str, ...]] = {
+    BlockType.HERO: ("split_dark", "split_light", "centered"),
+    BlockType.PRICING: ("clean_list", "cards"),
+    BlockType.GALLERY: ("grid_3_cols", "masonry_full", "carousel"),
+    BlockType.REVIEWS: ("cards_slider", "grid"),
+    BlockType.STORY: ("image_right", "image_left"),
+    BlockType.CONTACT: ("map_and_hours", "service_areas_only"),
+    BlockType.BEFORE_AFTER: ("default",),
+    BlockType.DYNAMIC_FORM: ("default",),
+}
+
+
+class ThemeDraft(BaseModel):
+    """The model's color proposal; lenient strings, validated and corrected in Python."""
+
+    primary: str = Field(description="#RRGGBB brand/CTA color, derived from the cluster's palette descriptions")
+    primary_text: str = Field(description="#RRGGBB text color on the primary color (contrast >= 4.5:1)")
+    background: str = Field(description="#RRGGBB page background (dark for dark clusters, light for light clusters)")
+    surface: str = Field(description="#RRGGBB card/section surface")
+    text: str = Field(description="#RRGGBB body text on the background (contrast >= 4.5:1)")
+    muted_text: str = Field(description="#RRGGBB secondary text")
+    font_family: str = Field(description="exactly one of: heebo, assistant, rubik")
+    border_radius: str = Field(description="exactly one of: 4px, 8px, 12px")
+
+
+class BlockNote(BaseModel):
+    block_type: BlockType
+    default_heading_he: Optional[str] = Field(default=None, description="section heading in Hebrew, at most 60 characters; null for hero")
+    copy_angle_he: str = Field(description="one Hebrew sentence: what the copy of this block should emphasize")
+
+
+class ClusterSynthesis(BaseModel):
+    cluster_index: int
+    archetype_slug: ArchetypeSlug
+    archetype_title_he: str
+    theme: ThemeDraft
+    block_notes: list[BlockNote]
+    cta_label_templates_he: list[str] = Field(description="3-4 button labels, at most 25 characters each, no phone, e-mail, name or digits")
+    badge_templates_he: list[str] = Field(description="1-4 hero badges, at most 40 characters, placeholders only {rating} {years} {city}")
+    headline_templates_he: list[str] = Field(description="3-4 H1 templates, at most 80 characters, placeholders only {service} {city} {years}")
+    subheadline_templates_he: list[str] = Field(description="2-3 subheadlines, at most 180 characters, placeholders only {service} {city} {years}")
+    empirical_rationale_he: str = Field(description="2-3 Hebrew sentences: why this block order, theme and CTA action fit the cluster")
+
+
+class VerticalSynthesisResponse(BaseModel):
+    clusters: list[ClusterSynthesis]
+
+
+# ---------------------------------------------------------------------------
+# The SDUI archetype preset (blueprint.json). Field names of theme/features/CTA are the schema's own camelCase.
+# ---------------------------------------------------------------------------
+
+MAX_CTA_LABEL_CHARS = 25
+MAX_HEADING_CHARS = 60
+MAX_BADGE_CHARS = 40
+MAX_HEADLINE_CHARS = 80
+MAX_SUBHEADLINE_CHARS = 180
+BADGE_PLACEHOLDERS = frozenset({"rating", "years", "city"})
+HEADLINE_PLACEHOLDERS = frozenset({"service", "city", "years"})
+SUBHEADLINE_PLACEHOLDERS = frozenset({"service", "city", "years"})
+
+
+class ThemeColors(BaseModel):
+    primary: str
+    primaryText: str
+    background: str
+    surface: str
+    text: str
+    mutedText: str
+
+    @field_validator("*")
+    @classmethod
+    def must_be_a_hex_color(cls, raw_color: str) -> str:
+        normalized_color = normalize_hex_color(raw_color)
+        if normalized_color is None:
+            raise ValueError(f"'{raw_color}' is not a hex color")
+        return normalized_color
+
+
+class ThemePreset(BaseModel):
+    mode: Literal["light", "dark"]
+    colors: ThemeColors
+    fontFamily: Literal["heebo", "assistant", "rubik"]
+    borderRadius: Literal["4px", "8px", "12px"]
+
+    @model_validator(mode="after")
+    def text_colors_must_be_readable(self) -> "ThemePreset":
+        for background_name, text_name in (("primary", "primaryText"), ("background", "text")):
+            contrast_ratio = compute_contrast_ratio(getattr(self.colors, background_name), getattr(self.colors, text_name))
+            if contrast_ratio < MIN_TEXT_CONTRAST_RATIO:
+                raise ValueError(f"{text_name} on {background_name} has contrast {contrast_ratio}, below {MIN_TEXT_CONTRAST_RATIO}")
+        return self
+
+
+class FeaturesPreset(BaseModel):
+    enableBooking: bool
+    enableWhatsappLeadForm: bool
+    showExactAddress: bool
+    enableEmergencyBadge: bool
+    showBottomStickyBar: bool
+    enableAccessibilityWidget: bool
+
+
+class CtaPreset(BaseModel):
+    primaryAction: Literal["open_booking_modal", "open_lead_modal", "call_now"]
+    primaryLabelTemplates: list[str]
+
+    @field_validator("primaryLabelTemplates")
+    @classmethod
+    def labels_must_be_short_and_generic(cls, labels: list[str]) -> list[str]:
+        if not 3 <= len(labels) <= 4:
+            raise ValueError("3-4 label templates are required")
+        for label in labels:
+            if not label.strip() or len(label) > MAX_CTA_LABEL_CHARS:
+                raise ValueError(f"label '{label}' must be 1-{MAX_CTA_LABEL_CHARS} characters")
+            if re.search(r"[{}\d]", label) or has_unparameterized_pii(label):
+                raise ValueError(f"label '{label}' must not contain placeholders, digits or contact details")
+        return labels
+
+
+class BlockItem(BaseModel):
+    type: BlockType
+    variant: str
+    frequency_ratio: float
+    default_heading_he: Optional[str] = None
+    copy_angle_he: str = ""
+
+    @model_validator(mode="after")
+    def variant_and_heading_must_fit_the_closed_schema(self) -> "BlockItem":
+        if self.variant not in BLOCK_VARIANTS[self.type]:
+            raise ValueError(f"variant '{self.variant}' is not allowed for the block type '{self.type.value}'")
+        if self.type == BlockType.HERO and self.default_heading_he is not None:
+            raise ValueError("the hero block has no default heading")
+        if self.default_heading_he is not None and len(self.default_heading_he) > MAX_HEADING_CHARS:
+            raise ValueError(f"default_heading_he is longer than {MAX_HEADING_CHARS} characters")
+        return self
+
+
+def check_templates(templates: list[str], max_chars: int, allowed_placeholders: frozenset[str], minimum_count: int, maximum_count: int) -> list[str]:
+    if not minimum_count <= len(templates) <= maximum_count:
+        raise ValueError(f"{minimum_count}-{maximum_count} templates are required, got {len(templates)}")
+    for template in templates:
+        if not template.strip() or len(template) > max_chars:
+            raise ValueError(f"template '{template}' must be 1-{max_chars} characters")
+        if not find_placeholder_names(template) <= allowed_placeholders:
+            raise ValueError(f"template '{template}' uses a placeholder outside {sorted(allowed_placeholders)}")
+        if has_unparameterized_pii(template) or re.search(r"[{}]", PLACEHOLDER_PATTERN.sub("", template)):
+            raise ValueError(f"template '{template}' holds contact details or a malformed placeholder")
+    return templates
+
+
+class CopywritingTemplates(BaseModel):
+    value_proposition_framing: ValuePropositionFraming
+    badge_templates_he: list[str]
+    headline_templates_he: list[str]
+    subheadline_templates_he: list[str]
+    domain_keywords_he: list[str]
+    empirical_rationale_he: str
+
+    @field_validator("badge_templates_he")
+    @classmethod
+    def check_badges(cls, templates: list[str]) -> list[str]:
+        return check_templates(templates, MAX_BADGE_CHARS, BADGE_PLACEHOLDERS, 1, 4)
+
+    @field_validator("headline_templates_he")
+    @classmethod
+    def check_headlines(cls, templates: list[str]) -> list[str]:
+        return check_templates(templates, MAX_HEADLINE_CHARS, HEADLINE_PLACEHOLDERS, 3, 4)
+
+    @field_validator("subheadline_templates_he")
+    @classmethod
+    def check_subheadlines(cls, templates: list[str]) -> list[str]:
+        return check_templates(templates, MAX_SUBHEADLINE_CHARS, SUBHEADLINE_PLACEHOLDERS, 2, 3)
 
 
 class ClusterBlueprint(BaseModel):
@@ -292,120 +364,12 @@ class ClusterBlueprint(BaseModel):
     archetype_slug: str
     archetype_title_he: str
     member_domains: list[str]
-    observed_traits: ObservedClusterTraits
-    design_tokens_spec: DesignTokensSpec
-    canonical_section_blueprint: list[SectionBlueprintItem]
-    cta_specification: CtaSpecification
-    messaging_and_trust_spec: MessagingAndTrustSpec
-    required_widgets: list[InteractiveWidgetType]
-    empirical_intersection_summary_he: str
-
-
-MAX_H1_EXAMPLES = 4
-MAX_CTA_TEMPLATES = 5
-MAX_SHARED_TERMS = 10
-MAX_TRUST_SIGNALS = 8
-
-
-def clean_text(raw_text: str, known_names: Collection[str]) -> Optional[str]:
-    """Free text written by the model, made code-safe: specifics become placeholders; text that still holds PII is dropped."""
-    parameterized_text = parameterize_text(raw_text, known_names)
-    if not parameterized_text or has_unparameterized_pii(parameterized_text, known_names):
-        return None
-    return parameterized_text
-
-
-def clean_text_list(raw_texts: list[str], known_names: Collection[str], mandatory_texts: tuple[str, ...] = ()) -> list[str]:
-    cleaned_texts = list(mandatory_texts)
-    for raw_text in raw_texts:
-        cleaned_text = clean_text(raw_text, known_names)
-        if cleaned_text and cleaned_text not in cleaned_texts:
-            cleaned_texts.append(cleaned_text)
-    return cleaned_texts
-
-
-def build_observed_traits(facts: ClusterFacts) -> ObservedClusterTraits:
-    return ObservedClusterTraits(
-        member_count=facts.member_count,
-        responsive_site_count=facts.responsive_site_count,
-        non_responsive_site_count=facts.member_count - facts.responsive_site_count,
-        cluttered_site_count=facts.cluttered_site_count,
-        accessibility_overlap_site_count=facts.accessibility_overlap_site_count,
-        mean_mobile_readability_score=facts.mean_mobile_readability_score,
-        observed_layout_bugs=[entry.text for entry in facts.layout_bug_texts],
-    )
-
-
-def build_cluster_blueprints(
-    cluster_facts_list: list[ClusterFacts], synthesis: VerticalSynthesisResponse, known_names: Collection[str] = ()
-) -> list[ClusterBlueprint]:
-    """Facts (verified) + synthesis (language), made code-safe: every template is parameterized, hex tokens are validated
-    (text contrast corrected to WCAG AA), the mandatory mobile guardrails are always present. A cluster the model skipped
-    gets no blueprint (partial result); duplicated slugs are made unique so that a generator can use them as keys."""
-    synthesis_by_cluster_index = {item.cluster_index: item for item in synthesis.clusters}
-    blueprints: list[ClusterBlueprint] = []
-    used_slugs: set[str] = set()
-    for facts in cluster_facts_list:
-        cluster_synthesis = synthesis_by_cluster_index.get(facts.cluster_index)
-        if cluster_synthesis is None:
-            continue
-        slug = cluster_synthesis.archetype_slug
-        unique_slug, suffix_number = slug, 2
-        while unique_slug in used_slugs:
-            unique_slug, suffix_number = f"{slug}_{suffix_number}", suffix_number + 1
-        used_slugs.add(unique_slug)
-        notes_by_section = {note.section_type: note for note in cluster_synthesis.section_notes}
-        color_roles = [role for role in (build_color_role(draft) for draft in cluster_synthesis.color_roles) if role is not None]
-        h1_formula = sanitize_template(cluster_synthesis.h1_formula_he, known_names) or FALLBACK_H1_FORMULA_HE
-        section_items = []
-        for section_fact in facts.section_facts:
-            note = notes_by_section.get(section_fact.section_type)
-            section_items.append(
-                SectionBlueprintItem(
-                    section_type=section_fact.section_type,
-                    layout_pattern=section_fact.dominant_layout_pattern,
-                    frequency_ratio=section_fact.frequency_ratio,
-                    purpose_he=(clean_text(note.purpose_he, known_names) or "") if note else "",
-                    required_elements=clean_text_list(note.required_elements, known_names) if note else [],
-                )
-            )
-        blueprints.append(
-            ClusterBlueprint(
-                cluster_index=facts.cluster_index,
-                archetype_slug=unique_slug,
-                archetype_title_he=clean_text(cluster_synthesis.archetype_title_he, known_names) or unique_slug,
-                member_domains=facts.member_domains,
-                observed_traits=build_observed_traits(facts),
-                design_tokens_spec=DesignTokensSpec(
-                    theme_mode=facts.theme_mode,
-                    color_roles=color_roles,
-                    max_container_width_px=cluster_synthesis.max_container_width_px,
-                    whitespace_density=facts.whitespace_density,
-                    imagery_style=facts.imagery_style,
-                    layout_rules=clean_text_list(cluster_synthesis.layout_rules, known_names),
-                    mobile_ux_guardrails=clean_text_list(cluster_synthesis.mobile_ux_guardrails, known_names, MANDATORY_MOBILE_UX_GUARDRAILS),
-                ),
-                canonical_section_blueprint=section_items,
-                cta_specification=CtaSpecification(
-                    primary_placement=facts.primary_cta_placement,
-                    secondary_placements=facts.secondary_cta_placements,
-                    click_friction=facts.click_friction,
-                    button_style_rules=clean_text_list(cluster_synthesis.button_style_rules, known_names),
-                    canonical_hebrew_cta_templates=[entry.text for entry in facts.canonical_cta_copies[:MAX_CTA_TEMPLATES]],
-                ),
-                messaging_and_trust_spec=MessagingAndTrustSpec(
-                    value_proposition_framing=facts.value_proposition_framing,
-                    pricing_transparency=facts.pricing_transparency,
-                    h1_formula_he=h1_formula,
-                    h1_examples_he=facts.h1_texts[:MAX_H1_EXAMPLES],
-                    shared_hebrew_terms=[entry.text for entry in facts.shared_hebrew_terms[:MAX_SHARED_TERMS]],
-                    required_trust_signals=[entry.text for entry in facts.trust_signals[:MAX_TRUST_SIGNALS]],
-                ),
-                required_widgets=facts.required_widgets,
-                empirical_intersection_summary_he=clean_text(cluster_synthesis.empirical_intersection_summary_he, known_names) or "",
-            )
-        )
-    return blueprints
+    theme_preset: ThemePreset
+    features_preset: FeaturesPreset
+    cta_preset: CtaPreset
+    block_sequence: list[BlockItem]
+    copywriting_templates: CopywritingTemplates
+    synthesis_warnings: list[str] = Field(default_factory=list, description="corrections Python applied to the model's proposal")
 
 
 @dataclass

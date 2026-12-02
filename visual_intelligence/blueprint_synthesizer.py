@@ -1,5 +1,5 @@
-"""One structured LLM call per vertical (all clusters together) that turns the pre-aggregated Python facts into code-ready
-blueprints, with a deterministic cache so that an unchanged clustering costs 0 API calls.
+"""One structured LLM call per vertical (all clusters together) that turns the pre-aggregated Python facts into SDUI archetype
+presets, with a deterministic cache so that an unchanged clustering costs 0 API calls.
 
 Graceful degradation: nothing here raises. When the free-tier quota is used up, the models are overloaded or the answer is
 invalid, the outcome is UNAVAILABLE/PARTIAL; clustering and the deterministic facts stay intact and the next run retries."""
@@ -13,13 +13,13 @@ from typing import Any, Mapping, Optional, Sequence
 from pydantic import ValidationError
 
 from visual_intelligence.blueprint_aggregator import compute_rating_differences
+from visual_intelligence.blueprint_builder import build_cluster_blueprints, derive_block_candidates, derive_primary_action
 from visual_intelligence.blueprint_models import (
     BlueprintOutcome,
     BlueprintStatus,
     ClusterBlueprint,
     ClusterFacts,
     VerticalSynthesisResponse,
-    build_cluster_blueprints,
 )
 from visual_intelligence.blueprint_sanitizer import collect_known_names
 from visual_intelligence.config import BLUEPRINT_HTTP_TIMEOUT_SECONDS, BLUEPRINT_PROMPT_VERSION
@@ -33,34 +33,31 @@ RUN_LEVEL_ERROR_CODES = frozenset(
     {PipelineErrorCode.VLM_RATE_LIMIT_ERROR, PipelineErrorCode.VLM_MODEL_UNAVAILABLE_ERROR, PipelineErrorCode.VLM_AUTHENTICATION_ERROR}
 )
 
-SYNTHESIS_INSTRUCTIONS = """You are a senior product designer writing a machine-consumable design spec for a website generator.
-Below are the clusters (archetypes) of ONE vertical of Israeli local-service websites. Every number, count, enum value and
-list was computed in Python and is exact: never contradict it and never output statistics yourself.
+SYNTHESIS_INSTRUCTIONS = """You write archetype presets for a Next.js website generator that renders Israeli local-service sites
+from a closed set of React blocks. Below are the clusters (archetypes) of ONE vertical. Every number, count and enum was computed
+in Python and is exact: never contradict it, never output statistics. The block order/variants ("blocks"), the CTA action
+("cta_primary_action") and the theme mode are already decided; you write only the language and the colors.
 
-CODE-SAFETY RULES (a generator will paste your text into real sites; Python validates them and drops violations):
-- NEVER write a phone number, e-mail, URL, street address, or the name of a specific business or owner. Use placeholders:
-  {phone} {email} {website} {address} {owner_name} {business_name} {years} {rating} {review_count} {customer_count} {city} {service}.
-  Examples: "חייגו עכשיו {phone}", "לקביעת ייעוץ עם {owner_name}", "מעל {years} שנות ניסיון", "דירוג {rating} בגוגל ({review_count} ביקורות)".
-- The cluster facts show OBSERVED traits, including legacy problems (non-responsive pages, cluttered layouts, layout_bug_texts,
-  accessibility-button overlap). Do NOT copy those problems. Adopt the cluster's WINNING CONVERSION STRUCTURE (its dominant
-  sections and their order, imagery style, value-proposition framing, CTA placement and friction) and FIX the observed bugs.
+HARD RULES (Python validates them and drops or replaces violations):
+- Texts are GENERAL templates. NEVER write a phone number, e-mail, URL, street address, digits, or the name of a business or
+  owner: the owner supplies those during onboarding. Do not copy scraped H1s or CTA texts; abstract them.
+- Placeholders: badges may use only {rating} {years} {city}; headlines and subheadlines only {service} {city} {years}.
+- Do NOT describe CSS, HTML, responsive behavior or accessibility: React components already handle them.
 
-For EVERY cluster (same cluster_index values) return:
-- archetype_slug: unique snake_case English identifier; archetype_title_he: a short Hebrew name.
-- color_roles: 4-6 roles (background, surface, text, primary, accent, cta ...). Each has color_description_he (Hebrew), a concrete
-  CSS `hex` (#RRGGBB) chosen to match the cluster's color_palette_descriptions and `contrast_text_hex` (#RRGGBB) for text on it,
-  reaching contrast >= 4.5:1; contrast_note says how readability is kept.
-- max_container_width_px: an integer 960-1440 that fits the cluster's section layouts and whitespace density.
-- layout_rules: 4-8 concrete, MODERNIZED CSS / responsive directives (grid columns, spacing scale, sticky bars, breakpoints).
-- mobile_ux_guardrails: 3-6 concrete rules that fix this cluster's observed bugs (always include: fluid responsive scaling,
-  body font >= 16px on mobile, zero overlap between floating icons and the primary CTA).
-- section_notes: for each listed section a Hebrew purpose_he and the concrete required_elements (UI parts).
-- button_style_rules: concrete styling and prominence rules for the CTAs (size, color roles, icon, label length, position).
-- h1_formula_he: the structural H1 pattern in Hebrew built from placeholders ({service}, {city}, {years}, {value_proposition}),
-  abstracted from h1_texts and shared terms; no specific business or owner name.
-- empirical_intersection_summary_he: 3-5 Hebrew sentences: what unites the cluster, how it differs from its sibling clusters,
-  and which traits go with higher Google ratings or review counts (use rating_differences; they describe this sample and are
-  not proof of causation, so word them carefully).
+For EVERY cluster (same cluster_index) return:
+- archetype_slug (unique snake_case English) and archetype_title_he (short Hebrew name).
+- theme: #RRGGBB values for primary, primary_text (text on primary, contrast >= 4.5:1), background (dark for theme_mode DARK, light
+  for LIGHT), surface, text (on background, contrast >= 4.5:1), muted_text; derive them from palette_descriptions. font_family is
+  exactly one of heebo | assistant | rubik; border_radius exactly one of 4px | 8px | 12px.
+- block_notes: one entry for each block listed in "blocks": default_heading_he (Hebrew section heading, at most 60 characters;
+  null for hero) and copy_angle_he (one Hebrew sentence on what that block's copy should emphasize).
+- cta_label_templates_he: 3-4 Hebrew button labels, at most 25 characters each, fitting cta_primary_action (booking / lead form /
+  call), e.g. "קביעת תור אונליין", "לקבלת הצעת מחיר", "חייגו לייעוץ חינם".
+- badge_templates_he: 1-4 hero badges, at most 40 characters, e.g. "דירוג {rating} ★ בגוגל", "מעל {years} שנות ניסיון".
+- headline_templates_he: 3-4 high-converting H1 templates, at most 80 characters, e.g. "{service} ב{city} - הגעה תוך שעה".
+- subheadline_templates_he: 2-3 subheadlines, at most 180 characters.
+- empirical_rationale_he: 2-3 Hebrew sentences: why this block order, theme and CTA action fit the cluster, and how it differs
+  from sibling clusters (use rating_differences carefully: they describe this sample, not causation).
 Answer only as JSON matching the response schema."""
 
 
@@ -83,20 +80,36 @@ def build_blueprint_cache_key(vertical_category: VerticalCategory, cluster_facts
 
 
 # ---------------------------------------------------------------------------
-# Prompt (compact: only what the model needs to word the blueprint)
+# Prompt (compact: only what the model needs to word the preset)
 # ---------------------------------------------------------------------------
-
-PROMPT_FACT_FIELDS = (
-    "cluster_index", "member_count", "responsive_site_count", "cluttered_site_count", "accessibility_overlap_site_count", "mean_google_rating", "mean_review_count", "theme_mode", "whitespace_density", "imagery_style",
-    "mean_aesthetics_score", "mean_mobile_readability_score", "section_facts", "primary_cta_placement", "secondary_cta_placements",
-    "click_friction", "canonical_cta_copies", "value_proposition_framing", "pricing_transparency", "required_widgets", "h1_texts",
-    "shared_hebrew_terms", "trust_signals", "color_palette_descriptions", "layout_bug_texts", "rating_differences",
-)
 
 
 def build_prompt_fact_payload(facts: ClusterFacts) -> dict[str, Any]:
-    dumped_facts = facts.model_dump(mode="json")
-    return {field_name: dumped_facts[field_name] for field_name in PROMPT_FACT_FIELDS}
+    return {
+        "cluster_index": facts.cluster_index,
+        "vertical_category": facts.vertical_category.value,
+        "member_count": facts.member_count,
+        "mean_google_rating": facts.mean_google_rating,
+        "mean_review_count": facts.mean_review_count,
+        "theme_mode": facts.theme_mode.value,
+        "whitespace_density": facts.whitespace_density.value,
+        "imagery_style": facts.imagery_style.value,
+        "primary_cta_placement": facts.primary_cta_placement.value,
+        "click_friction": facts.click_friction.value,
+        "cta_primary_action": derive_primary_action(facts),
+        "value_proposition_framing": facts.value_proposition_framing.value,
+        "pricing_transparency": facts.pricing_transparency.value,
+        "blocks": [
+            {"type": candidate.block_type.value, "variant": candidate.variant, "frequency_ratio": candidate.frequency_ratio}
+            for candidate in derive_block_candidates(facts)
+        ],
+        "observed_cta_copies": [entry.text for entry in facts.canonical_cta_copies],
+        "observed_h1_patterns": facts.h1_texts,
+        "domain_keywords": [entry.text for entry in facts.shared_hebrew_terms],
+        "trust_signals": [entry.text for entry in facts.trust_signals],
+        "palette_descriptions": facts.color_palette_descriptions,
+        "rating_differences": [difference.model_dump(mode="json") for difference in facts.rating_differences],
+    }
 
 
 def build_synthesis_prompt(vertical_category: VerticalCategory, cluster_facts_list: Sequence[ClusterFacts], category_members: Sequence[ClusterMember]) -> str:
@@ -192,7 +205,14 @@ def synthesize_vertical_blueprints(
     known_names: set[str] = set()
     for member in category_members:
         known_names |= collect_known_names(member.business_target.business_name, member.business_target.normalized_domain)
-    blueprints = build_cluster_blueprints(list(cluster_facts_list), synthesis, known_names)
+    try:
+        blueprints = build_cluster_blueprints(list(cluster_facts_list), synthesis, known_names)
+    except ValueError as build_error:  # pydantic's ValidationError is a ValueError: a preset the schema rejects never crashes the run
+        logger.warning("%s: the blueprints could not be built (%s); clusters and facts are kept", vertical_category.value, build_error)
+        return BlueprintOutcome(
+            status=BlueprintStatus.UNAVAILABLE, cache_key=cache_key, api_call_count=1,
+            error_code=PipelineErrorCode.SCHEMA_VALIDATION_ERROR, error_message=f"the blueprints could not be built: {str(build_error)[:300]}",
+        )
     status = BlueprintStatus.COMPLETE if len(blueprints) == len(cluster_facts_list) else BlueprintStatus.PARTIAL
     outcome = BlueprintOutcome(
         status=status, blueprints=blueprints, cache_key=cache_key, api_call_count=1,

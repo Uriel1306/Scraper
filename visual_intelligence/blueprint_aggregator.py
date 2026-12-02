@@ -10,11 +10,19 @@ from visual_intelligence.blueprint_models import (
     BlueprintWhitespaceDensity,
     ClusterFacts,
     CountedText,
+    ObservedClusterTraits,
     SectionFact,
     ThemeMode,
     TraitRatingDifference,
 )
-from visual_intelligence.blueprint_sanitizer import PLACEHOLDER_PATTERN, collect_known_names, is_generic_h1, parameterize_text, sanitize_template
+from visual_intelligence.blueprint_sanitizer import (
+    PLACEHOLDER_PATTERN,
+    UI_STOP_WORDS,
+    collect_known_names,
+    is_generic_h1,
+    parameterize_text,
+    sanitize_template,
+)
 from visual_intelligence.domain_models import (
     ClickFriction,
     CtaButtonPlacement,
@@ -43,8 +51,7 @@ HEBREW_AND_LATIN_TOKEN_PATTERN = re.compile(r"[֐-׿A-Za-z0-9]+")
 HEBREW_STOP_WORDS = frozenset(
     "של את עם על או גם כל לא הוא היא זה זו אנו אנחנו אתה את שלך שלנו שלכם בכל מכל כדי אל אם הם הן כאן שם לכם לנו לך שלי ללא עד בין לפי מן מי מה איך".split()
     # UI words that appear on every service site and say nothing about the domain:
-    + "שלח שלחו קשר עכשיו מעל שנה שנים שנות צרו צור התקשרו חייגו לחצו לחץ כאן פרטים השאירו טלפון וואטסאפ whatsapp".split()
-)
+) | UI_STOP_WORDS  # the UI vocabulary (buttons, forms, widgets) lives in blueprint_sanitizer
 FRICTION_ORDER = (ClickFriction.LOW, ClickFriction.MEDIUM, ClickFriction.HIGH)  # on a tie the lower friction wins
 WHITESPACE_MAPPING = {
     WhitespaceDensity.CLUTTERED: BlueprintWhitespaceDensity.COMPACT,
@@ -71,7 +78,8 @@ def count_texts_by_site(texts_per_site: Sequence[Sequence[str]], known_names: Co
     '052-7654321' become the same recurring '{phone}' template; texts that keep PII or have nothing left are dropped."""
     site_count_by_text: Counter = Counter()
     for site_texts in texts_per_site:
-        templates = {sanitize_template(normalize_hebrew_copy(text), known_names) for text in site_texts}
+        # parameterize FIRST, normalize punctuation afterwards: otherwise '4.9' loses its dot before it is recognized as a rating
+        templates = {sanitize_template(text, known_names, normalize_hebrew_copy) for text in site_texts}
         site_count_by_text.update(template for template in templates if template)
     ordered_items = sorted(site_count_by_text.items(), key=lambda pair: (-pair[1], pair[0]))
     return [CountedText(text=shorten_text(text), site_count=site_count) for text, site_count in ordered_items]
@@ -233,8 +241,23 @@ def compute_cluster_facts(cluster_index: int, members: Sequence[ClusterMember]) 
             palettes.append(palette_text)
 
     rated_targets = [member.business_target for member in members if member.business_target.has_known_google_rating]
+    layout_bug_texts = count_texts_by_site([analysis.user_experience.layout_bugs for analysis in analyses], known_names)[:MAX_BUG_COUNT]
+    responsive_site_count = sum(1 for analysis in analyses if analysis.user_experience.is_truly_responsive)
+    cluttered_site_count = sum(1 for analysis in analyses if analysis.visual_design.whitespace_density == WhitespaceDensity.CLUTTERED)
+    accessibility_overlap_site_count = sum(1 for analysis in analyses if analysis.has_accessibility_cta_overlap)
+    mean_mobile_readability_score = round(fmean(analysis.user_experience.mobile_readability_score_1_to_10 for analysis in analyses), 2)
     return ClusterFacts(
         cluster_index=cluster_index,
+        vertical_category=members[0].business_target.vertical_category,
+        observed_traits=ObservedClusterTraits(
+            member_count=member_count,
+            responsive_site_count=responsive_site_count,
+            non_responsive_site_count=member_count - responsive_site_count,
+            cluttered_site_count=cluttered_site_count,
+            accessibility_overlap_site_count=accessibility_overlap_site_count,
+            mean_mobile_readability_score=mean_mobile_readability_score,
+            observed_layout_bugs=[entry.text for entry in layout_bug_texts],
+        ),
         member_domains=[member.business_target.normalized_domain for member in members],
         member_count=member_count,
         mean_google_rating=_mean_or_none([target.rating for target in rated_targets]),
@@ -244,10 +267,10 @@ def compute_cluster_facts(cluster_index: int, members: Sequence[ClusterMember]) 
         whitespace_density=most_common_key(whitespace_counter, BlueprintWhitespaceDensity.BALANCED),
         imagery_style=most_common_key(imagery_counter, next(iter(imagery_counter), None)),
         mean_aesthetics_score=round(fmean(analysis.visual_design.aesthetics_score_1_to_10 for analysis in analyses), 2),
-        mean_mobile_readability_score=round(fmean(analysis.user_experience.mobile_readability_score_1_to_10 for analysis in analyses), 2),
-        responsive_site_count=sum(1 for analysis in analyses if analysis.user_experience.is_truly_responsive),
-        cluttered_site_count=sum(1 for analysis in analyses if analysis.visual_design.whitespace_density == WhitespaceDensity.CLUTTERED),
-        accessibility_overlap_site_count=sum(1 for analysis in analyses if analysis.has_accessibility_cta_overlap),
+        mean_mobile_readability_score=mean_mobile_readability_score,
+        responsive_site_count=responsive_site_count,
+        cluttered_site_count=cluttered_site_count,
+        accessibility_overlap_site_count=accessibility_overlap_site_count,
         section_facts=compute_section_facts(members),
         primary_cta_placement=primary_cta_placement,
         primary_cta_placement_counts={placement.value: count for placement, count in sorted(primary_placement_counter.items(), key=lambda pair: -pair[1])},
@@ -265,7 +288,7 @@ def compute_cluster_facts(cluster_index: int, members: Sequence[ClusterMember]) 
         shared_hebrew_terms=shared_terms,
         trust_signals=trust_signals,
         color_palette_descriptions=palettes[:MAX_PALETTE_COUNT],
-        layout_bug_texts=count_texts_by_site([analysis.user_experience.layout_bugs for analysis in analyses], known_names)[:MAX_BUG_COUNT],
+        layout_bug_texts=layout_bug_texts,
         rating_differences=compute_rating_differences(members),
     )
 

@@ -219,52 +219,43 @@ def render_blueprint_markdown_lines(category_result: CategoryAnalysisResult, sec
 
 
 def _render_single_blueprint(blueprint: ClusterBlueprint) -> list[str]:
-    tokens = blueprint.design_tokens_spec
-    cta = blueprint.cta_specification
-    messaging = blueprint.messaging_and_trust_spec
+    theme = blueprint.theme_preset
+    features = blueprint.features_preset
+    cta = blueprint.cta_preset
+    copy = blueprint.copywriting_templates
+    colors = theme.colors
     lines = [
         f"### {blueprint.archetype_title_he} (`{blueprint.archetype_slug}`, קבוצה {blueprint.cluster_index})",
         "",
-        blueprint.empirical_intersection_summary_he,
+        copy.empirical_rationale_he,
         "",
         f"- **אתרים בקבוצה:** {', '.join(f'`{domain}`' for domain in blueprint.member_domains)}",
-        f"- **נצפה בקבוצה (אין להעתיק ליקויים):** {blueprint.observed_traits.responsive_site_count}/{blueprint.observed_traits.member_count} רספונסיביים באמת, {blueprint.observed_traits.cluttered_site_count} עמוסים, {blueprint.observed_traits.accessibility_overlap_site_count} עם התנגשות כפתור נגישות; באגים: {'; '.join(blueprint.observed_traits.observed_layout_bugs) or 'אין'}",
-        f"- **ערכת נושא:** `{tokens.theme_mode.value}` · `dir={tokens.direction}` · רוחב מכל `{tokens.max_container_width_px}px` · גופן מובייל מינימלי `{tokens.min_mobile_body_font_px}px` · **ריווח:** `{tokens.whitespace_density.value}` · **תמונות:** {IMAGERY_HEBREW.get(tokens.imagery_style, tokens.imagery_style.value)}",
-        "- **תפקידי צבע:**",
+        f"- **ערכת נושא:** `{theme.mode}` · גופן `{theme.fontFamily}` · פינות `{theme.borderRadius}`",
+        f"- **צבעים:** primary `{colors.primary}` (טקסט `{colors.primaryText}`) · background `{colors.background}` · surface `{colors.surface}` · text `{colors.text}` · mutedText `{colors.mutedText}`",
+        "- **פיצ'רים:** " + ", ".join(f"`{name}`={'כן' if value else 'לא'}" for name, value in features.model_dump().items()),
+        f"- **פעולה ראשית:** `{cta.primaryAction}` · **תוויות כפתור:** {' | '.join(cta.primaryLabelTemplates)}",
+        f"- **מסגור הצעת הערך:** {FRAMING_HEBREW.get(copy.value_proposition_framing, copy.value_proposition_framing.value)}",
+        "",
+        "| # | בלוק | וריאנט | שכיחות | כותרת ברירת מחדל | זווית קופי |",
+        "|---|---|---|---|---|---|",
     ]
-    lines.extend(
-        f"  - `{role.role}` `{role.hex}` / טקסט `{role.contrast_text_hex}` (יחס {role.contrast_ratio}): {role.color_description_he} ({role.contrast_note})"
-        for role in tokens.color_roles
-    )
-    lines.append("- **כללי פריסה (מודרניים):**")
-    lines.extend(f"  - {rule}" for rule in tokens.layout_rules)
-    lines.append("- **מעקות UX למובייל:**")
-    lines.extend(f"  - {rule}" for rule in tokens.mobile_ux_guardrails)
-    lines.extend(["", "| # | בלוק | תבנית | שכיחות | תפקיד | רכיבים נדרשים |", "|---|---|---|---|---|---|"])
-    for position, section in enumerate(blueprint.canonical_section_blueprint, start=1):
+    for position, block in enumerate(blueprint.block_sequence, start=1):
         lines.append(
-            f"| {position} | {SECTION_HEBREW.get(section.section_type, section.section_type.value)} (`{section.section_type.value}`) | "
-            f"`{section.layout_pattern.value}` | {format_percent(section.frequency_ratio)} | {section.purpose_he} | {', '.join(section.required_elements)} |"
+            f"| {position} | `{block.type.value}` | `{block.variant}` | {format_percent(block.frequency_ratio)} | {block.default_heading_he or '-'} | {block.copy_angle_he or '-'} |"
         )
     lines.extend(
         [
             "",
-            f"- **CTA ראשי:** `{cta.primary_placement.value}` · **משני:** {', '.join(f'`{placement.value}`' for placement in cta.secondary_placements) or 'אין'} · **חיכוך:** `{cta.click_friction.value}`",
-            f"- **תבניות טקסט לכפתורים:** {' | '.join(cta.canonical_hebrew_cta_templates) or 'אין חזרתיות'}",
+            f"- **תגיות (badges):** {' | '.join(copy.badge_templates_he)}",
+            f"- **כותרות H1:** {' | '.join(copy.headline_templates_he)}",
+            f"- **תתי-כותרות:** {' | '.join(copy.subheadline_templates_he)}",
+            f"- **מילות מפתח:** {', '.join(copy.domain_keywords_he) or 'אין'}",
         ]
     )
-    lines.extend(f"  - {rule}" for rule in cta.button_style_rules)
-    lines.extend(
-        [
-            f"- **מסגור הצעת הערך:** {FRAMING_HEBREW.get(messaging.value_proposition_framing, messaging.value_proposition_framing.value)} · **מחירים:** {PRICING_HEBREW.get(messaging.pricing_transparency, messaging.pricing_transparency.value)}",
-            f"- **נוסחת H1:** {messaging.h1_formula_he}",
-            f"- **דוגמאות H1:** {' | '.join(f'«{example}»' for example in messaging.h1_examples_he)}",
-            f"- **מונחים משותפים:** {', '.join(messaging.shared_hebrew_terms) or 'אין'}",
-            f"- **אותות אמון נדרשים:** {', '.join(messaging.required_trust_signals) or 'אין'}",
-            f"- **רכיבים אינטראקטיביים נדרשים:** {', '.join(WIDGET_HEBREW.get(widget, widget.value) for widget in blueprint.required_widgets) or 'אין'}",
-            "",
-        ]
-    )
+    if blueprint.synthesis_warnings:
+        lines.append("- **תיקונים שבוצעו בקוד על הצעת המודל:**")
+        lines.extend(f"  - {warning}" for warning in blueprint.synthesis_warnings)
+    lines.append("")
     return lines
 
 
@@ -341,16 +332,18 @@ function listItems(parent, items) { const list = el('ul'); items.forEach(item =>
 function renderBlueprint(blueprint) {
   const details = el('details', 'blueprint');
   details.appendChild(el('summary', '', 'בלופרינט: ' + blueprint.archetype_title_he + ' (' + blueprint.archetype_slug + ')'));
-  const tokens = blueprint.design_tokens_spec, cta = blueprint.cta_specification, messaging = blueprint.messaging_and_trust_spec;
-  details.appendChild(el('p', '', blueprint.empirical_intersection_summary_he));
-  details.appendChild(el('h4', '', 'עיצוב: ' + tokens.theme_mode + ' · ' + tokens.whitespace_density + ' · ' + tokens.imagery_style));
-  listItems(details, tokens.color_roles.map(r => r.role + ' ' + r.hex + ' / ' + r.contrast_text_hex + ': ' + r.color_description_he).concat(tokens.layout_rules, tokens.mobile_ux_guardrails));
+  const theme = blueprint.theme_preset, features = blueprint.features_preset, cta = blueprint.cta_preset, copy = blueprint.copywriting_templates;
+  details.appendChild(el('p', '', copy.empirical_rationale_he));
+  details.appendChild(el('h4', '', 'ערכת נושא: ' + theme.mode + ' · ' + theme.fontFamily + ' · ' + theme.borderRadius));
+  listItems(details, Object.entries(theme.colors).map(([name, value]) => name + ': ' + value));
+  details.appendChild(el('h4', '', 'פיצ׳רים'));
+  listItems(details, Object.entries(features).map(([name, value]) => name + ': ' + (value ? 'כן' : 'לא')));
   details.appendChild(el('h4', '', 'רצף בלוקים'));
-  listItems(details, blueprint.canonical_section_blueprint.map(s => s.section_type + ' [' + s.layout_pattern + '] ' + Math.round(s.frequency_ratio * 100) + '% · ' + s.purpose_he + ' · ' + s.required_elements.join(', ')));
-  details.appendChild(el('h4', '', 'CTA: ' + cta.primary_placement + ' · ' + cta.click_friction));
-  listItems(details, cta.canonical_hebrew_cta_templates.concat(cta.button_style_rules));
-  details.appendChild(el('h4', '', 'מסרים ואמון'));
-  listItems(details, [messaging.h1_formula_he].concat(messaging.h1_examples_he, messaging.shared_hebrew_terms, messaging.required_trust_signals));
+  listItems(details, blueprint.block_sequence.map(b => b.type + ' [' + b.variant + '] ' + Math.round(b.frequency_ratio * 100) + '% · ' + (b.default_heading_he || '-') + ' · ' + (b.copy_angle_he || '')));
+  details.appendChild(el('h4', '', 'CTA: ' + cta.primaryAction));
+  listItems(details, cta.primaryLabelTemplates);
+  details.appendChild(el('h4', '', 'קופי'));
+  listItems(details, copy.badge_templates_he.concat(copy.headline_templates_he, copy.subheadline_templates_he, copy.domain_keywords_he));
   return details;
 }
 function render() {

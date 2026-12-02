@@ -3,11 +3,19 @@ site may reach a blueprint. Recurring specifics become placeholders a generator 
 {address}, {owner_name}, {business_name}, {years}, {rating}, {review_count}, {customer_count}."""
 
 import re
-from typing import Collection, Optional
+from typing import Callable, Collection, Optional
 
 PLACEHOLDER_PATTERN = re.compile(r"\{[a-z_]+\}")
 MIN_NAME_LENGTH_CHARS = 4
 MIN_TEXT_LETTER_COUNT = 2
+
+# Words that appear on every service site (buttons, forms, widgets) and say nothing about the domain.
+UI_STOP_WORDS = frozenset(
+    (
+        "שלח שלחו שליחה קשר עכשיו מעל שנה שנים שנות צרו צור התקשרו חייגו לחצו לחץ כאן פרטים השאירו טלפון "
+        "וואטסאפ בוואטסאפ whatsapp קרא עוד אחד"
+    ).split()
+)
 
 # Israeli phone numbers (mobile, landline, +972), star numbers (*1234) and 1-700 / 1-800 / 1-599 lines.
 PHONE_PATTERN = re.compile(
@@ -21,8 +29,12 @@ ADDRESS_PATTERN = re.compile(
     r"(?:רחוב|רח['׳]|שד['׳]|שדרות|דרך|כיכר)\s+[֐-׿\"'׳\-]+(?:\s+[֐-׿\"'׳\-]+){0,2}\s+\d{1,3}[א-ת]?"
 )
 OWNER_TITLE_PATTERN = re.compile(r"(?:ד\"ר|ד״ר|דר['׳]|עו\"ד|עו״ד|פרופ['׳]|מר|גב['׳])\s+[֐-׿]{2,}(?:\s+[֐-׿]{2,})?")
-YEARS_PATTERN = re.compile(r"\d{1,2}\+?(?=\s*(?:שנות|שנים|שנה)\b)")
-RATING_PATTERN = re.compile(r"(?<=דירוג\s)\d(?:[.,]\d)?|\b[45][.,]\d\b(?=\s*(?:ב?גוגל|כוכבים|★))")
+# A full integer in front of "years" ('20', '120', '20+'); not capped at two digits.
+YEARS_PATTERN = re.compile(r"\d+\+?(?=\s*(?:שנות|שנים|שנה)\b)")
+# Decimal ratings ('4.9', '5.0', '4,8') are matched BEFORE any punctuation is stripped, otherwise the dot disappears.
+RATING_PATTERN = re.compile(
+    r"(?<=דירוג\s)[1-5](?:[.,]\d)?(?!\d)|(?<=גוגל\s)[1-5](?:[.,]\d)?(?!\d)|(?<![\d.,])[1-5][.,]\d(?!\d)(?=\s*(?:ב?גוגל|כוכבים|★|/\s*5))"
+)
 REVIEW_COUNT_PATTERN = re.compile(r"\d{2,5}\+?(?=\s*(?:ביקורות|המלצות|חוות דעת))")
 CUSTOMER_COUNT_PATTERN = re.compile(r"\d{2,6}\+?(?=\s*(?:לקוחות|לקוחות מרוצים|משפחות))")
 
@@ -30,6 +42,11 @@ GENERIC_H1_PHRASES = frozenset(
     {"הנה אנחנו", "דף הבית", "דף הבית-מבצעים", "דף הבית - מבצעים", "ברוכים הבאים", "ברוכים הבאים לאתר", "home", "welcome", "untitled", "אתר חדש"}
 )
 MIN_H1_LETTER_COUNT = 6
+
+
+def find_placeholder_names(text: str) -> set[str]:
+    """{city} -> 'city'."""
+    return {placeholder[1:-1] for placeholder in PLACEHOLDER_PATTERN.findall(text)}
 
 
 def count_letters(text: str) -> int:
@@ -52,13 +69,13 @@ def collect_known_names(business_name: str, normalized_domain: str) -> set[str]:
 
 
 def parameterize_text(text: str, known_names: Collection[str] = ()) -> str:
-    """Specific values -> placeholders. Order matters: contact details first, numbers last."""
-    parameterized_text = text
+    """Specific values -> placeholders. E-mail addresses and URLs go FIRST (a business name inside 'info@name.co.il' must not
+    break them apart), then business names, then phones, addresses, owner names and finally the numbers."""
+    parameterized_text = EMAIL_PATTERN.sub("{email}", text)
+    parameterized_text = WEBSITE_PATTERN.sub("{website}", parameterized_text)
     for name in sorted(known_names, key=len, reverse=True):  # longest first: 'X | tagline' before 'X'
         parameterized_text = re.sub(re.escape(name), "{business_name}", parameterized_text, flags=re.IGNORECASE)
     for pattern, placeholder in (
-        (EMAIL_PATTERN, "{email}"),
-        (WEBSITE_PATTERN, "{website}"),
         (PHONE_PATTERN, "{phone}"),
         (ADDRESS_PATTERN, "{address}"),
         (OWNER_TITLE_PATTERN, "{owner_name}"),
@@ -79,9 +96,14 @@ def has_unparameterized_pii(text: str, known_names: Collection[str] = ()) -> boo
     return any(re.search(re.escape(name), text_without_placeholders, re.IGNORECASE) for name in known_names)
 
 
-def sanitize_template(text: str, known_names: Collection[str] = ()) -> Optional[str]:
-    """The parameterized text, or None when nothing meaningful is left (only placeholders) or PII could not be removed."""
+def sanitize_template(
+    text: str, known_names: Collection[str] = (), normalizer: Optional[Callable[[str], str]] = None
+) -> Optional[str]:
+    """The parameterized text, or None when nothing meaningful is left (only placeholders) or PII could not be removed.
+    `normalizer` (for example punctuation clean-up) runs AFTER parameterization, so that '4.9' is a rating before its dot is lost."""
     parameterized_text = parameterize_text(text, known_names)
+    if normalizer is not None:
+        parameterized_text = normalizer(parameterized_text)
     if count_letters(parameterized_text) < MIN_TEXT_LETTER_COUNT or has_unparameterized_pii(parameterized_text, known_names):
         return None
     return parameterized_text

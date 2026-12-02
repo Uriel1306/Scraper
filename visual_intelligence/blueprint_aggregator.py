@@ -72,14 +72,16 @@ def shorten_text(text: str, max_length_chars: int = MAX_TEXT_LENGTH_CHARS) -> st
     return stripped_text if len(stripped_text) <= max_length_chars else stripped_text[:max_length_chars].rstrip() + "…"
 
 
-def count_texts_by_site(texts_per_site: Sequence[Sequence[str]], known_names: Collection[str] = ()) -> list[CountedText]:
+def count_texts_by_site(
+    texts_per_site: Sequence[Sequence[str]], known_names: Collection[str] = (), require_hebrew: bool = False
+) -> list[CountedText]:
     """Distinct TEMPLATES with the number of SITES that use them (a site repeating a text counts once). Specific values
     (phone, address, owner/business name, years, rating ...) are parameterized BEFORE counting, so that '050-1234567' and
     '052-7654321' become the same recurring '{phone}' template; texts that keep PII or have nothing left are dropped."""
     site_count_by_text: Counter = Counter()
     for site_texts in texts_per_site:
         # parameterize FIRST, normalize punctuation afterwards: otherwise '4.9' loses its dot before it is recognized as a rating
-        templates = {sanitize_template(text, known_names, normalize_hebrew_copy) for text in site_texts}
+        templates = {sanitize_template(text, known_names, normalize_hebrew_copy, require_hebrew) for text in site_texts}
         site_count_by_text.update(template for template in templates if template)
     ordered_items = sorted(site_count_by_text.items(), key=lambda pair: (-pair[1], pair[0]))
     return [CountedText(text=shorten_text(text), site_count=site_count) for text, site_count in ordered_items]
@@ -199,7 +201,9 @@ def compute_cluster_facts(cluster_index: int, members: Sequence[ClusterMember]) 
     )
 
     canonical_copies = keep_shared_texts(
-        count_texts_by_site([[button.button_copy_hebrew for button in analysis.cta_buttons] for analysis in analyses], known_names), member_count
+        # button copy must be Hebrew: an English label ('Message us') is not a template for a Hebrew site
+        count_texts_by_site([[button.button_copy_hebrew for button in analysis.cta_buttons] for analysis in analyses], known_names, require_hebrew=True),
+        member_count,
     )
     framing_counter = Counter(analysis.messaging.value_proposition_framing for analysis in analyses)
     pricing_counter = Counter(analysis.messaging.pricing_transparency for analysis in analyses)

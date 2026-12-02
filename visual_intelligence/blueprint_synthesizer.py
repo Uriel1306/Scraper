@@ -34,13 +34,16 @@ RUN_LEVEL_ERROR_CODES = frozenset(
 )
 
 SYNTHESIS_INSTRUCTIONS = """You write archetype presets for a Next.js website generator that renders Israeli local-service sites
-from a closed set of React blocks. Below are the clusters (archetypes) of ONE vertical. Every number, count and enum was computed
-in Python and is exact: never contradict it, never output statistics. The block order/variants ("blocks"), the CTA action
-("cta_primary_action") and the theme mode are already decided; you write only the language and the colors.
+from a closed set of React blocks (hero, services, pricing, trust_bar, gallery, before_after, reviews, faq, story, dynamic_form,
+contact). Below are the clusters (archetypes) of ONE vertical. Every number, count and enum was computed in Python and is exact:
+never contradict it, never output statistics. The block order/variants ("blocks"), the CTA action ("cta_primary_action"), the
+feature flags and the theme mode are already decided; you write only the language and the colors.
 
 HARD RULES (Python validates them and drops or replaces violations):
-- Texts are GENERAL templates. NEVER write a phone number, e-mail, URL, street address, digits, or the name of a business or
+- Texts are GENERAL templates. NEVER write a phone number, e-mail, URL, street address, raw digits, or the name of a business or
   owner: the owner supplies those during onboarding. Do not copy scraped H1s or CTA texts; abstract them.
+- Natural Hebrew marketing wording is welcome and expected (for example "ברמה הגבוהה ביותר", "ללא פשרות", "שירות אישי"); only
+  contact details, raw numbers and names are forbidden.
 - Placeholders: badges may use only {rating} {years} {city}; headlines and subheadlines only {service} {city} {years}.
 - Do NOT describe CSS, HTML, responsive behavior or accessibility: React components already handle them.
 

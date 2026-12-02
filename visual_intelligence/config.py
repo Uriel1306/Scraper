@@ -106,7 +106,7 @@ API_RETRY_BACKOFF_SECONDS = 10.0  # doubled after every retry: 10 s, then 20 s
 MAX_CONSECUTIVE_REQUEST_FAILURES = 3  # circuit breaker: this many failed API calls in a row stop the run instead of grinding on
 GEMINI_THINKING_LEVEL = (os.environ.get("VISUAL_INTELLIGENCE_THINKING_LEVEL") or "minimal").lower()  # minimal|low|medium|high|default
 PROMPT_VERSION = "2026-12-02.v1"  # bump to invalidate every cached analysis
-BLUEPRINT_PROMPT_VERSION = "2026-12-02.blueprint.v3"  # v3: SDUI archetype preset (theme/features/cta/blocks/copy); bump to invalidate every cached cluster blueprint
+BLUEPRINT_PROMPT_VERSION = "2026-12-02.blueprint.v4"  # v4: the 11 closed SiteConfigSchema blocks, deterministic infrastructure flags; bump to invalidate every cached cluster blueprint
 BLUEPRINT_HTTP_TIMEOUT_SECONDS = read_float_environment_variable("VISUAL_INTELLIGENCE_BLUEPRINT_TIMEOUT_SECONDS", 90.0)  # one text answer for a whole vertical
 CLUSTERS_DIRECTORY_NAME = "clusters"  # results/<vertical>/clusters/cluster_<index>/
 

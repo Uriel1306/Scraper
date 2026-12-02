@@ -175,24 +175,30 @@ class BlockType(str, Enum):
     """The closed set of React block types of the generator."""
 
     HERO = "hero"
+    SERVICES = "services"
     PRICING = "pricing"
+    TRUST_BAR = "trust_bar"
     GALLERY = "gallery"
-    REVIEWS = "reviews"
-    STORY = "story"
-    CONTACT = "contact"
     BEFORE_AFTER = "before_after"
+    REVIEWS = "reviews"
+    FAQ = "faq"
+    STORY = "story"
     DYNAMIC_FORM = "dynamic_form"
+    CONTACT = "contact"
 
 
 BLOCK_VARIANTS: dict[BlockType, tuple[str, ...]] = {
     BlockType.HERO: ("split_dark", "split_light", "centered"),
+    BlockType.SERVICES: ("cards_grid", "icon_list", "compact_cards"),
     BlockType.PRICING: ("clean_list", "cards"),
+    BlockType.TRUST_BAR: ("horizontal_badges", "cards_strip"),
     BlockType.GALLERY: ("grid_3_cols", "masonry_full", "carousel"),
+    BlockType.BEFORE_AFTER: ("slider_grid", "featured_slider"),
     BlockType.REVIEWS: ("cards_slider", "grid"),
+    BlockType.FAQ: ("accordion", "two_columns"),
     BlockType.STORY: ("image_right", "image_left"),
+    BlockType.DYNAMIC_FORM: ("whatsapp_wizard", "inline_quote"),
     BlockType.CONTACT: ("map_and_hours", "service_areas_only"),
-    BlockType.BEFORE_AFTER: ("default",),
-    BlockType.DYNAMIC_FORM: ("default",),
 }
 
 
@@ -332,6 +338,8 @@ def check_templates(templates: list[str], max_chars: int, allowed_placeholders: 
             raise ValueError(f"template '{template}' uses a placeholder outside {sorted(allowed_placeholders)}")
         if has_unparameterized_pii(template) or re.search(r"[{}]", PLACEHOLDER_PATTERN.sub("", template)):
             raise ValueError(f"template '{template}' holds contact details or a malformed placeholder")
+        if re.search(r"\d", template):  # natural marketing wording is welcome; a raw number would be a fabricated fact
+            raise ValueError(f"template '{template}' holds a raw number (use a placeholder)")
     return templates
 
 
@@ -370,6 +378,16 @@ class ClusterBlueprint(BaseModel):
     block_sequence: list[BlockItem]
     copywriting_templates: CopywritingTemplates
     synthesis_warnings: list[str] = Field(default_factory=list, description="corrections Python applied to the model's proposal")
+
+    @field_validator("block_sequence")
+    @classmethod
+    def sequence_starts_with_hero_and_ends_with_contact(cls, block_sequence: list[BlockItem]) -> list[BlockItem]:
+        block_types = [block.type for block in block_sequence]
+        if not block_types or block_types[0] != BlockType.HERO or block_types[-1] != BlockType.CONTACT:
+            raise ValueError("block_sequence must start with the hero and end with the contact block")
+        if len(set(block_types)) != len(block_types):
+            raise ValueError("every block type may appear only once")
+        return block_sequence
 
 
 @dataclass

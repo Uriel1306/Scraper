@@ -217,6 +217,47 @@ def test_emails_and_urls_are_stripped_before_business_names_are_replaced():
     assert has_unparameterized_pii("התקשרו 0501234567") and has_unparameterized_pii("amkoron", names)
 
 
+def test_non_hebrew_cta_copy_is_dropped_from_the_canonical_copies(dark_members):
+    assert sanitize_template("Message us", (), None, require_hebrew=True) is None
+    assert sanitize_template("Message us") == "Message us"  # only the CTA copy list demands Hebrew
+    assert sanitize_template("הודעה ב-WhatsApp", (), None, require_hebrew=True) == "הודעה ב-WhatsApp"
+    for member in dark_members[:2]:
+        member.holistic_analysis.cta_buttons[0].button_copy_hebrew = "Message us"
+    copies = [entry.text for entry in compute_cluster_facts(0, dark_members).canonical_cta_copies]
+    assert copies == ["קביעת תור"] and all(re.search(r"[֐-׿]", copy) for copy in copies)
+
+
+def test_a_trailing_first_name_after_a_phone_is_stripped_but_copy_words_stay():
+    assert parameterize_text("050-1234567 -אנדריי") == "{phone}"
+    assert parameterize_text("חייגו עכשיו 050-1234567 - אנדריי") == "חייגו עכשיו {phone}"
+    assert parameterize_text("050-1234567 - עכשיו") == "{phone} - עכשיו"  # a UI word is copy, not a name
+    assert parameterize_text("אנדריי 050-1234567 לשירותכם") == "אנדריי {phone} לשירותכם"  # only a name at the very end is stripped
+
+
+def test_adjacent_duplicate_placeholders_collapse_to_one():
+    assert parameterize_text("050-1111111 050-2222222 להזמנות חייגו עכשיו") == "{phone} להזמנות חייגו עכשיו"
+    assert parameterize_text("חייגו 050-1111111 או 050-2222222") == "חייגו {phone} או {phone}"  # separated: both stay
+    assert sanitize_template("050-1111111 050-2222222 להזמנות חייגו עכשיו") == "{phone} להזמנות חייגו עכשיו"
+
+
+def test_natural_marketing_wording_is_allowed_but_raw_numbers_and_contact_details_are_not(light_members):
+    allowed = ["{service} ב{city} ברמה הגבוהה ביותר", "{service} ללא פשרות ב{city}", "הפתרון שלכם ל{service} ב{city}"]
+    blueprint = build_single_blueprint(
+        light_members, make_synthesis(0, headline_templates_he=allowed + ["99% שביעות רצון ב{city}"], subheadline_templates_he=["שירות אישי ללא פשרות על האיכות.", "ברמה הגבוהה ביותר, בכל פרויקט."]),
+    )
+    templates = blueprint.copywriting_templates
+    assert templates.headline_templates_he == allowed  # the fabricated number is dropped, the marketing phrases stay
+    assert templates.subheadline_templates_he == ["שירות אישי ללא פשרות על האיכות.", "ברמה הגבוהה ביותר, בכל פרויקט."]
+    assert any("99%" in warning and "raw number" in warning for warning in blueprint.synthesis_warnings)
+    with pytest.raises(ValueError):  # the schema itself refuses a raw number
+        CopywritingTemplates(
+            value_proposition_framing=ValuePropositionFraming.OTHER, badge_templates_he=["מעל 20 שנות ניסיון"], headline_templates_he=["{service} א", "{service} ב", "{service} ג"],
+            subheadline_templates_he=["א", "ב"], domain_keywords_he=[], empirical_rationale_he="",
+        )
+    prompt = build_synthesis_prompt(VerticalCategory.EMERGENCY, [compute_cluster_facts(0, light_members)], light_members)
+    assert "ללא פשרות" in prompt and "welcome" in prompt  # the prompt invites natural Hebrew marketing wording
+
+
 def test_new_ui_stopwords_are_registered():
     assert {"שליחה", "בוואטסאפ", "וואטסאפ", "קרא", "עוד", "אחד", "שלח", "קשר", "עכשיו", "מעל", "שנה", "שנים"} <= UI_STOP_WORDS
 
@@ -294,9 +335,93 @@ def test_blueprint_json_has_exactly_the_schema_fields_and_none_of_the_removed_on
 
 def test_block_sequence_maps_observed_sections_to_the_closed_block_set(dark_members, light_members):
     dark_blocks = [(c.block_type.value, c.variant, c.frequency_ratio) for c in derive_block_candidates(compute_cluster_facts(0, dark_members))]
-    assert dark_blocks == [("hero", "centered", 1.0), ("pricing", "clean_list", 1.0), ("gallery", "carousel", 1.0), ("reviews", "cards_slider", 1.0)]
+    assert dark_blocks == [
+        ("hero", "centered", 1.0), ("services", "cards_grid", 1.0), ("pricing", "clean_list", 1.0),
+        ("gallery", "carousel", 1.0), ("reviews", "cards_slider", 1.0), ("contact", "service_areas_only", 0.0),  # contact: added, not observed
+    ]
     light_blocks = [(c.block_type.value, c.variant) for c in derive_block_candidates(compute_cluster_facts(1, light_members))]
-    assert light_blocks == [("hero", "centered"), ("reviews", "cards_slider"), ("contact", "service_areas_only"), ("dynamic_form", "default")]
+    assert light_blocks == [
+        ("hero", "centered"), ("trust_bar", "cards_strip"), ("services", "cards_grid"), ("reviews", "cards_slider"),
+        ("dynamic_form", "inline_quote"), ("contact", "service_areas_only"),  # contact stays last although it sits before the form on the page
+    ]
+
+
+def make_full_page_members() -> list[ClusterMember]:
+    """Light sites with a section for every one of the 11 blocks (and layouts that select a specific variant)."""
+    page = [
+        (SectionType.HERO, LayoutPattern.SPLIT_IMAGE_TEXT), (SectionType.SERVICES, LayoutPattern.VERTICAL_LIST),
+        (SectionType.TRUST_BAR, LayoutPattern.OTHER), (SectionType.PRICING, LayoutPattern.CARDS_GRID),
+        (SectionType.GALLERY, LayoutPattern.CARDS_GRID), (SectionType.BEFORE_AFTER, LayoutPattern.CAROUSEL),
+        (SectionType.REVIEWS, LayoutPattern.CARDS_GRID), (SectionType.FAQ, LayoutPattern.ACCORDION),
+        (SectionType.ABOUT, LayoutPattern.SPLIT_IMAGE_TEXT), (SectionType.CONTACT_FORM, LayoutPattern.OTHER),
+        (SectionType.MAP, LayoutPattern.OTHER), (SectionType.FOOTER, LayoutPattern.OTHER),
+    ]
+    members = [make_member(f"full-{number}.co.il", False, number) for number in range(3)]
+    for member in members:
+        member.holistic_analysis.section_flow_items = [SectionFlowItem(section_type=section, layout_pattern=layout) for section, layout in page]
+        member.holistic_analysis.interactive_widgets = []
+    return members
+
+
+def test_all_11_blocks_and_their_variants_are_mapped_from_the_observed_sections():
+    candidates = derive_block_candidates(compute_cluster_facts(0, make_full_page_members()))
+    assert [(c.block_type.value, c.variant) for c in candidates] == [
+        ("hero", "split_light"), ("services", "icon_list"), ("trust_bar", "horizontal_badges"), ("pricing", "cards"),
+        ("gallery", "grid_3_cols"), ("before_after", "featured_slider"), ("reviews", "grid"), ("faq", "accordion"),
+        ("story", "image_right"), ("dynamic_form", "inline_quote"), ("contact", "map_and_hours"),
+    ]
+    assert {BlockType(c.block_type) for c in candidates} == set(BlockType) and len(BlockType) == 11
+    for candidate in candidates:
+        assert candidate.variant in BLOCK_VARIANTS[candidate.block_type]
+
+
+def test_remaining_variant_rules():
+    members = make_full_page_members()
+    for member in members:
+        for item in member.holistic_analysis.section_flow_items:
+            if item.section_type == SectionType.SERVICES:
+                item.layout_pattern = LayoutPattern.CAROUSEL  # -> compact_cards
+            if item.section_type == SectionType.FAQ:
+                item.layout_pattern = LayoutPattern.CARDS_GRID  # -> two_columns
+            if item.section_type == SectionType.BEFORE_AFTER:
+                item.layout_pattern = LayoutPattern.CARDS_GRID  # -> slider_grid
+            if item.section_type == SectionType.TRUST_BAR:
+                item.layout_pattern = LayoutPattern.CARDS_GRID  # -> cards_strip
+            if item.section_type == SectionType.ABOUT:
+                item.layout_pattern = LayoutPattern.OTHER  # -> image_left
+            if item.section_type == SectionType.GALLERY:
+                item.layout_pattern = LayoutPattern.OTHER  # -> masonry_full
+            if item.section_type == SectionType.MAP:
+                item.section_type = SectionType.SERVICE_AREAS  # no map -> service_areas_only
+        member.holistic_analysis.interactive_widgets = [InteractiveWidgetType.CHAT_WIDGET]  # -> a WhatsApp lead flow
+    variants = {c.block_type.value: c.variant for c in derive_block_candidates(compute_cluster_facts(0, members))}
+    assert variants["services"] == "compact_cards" and variants["faq"] == "two_columns" and variants["before_after"] == "slider_grid"
+    assert variants["trust_bar"] == "cards_strip" and variants["story"] == "image_left" and variants["gallery"] == "masonry_full"
+    assert variants["contact"] == "service_areas_only" and variants["dynamic_form"] == "whatsapp_wizard"
+
+
+def test_services_sections_never_become_pricing_and_pricing_follows_its_two_conditions(dark_members, light_members):
+    light_types = [c.block_type for c in derive_block_candidates(compute_cluster_facts(1, light_members))]
+    assert BlockType.SERVICES in light_types and BlockType.PRICING not in light_types  # services present, prices hidden, no PRICING section
+
+    for member in dark_members:  # prices are shown by the sites but there is no PRICING section: emitted, right after the services
+        member.holistic_analysis.section_flow_items = [item for item in member.holistic_analysis.section_flow_items if item.section_type != SectionType.PRICING]
+    by_transparency = [c.block_type for c in derive_block_candidates(compute_cluster_facts(0, dark_members))]
+    assert by_transparency.index(BlockType.PRICING) == by_transparency.index(BlockType.SERVICES) + 1
+
+    for member in light_members:  # a real PRICING section is emitted even when the quote stays hidden
+        member.holistic_analysis.section_flow_items.insert(3, SectionFlowItem(section_type=SectionType.PRICING, layout_pattern=LayoutPattern.VERTICAL_LIST))
+    section_pricing = {c.block_type.value: c.variant for c in derive_block_candidates(compute_cluster_facts(1, light_members))}
+    assert section_pricing["pricing"] == "clean_list"
+
+
+def test_contact_is_always_the_last_block_and_the_hero_the_first(dark_members, light_members):
+    for members in (dark_members, light_members, make_full_page_members()):
+        types = [c.block_type for c in derive_block_candidates(compute_cluster_facts(0, members))]
+        assert types[0] == BlockType.HERO and types[-1] == BlockType.CONTACT and len(set(types)) == len(types)
+    dark_blueprint = build_single_blueprint(dark_members)
+    assert dark_blueprint.block_sequence[-1].type == BlockType.CONTACT and dark_blueprint.block_sequence[-1].frequency_ratio == 0.0
+    assert any("contact block was added" in warning for warning in dark_blueprint.synthesis_warnings)
 
 
 def test_hero_variant_follows_layout_and_theme_and_contact_follows_the_map(dark_members, light_members):
@@ -338,11 +463,11 @@ def test_features_are_derived_from_the_vertical_and_the_cluster_signals(dark_mem
     dark_features = derive_features_preset(dark_facts, derive_primary_action(dark_facts)).model_dump()
     light_features = derive_features_preset(light_facts, derive_primary_action(light_facts)).model_dump()
     assert dark_features == {
-        "enableBooking": True, "enableWhatsappLeadForm": False, "showExactAddress": False,
-        "enableEmergencyBadge": True, "showBottomStickyBar": False, "enableAccessibilityWidget": True,
+        "enableBooking": True, "enableWhatsappLeadForm": False, "showExactAddress": True,
+        "enableEmergencyBadge": True, "showBottomStickyBar": True, "enableAccessibilityWidget": True,
     }
     assert light_features == {
-        "enableBooking": False, "enableWhatsappLeadForm": True, "showExactAddress": False,
+        "enableBooking": False, "enableWhatsappLeadForm": True, "showExactAddress": True,
         "enableEmergencyBadge": True, "showBottomStickyBar": True, "enableAccessibilityWidget": True,
     }
     appointments = [make_member(f"beauty-{number}.co.il", True, number, vertical="appointments") for number in range(3)]
@@ -351,6 +476,18 @@ def test_features_are_derived_from_the_vertical_and_the_cluster_signals(dark_mem
     facts = compute_cluster_facts(2, appointments)
     features = derive_features_preset(facts, derive_primary_action(facts))
     assert features.enableBooking and features.showExactAddress and not features.enableEmergencyBadge
+
+
+def test_infrastructure_flags_are_deterministic_whatever_the_cluster_looks_like(dark_members, light_members):
+    """showBottomStickyBar / enableAccessibilityWidget / showExactAddress never depend on the cluster or on the model."""
+    for member in dark_members:  # no sticky bar anywhere, a hero-center CTA, a map-less emergency cluster
+        member.holistic_analysis.cta_buttons[0].placement = CtaButtonPlacement.HERO_CENTER
+    assert compute_cluster_facts(0, dark_members).primary_cta_placement == CtaButtonPlacement.HERO_CENTER
+    appointments = [make_member(f"beauty-{number}.co.il", True, number, vertical="appointments") for number in range(3)]
+    for members in (dark_members, light_members, appointments):
+        blueprint = build_single_blueprint(members)
+        features = blueprint.features_preset
+        assert (features.showBottomStickyBar, features.enableAccessibilityWidget, features.showExactAddress) == (True, True, True)
 
 
 def test_theme_follows_the_cluster_mode_and_replaces_an_inconsistent_palette(dark_members, light_members):
@@ -534,13 +671,13 @@ def test_changed_membership_calls_the_model_again(tmp_path, dark_members, light_
 
 
 def test_the_bumped_prompt_version_invalidates_older_cached_blueprints(tmp_path, dark_members, light_members):
-    assert BLUEPRINT_PROMPT_VERSION.endswith("blueprint.v3")
+    assert BLUEPRINT_PROMPT_VERSION.endswith("blueprint.v4")
     clusters_directory = tmp_path / "clusters"
     facts_list = [compute_cluster_facts(0, dark_members), compute_cluster_facts(1, light_members)]
     synthesize_vertical_blueprints(VerticalCategory.EMERGENCY, facts_list, dark_members + light_members, MockVisionClient(), clusters_directory)
     state_file = clusters_directory / "synthesis_state.json"
     old_state = json.loads(state_file.read_text(encoding="utf-8"))
-    old_state["cache_key"] = build_blueprint_cache_key(VerticalCategory.EMERGENCY, facts_list, "2026-12-02.blueprint.v2")  # what v2 wrote
+    old_state["cache_key"] = build_blueprint_cache_key(VerticalCategory.EMERGENCY, facts_list, "2026-12-02.blueprint.v3")  # what v3 wrote
     state_file.write_text(json.dumps(old_state), encoding="utf-8")
     client = MockVisionClient()
     synthesize_vertical_blueprints(VerticalCategory.EMERGENCY, facts_list, dark_members + light_members, client, clusters_directory)
@@ -634,7 +771,8 @@ def test_pipeline_writes_self_contained_cluster_folders_and_leaves_cluster_assig
             assert blueprint["member_domains"] == facts["member_domains"] == [m["normalized_domain"] for m in members["members"]]
             assert all(member["holistic_analysis"] and member["business_target"]["rating"] is not None for member in members["members"])
             assert blueprint["archetype_slug"].startswith("mock_archetype")
-            assert set(blueprint["features_preset"]) == FEATURE_KEYS and blueprint["block_sequence"][0]["type"] == "hero"
+            assert set(blueprint["features_preset"]) == FEATURE_KEYS
+            assert blueprint["block_sequence"][0]["type"] == "hero" and blueprint["block_sequence"][-1]["type"] == "contact"
         assigned_domains = {item["normalized_domain"] for item in assignments["assignments"]}
         folder_domains = {domain for entry in index["clusters"] for domain in entry["member_domains"]}
         assert assigned_domains == folder_domains

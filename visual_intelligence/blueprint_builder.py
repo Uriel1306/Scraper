@@ -50,6 +50,7 @@ from visual_intelligence.domain_models import (
     CtaButtonPlacement,
     InteractiveWidgetType,
     LayoutPattern,
+    PricingTransparency,
     SectionType,
     ValuePropositionFraming,
     VerticalCategory,
@@ -68,27 +69,36 @@ DEFAULT_BORDER_RADIUS = "8px"
 ALLOWED_FONT_FAMILIES = ("heebo", "assistant", "rubik")
 ALLOWED_BORDER_RADII = ("4px", "8px", "12px")
 
+# The generator's 11 closed blocks. SERVICES maps to `services` (never to `pricing`); PRICING sections map to `pricing`.
 SECTION_TO_BLOCK_TYPE = {
     SectionType.HERO: BlockType.HERO,
+    SectionType.SERVICES: BlockType.SERVICES,
     SectionType.PRICING: BlockType.PRICING,
+    SectionType.TRUST_BAR: BlockType.TRUST_BAR,
     SectionType.GALLERY: BlockType.GALLERY,
     SectionType.BEFORE_AFTER: BlockType.BEFORE_AFTER,
     SectionType.REVIEWS: BlockType.REVIEWS,
+    SectionType.FAQ: BlockType.FAQ,
     SectionType.ABOUT: BlockType.STORY,
     SectionType.TEAM: BlockType.STORY,
+    SectionType.CONTACT_FORM: BlockType.DYNAMIC_FORM,
     SectionType.MAP: BlockType.CONTACT,
     SectionType.SERVICE_AREAS: BlockType.CONTACT,
-    SectionType.CONTACT_FORM: BlockType.DYNAMIC_FORM,
-}  # every other observed section (services, FAQ, footer, booking ...) has no block of its own in the closed schema
+}  # every other observed section (booking, CTA banner, blog, footer ...) has no block of its own in the closed schema
+CONTACT_FALLBACK_POSITION = 2.0  # the contact block is always last, whatever its observed position
+PRICING_FALLBACK_POSITION = 0.35
 
 DEFAULT_HEADINGS_HE = {
+    BlockType.SERVICES: "השירותים שלנו",
     BlockType.PRICING: "מחירון שקוף",
+    BlockType.TRUST_BAR: "למה לבחור בנו",
     BlockType.GALLERY: "העבודות שלנו",
-    BlockType.REVIEWS: "לקוחות ממליצים",
-    BlockType.STORY: "קצת עלינו",
-    BlockType.CONTACT: "יצירת קשר",
     BlockType.BEFORE_AFTER: "לפני ואחרי",
+    BlockType.REVIEWS: "לקוחות ממליצים",
+    BlockType.FAQ: "שאלות נפוצות",
+    BlockType.STORY: "קצת עלינו",
     BlockType.DYNAMIC_FORM: "השאירו פרטים ונחזור אליכם",
+    BlockType.CONTACT: "יצירת קשר",
 }
 DEFAULT_CTA_LABELS_HE = {
     "call_now": ("חייגו עכשיו", "התקשרו אלינו", "חייגו לייעוץ חינם", "דברו איתנו עכשיו"),
@@ -130,12 +140,28 @@ class BlockCandidate:
     mean_relative_position: float
 
 
-def choose_block_variant(block_type: BlockType, layout_pattern: LayoutPattern, theme_mode: ThemeMode, map_frequency_ratio: float) -> str:
+def choose_block_variant(
+    block_type: BlockType, layout_pattern: LayoutPattern, theme_mode: ThemeMode, map_frequency_ratio: float, is_whatsapp_lead_flow: bool = False
+) -> str:
     """The variant that matches how the cluster's sites lay the block out (and, for the hero, their theme)."""
     if block_type == BlockType.HERO:
         if layout_pattern in (LayoutPattern.FULL_WIDTH_BANNER, LayoutPattern.VERTICAL_LIST):
             return "centered"
         return "split_dark" if theme_mode == ThemeMode.DARK else "split_light"
+    if block_type == BlockType.SERVICES:
+        if layout_pattern == LayoutPattern.CARDS_GRID:
+            return "cards_grid"
+        if layout_pattern in (LayoutPattern.VERTICAL_LIST, LayoutPattern.ACCORDION):
+            return "icon_list"
+        return "compact_cards" if layout_pattern != LayoutPattern.OTHER else "cards_grid"
+    if block_type == BlockType.TRUST_BAR:
+        return "cards_strip" if layout_pattern == LayoutPattern.CARDS_GRID else "horizontal_badges"
+    if block_type == BlockType.BEFORE_AFTER:
+        return "featured_slider" if layout_pattern == LayoutPattern.CAROUSEL else "slider_grid"
+    if block_type == BlockType.FAQ:
+        return "two_columns" if layout_pattern in (LayoutPattern.CARDS_GRID, LayoutPattern.SPLIT_IMAGE_TEXT) else "accordion"
+    if block_type == BlockType.DYNAMIC_FORM:  # a WhatsApp lead flow when the CTA opens the lead modal / a chat widget is common
+        return "whatsapp_wizard" if is_whatsapp_lead_flow else "inline_quote"
     if block_type == BlockType.PRICING:
         return "cards" if layout_pattern in (LayoutPattern.CARDS_GRID, LayoutPattern.CAROUSEL) else "clean_list"
     if block_type == BlockType.GALLERY:
@@ -148,7 +174,7 @@ def choose_block_variant(block_type: BlockType, layout_pattern: LayoutPattern, t
         return "image_right" if layout_pattern == LayoutPattern.SPLIT_IMAGE_TEXT else "image_left"
     if block_type == BlockType.CONTACT:
         return "map_and_hours" if map_frequency_ratio >= MIN_MAP_RATIO_FOR_MAP_AND_HOURS else "service_areas_only"
-    return "default"
+    raise ValueError(f"no variant rule for the block type '{block_type.value}'")
 
 
 def _section_ratio(facts: ClusterFacts, section_type: SectionType) -> float:
@@ -180,20 +206,40 @@ def derive_block_candidates(facts: ClusterFacts) -> list[BlockCandidate]:
         }
     if InteractiveWidgetType.QUOTE_FORM in facts.required_widgets and BlockType.DYNAMIC_FORM not in best_by_block:
         best_by_block[BlockType.DYNAMIC_FORM] = {"ratio": round(widget_ratio(InteractiveWidgetType.QUOTE_FORM), 3), "position": 0.9, "layout": LayoutPattern.OTHER}
+    # Pricing is emitted ONLY for a real PRICING section (handled above) or when the cluster's sites show prices at all.
+    if BlockType.PRICING not in best_by_block and facts.pricing_transparency != PricingTransparency.HIDDEN_QUOTE_ONLY:
+        services_entry = best_by_block.get(BlockType.SERVICES)
+        hidden_site_count = facts.pricing_counts.get(PricingTransparency.HIDDEN_QUOTE_ONLY.value, 0)
+        best_by_block[BlockType.PRICING] = {
+            "ratio": round((facts.member_count - hidden_site_count) / max(1, facts.member_count), 3),
+            "position": services_entry["position"] + 0.01 if services_entry else PRICING_FALLBACK_POSITION,
+            "layout": LayoutPattern.OTHER,
+        }
     if BlockType.HERO not in best_by_block:  # the generator always needs a hero; ratio 0.0 tells that the data did not show one
         best_by_block[BlockType.HERO] = {"ratio": 0.0, "position": -1.0, "layout": LayoutPattern.OTHER}
+    if BlockType.CONTACT not in best_by_block:  # every site needs clear contact / hours / service-area info; ratio 0.0 = not observed
+        best_by_block[BlockType.CONTACT] = {"ratio": 0.0, "position": CONTACT_FALLBACK_POSITION, "layout": LayoutPattern.OTHER}
 
     map_ratio = _section_ratio(facts, SectionType.MAP)
+    is_whatsapp_lead_flow = derive_primary_action(facts) == "open_lead_modal" or InteractiveWidgetType.CHAT_WIDGET in facts.required_widgets
     candidates = [
         BlockCandidate(
             block_type=block_type,
-            variant=choose_block_variant(block_type, entry["layout"], facts.theme_mode, map_ratio),
+            variant=choose_block_variant(block_type, entry["layout"], facts.theme_mode, map_ratio, is_whatsapp_lead_flow),
             frequency_ratio=entry["ratio"],
             mean_relative_position=entry["position"],
         )
         for block_type, entry in best_by_block.items()
     ]
-    candidates.sort(key=lambda candidate: (candidate.block_type != BlockType.HERO, candidate.mean_relative_position, -candidate.frequency_ratio, candidate.block_type.value))
+    candidates.sort(
+        key=lambda candidate: (
+            candidate.block_type != BlockType.HERO,  # the hero is always first ...
+            candidate.block_type == BlockType.CONTACT,  # ... and the contact block always last
+            candidate.mean_relative_position,
+            -candidate.frequency_ratio,
+            candidate.block_type.value,
+        )
+    )
     return candidates
 
 
@@ -216,17 +262,20 @@ def derive_primary_action(facts: ClusterFacts) -> str:
 
 
 def derive_features_preset(facts: ClusterFacts, primary_action: str) -> FeaturesPreset:
+    """Booking, WhatsApp lead form and the emergency badge follow the cluster. The infrastructure flags are deterministic
+    defaults of the generator and never depend on the cluster or on the model:
+    - showBottomStickyBar and enableAccessibilityWidget are always True (mobile-first bottom bar, opposite-corner accessibility menu);
+    - showExactAddress is True by default; onboarding turns it off (and switches `contact` to `service_areas_only`) for a
+      business without a physical storefront."""
     return FeaturesPreset(
         enableBooking=primary_action == "open_booking_modal" or InteractiveWidgetType.BOOKING_CALENDAR in facts.required_widgets,
         enableWhatsappLeadForm=primary_action == "open_lead_modal"
         or InteractiveWidgetType.QUOTE_FORM in facts.required_widgets
         or InteractiveWidgetType.CHAT_WIDGET in facts.required_widgets,
-        showExactAddress=facts.vertical_category != VerticalCategory.EMERGENCY
-        and (_section_ratio(facts, SectionType.MAP) >= MIN_MAP_RATIO_FOR_MAP_AND_HOURS or InteractiveWidgetType.EMBEDDED_MAP in facts.required_widgets),
+        showExactAddress=True,
         enableEmergencyBadge=facts.vertical_category == VerticalCategory.EMERGENCY or facts.value_proposition_framing == ValuePropositionFraming.URGENCY_SPEED,
-        showBottomStickyBar=facts.primary_cta_placement == CtaButtonPlacement.STICKY_BOTTOM_BAR
-        or CtaButtonPlacement.STICKY_BOTTOM_BAR in facts.secondary_cta_placements,
-        enableAccessibilityWidget=True,  # an accessibility statement/widget is a legal duty for Israeli business sites
+        showBottomStickyBar=True,
+        enableAccessibilityWidget=True,
     )
 
 
@@ -282,8 +331,13 @@ def clean_templates(
     cleaned_templates: list[str] = []
     for raw_template in raw_templates:
         template = parameterize_text(raw_template, known_names)
-        if len(template) > max_chars or not find_placeholder_names(template) <= allowed_placeholders or not _is_clean(template, known_names):
-            warnings.append(f"{label}: dropped '{raw_template[:40]}' (too long, a disallowed placeholder or contact details)")
+        if (
+            len(template) > max_chars
+            or not find_placeholder_names(template) <= allowed_placeholders
+            or not _is_clean(template, known_names)
+            or re.search(r"\d", template)  # a raw number is a fabricated fact; natural marketing wording itself is allowed
+        ):
+            warnings.append(f"{label}: dropped '{raw_template[:40]}' (too long, a disallowed placeholder, contact details or a raw number)")
             continue
         if template not in cleaned_templates:
             cleaned_templates.append(template)
@@ -339,6 +393,8 @@ def build_block_sequence(
         note = notes_by_type.get(candidate.block_type)
         if candidate.block_type == BlockType.HERO and candidate.frequency_ratio == 0.0:
             warnings.append("block_sequence: no hero was observed in the cluster's data; a hero was added as the mandatory first block")
+        if candidate.block_type == BlockType.CONTACT and candidate.frequency_ratio == 0.0:
+            warnings.append("block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end")
         heading: Optional[str] = None
         if candidate.block_type != BlockType.HERO:
             proposed_heading = note.default_heading_he if note else None

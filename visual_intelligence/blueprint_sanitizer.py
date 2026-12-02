@@ -38,6 +38,11 @@ RATING_PATTERN = re.compile(
 REVIEW_COUNT_PATTERN = re.compile(r"\d{2,5}\+?(?=\s*(?:ביקורות|המלצות|חוות דעת))")
 CUSTOMER_COUNT_PATTERN = re.compile(r"\d{2,6}\+?(?=\s*(?:לקוחות|לקוחות מרוצים|משפחות))")
 
+HEBREW_LETTER_PATTERN = re.compile(r"[֐-׿]")
+ADJACENT_DUPLICATE_PLACEHOLDER_PATTERN = re.compile(r"(\{[a-z_]+\})(?:\s+\1)+")  # '{phone} {phone} ...' -> '{phone} ...'
+# A first name glued to a phone CTA: '{phone} -אנדריי' (one Hebrew word after a dash/colon at the very end of the text).
+TRAILING_NAME_AFTER_PHONE_PATTERN = re.compile(r"(?P<phone>\{phone\})\s*[-–—:|·]\s*(?P<word>[֐-׿][֐-׿'׳\"]{1,11})\s*$")
+
 GENERIC_H1_PHRASES = frozenset(
     {"הנה אנחנו", "דף הבית", "דף הבית-מבצעים", "דף הבית - מבצעים", "ברוכים הבאים", "ברוכים הבאים לאתר", "home", "welcome", "untitled", "אתר חדש"}
 )
@@ -85,7 +90,18 @@ def parameterize_text(text: str, known_names: Collection[str] = ()) -> str:
         (YEARS_PATTERN, "{years}"),
     ):
         parameterized_text = pattern.sub(placeholder, parameterized_text)
-    return re.sub(r"\s+", " ", parameterized_text).strip()
+    parameterized_text = re.sub(r"\s+", " ", parameterized_text).strip()
+    parameterized_text = ADJACENT_DUPLICATE_PLACEHOLDER_PATTERN.sub(r"\1", parameterized_text)
+    return TRAILING_NAME_AFTER_PHONE_PATTERN.sub(_strip_trailing_first_name, parameterized_text)
+
+
+def _strip_trailing_first_name(match: "re.Match[str]") -> str:
+    """'{phone} -אנדריי' -> '{phone}'. A trailing UI word ('{phone} - עכשיו') is kept: it is copy, not a name."""
+    return match.group(0) if match.group("word") in UI_STOP_WORDS else match.group("phone")
+
+
+def has_hebrew_letters(text: str) -> bool:
+    return HEBREW_LETTER_PATTERN.search(text) is not None
 
 
 def has_unparameterized_pii(text: str, known_names: Collection[str] = ()) -> bool:
@@ -97,13 +113,19 @@ def has_unparameterized_pii(text: str, known_names: Collection[str] = ()) -> boo
 
 
 def sanitize_template(
-    text: str, known_names: Collection[str] = (), normalizer: Optional[Callable[[str], str]] = None
+    text: str,
+    known_names: Collection[str] = (),
+    normalizer: Optional[Callable[[str], str]] = None,
+    require_hebrew: bool = False,
 ) -> Optional[str]:
-    """The parameterized text, or None when nothing meaningful is left (only placeholders) or PII could not be removed.
+    """The parameterized text, or None when nothing meaningful is left (only placeholders), PII could not be removed or, with
+    `require_hebrew`, the text has no Hebrew letter at all ('Message us').
     `normalizer` (for example punctuation clean-up) runs AFTER parameterization, so that '4.9' is a rating before its dot is lost."""
     parameterized_text = parameterize_text(text, known_names)
     if normalizer is not None:
         parameterized_text = normalizer(parameterized_text)
     if count_letters(parameterized_text) < MIN_TEXT_LETTER_COUNT or has_unparameterized_pii(parameterized_text, known_names):
+        return None
+    if require_hebrew and not has_hebrew_letters(PLACEHOLDER_PATTERN.sub("", parameterized_text)):
         return None
     return parameterized_text

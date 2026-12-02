@@ -9,6 +9,7 @@ Free-tier discipline and "never look frozen":
   the run; an invalid key (401/403) raises at once; when no model is left the error is raised and the batch stops."""
 
 import logging
+import random
 import re
 import time
 from dataclasses import dataclass
@@ -26,6 +27,7 @@ from visual_intelligence.config import (
     GEMINI_THINKING_LEVEL,
     MAX_PROVIDER_SUGGESTED_RETRY_WAIT_SECONDS,
 )
+from visual_intelligence.json_text_cleaning import extract_json_text
 from visual_intelligence.domain_models import (
     HolisticAnalysisRequestPayload,
     HolisticAnalysisResponse,
@@ -205,6 +207,8 @@ class GeminiHolisticVisionClient:
         clock_function: Callable[[], float] = time.monotonic,
         genai_client: Optional[Any] = None,
         model_names: Optional[Sequence[str]] = None,
+        retry_jitter_ratio: float = 0.0,
+        random_function: Callable[[], float] = random.random,
     ) -> None:
         """model_name = a single model (no fallback); model_names = an explicit chain; neither = the configured chain."""
         if model_names is not None:
@@ -227,6 +231,8 @@ class GeminiHolisticVisionClient:
         self._last_call_started_at_seconds_by_model: dict[str, float] = {}
         self._retired_models: dict[str, PipelineError] = {}
         self._http_timeout_seconds_for_messages = http_timeout_seconds
+        self._retry_jitter_ratio = retry_jitter_ratio  # 0.25 = up to 25 % extra wait, so that parallel runs do not retry in lockstep
+        self._random_function = random_function
 
     @property
     def model_name(self) -> str:
@@ -321,7 +327,9 @@ class GeminiHolisticVisionClient:
             return 0.0  # a timeout already took its time
         else:
             wait_seconds = self._retry_backoff_seconds * 2 ** (round_number - 1)
-        return wait_seconds if wait_seconds <= MAX_PROVIDER_SUGGESTED_RETRY_WAIT_SECONDS else None
+        if wait_seconds > MAX_PROVIDER_SUGGESTED_RETRY_WAIT_SECONDS:
+            return None
+        return wait_seconds * (1.0 + self._retry_jitter_ratio * self._random_function())
 
     def _build_exhausted_error(self, latest_failures: dict[str, ModelAttemptFailure], round_count: int) -> PipelineError:
         """Everything failed: one semantic error that carries the exact message of every model."""
@@ -404,7 +412,7 @@ class GeminiHolisticVisionClient:
         if not response_text:
             raise PipelineError(PipelineErrorCode.SCHEMA_VALIDATION_ERROR, "the model returned an empty response")
         try:
-            return response_model.model_validate_json(response_text)
+            return response_model.model_validate_json(extract_json_text(response_text))  # tolerates a ```json fence around the answer
         except ValueError as validation_error:
             raise PipelineError(
                 PipelineErrorCode.SCHEMA_VALIDATION_ERROR,

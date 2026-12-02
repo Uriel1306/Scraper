@@ -8,3 +8,7 @@ visual_intelligence/.venv/
 visual_intelligence/results/
 __pycache__/
 .pytest_cache/
+
+# cluster insights stage
+cluster_insights_he/
+.cache/

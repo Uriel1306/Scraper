@@ -2,3 +2,9 @@ node_modules/
 # output/
 .env
 # output-test/
+
+# Python module (visual_intelligence/)
+visual_intelligence/.venv/
+visual_intelligence/results/
+__pycache__/
+.pytest_cache/

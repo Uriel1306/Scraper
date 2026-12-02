@@ -1,0 +1,7 @@
+# Extra domains that must not take part in the visual clusters, one per line ('#' starts a comment).
+#
+# You normally do NOT need to add anything here: the scraper's own blacklist (EXCLUDED_DOMAINS in src/config.ts),
+# the stores listed in output/summary.json and expired/parked domains are excluded automatically.
+# Use this file for a site that is only a problem for the visual analysis, for example:
+#
+# example-store.co.il    # an online shop that the scraper could not recognize

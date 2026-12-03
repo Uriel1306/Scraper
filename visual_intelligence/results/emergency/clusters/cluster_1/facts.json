@@ -1,0 +1,178 @@
+{
+  "cluster_index": 1,
+  "vertical_category": "emergency",
+  "member_domains": [
+    "frieman.com",
+    "amkoron.co.il",
+    "broadcust.co.il"
+  ],
+  "member_count": 3,
+  "mean_google_rating": 4.9,
+  "mean_review_count": 192.33,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 0,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "MINIMAL_OR_NONE",
+  "mean_aesthetics_score": 3.0,
+  "mean_mobile_readability_score": 5.0,
+  "responsive_site_count": 3,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 1,
+  "observed_traits": {
+    "member_count": 3,
+    "responsive_site_count": 3,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 1,
+    "mean_mobile_readability_score": 5.0,
+    "observed_layout_bugs": [
+      "Couldn't load plugin error on desktop view",
+      "Extremely minimal parked domain or placeholder page with almost no content",
+      "Missing standard emergency AC service elements",
+      "Popup banner covering content immediately on load"
+    ]
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 0.283
+    },
+    {
+      "section_type": "CTA_BANNER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.333
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 0.35
+    },
+    {
+      "section_type": "BLOG",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.6
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.8
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "IN_SECTION",
+  "primary_cta_placement_counts": {
+    "IN_SECTION": 2
+  },
+  "secondary_cta_placements": [
+    "HERO_CENTER"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 2
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "ביקור חינם בבית הלקוח 24 שעות ביממה (לא בשבת) חייגו עכשיו {phone}",
+      "site_count": 1
+    },
+    {
+      "text": "השאירו פרטים ואחזור אליכם",
+      "site_count": 1
+    },
+    {
+      "text": "חייגו עכשיו",
+      "site_count": 1
+    }
+  ],
+  "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+  "framing_counts": {
+    "EXPERTISE_CERTIFICATION": 2,
+    "OTHER": 1
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 3
+  },
+  "widget_counts": {
+    "GALLERY_LIGHTBOX": 1,
+    "VIDEO_PLAYER": 1
+  },
+  "required_widgets": [],
+  "h1_texts": [
+    "אור-קור שירותי קירור",
+    "א. חשמל - הנדסת חשמל ומעליות"
+  ],
+  "shared_hebrew_terms": [],
+  "trust_signals": [
+    {
+      "text": "24 שעות ביממה (לא בשבת)",
+      "site_count": 1
+    },
+    {
+      "text": "אחריות לשנתיים",
+      "site_count": 1
+    },
+    {
+      "text": "ביקור חינם בבית הלקוח",
+      "site_count": 1
+    }
+  ],
+  "color_palette_descriptions": [
+    "White background with simple black typography, default unstyled web text appearance",
+    "Cyan teal header and banners, bright green CTA elements, dark blue text on white background",
+    "Monochrome and dark background sections mixed with gold-brown accent containers and white text."
+  ],
+  "layout_bug_texts": [
+    {
+      "text": "Couldn't load plugin error on desktop view",
+      "site_count": 1
+    },
+    {
+      "text": "Extremely minimal parked domain or placeholder page with almost no content",
+      "site_count": 1
+    },
+    {
+      "text": "Missing standard emergency AC service elements",
+      "site_count": 1
+    },
+    {
+      "text": "Popup banner covering content immediately on load",
+      "site_count": 1
+    }
+  ],
+  "rating_differences": [
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 3,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 192.33,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 2,
+      "mean_rating_with": 5.0,
+      "mean_rating_without": 4.7,
+      "mean_review_count_with": 146.0,
+      "mean_review_count_without": 285.0
+    }
+  ]
+}

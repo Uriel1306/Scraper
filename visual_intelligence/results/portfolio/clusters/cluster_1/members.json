@@ -1,0 +1,1144 @@
+{
+  "vertical_category": "portfolio",
+  "cluster_index": 1,
+  "cluster_label_he": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)",
+  "member_count": 9,
+  "members": [
+    {
+      "normalized_domain": "hovalotnet.co.il",
+      "business_target": {
+        "place_id": "ChIJywLOQ0VJHRURMjqJM4_Z0Ro",
+        "business_name": "הובלות דירה א.א מובילים בע״מ",
+        "vertical_category": "portfolio",
+        "sub_niche": "moving-companies",
+        "website_uri": "https://hovalotnet.co.il/",
+        "normalized_domain": "hovalotnet.co.il",
+        "rating": 4.9,
+        "review_count": 329,
+        "formatted_address": "חת\"ם סופר 4, פתח תקווה, 4925723",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9014,
+      "analysis_cache_file": "../../hovalotnet.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Deep blue corporate palette with white text and light blue accents",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "PRODUCT_SHOTS",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "חייגו אלינו",
+            "button_color_description": "White background with blue text and icon",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קבלת הצעת מחיר",
+            "button_color_description": "Blue background with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לעוד פרטים",
+            "button_color_description": "Blue background with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "קבלת הצעת מחיר בוואטסאפ",
+            "button_color_description": "Green background with white text and icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "חייגו 052-970-9097",
+            "button_color_description": "Blue background with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "בואו נתחיל לחשב",
+            "button_color_description": "Blue background with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "הובלות דירה",
+            "button_color_description": "White background with dark blue border and text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "הובלות משרדים",
+            "button_color_description": "White background with dark blue border and text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לאחסנת דירה",
+            "button_color_description": "White background with dark blue border and text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לאחסנת משרדים",
+            "button_color_description": "White background with dark blue border and text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לאחסנה לטווח קצר/ארוך",
+            "button_color_description": "White background with dark blue border and text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Blue gradient background with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מובילים בכל פתרונות ההובלה והאחסנה, במקום אחד",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "4.9 בגוגל",
+            "19+ שנות ניסיון",
+            "ביטוח מלא",
+            "צוות מנוסה",
+            "משנת 2007"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout features a horizontal header menu with phone number, while mobile hides the navigation behind a hamburger menu and stacks content vertically with generous touch targets."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Very clean, professionally designed landing page for a moving and storage company. Clear value propositions, strong trust signals above the fold, and structured conversion paths."
+      }
+    },
+    {
+      "normalized_domain": "cleansofa.co.il",
+      "business_target": {
+        "place_id": "ChIJTyxMc63XAhURVLteNzVJdCE",
+        "business_name": "שירותי ניקוי ספות על ידי חברת Master Clean",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "https://www.cleansofa.co.il/",
+        "normalized_domain": "cleansofa.co.il",
+        "rating": 4.8,
+        "review_count": 302,
+        "formatted_address": "דרך השלום 7א, תל אביב-יפו, 6789208",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.87,
+      "analysis_cache_file": "../../cleansofa.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean corporate blue and white theme with lime green and cyan accents",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "תחזרו אליי",
+            "button_color_description": "Blue button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לייעוץ ראשוני",
+            "button_color_description": "Blue button with white icon and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "תחזרו אליי",
+            "button_color_description": "Blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "וואטסאפ",
+            "button_color_description": "Blue button with white icon and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "ניקוי ספות מקצועי",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "4.9 דירוג ממוצע בגוגל",
+            "18 שנות ניסיון",
+            "100% התחייבות להצלחה",
+            "40 מנקים בפריסה ארצית"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Mobile cleanly reorganizes multi-column desktop grids into single columns with sticky bottom bar navigation."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BEFORE_AFTER",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "BEFORE_AFTER_SLIDER",
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site provides a well-structured mobile UX with transparent pricing, clear trust signals, and high conversion element visibility, although the accessibility floating button slightly overlaps the side of the screen elements."
+      }
+    },
+    {
+      "normalized_domain": "5starhovalot.co.il",
+      "business_target": {
+        "place_id": "ChIJJTVuLb20AhUR_NdcrBM47zA",
+        "business_name": "הובלות 5 כוכבים, אריזה הובלה אחסנה ומנוף",
+        "vertical_category": "portfolio",
+        "sub_niche": "moving-companies",
+        "website_uri": "https://www.5starhovalot.co.il/",
+        "normalized_domain": "5starhovalot.co.il",
+        "rating": 4.9,
+        "review_count": 242,
+        "formatted_address": "יובל נאמן 11, תל אביב-יפו, 6967155",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8539,
+      "analysis_cache_file": "../../5starhovalot.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark blue header and footer with white, light blue, and grey content sections.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלח לי הצעת מחיר",
+            "button_color_description": "Blue button with white text and an arrow",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "*3175",
+            "button_color_description": "Dark blue background with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "הובלות 5 כוכבים – חברת הובלות דירות ומשרדים המובילה במרכז!",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "4.9 בגוגל",
+            "200+ ביקורות",
+            "פועלים מאז 2007",
+            "מגיעים בזמן",
+            "ביטוח מלא"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop version features a top bar with quick links and logo, whereas the mobile version collapses the navigation into a hamburger menu and stacks form elements vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET",
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site provides strong trust signals with clear Google rating badges and established founding dates. However, the accessibility widget slightly overlaps with form elements near the top fold on mobile devices."
+      }
+    },
+    {
+      "normalized_domain": "shaked-awnings.co.il",
+      "business_target": {
+        "place_id": "ChIJLS1tUV81HRURunSGp9KGRcE",
+        "business_name": "סוככי שקד",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "http://www.shaked-awnings.co.il/",
+        "normalized_domain": "shaked-awnings.co.il",
+        "rating": 4.9,
+        "review_count": 183,
+        "formatted_address": "העבודה 20, אור יהודה, 6037320",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8106,
+      "analysis_cache_file": "../../shaked-awnings.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with dark blue/navy typography, blue accent elements, and vibrant imagery showcasing installations.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "רוצה להישאר מעודכן",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "צור קשר",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "קרא עוד",
+            "button_color_description": "Outlined/solid button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לתיאום הגעה חייגו - 072-396-9406",
+            "button_color_description": "Phone icon and text link",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "Dark button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח פרטים",
+            "button_color_description": "Dark button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "סוככי שקד",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "25 שנות ניסיון",
+            "430 לקוחות מרוצים",
+            "דירוג גוגל 4.9"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal image banner and side-by-side elements, while mobile stacks images, text blocks, and full-width forms vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "other"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "MAP",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET",
+          "EMBEDDED_MAP",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Well-structured site with strong trust metrics and clean photography, though mobile accessibility overlay slightly interferes with header content."
+      }
+    },
+    {
+      "normalized_domain": "cleanew.co.il",
+      "business_target": {
+        "place_id": "ChIJ2RD2VrxLHRURrTNg7phz3Q8",
+        "business_name": "נקי כמו חדש - חברת ניקיון",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "https://cleanew.co.il/",
+        "normalized_domain": "cleanew.co.il",
+        "rating": 4.8,
+        "review_count": 197,
+        "formatted_address": "דפנה 5, תל אביב-יפו, 6492601",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8053,
+      "analysis_cache_file": "../../cleanew.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Various shades of blue and white, featuring bright sky blue, deep blue, and clean white backgrounds.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "חברת ניקיון כמו חדש המובילה בישראל כבר 20 שנים",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "20 שנים",
+            "מס' 1 בארץ",
+            "דירוג גוגל 4.8"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop view places the contact form horizontally to the right under the hero graphic, whereas the mobile view stacks the form elements vertically directly in the center of the hero section."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BEFORE_AFTER",
+            "layout_pattern": "split_image_text"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site provides a clear and direct lead generation form right at the fold, though adding WhatsApp quick buttons or visible starting prices could enhance conversion rates."
+      }
+    },
+    {
+      "normalized_domain": "extra-clean.co.il",
+      "business_target": {
+        "place_id": "ChIJTVqwq2BLHRURAkuLZopenLI",
+        "business_name": "חברת ניקיון -אקסטרא קלין פוליש",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "http://www.extra-clean.co.il/",
+        "normalized_domain": "extra-clean.co.il",
+        "rating": 4.6,
+        "review_count": 188,
+        "formatted_address": "התיבונים 27, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7649,
+      "analysis_cache_file": "../../extra-clean.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Deep navy blue background with white text and clean turquoise and green accent highlights",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "למידע נוסף",
+            "button_color_description": "Light blue badge with dark text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "055-2133955",
+            "button_color_description": "Green phone icon circle",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "נכנסתם לדירה חדשה? הדירה שלכם לאחר שיפוץ? צריכים חברת ניקיון?",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "מאז שנת 1987",
+            "מגיעים לכל הארץ",
+            "24/7"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout spreads navigation and header horizontally while mobile uses a collapsed hamburger menu and stacks all service cards vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site uses strong contrast colors and establishes credibility early through founding year badges and clear service differentiation."
+      }
+    },
+    {
+      "normalized_domain": "navi.co.il",
+      "business_target": {
+        "place_id": "ChIJgRj3gKBKHRUR0gpWLRSzVcw",
+        "business_name": "נגריית אבי",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "http://navi.co.il/",
+        "normalized_domain": "navi.co.il",
+        "rating": 5.0,
+        "review_count": 83,
+        "formatted_address": "מעלה החומה 10, אור יהודה",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7028,
+      "analysis_cache_file": "../../navi.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Earthy tones, warm wood browns, creamy off-white background, and vibrant green call-to-action highlights.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "צור קשר עכשיו",
+            "button_color_description": "Dark brown button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "ווטסאפ",
+            "button_color_description": "Bright green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלח הודעה בוואטסאפ",
+            "button_color_description": "Light grey/white button with dark text inside green section",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "050-7250066",
+            "button_color_description": "Beige button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "יצירת רהיטי עץ איכותיים ועיצובים מותאמים אישית עם 55 שנות ניסיון, שירות מקצועי, אמין ומהיר",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "5.0",
+            "55 שנות ניסיון",
+            "מעל 60 ביקורות בגוגל",
+            "אחריות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop layout cleanly adapts into a single-column stack on mobile with appropriately scaled cards, centered typography, and sticky floating action buttons."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The website presents an exceptionally clean, highly professional portfolio layout for a carpenter with strong trust signals and high-converting floating WhatsApp elements."
+      }
+    },
+    {
+      "normalized_domain": "dekor-etz.co.il",
+      "business_target": {
+        "place_id": "ChIJaarxJqBMHRURsVq3g89MrRQ",
+        "business_name": "דקור עץ",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "https://www.dekor-etz.co.il/",
+        "normalized_domain": "dekor-etz.co.il",
+        "rating": 4.7,
+        "review_count": 105,
+        "formatted_address": "שוקן 9, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6953,
+      "analysis_cache_file": "../../dekor-etz.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Natural wood tones, warm beige background, dark brown typography, and black/peach accent buttons with bright green for WhatsApp.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לשירותים שלנו",
+            "button_color_description": "black background, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "למחשבון הפלטות",
+            "button_color_description": "peach background, dark brown text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קרא עוד",
+            "button_color_description": "dark brown background, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "קראו עוד",
+            "button_color_description": "dark brown background, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "להזמנות צרו קשר >>",
+            "button_color_description": "dark brown background, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "peach background, dark brown text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "להצעות מחיר והזמנות >>",
+            "button_color_description": "green background, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "דקור עץ מדינה - מאז 1932 -",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "מאז 1932",
+            "דירוג גוגל 4.7"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop features a top horizontal navigation bar and side-by-side elements, while mobile collapses everything into a hamburger menu and vertical stacking with centered alignment."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "PRICE_CALCULATOR",
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Very comprehensive long-form content site providing exceptional details on wood types, custom cutting, and pricing factors. Trust is well-established through longevity (since 1932)."
+      }
+    },
+    {
+      "normalized_domain": "wood-fantasy.co.il",
+      "business_target": {
+        "place_id": "ChIJ92XmanZLHRURS4IqGs7qt4M",
+        "business_name": "פנטזיות בעץ",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "http://www.wood-fantasy.co.il/",
+        "normalized_domain": "wood-fantasy.co.il",
+        "rating": 4.8,
+        "review_count": 55,
+        "formatted_address": "Ben Avigdor St، Ben Avigdor St 16, Tel Aviv-Yafo, 6721840",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.613,
+      "analysis_cache_file": "../../wood-fantasy.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Warm wood tones, earthy brown overlay, white background boxes, and cyan/light blue accents.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "Light blue border and text, white background",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "כל אחד יכול לעשות ולהגשים פנטזיות בעץ",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "28 שנים בתחום"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop places the form over the right side of the hero image and header navigation at the top; mobile places the form right below the hero headline text in a single vertical flow."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site uses a lead-capture form directly in the hero section to drive course inquiries. Imagery shows authentic workshops and real students working with wood."
+      }
+    }
+  ]
+}

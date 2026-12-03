@@ -1,0 +1,21 @@
+{
+  "business_target": {
+    "place_id": "ChIJUUT4mU43HRURGFpxw1gWEcA",
+    "business_name": "קובי שירותי אינסטלציה",
+    "vertical_category": "emergency",
+    "sub_niche": "plumbers",
+    "website_uri": "https://aquaplumber.co.il/",
+    "normalized_domain": "aquaplumber.co.il",
+    "rating": 5.0,
+    "review_count": 215,
+    "formatted_address": "אסירי ציון 25, פתח תקווה, 4951939",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "FAILED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": "MISSING_SCREENSHOT_ERROR",
+  "error_message": "missing screenshots: desktop_fold.png",
+  "holistic_analysis": null
+}

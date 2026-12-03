@@ -1,0 +1,56 @@
+{
+  "vertical_category": "emergency",
+  "blueprint_status": "COMPLETE",
+  "blueprint_cache_key": "4fd80982acd0fa9a8d4aadc80aea5d9594945d295e36ecceff11e15e5fe83a2e",
+  "blueprint_was_cache_hit": true,
+  "blueprint_model_name": "gemini-3.5-flash-lite",
+  "blueprint_error_code": null,
+  "blueprint_error_message": null,
+  "clusters": [
+    {
+      "cluster_index": 0,
+      "directory": "cluster_0",
+      "cluster_label_he": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן",
+      "member_domains": [
+        "cobra1.co.il",
+        "erezshaul.co.il",
+        "gurhadbarot.com",
+        "24locks.co.il",
+        "msrbatteries.com",
+        "perfect-hadbarot.co.il",
+        "gili-hadbarot.co.il",
+        "hadbarot.net",
+        "maor-sos.co.il",
+        "2all.co.il",
+        "topmanulan.co.il",
+        "car-vip.co.il",
+        "sh100.co.il",
+        "matanolive.co.il",
+        "car-keys.org",
+        "herolocksmith.co.il",
+        "one-shop.co.il",
+        "termo.co.il",
+        "yadhakor.co.il",
+        "fast-yair.co.il",
+        "ronikor.co.il",
+        "mizugavir.com",
+        "edenmazganim.co.il",
+        "kfir.ux8.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "personal_trust_emergency_light"
+    },
+    {
+      "cluster_index": 1,
+      "directory": "cluster_1",
+      "cluster_label_he": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן",
+      "member_domains": [
+        "frieman.com",
+        "amkoron.co.il",
+        "broadcust.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "expertise_certification_emergency_light"
+    }
+  ]
+}

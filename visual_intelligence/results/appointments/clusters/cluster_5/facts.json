@@ -1,0 +1,250 @@
+{
+  "cluster_index": 5,
+  "vertical_category": "appointments",
+  "member_domains": [
+    "mentortlv.com"
+  ],
+  "member_count": 1,
+  "mean_google_rating": 4.9,
+  "mean_review_count": 2606.0,
+  "theme_mode": "DARK",
+  "dark_mode_site_count": 1,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "PRODUCT_SHOTS",
+  "mean_aesthetics_score": 9.0,
+  "mean_mobile_readability_score": 9.0,
+  "responsive_site_count": 1,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 0,
+  "observed_traits": {
+    "member_count": 1,
+    "responsive_site_count": 1,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 0,
+    "mean_mobile_readability_score": 9.0,
+    "observed_layout_bugs": []
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.125
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.25
+    },
+    {
+      "section_type": "PRICING",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.375
+    },
+    {
+      "section_type": "CTA_BANNER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.5
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.625
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.75
+    },
+    {
+      "section_type": "TEAM",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.875
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "HEADER",
+  "primary_cta_placement_counts": {
+    "HEADER": 1
+  },
+  "secondary_cta_placements": [
+    "IN_SECTION"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 1
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "הצטרפו למנטור",
+      "site_count": 1
+    },
+    {
+      "text": "להזמנת תור",
+      "site_count": 1
+    }
+  ],
+  "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+  "framing_counts": {
+    "LUXURY_CRAFTSMANSHIP": 1
+  },
+  "pricing_transparency": "TRANSPARENT_PRICES",
+  "pricing_counts": {
+    "TRANSPARENT_PRICES": 1
+  },
+  "widget_counts": {
+    "CHAT_WIDGET": 1,
+    "GALLERY_LIGHTBOX": 1
+  },
+  "required_widgets": [
+    "CHAT_WIDGET",
+    "GALLERY_LIGHTBOX"
+  ],
+  "h1_texts": [
+    "WHERE EVERY CUT IS A WORK OF ART"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "art",
+      "site_count": 1
+    },
+    {
+      "text": "badge",
+      "site_count": 1
+    },
+    {
+      "text": "based",
+      "site_count": 1
+    },
+    {
+      "text": "cut",
+      "site_count": 1
+    },
+    {
+      "text": "estd",
+      "site_count": 1
+    },
+    {
+      "text": "every",
+      "site_count": 1
+    },
+    {
+      "text": "google",
+      "site_count": 1
+    },
+    {
+      "text": "rated",
+      "site_count": 1
+    },
+    {
+      "text": "rating",
+      "site_count": 1
+    },
+    {
+      "text": "reviews",
+      "site_count": 1
+    },
+    {
+      "text": "where",
+      "site_count": 1
+    },
+    {
+      "text": "work",
+      "site_count": 1
+    },
+    {
+      "text": "הצטרפו",
+      "site_count": 1
+    },
+    {
+      "text": "להזמנת",
+      "site_count": 1
+    },
+    {
+      "text": "למנטור",
+      "site_count": 1
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "Based on 2,605 reviews",
+      "site_count": 1
+    },
+    {
+      "text": "ESTD 2017",
+      "site_count": 1
+    },
+    {
+      "text": "Google rating badge",
+      "site_count": 1
+    },
+    {
+      "text": "Rated {rating}/5",
+      "site_count": 1
+    }
+  ],
+  "color_palette_descriptions": [
+    "Dark green background (#0c1b18), warm gold/bronze buttons and accents (#a38555), and crisp white typ…"
+  ],
+  "layout_bug_texts": [],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 2606.0,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "booking_widget",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 2606.0,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 2606.0,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 2606.0,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 2606.0,
+      "mean_review_count_without": null
+    }
+  ]
+}

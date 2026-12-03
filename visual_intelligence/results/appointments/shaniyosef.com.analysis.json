@@ -1,0 +1,91 @@
+{
+  "business_target": {
+    "place_id": "ChIJISWoT9Y3HRURMaqSmAh55NM",
+    "business_name": "שני יוסף אמנית גבות",
+    "vertical_category": "appointments",
+    "sub_niche": "brow-artists",
+    "website_uri": "http://www.shaniyosef.com/",
+    "normalized_domain": "shaniyosef.com",
+    "rating": 5.0,
+    "review_count": 168,
+    "formatted_address": "הרב שלום שבזי 140, ראש העין",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white and light gray background with luxurious gold accents and black typography",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 9,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "SPACIOUS",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 9
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "",
+        "button_color_description": "black phone icon on white background",
+        "contrast_prominence_score_1_to_10": 6,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "גבות בכוחן לשנות ולדבר בעד עצמן",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "דירוג גוגל 5.0",
+        "מקצוענית"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Clean transition from desktop navigation bar to mobile hamburger menu, maintaining the sophisticated editorial aesthetic."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The website presents a very high-end, elegant editorial feel tailored to a brow artist. Minimalistic design with sophisticated typography and authentic imagery. Lacks direct booking integration and pricing visibility on the homepage."
+  }
+}

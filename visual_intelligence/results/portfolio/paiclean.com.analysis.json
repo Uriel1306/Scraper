@@ -1,0 +1,144 @@
+{
+  "business_target": {
+    "place_id": "ChIJkVE74Pm7HRURSusaT7WyYUI",
+    "business_name": "פאי קלין",
+    "vertical_category": "portfolio",
+    "sub_niche": "cleaning-companies",
+    "website_uri": "https://paiclean.com/",
+    "normalized_domain": "paiclean.com",
+    "rating": 5.0,
+    "review_count": 323,
+    "formatted_address": "מקלף מרדכי 22, חיפה",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Professional clean palette featuring deep navy blue, crisp white, and subtle corporate blue accents against clean imagery backgrounds.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 8
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "ליצירת קשר",
+        "button_color_description": "Dark navy blue button with white text and arrow icon",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "קרא עוד",
+        "button_color_description": "Dark navy blue button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "צרו קשר",
+        "button_color_description": "Vibrant blue button with white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "לכל השירותים",
+        "button_color_description": "Dark navy blue button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "לכל המאמרים",
+        "button_color_description": "Dark navy blue button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "חברה מובילה לאחזקה וניקיון בישראל",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "STARTING_FROM_PRICES",
+      "trust_signals": [
+        "דירוג גוגל 5.0",
+        "323 ביקורות"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Clean and well-adapted mobile layout that stacks grid items vertically and retains strong visual hierarchy."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "other"
+      },
+      {
+        "section_type": "BLOG",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "PRICING",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM",
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": true,
+    "analyst_notes": "Well-structured local business landing page with strong social proof, clear service categorization, and prominent lead capture forms."
+  }
+}

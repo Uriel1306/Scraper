@@ -1,0 +1,232 @@
+{
+  "cluster_index": 2,
+  "vertical_category": "appointments",
+  "member_domains": [
+    "royalbarberstudiotlv.tilda.ws",
+    "masperanyc.co.il",
+    "shirnakache.com",
+    "mayleebeauty.co.il",
+    "eclatshop.co.il"
+  ],
+  "member_count": 5,
+  "mean_google_rating": 4.74,
+  "mean_review_count": 482.0,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 2,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 8.4,
+  "mean_mobile_readability_score": 8.6,
+  "responsive_site_count": 5,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 2,
+  "observed_traits": {
+    "member_count": 5,
+    "responsive_site_count": 5,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 2,
+    "mean_mobile_readability_score": 8.6,
+    "observed_layout_bugs": []
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.8,
+      "mean_relative_position": 0.207
+    },
+    {
+      "section_type": "PRICING",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.6,
+      "mean_relative_position": 0.453
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.455
+    },
+    {
+      "section_type": "BOOKING",
+      "dominant_layout_pattern": "accordion",
+      "frequency_ratio": 0.6,
+      "mean_relative_position": 0.56
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.8,
+      "mean_relative_position": 0.579
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.6,
+      "mean_relative_position": 0.663
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.8,
+      "mean_relative_position": 0.733
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.6,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "HERO_CENTER",
+  "primary_cta_placement_counts": {
+    "HERO_CENTER": 3,
+    "IN_SECTION": 2
+  },
+  "secondary_cta_placements": [
+    "IN_SECTION"
+  ],
+  "click_friction": "MEDIUM",
+  "click_friction_counts": {
+    "LOW": 2,
+    "MEDIUM": 3
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "איזה טיפול מתאים לי?",
+      "site_count": 1
+    },
+    {
+      "text": "אני רוצה לקבוע תור",
+      "site_count": 1
+    },
+    {
+      "text": "בוא נדבר בוואטסאפ",
+      "site_count": 1
+    }
+  ],
+  "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+  "framing_counts": {
+    "LUXURY_CRAFTSMANSHIP": 3,
+    "EXPERTISE_CERTIFICATION": 1,
+    "PRICE_VALUE": 1
+  },
+  "pricing_transparency": "TRANSPARENT_PRICES",
+  "pricing_counts": {
+    "TRANSPARENT_PRICES": 3,
+    "STARTING_FROM_PRICES": 1,
+    "HIDDEN_QUOTE_ONLY": 1
+  },
+  "widget_counts": {
+    "GALLERY_LIGHTBOX": 4,
+    "CHAT_WIDGET": 3,
+    "QUOTE_FORM": 2
+  },
+  "required_widgets": [
+    "GALLERY_LIGHTBOX",
+    "CHAT_WIDGET"
+  ],
+  "h1_texts": [
+    "המספרה הניו יורקית",
+    "{business_name} - אקדמיה לעיצוב גבות",
+    "איפור קבוע בתל אביב – מדגישים את היופי הטבעי שלך",
+    "BLACK FRIDAY -30% על כל מברשות Janeke"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "לכל",
+      "site_count": 3
+    },
+    {
+      "text": "ביקורות",
+      "site_count": 2
+    },
+    {
+      "text": "גוגל",
+      "site_count": 2
+    },
+    {
+      "text": "דירוג",
+      "site_count": 2
+    },
+    {
+      "text": "טיפול",
+      "site_count": 2
+    },
+    {
+      "text": "לסל",
+      "site_count": 2
+    },
+    {
+      "text": "תור",
+      "site_count": 2
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "{review_count} ביקורות",
+      "site_count": 2
+    },
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 2
+    }
+  ],
+  "color_palette_descriptions": [
+    "Dark and clean aesthetic using deep black and dark grey backgrounds paired with crisp white text and…",
+    "Dark textured background with luxury gold and white accents",
+    "Warm beige, dusty rose, black, and white creating a luxury boutique aesthetic",
+    "Clean minimal white background with dark charcoal/black text and buttons, subtle grey borders and ac…",
+    "Dark forest green, off-white background, lime green accent highlights, and dark text"
+  ],
+  "layout_bug_texts": [],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": 4.63,
+      "mean_review_count_with": 888.5,
+      "mean_review_count_without": 211.0
+    },
+    {
+      "trait": "booking_widget",
+      "sites_with_trait": 3,
+      "mean_rating_with": 4.73,
+      "mean_rating_without": 4.75,
+      "mean_review_count_with": 427.67,
+      "mean_review_count_without": 563.5
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 4,
+      "mean_rating_with": 4.75,
+      "mean_rating_without": 4.7,
+      "mean_review_count_with": 556.75,
+      "mean_review_count_without": 183.0
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 5,
+      "mean_rating_with": 4.74,
+      "mean_rating_without": null,
+      "mean_review_count_with": 482.0,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 5,
+      "mean_rating_with": 4.74,
+      "mean_rating_without": null,
+      "mean_review_count_with": 482.0,
+      "mean_review_count_without": null
+    }
+  ]
+}

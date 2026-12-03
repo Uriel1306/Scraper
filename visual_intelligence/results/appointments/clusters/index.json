@@ -1,0 +1,91 @@
+{
+  "vertical_category": "appointments",
+  "blueprint_status": "COMPLETE",
+  "blueprint_cache_key": "e9265f26c15eb5af5d4b13bc13627d216953d2b00cf68ffef7fe1e3466cdc664",
+  "blueprint_was_cache_hit": true,
+  "blueprint_model_name": "gemini-3.5-flash-lite",
+  "blueprint_error_code": null,
+  "blueprint_error_message": null,
+  "clusters": [
+    {
+      "cluster_index": 0,
+      "directory": "cluster_0",
+      "cluster_label_he": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)",
+      "member_domains": [
+        "cut-shave.com",
+        "nataliecosmetics.com",
+        "4man.co.il",
+        "yullia.com",
+        "sharoomba.com",
+        "yossef-gabot.co.il",
+        "marina-kogan.co.il",
+        "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+        "anotherplanet.co.il",
+        "reutsasson.co.il",
+        "emi-lee-beauty-salon.com"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "personal_beauty_light"
+    },
+    {
+      "cluster_index": 1,
+      "directory": "cluster_1",
+      "cluster_label_he": "אמון אישי · כפתור מרכזי בהירו · עיצוב בהיר ומרווח",
+      "member_domains": [
+        "shaniyosef.com",
+        "salontlv.co.il",
+        "hopa.tech",
+        "cosmetologytelaviv.com",
+        "ezbz.me"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "boutique_studio_light"
+    },
+    {
+      "cluster_index": 2,
+      "directory": "cluster_2",
+      "cluster_label_he": "יוקרה ואומנות · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן",
+      "member_domains": [
+        "royalbarberstudiotlv.tilda.ws",
+        "masperanyc.co.il",
+        "shirnakache.com",
+        "mayleebeauty.co.il",
+        "eclatshop.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "luxury_craft_dark"
+    },
+    {
+      "cluster_index": 3,
+      "directory": "cluster_3",
+      "cluster_label_he": "יוקרה ואומנות · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן",
+      "member_domains": [
+        "adisplace.co.il",
+        "femme-clinic.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "certified_boutique_light"
+    },
+    {
+      "cluster_index": 4,
+      "directory": "cluster_4",
+      "cluster_label_he": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט ב)",
+      "member_domains": [
+        "calmark.co.il",
+        "calmark.io"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "clean_minimal_appointments"
+    },
+    {
+      "cluster_index": 5,
+      "directory": "cluster_5",
+      "cluster_label_he": "יוקרה ואומנות · כפתור בכותרת העליונה · עיצוב כהה ומאוזן",
+      "member_domains": [
+        "mentortlv.com"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "elite_dark_studio"
+    }
+  ]
+}

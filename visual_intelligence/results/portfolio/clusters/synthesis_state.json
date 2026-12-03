@@ -1,0 +1,469 @@
+{
+  "cache_key": "e1681d24ee10676057e900f1c657b6f9dfb8118ca70ed5369bebb4799116a68d",
+  "prompt_version": "2026-12-02.blueprint.v4",
+  "status": "COMPLETE",
+  "model_name": "gemini-3.5-flash-lite",
+  "canonical_partition": [
+    [
+      "5starhovalot.co.il",
+      "cleanew.co.il",
+      "cleansofa.co.il",
+      "dekor-etz.co.il",
+      "extra-clean.co.il",
+      "hovalotnet.co.il",
+      "navi.co.il",
+      "shaked-awnings.co.il",
+      "wood-fantasy.co.il"
+    ],
+    [
+      "a-lior.co.il",
+      "gabay-roni.com",
+      "harahit.co.il",
+      "pergulandshop.co.il",
+      "screenmesh.co.il",
+      "viladi.co.il"
+    ],
+    [
+      "clean-man.co.il",
+      "cleaningservice.co.il",
+      "cln.co.il",
+      "gotlieb.co.il",
+      "hagaigroup.co.il",
+      "meitavmoving.co.il",
+      "moving-mipo-lesham.co.il",
+      "paiclean.com",
+      "skyroof.co.il",
+      "snirgo.co.il",
+      "stb.co.il",
+      "xn--5dbgbjhbac7arx5b3aqze.co.il"
+    ]
+  ],
+  "blueprints": [
+    {
+      "cluster_index": 0,
+      "archetype_slug": "craft_workshop_light",
+      "archetype_title_he": "אומנות ונגרות בוטיק",
+      "member_domains": [
+        "pergulandshop.co.il",
+        "screenmesh.co.il",
+        "gabay-roni.com",
+        "harahit.co.il",
+        "viladi.co.il",
+        "a-lior.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#2E4D34",
+          "primaryText": "#FFFFFF",
+          "background": "#F8F9FA",
+          "surface": "#FFFFFF",
+          "text": "#212529",
+          "mutedText": "#6C757D"
+        },
+        "fontFamily": "assistant",
+        "borderRadius": "8px"
+      },
+      "features_preset": {
+        "enableBooking": false,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_lead_modal",
+        "primaryLabelTemplates": [
+          "לקבלת הצעת מחיר",
+          "שוחחו איתנו בוואטסאפ",
+          "לתאום פגישת ייעוץ",
+          "השאירו פרטים ונחזור אליכם"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "split_light",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הדגשת מומחיות מסורתית ועבודה מדויקת בהתאמה אישית."
+        },
+        {
+          "type": "pricing",
+          "variant": "cards",
+          "frequency_ratio": 0.333,
+          "default_heading_he": "מחירון שירותים ומוצרים",
+          "copy_angle_he": "שקיפות מלאה והצעות מחיר הוגנות לכל פרויקט."
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 0.5,
+          "default_heading_he": "השירותים המקצועיים שלנו",
+          "copy_angle_he": "פתרונות מגוונים בעץ ובעבודות יד ברמה הגבוהה ביותר."
+        },
+        {
+          "type": "trust_bar",
+          "variant": "cards_strip",
+          "frequency_ratio": 0.333,
+          "default_heading_he": "למה לבחור בנו",
+          "copy_angle_he": "אמינות, ניסיון רב ושביעות רצון לקוחות מוכחת."
+        },
+        {
+          "type": "reviews",
+          "variant": "grid",
+          "frequency_ratio": 0.333,
+          "default_heading_he": "המלצות חמות מלקוחות מרוצים",
+          "copy_angle_he": "הלקוחות שלנו מספרים על איכות השירות והיחס האישי."
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.667,
+          "default_heading_he": "גלריית עבודות נבחרות",
+          "copy_angle_he": "התרשמו ממגוון פרויקטים ייחודיים שביצענו בשטח."
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 0.333,
+          "default_heading_he": "הסיפור מאחורי המומחיות",
+          "copy_angle_he": "מסע של יצירה, הקפדה על הפרטים הקטנים ואהבה למקצוע."
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 0.5,
+          "default_heading_he": "קבלו הצעת מחיר מהירה",
+          "copy_angle_he": "השאירו פרטים ונחזור אליכם בהקדם עם מענה מותאם אישית."
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "יצירת קשר",
+          "copy_angle_he": ""
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+        "badge_templates_he": [
+          "דירוג {rating} ★ בגוגל",
+          "מעל {years} שנות ניסיון",
+          "שירות מקצועי ואמין ב{city}"
+        ],
+        "headline_templates_he": [
+          "{service} ב{city} - איכות ללא פשרות",
+          "מומחים עשיית {service} עם {years} שנות ניסיון",
+          "הפרויקט הבא שלך ב{city} מתחיל כאן"
+        ],
+        "subheadline_templates_he": [
+          "אנחנו מתמחים במתן פתרונות מתקדמים בתחום ה{service} ב{city} והסביבה, עם דגש על שירות אישי ומקצועיות.",
+          "הצטרפו למאות לקוחות מרוצים שכבר נהנים מתוצאה מושלמת."
+        ],
+        "domain_keywords_he": [
+          "גוגל",
+          "דירוג",
+          "אחריות",
+          "מחיר"
+        ],
+        "empirical_rationale_he": "אשכול זה מותאם במיוחד לעסקי מלאכה ונגרות המציגים תיק עבודות בשטח. סדר הבלוקים שם דגש חזק על ויזואליות וגלריות, לצד הנעה לפעולה מהירה ונוחה."
+      },
+      "synthesis_warnings": [
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 1,
+      "archetype_slug": "corporate_services_light",
+      "archetype_title_he": "שירותים מקצועיים מתקדמים",
+      "member_domains": [
+        "hovalotnet.co.il",
+        "cleansofa.co.il",
+        "5starhovalot.co.il",
+        "shaked-awnings.co.il",
+        "cleanew.co.il",
+        "extra-clean.co.il",
+        "navi.co.il",
+        "dekor-etz.co.il",
+        "wood-fantasy.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#1D3557",
+          "primaryText": "#FFFFFF",
+          "background": "#F1FAEE",
+          "surface": "#FFFFFF",
+          "text": "#1D3557",
+          "mutedText": "#457B9D"
+        },
+        "fontFamily": "heebo",
+        "borderRadius": "4px"
+      },
+      "features_preset": {
+        "enableBooking": false,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_lead_modal",
+        "primaryLabelTemplates": [
+          "לקבלת ייעוץ ראשוני",
+          "שליחת פנייה מהירה",
+          "לתיאום פגישה",
+          "דברו איתנו עכשיו"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "split_light",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הבלטת הובלת השוק, אמינות גבוהה ופתרונות מקיפים."
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "תחומי הפעילות והשירותים",
+          "copy_angle_he": "סקירת מעטפת השירותים המלאה ללקוחות פרטיים ועסקיים."
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 0.556,
+          "default_heading_he": "מה שהלקוחות שלנו אומרים עלינו",
+          "copy_angle_he": "עדויות אמיתיות על סטנדרט עבודה גבוה ועמידה ביעדים."
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "החזון והמומחיות שלנו",
+          "copy_angle_he": "שנים של צמיחה, חדשנות ושירות ללא פשרות."
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.444,
+          "default_heading_he": "מבחר פרויקטים מובילים",
+          "copy_angle_he": "הוכחה בשטח ליכולות הביצוע והאיקונים המקצועיים."
+        },
+        {
+          "type": "faq",
+          "variant": "accordion",
+          "frequency_ratio": 0.556,
+          "default_heading_he": "שאלות נפוצות על השירות",
+          "copy_angle_he": "מענה לשאלות מרכזיות להסרת חששות ודיוק הציפיות."
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 0.667,
+          "default_heading_he": "צור קשר מהיר",
+          "copy_angle_he": "פנייה מהירה וישירה לקבלת מענה מקצועי בזמן קצר."
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "יצירת קשר",
+          "copy_angle_he": ""
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+        "badge_templates_he": [
+          "מובילים ב{city} והסביבה",
+          "דירוג {rating} בגוגל",
+          "אחריות מלאה על כל עבודה"
+        ],
+        "headline_templates_he": [
+          "מומחים ב{service} ב{city} - שירות בסטנדרט אחר",
+          "שירותי {service} מתקדמים עם {years} שנות ניסיון",
+          "הבחירה הנכונה ל{service} מושלם ב{city}"
+        ],
+        "subheadline_templates_he": [
+          "חברה מובילה המעניקה פתרונות מקיפים ב{service} ללקוחות ב{city} והסביבה ברמה הגבוהה ביותר.",
+          "הצוות המקצועי שלנו זמין עבורך לכל שאלה והתאמה אישית."
+        ],
+        "domain_keywords_he": [
+          "בגוגל",
+          "דירוג",
+          "ניסיון",
+          "גוגל",
+          "חברת",
+          "מאז",
+          "מחיר",
+          "ביטוח",
+          "ביקורות",
+          "הובלות"
+        ],
+        "empirical_rationale_he": "האשכול מתאים לחברות שירות גדולות המבקשות להציג סמכות מקצועית, אמינות תאגידית ופריסה ארצית רחבה, תוך שמירה על ממשק משתמש נקי וממוקד."
+      },
+      "synthesis_warnings": [
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 2,
+      "archetype_slug": "expert_solutions_light",
+      "archetype_title_he": "מומחים לפתרונות מתקדמים",
+      "member_domains": [
+        "snirgo.co.il",
+        "moving-mipo-lesham.co.il",
+        "paiclean.com",
+        "xn--5dbgbjhbac7arx5b3aqze.co.il",
+        "meitavmoving.co.il",
+        "hagaigroup.co.il",
+        "cln.co.il",
+        "stb.co.il",
+        "gotlieb.co.il",
+        "clean-man.co.il",
+        "skyroof.co.il",
+        "cleaningservice.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#0F4C81",
+          "primaryText": "#FFFFFF",
+          "background": "#FFFFFF",
+          "surface": "#F8F9FA",
+          "text": "#212529",
+          "mutedText": "#6C757D"
+        },
+        "fontFamily": "rubik",
+        "borderRadius": "12px"
+      },
+      "features_preset": {
+        "enableBooking": false,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_lead_modal",
+        "primaryLabelTemplates": [
+          "תיאום שירות אונליין",
+          "קבלת הצעת מחיר מהירה",
+          "שוחחו איתנו עכשיו",
+          "לייעוץ חינם חייגו"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "centered",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "יצירת רושם ראשוני מרשים והבטחה לפתרון מהיר ומקצועי."
+        },
+        {
+          "type": "trust_bar",
+          "variant": "cards_strip",
+          "frequency_ratio": 0.417,
+          "default_heading_he": "המספרים מדברים בעד עצמם",
+          "copy_angle_he": "הצגת מדדי איכות, ביקורות חיוביות ושנות פעילות."
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 0.75,
+          "default_heading_he": "השירותים המקצועיים שלנו",
+          "copy_angle_he": "פירוט מדויק של ססגונית השירותים המוצעים ללקוח."
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 0.917,
+          "default_heading_he": "הדרך שלנו להצלחה שלך",
+          "copy_angle_he": "הסיפור שמאחורי השירות והמחויבות הבלתי מתפשרת לאיכות."
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.583,
+          "default_heading_he": "העבודות שלנו בשטח",
+          "copy_angle_he": "הצגה חזותית של תוצאות אמיתיות ואיכות ביצוע ללא פשרות."
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 0.917,
+          "default_heading_he": "לקוחות משתפים בחוויה",
+          "copy_angle_he": "ביקורות אותנטיות הממחישות את טיב השירות."
+        },
+        {
+          "type": "pricing",
+          "variant": "clean_list",
+          "frequency_ratio": 0.333,
+          "default_heading_he": "מסגרת מחירים ושקיפות",
+          "copy_angle_he": "פירוט עלויות הוגן וברור ללא הפתעות."
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 0.75,
+          "default_heading_he": "תיאום שירות מהיר",
+          "copy_angle_he": "טופס קל ומהיר להשארת פרטים ויצירת קשר מיידי."
+        },
+        {
+          "type": "faq",
+          "variant": "accordion",
+          "frequency_ratio": 0.417,
+          "default_heading_he": "שאלות ותשובות נפוצות",
+          "copy_angle_he": "מענה מקצועי לשאלות חשובות לפני הזמנת השירות."
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "יצירת קשר",
+          "copy_angle_he": ""
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+        "badge_templates_he": [
+          "דירוג {rating} ★ בגוגל",
+          "מעל {years} שנות מצוינות",
+          "שירות מהיר ב{city}"
+        ],
+        "headline_templates_he": [
+          "מומחים מובילים ב{service} ב{city}",
+          "שירותי {service} מקצועיים ב{city} והסביבה",
+          "הפתרון המלא ל{service} במקום אחד"
+        ],
+        "subheadline_templates_he": [
+          "מחפשים את הטוב ביותר בתחום ה{service}? אנחנו כאן כדי להעניק לכם שירות אמין, מהיר ומקצועי ב{city}.",
+          "אלפי לקוחות כבר בחרו בנו ויודעים למה. הצטרפו אליהם היום."
+        ],
+        "domain_keywords_he": [
+          "גוגל",
+          "דירוג",
+          "ביקורות",
+          "ניסיון",
+          "לכל",
+          "מחיר",
+          "אחריות",
+          "הצעת",
+          "חברת",
+          "בגוגל"
+        ],
+        "empirical_rationale_he": "מבנה זה מיועד לאשכול בעל נפח פעילות גבוה, המשלב חוות דעת רבות ונתוני אמון חזקים. שילוב הבלוקים מעודד מעורבות עמוקה של הגולש ומפחית חיכוך עד להשארת פרטים."
+      },
+      "synthesis_warnings": [
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    }
+  ]
+}

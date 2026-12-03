@@ -1,0 +1,251 @@
+{
+  "report_iso_date": "2026-12-02",
+  "vertical_category": "emergency",
+  "embedder_name": "sentence-transformers:clip-ViT-B-32",
+  "clustering": {
+    "algorithm_name": "kmeans",
+    "parameter_description": "k=2",
+    "cluster_count": 2,
+    "composite_score": 0.704627,
+    "is_fallback": false,
+    "fallback_reason": null
+  },
+  "evaluated_candidates": [
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=2",
+      "cluster_count": 2,
+      "silhouette_score": 0.215903,
+      "calinski_harabasz_score": 4.11121,
+      "cluster_balance_score": 0.503258,
+      "composite_score": 0.704627
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=2",
+      "cluster_count": 2,
+      "silhouette_score": 0.179902,
+      "calinski_harabasz_score": 3.777439,
+      "cluster_balance_score": 0.764205,
+      "composite_score": 0.66691
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=3",
+      "cluster_count": 3,
+      "silhouette_score": 0.121893,
+      "calinski_harabasz_score": 3.527956,
+      "cluster_balance_score": 0.740089,
+      "composite_score": 0.58711
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=3",
+      "cluster_count": 3,
+      "silhouette_score": 0.111926,
+      "calinski_harabasz_score": 3.515388,
+      "cluster_balance_score": 0.870743,
+      "composite_score": 0.607703
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=4",
+      "cluster_count": 4,
+      "silhouette_score": 0.056348,
+      "calinski_harabasz_score": 3.199557,
+      "cluster_balance_score": 0.956057,
+      "composite_score": 0.534314
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=4",
+      "cluster_count": 4,
+      "silhouette_score": 0.128656,
+      "calinski_harabasz_score": 3.631076,
+      "cluster_balance_score": 0.79208,
+      "composite_score": 0.624196
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=5",
+      "cluster_count": 5,
+      "silhouette_score": 0.084863,
+      "calinski_harabasz_score": 2.99517,
+      "cluster_balance_score": 0.642557,
+      "composite_score": 0.429199
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=5",
+      "cluster_count": 5,
+      "silhouette_score": 0.135372,
+      "calinski_harabasz_score": 3.444922,
+      "cluster_balance_score": 0.587219,
+      "composite_score": 0.539779
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=6",
+      "cluster_count": 6,
+      "silhouette_score": 0.052428,
+      "calinski_harabasz_score": 2.873585,
+      "cluster_balance_score": 0.775569,
+      "composite_score": 0.418221
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=6",
+      "cluster_count": 6,
+      "silhouette_score": 0.066943,
+      "calinski_harabasz_score": 3.317489,
+      "cluster_balance_score": 0.731777,
+      "composite_score": 0.520693
+    },
+    {
+      "algorithm_name": "hdbscan",
+      "parameter_description": "min_cluster_size=2, noise_reassigned=6",
+      "cluster_count": 3,
+      "silhouette_score": 0.105589,
+      "calinski_harabasz_score": 3.137517,
+      "cluster_balance_score": 0.5496,
+      "composite_score": 0.450294
+    }
+  ],
+  "assignments": [
+    {
+      "normalized_domain": "24locks.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "2all.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "amkoron.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "broadcust.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "car-keys.org",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "car-vip.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "cobra1.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "edenmazganim.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "erezshaul.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "fast-yair.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "frieman.com",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "gili-hadbarot.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "gurhadbarot.com",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "hadbarot.net",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "herolocksmith.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "kfir.ux8.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "maor-sos.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "matanolive.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "mizugavir.com",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "msrbatteries.com",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "one-shop.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "perfect-hadbarot.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "ronikor.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "sh100.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "termo.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "topmanulan.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "yadhakor.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    }
+  ]
+}

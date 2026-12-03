@@ -1,0 +1,168 @@
+{
+  "vertical_category": "appointments",
+  "cluster_index": 4,
+  "cluster_label_he": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט ב)",
+  "member_count": 2,
+  "members": [
+    {
+      "normalized_domain": "calmark.co.il",
+      "business_target": {
+        "place_id": "ChIJ_657lf9LHRUREv23qK9WAV0",
+        "business_name": "ג׳נטלמנס מספרת גברים - Gentleman's Barber Shop",
+        "vertical_category": "appointments",
+        "sub_niche": "barbers",
+        "website_uri": "https://calmark.co.il/p/NFouD?source=maps",
+        "normalized_domain": "calmark.co.il",
+        "rating": 4.9,
+        "review_count": 756,
+        "formatted_address": "דיזנגוף 237, תל אביב-יפו, 63116",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8428,
+      "analysis_cache_file": "../../calmark.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Monochrome and clean white palette with black branding elements and subtle gray backgrounds.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "כדי לצפות בתורים שלך, התחבר/י כאן",
+            "button_color_description": "white card background with gray text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מספרת ג׳נטלמנס",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "דיזנגוף 237, תל אביב"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout centers the mobile frame in a minimalist container with identical content structure."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "BOOKING",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "BOOKING_CALENDAR",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": true,
+        "has_visible_pricing": true,
+        "analyst_notes": "Clean, well-structured layout specifically tailored for appointment booking in a modern barber shop."
+      }
+    },
+    {
+      "normalized_domain": "calmark.io",
+      "business_target": {
+        "place_id": "ChIJ7cLR6TO7HRURDcuDW6zQTSM",
+        "business_name": "Nail's by Marina Romi",
+        "vertical_category": "appointments",
+        "sub_niche": "nail-technicians",
+        "website_uri": "https://calmark.io/p/Sldbd",
+        "normalized_domain": "calmark.io",
+        "rating": 4.9,
+        "review_count": 156,
+        "formatted_address": "יצחק אלחנן 3, חיפה, 3474602",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6428,
+      "analysis_cache_file": "../../calmark.io.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with soft grey card container, accented by light blue interactive icon buttons and dark text.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "SPACIOUS",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "כדי לצפות בתורים שלך, התחבר/י כאן",
+            "button_color_description": "White background button with dark grey text and border",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "nailromi marina",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "יצחק אלחנן 3, חיפה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop view centers the mobile landing card within a wide white canvas, maintaining exact vertical alignment and layout."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "BOOKING",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "OTHER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "BOOKING_CALENDAR",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": true,
+        "has_visible_pricing": false,
+        "analyst_notes": "A well-structured minimalist booking landing page specifically tailored for mobile appointment-based beauty services."
+      }
+    }
+  ]
+}

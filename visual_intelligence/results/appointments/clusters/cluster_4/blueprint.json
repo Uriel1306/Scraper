@@ -1,0 +1,103 @@
+{
+  "cluster_index": 4,
+  "archetype_slug": "clean_minimal_appointments",
+  "archetype_title_he": "שירותי תורים מינימליסטיים",
+  "member_domains": [
+    "calmark.co.il",
+    "calmark.io"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#212529",
+      "primaryText": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F1F3F5",
+      "text": "#212529",
+      "mutedText": "#495057"
+    },
+    "fontFamily": "assistant",
+    "borderRadius": "8px"
+  },
+  "features_preset": {
+    "enableBooking": true,
+    "enableWhatsappLeadForm": false,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_booking_modal",
+    "primaryLabelTemplates": [
+      "להתחברות וצפייה בתורים",
+      "קביעת תור מהירה",
+      "לתיאום טיפול",
+      "צרו קשר עכשיו"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "split_light",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "מיקוד בפשטות, מהירות ויעילות בקביעת תורים ושירותים"
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "תיקי עבודות",
+      "copy_angle_he": "התרשמות מהירה מעבודות נבחרות ברמה גבוהה"
+    },
+    {
+      "type": "pricing",
+      "variant": "clean_list",
+      "frequency_ratio": 0.5,
+      "default_heading_he": "מחירון שירותים",
+      "copy_angle_he": "סקירת מחירים נוחה לכלל הטיפולים המוצעים במקום"
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "סניפי השירות",
+      "copy_angle_he": "מידע מדויק על מיקומי הסניפים ודרכי ההגעה אליהם"
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "PERSONAL_TRUST",
+    "badge_templates_he": [
+      "דירוג גוגל {rating}",
+      "{years} שנות פעילות ב{city}",
+      "זמינות גבוהה ללקוחות"
+    ],
+    "headline_templates_he": [
+      "שירותי {service} מתקדמים ב{city}",
+      "המקום הנכון ל{service} ב{city}",
+      "{service} מקצועי ב{city} בלי להתפשר"
+    ],
+    "subheadline_templates_he": [
+      "שירותי {service} מהירים ויעילים ב{city}. קבעו תור בקלות ותיהנו משירות ללא דופי.",
+      "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+    ],
+    "domain_keywords_he": [
+      "בתורים",
+      "התחבר",
+      "לצפות",
+      "אביב",
+      "אלחנן",
+      "ג׳נטלמנס",
+      "דיזנגוף",
+      "חיפה",
+      "יצחק",
+      "מספרת"
+    ],
+    "empirical_rationale_he": "ארכיטקטורה נקייה וממוקדת שמסירה כל חיכוך מיותר בין הלקוח למערכת זימון התורים. מתאימת לעסקים שבהם המשתמשים יודעים בדיוק מה הם רוצים ודורשים זמינות מיידית."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

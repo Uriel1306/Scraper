@@ -1,0 +1,103 @@
+{
+  "business_target": {
+    "place_id": "ChIJt2YzqMQpAxURjlNwkTuRhLY",
+    "business_name": "הרהיט מבית קן דרור",
+    "vertical_category": "portfolio",
+    "sub_niche": "carpenters",
+    "website_uri": "http://www.harahit.co.il/",
+    "normalized_domain": "harahit.co.il",
+    "rating": 4.9,
+    "review_count": 204,
+    "formatted_address": "שבטי ישראל 45, ירושלים",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Burgundy red, white, gold borders and accents, with classic cream patterned background",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 4,
+      "typography_hierarchy_score_1_to_10": 4,
+      "whitespace_density": "CLUTTERED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 3
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "050-761-6364",
+        "button_color_description": "Dark red button with white text and phone icon",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "02-5820739 050-761-6364 להזמנות חייגו עכשיו",
+        "button_color_description": "Red phone icon with black text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "Message us",
+        "button_color_description": "Green floating WhatsApp widget with white logo",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "FLOATING_CORNER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "ברוכים הבאים לאתר הרהיט - מבית קן דרור",
+      "h1_clarity_score_1_to_10": 5,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "דירוג גוגל 4.9",
+        "מבית קן דרור"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": false,
+      "mobile_readability_score_1_to_10": 3,
+      "navigation_ergonomics_score_1_to_10": 4,
+      "layout_bugs": [
+        "Desktop layout is squished onto mobile screen without proper fluid scaling",
+        "Floating accessibility widget overlaps the WhatsApp floating button"
+      ],
+      "desktop_to_mobile_delta_summary": "The mobile view is a direct miniature zoom-out of the desktop site with fixed framing, resulting in extremely tiny text and heavy side-scrolling or squishing."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX",
+      "CHAT_WIDGET"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The website relies heavily on an outdated 2000s design aesthetic with a classic ornate gold frame container, making it completely non-responsive on mobile devices. Text is hard to read without zooming, and floating UI elements collide at the bottom corners."
+  }
+}

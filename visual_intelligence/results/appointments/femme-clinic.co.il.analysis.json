@@ -1,0 +1,122 @@
+{
+  "business_target": {
+    "place_id": "ChIJs-iPQmdJHRUROZjxiMIwGVM",
+    "business_name": "פאם קליניק",
+    "vertical_category": "appointments",
+    "sub_niche": "brow-artists",
+    "website_uri": "http://www.femme-clinic.co.il/",
+    "normalized_domain": "femme-clinic.co.il",
+    "rating": 4.6,
+    "review_count": 180,
+    "formatted_address": "צמוד לקניון, ברודצקי 43, כניסה ב קומה 2, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Warm beige, taupe, white and dark brown/gray tones",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 7,
+      "typography_hierarchy_score_1_to_10": 6,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "קרא עוד",
+        "button_color_description": "Taupe brown button, white text",
+        "contrast_prominence_score_1_to_10": 6,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "פאם-קליניק",
+      "h1_clarity_score_1_to_10": 5,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "20 שנה בתחום",
+        "074-7361679"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 7,
+      "navigation_ergonomics_score_1_to_10": 6,
+      "layout_bugs": [
+        "WhatsApp floating widget overlaps bottom content"
+      ],
+      "desktop_to_mobile_delta_summary": "Desktop features a sidebar navigation overlay with brand imagery, while mobile stacks content linearly with a collapsible top menu."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "MAP",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "VIDEO_PLAYER",
+      "CHAT_WIDGET"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site relies heavily on informational sections with 'Read More' buttons rather than direct online booking or visible pricing, directing users primarily to phone calls or WhatsApp for consultations."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "business_target": {
+    "place_id": "ChIJxcAnhp5LHRURpEPMEt5vs40",
+    "business_name": "שיפוצים פלוס",
+    "vertical_category": "portfolio",
+    "sub_niche": "carpenters",
+    "website_uri": "https://www.shiplus.co.il/",
+    "normalized_domain": "shiplus.co.il",
+    "rating": 4.8,
+    "review_count": 347,
+    "formatted_address": "הברזל 31, תל אביב-יפו, 6971045",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "FAILED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": "MISSING_SCREENSHOT_ERROR",
+  "error_message": "missing screenshots: desktop_fold.png",
+  "holistic_analysis": null
+}

@@ -1,0 +1,763 @@
+{
+  "cache_key": "e9265f26c15eb5af5d4b13bc13627d216953d2b00cf68ffef7fe1e3466cdc664",
+  "prompt_version": "2026-12-02.blueprint.v4",
+  "status": "COMPLETE",
+  "model_name": "gemini-3.5-flash-lite",
+  "canonical_partition": [
+    [
+      "4man.co.il",
+      "anotherplanet.co.il",
+      "cut-shave.com",
+      "emi-lee-beauty-salon.com",
+      "marina-kogan.co.il",
+      "nataliecosmetics.com",
+      "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+      "reutsasson.co.il",
+      "sharoomba.com",
+      "yossef-gabot.co.il",
+      "yullia.com"
+    ],
+    [
+      "adisplace.co.il",
+      "femme-clinic.co.il"
+    ],
+    [
+      "calmark.co.il",
+      "calmark.io"
+    ],
+    [
+      "cosmetologytelaviv.com",
+      "ezbz.me",
+      "hopa.tech",
+      "salontlv.co.il",
+      "shaniyosef.com"
+    ],
+    [
+      "eclatshop.co.il",
+      "masperanyc.co.il",
+      "mayleebeauty.co.il",
+      "royalbarberstudiotlv.tilda.ws",
+      "shirnakache.com"
+    ],
+    [
+      "mentortlv.com"
+    ]
+  ],
+  "blueprints": [
+    {
+      "cluster_index": 0,
+      "archetype_slug": "personal_beauty_light",
+      "archetype_title_he": "אסתטיקה וטיפוח אישי",
+      "member_domains": [
+        "cut-shave.com",
+        "nataliecosmetics.com",
+        "4man.co.il",
+        "yullia.com",
+        "sharoomba.com",
+        "yossef-gabot.co.il",
+        "marina-kogan.co.il",
+        "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+        "anotherplanet.co.il",
+        "reutsasson.co.il",
+        "emi-lee-beauty-salon.com"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#C59B27",
+          "primaryText": "#000000",
+          "background": "#FFFFFF",
+          "surface": "#F8F9FA",
+          "text": "#212529",
+          "mutedText": "#6C757D"
+        },
+        "fontFamily": "assistant",
+        "borderRadius": "8px"
+      },
+      "features_preset": {
+        "enableBooking": true,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_booking_modal",
+        "primaryLabelTemplates": [
+          "קביעת תור אונליין",
+          "לקבלת הצעת מחיר",
+          "תיאום בוואטסאפ",
+          "חייגו לייעוץ חינם"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "centered",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הדגשת היחס האישי והמקצועיות חסרת הפשרות בתחום האסתטיקה"
+        },
+        {
+          "type": "story",
+          "variant": "image_right",
+          "frequency_ratio": 0.818,
+          "default_heading_he": "הסיפור שלנו",
+          "copy_angle_he": "הצגת החזון ליצירת סביבה נעימה, מקצועית ומזמינה לכל לקוחה"
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 0.909,
+          "default_heading_he": "הטיפולים שלנו",
+          "copy_angle_he": "סקירת מגוון הטיפולים המתקדמים המותאמים אישית לתוوي הפנים שלך"
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.545,
+          "default_heading_he": "גלריית עבודות",
+          "copy_angle_he": "הצגת תוצאות מדויקות ואסתטיות ברמה הגבוהה ביותר"
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 0.545,
+          "default_heading_he": "תיאום מהיר בוואטסאפ",
+          "copy_angle_he": "התאמת תור נוחה ומהירה ללא טרחה מיותרת"
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "אזורי שירות",
+          "copy_angle_he": "פירוט אזורי הפעילות וההגעה לנוחות הלקוחות"
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "PERSONAL_TRUST",
+        "badge_templates_he": [
+          "דירוג {rating} ★ בגוגל",
+          "מעל {years} שנות ניסיון",
+          "שירות אישי ב{city}"
+        ],
+        "headline_templates_he": [
+          "מתקדמים ל{service} מושלם ב{city}",
+          "מומחים ל{service} ב{city} ברמה הגבוהה ביותר",
+          "חוויית {service} ייחודית ב{city}"
+        ],
+        "subheadline_templates_he": [
+          "גלי את השירות המקצועי והיחס האישי ביותר ל{service} ב{city}. תוצאות מדהימות שמדברות בעד עצמן.",
+          "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+        ],
+        "domain_keywords_he": [
+          "דירוג",
+          "גוגל",
+          "ביקורות",
+          "תור",
+          "אביב",
+          "לקביעת",
+          "אסתטיקה",
+          "בגוגל",
+          "בלבד",
+          "בתל"
+        ],
+        "empirical_rationale_he": "השילוב של עיצוב מואר ונקי עם דגש על אמון אישי מתאים במיוחד למכוני אסתטיקה ויופי. סדר הבלוקים בנוי להציג קודם כל את המותג, להמשיך לשירותים ולגלריה, ולאפשר סגירת תור קלה ומהירה."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+        "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000",
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 1,
+      "archetype_slug": "boutique_studio_light",
+      "archetype_title_he": "סטודיו בוטיק לאסתטיקה",
+      "member_domains": [
+        "shaniyosef.com",
+        "salontlv.co.il",
+        "hopa.tech",
+        "cosmetologytelaviv.com",
+        "ezbz.me"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#D4AF37",
+          "primaryText": "#1A1A1A",
+          "background": "#FAF9F6",
+          "surface": "#FFFFFF",
+          "text": "#2C3E50",
+          "mutedText": "#7F8C8D"
+        },
+        "fontFamily": "heebo",
+        "borderRadius": "12px"
+      },
+      "features_preset": {
+        "enableBooking": true,
+        "enableWhatsappLeadForm": false,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_booking_modal",
+        "primaryLabelTemplates": [
+          "הזמנת תור אונליין",
+          "הצגת הפרופיל",
+          "בואי נקבע תור",
+          "קביעת פגישת ייעוץ"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "split_light",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הבלטת חוויית היוקרה והמומחיות בטיפולי טיפוח מתקדמים"
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 0.4,
+          "default_heading_he": "תחומי התמחות",
+          "copy_angle_he": "הצגת טיפולים ייחודיים ששומרים על מראה טבעי ומושלם"
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 0.6,
+          "default_heading_he": "הדרך שלי",
+          "copy_angle_he": "סיפור אישי על תשוקה לעיצוב מדויק ושירות ללא פשרות"
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.4,
+          "default_heading_he": "העבודות שלנו",
+          "copy_angle_he": "התרשמות ממראה נקי, מוקפד ואלגנטי בכל טיפול"
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 0.4,
+          "default_heading_he": "מה הלקוחות אומרות",
+          "copy_angle_he": "שיתוף חוויות אמיתיות של לקוחות מרוצות המעידות על איכות"
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "הגעה ומידע",
+          "copy_angle_he": "פרטים מלאים על מיקום הסטודיו ואזורי השירות"
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "PERSONAL_TRUST",
+        "badge_templates_he": [
+          "דירוג גוגל {rating}",
+          "{years} שנות מצוינות ב{city}"
+        ],
+        "headline_templates_he": [
+          "מומחיות ב{service} שמשנה את כל המראה ב{city}",
+          "הגיע הזמן להתפנק עם {service} מקצועי ב{city}",
+          "{service} ברמה הגבוהה ביותר ב{city}"
+        ],
+        "subheadline_templates_he": [
+          "בואי ליהנות משירות בוטיק ייחודי ל{service} ב{city} עם תוצאות שמחזיקות מעמד לאורך זמן.",
+          "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+        ],
+        "domain_keywords_he": [
+          "תור"
+        ],
+        "empirical_rationale_he": "מבנה הסטודיו הבוטיקי מתאים לעסקים שבהם המוניטין האישי והנראות הוויזואלית הם המפתח. שילוב חוות דעת וגלריית תמונות בולטת מחזק את האמון ומעודד קביעת תור ישירה."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.badge_templates_he: dropped 'אחריות תיקון תוך 24 שעות' (too long, a disallowed placeholder, contact details or a raw number)",
+        "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 2,
+      "archetype_slug": "luxury_craft_dark",
+      "archetype_title_he": "יוקרה ומלאכת יד מקצועית",
+      "member_domains": [
+        "royalbarberstudiotlv.tilda.ws",
+        "masperanyc.co.il",
+        "shirnakache.com",
+        "mayleebeauty.co.il",
+        "eclatshop.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#C5A059",
+          "primaryText": "#000000",
+          "background": "#FFFFFF",
+          "surface": "#F5F7FA",
+          "text": "#111827",
+          "mutedText": "#4B5563"
+        },
+        "fontFamily": "rubik",
+        "borderRadius": "4px"
+      },
+      "features_preset": {
+        "enableBooking": true,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_booking_modal",
+        "primaryLabelTemplates": [
+          "אני רוצה לקבוע תור",
+          "איזה טיפול מתאים לי?",
+          "בוא נדבר בוואטסאפ",
+          "לקבלת הצעת מחיר"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "split_light",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "שידור יוקרה, מקצועיות בלתי מתפשרת ואמנות בכל חיתוך וטיפול"
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 0.8,
+          "default_heading_he": "השירותים והתעריפים",
+          "copy_angle_he": "הצגת מחירון שקוף ומפורט לכל סוגי הטיפולים והשירותים"
+        },
+        {
+          "type": "pricing",
+          "variant": "clean_list",
+          "frequency_ratio": 0.6,
+          "default_heading_he": "מחירון",
+          "copy_angle_he": "פירוט מחירים ברור ונגיש ללקוחות המעוניינים בסטנדרט גבוה"
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "הפילוסופיה שלנו",
+          "copy_angle_he": "הצגת הסטנדרט הבינלאומי והדגש על דיוק ופרטים קטנים"
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.8,
+          "default_heading_he": "קולקציית עבודות",
+          "copy_angle_he": "הצגת רמת גימור גבוהה ביותר ועיצובים ייחודיים"
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 0.6,
+          "default_heading_he": "לקוחות מספרים",
+          "copy_angle_he": "המלצות חמות מלקוחות מעריכים שמחפשים את הטוב ביותר"
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 0.8,
+          "default_heading_he": "ייעוץ והתאמה אישית",
+          "copy_angle_he": "שאלון מהיר למציאת הטיפול המדויק ביותר עבורך"
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "יצירת קשר",
+          "copy_angle_he": "דרכי הגעה נוחות למרכז היוקרה שלנו ב{city}"
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+        "badge_templates_he": [
+          "דירוג גוגל {rating}",
+          "{years} שנות מוניטין ב{city}",
+          "אלפי לקוחות מרוצים"
+        ],
+        "headline_templates_he": [
+          "חוויית {service} אקסלוסיבית ב{city}",
+          "{service} ברמה הגבוהה ביותר ב{city} ללא פשרות",
+          "המקום המוביל בישראל ל{service} איכותי"
+        ],
+        "subheadline_templates_he": [
+          "גלו את עולם ה{service} ב{city} עם דגש על איכות ללא פשרות, שירות אישי ומומחיות מוכחת.",
+          "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+        ],
+        "domain_keywords_he": [
+          "לכל",
+          "ביקורות",
+          "גוגל",
+          "דירוג",
+          "טיפול",
+          "לסל",
+          "תור"
+        ],
+        "empirical_rationale_he": "העיצוב הכהה והיוקרתי בשילוב מחירון שקוף מתאים לעסקים ברמת מחירים גבוהה. המבנה מייצר תחושת בלעדיות ומכוון את הלקוח לפעולה מדויקת וממוקדת."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+        "theme_preset: the proposed background #121212 does not fit the light mode; surface colors replaced",
+        "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000",
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 3,
+      "archetype_slug": "certified_boutique_light",
+      "archetype_title_he": "בוטיק מומחיות והסמכה",
+      "member_domains": [
+        "adisplace.co.il",
+        "femme-clinic.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#B89773",
+          "primaryText": "#000000",
+          "background": "#FCFBFA",
+          "surface": "#F4F1EA",
+          "text": "#333333",
+          "mutedText": "#777777"
+        },
+        "fontFamily": "heebo",
+        "borderRadius": "8px"
+      },
+      "features_preset": {
+        "enableBooking": true,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_booking_modal",
+        "primaryLabelTemplates": [
+          "נשמע מעולה, בואי נדבר",
+          "למידע נוסף",
+          "קביעת תור אונליין",
+          "שליחת הודעה בוואטסאפ"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "centered",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הדגשת ותק, ניסיון מקצועי והסמכות מתקדמות בתחום האסתטיקה"
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "השירותים המקצועיים",
+          "copy_angle_he": "פירוט סל השירותים הרחב המותאם לצרכים האישיים של כל לקוחה"
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 0.5,
+          "default_heading_he": "המלצות גוגל",
+          "copy_angle_he": "הצגת ביקורות אמיתיות המעידות על אמינות ושירות מעולה"
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "אודות המכון",
+          "copy_angle_he": "סיפור ההצלחה והמחויבות למצוינות לאורך שנות פעילות רבות"
+        },
+        {
+          "type": "gallery",
+          "variant": "masonry_full",
+          "frequency_ratio": 0.5,
+          "default_heading_he": "גלריית תמונות",
+          "copy_angle_he": "הצגת עבודות נבחרות הממחישות את איכות השירות והתוצאות"
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "תיאור פנייה מהיר",
+          "copy_angle_he": "יצירת קשר קלה וישירה להתייעצות ותיאום תור"
+        },
+        {
+          "type": "contact",
+          "variant": "map_and_hours",
+          "frequency_ratio": 0.5,
+          "default_heading_he": "מפה ושעות פעילות",
+          "copy_angle_he": "מידע מפורט על מיקום הבוטיק ושעות קבלת הקהל"
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+        "badge_templates_he": [
+          "{years} שנות ותק בתחום",
+          "דירוג גוגל {rating}",
+          "אמינות ומקצועיות ב{city}"
+        ],
+        "headline_templates_he": [
+          "המומחים ל{service} ב{city} עם ותק של שנים",
+          "בוטיק מוביל ל{service} ב{city}",
+          "מקצועיות ואמינות ב{service} ב{city}"
+        ],
+        "subheadline_templates_he": [
+          "בואי ליהנות משירות מקצועי מבוסס ניסיון רב ב{service} ב{city}, עם ליווי אישי מהרגע הראשון.",
+          "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+        ],
+        "domain_keywords_he": [
+          "אביב",
+          "ארלוזרוב",
+          "בואי",
+          "בוטיק",
+          "ביקורות",
+          "בתחום",
+          "בתל",
+          "גוגל",
+          "דירוג",
+          "השירותים"
+        ],
+        "empirical_rationale_he": "שילוב של שקיפות מלאה, הצגת ותק וסקירת שירותים מסודרת בונה סמכות מידית. הארכיטקטורה מותאמת לעסקים מבוססים שבהם הלקוחות מחפשים ביטחון ומקצוענות מוכחת."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+        "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000"
+      ]
+    },
+    {
+      "cluster_index": 4,
+      "archetype_slug": "clean_minimal_appointments",
+      "archetype_title_he": "שירותי תורים מינימליסטיים",
+      "member_domains": [
+        "calmark.co.il",
+        "calmark.io"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#212529",
+          "primaryText": "#FFFFFF",
+          "background": "#FFFFFF",
+          "surface": "#F1F3F5",
+          "text": "#212529",
+          "mutedText": "#495057"
+        },
+        "fontFamily": "assistant",
+        "borderRadius": "8px"
+      },
+      "features_preset": {
+        "enableBooking": true,
+        "enableWhatsappLeadForm": false,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_booking_modal",
+        "primaryLabelTemplates": [
+          "להתחברות וצפייה בתורים",
+          "קביעת תור מהירה",
+          "לתיאום טיפול",
+          "צרו קשר עכשיו"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "split_light",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "מיקוד בפשטות, מהירות ויעילות בקביעת תורים ושירותים"
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "תיקי עבודות",
+          "copy_angle_he": "התרשמות מהירה מעבודות נבחרות ברמה גבוהה"
+        },
+        {
+          "type": "pricing",
+          "variant": "clean_list",
+          "frequency_ratio": 0.5,
+          "default_heading_he": "מחירון שירותים",
+          "copy_angle_he": "סקירת מחירים נוחה לכלל הטיפולים המוצעים במקום"
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "סניפי השירות",
+          "copy_angle_he": "מידע מדויק על מיקומי הסניפים ודרכי ההגעה אליהם"
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "PERSONAL_TRUST",
+        "badge_templates_he": [
+          "דירוג גוגל {rating}",
+          "{years} שנות פעילות ב{city}",
+          "זמינות גבוהה ללקוחות"
+        ],
+        "headline_templates_he": [
+          "שירותי {service} מתקדמים ב{city}",
+          "המקום הנכון ל{service} ב{city}",
+          "{service} מקצועי ב{city} בלי להתפשר"
+        ],
+        "subheadline_templates_he": [
+          "שירותי {service} מהירים ויעילים ב{city}. קבעו תור בקלות ותיהנו משירות ללא דופי.",
+          "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+        ],
+        "domain_keywords_he": [
+          "בתורים",
+          "התחבר",
+          "לצפות",
+          "אביב",
+          "אלחנן",
+          "ג׳נטלמנס",
+          "דיזנגוף",
+          "חיפה",
+          "יצחק",
+          "מספרת"
+        ],
+        "empirical_rationale_he": "ארכיטקטורה נקייה וממוקדת שמסירה כל חיכוך מיותר בין הלקוח למערכת זימון התורים. מתאימת לעסקים שבהם המשתמשים יודעים בדיוק מה הם רוצים ודורשים זמינות מיידית."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 5,
+      "archetype_slug": "elite_dark_studio",
+      "archetype_title_he": "סטודיו עילית כהה",
+      "member_domains": [
+        "mentortlv.com"
+      ],
+      "theme_preset": {
+        "mode": "dark",
+        "colors": {
+          "primary": "#A38555",
+          "primaryText": "#000000",
+          "background": "#0C1B18",
+          "surface": "#132924",
+          "text": "#F1F1F1",
+          "mutedText": "#B0B0B0"
+        },
+        "fontFamily": "rubik",
+        "borderRadius": "4px"
+      },
+      "features_preset": {
+        "enableBooking": true,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": false,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_booking_modal",
+        "primaryLabelTemplates": [
+          "להזמנת תור",
+          "הצטרפו למנטור",
+          "קביעת פגישת ייעוץ",
+          "לתיאום מהיר"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "centered",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הדגשת חוויית פרימיום בלעדית ועיצוב ברמה הגבוהה ביותר בעולם"
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "הסיפור המקצועי שלנו",
+          "copy_angle_he": "הצגת המסע האמנותי והסטנדרט הבינלאומי של המכון"
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "גלריית יצירות",
+          "copy_angle_he": "הצגה ויזואלית עוצמתית של תוצאות ברמת אמן"
+        },
+        {
+          "type": "pricing",
+          "variant": "clean_list",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "מחירון הטיפולים",
+          "copy_angle_he": "שקיפות מלאה במחירי השירותים היוקרתיים שלנו"
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "חוות דעת מובילות",
+          "copy_angle_he": "המלצות מלקוחות שהתנסו בשירותי הפሪמיום ונותרו משותפים לפסגה"
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "הצטרפות ותיאום אישי",
+          "copy_angle_he": "יצירת קשר ישירה עם צוות המומחים לפתיחת תור"
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "מידע וסניפים",
+          "copy_angle_he": "פרטים על מיקום הסניף המרכזי ושעות הפעילות"
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+        "badge_templates_he": [
+          "מומחיות ב{city}"
+        ],
+        "headline_templates_he": [
+          "חוויית {service} אולטימטיבית ב{city}",
+          "אמנות אמיתית ב{service} ב{city}",
+          "{service} ברמה הגבוהה ביותר בעולם ב{city}"
+        ],
+        "subheadline_templates_he": [
+          "גלו את הפסגה של {service} ב{city} עם שירות ללא פשרות, תוצאות מדהימות ואמנות בכל פרט ופרט.",
+          "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+        ],
+        "domain_keywords_he": [
+          "הצטרפו",
+          "להזמנת",
+          "למנטור"
+        ],
+        "empirical_rationale_he": "עיצוב כהה ועמוק המשדר בלעדיות ויוקרה קיצונית, מתאים לעסקים בולטים עם נפח ביקורות עצום ודרישה לסטנדרט בינלאומי. שילוב המחירון והגלריה מבטיח שקיפות מוחלטת ויצירת ביטחון מלא אצל הלקוח."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.badge_templates_he: dropped 'Rated {rating}/5 בגוגל' (too long, a disallowed placeholder, contact details or a raw number)",
+        "copywriting_templates.badge_templates_he: dropped 'ESTD 2017' (too long, a disallowed placeholder, contact details or a raw number)",
+        "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+        "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000",
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "cluster_index": 4,
+  "vertical_category": "appointments",
+  "member_domains": [
+    "calmark.co.il",
+    "calmark.io"
+  ],
+  "member_count": 2,
+  "mean_google_rating": 4.9,
+  "mean_review_count": 456.0,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 0,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 8.0,
+  "mean_mobile_readability_score": 9.0,
+  "responsive_site_count": 2,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 0,
+  "observed_traits": {
+    "member_count": 2,
+    "responsive_site_count": 2,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 0,
+    "mean_mobile_readability_score": 9.0,
+    "observed_layout_bugs": []
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.333
+    },
+    {
+      "section_type": "BOOKING",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.667
+    },
+    {
+      "section_type": "OTHER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 1.0
+    },
+    {
+      "section_type": "PRICING",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "IN_SECTION",
+  "primary_cta_placement_counts": {
+    "IN_SECTION": 2
+  },
+  "secondary_cta_placements": [],
+  "click_friction": "MEDIUM",
+  "click_friction_counts": {
+    "MEDIUM": 2
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "כדי לצפות בתורים שלך, התחבר/י כאן",
+      "site_count": 2
+    }
+  ],
+  "value_proposition_framing": "PERSONAL_TRUST",
+  "framing_counts": {
+    "PERSONAL_TRUST": 2
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "TRANSPARENT_PRICES": 1,
+    "HIDDEN_QUOTE_ONLY": 1
+  },
+  "widget_counts": {
+    "BOOKING_CALENDAR": 2,
+    "GALLERY_LIGHTBOX": 2
+  },
+  "required_widgets": [
+    "BOOKING_CALENDAR",
+    "GALLERY_LIGHTBOX"
+  ],
+  "h1_texts": [
+    "מספרת ג׳נטלמנס",
+    "nailromi marina"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "בתורים",
+      "site_count": 2
+    },
+    {
+      "text": "התחבר",
+      "site_count": 2
+    },
+    {
+      "text": "לצפות",
+      "site_count": 2
+    },
+    {
+      "text": "marina",
+      "site_count": 1
+    },
+    {
+      "text": "nailromi",
+      "site_count": 1
+    },
+    {
+      "text": "אביב",
+      "site_count": 1
+    },
+    {
+      "text": "אלחנן",
+      "site_count": 1
+    },
+    {
+      "text": "ג׳נטלמנס",
+      "site_count": 1
+    },
+    {
+      "text": "דיזנגוף",
+      "site_count": 1
+    },
+    {
+      "text": "חיפה",
+      "site_count": 1
+    },
+    {
+      "text": "יצחק",
+      "site_count": 1
+    },
+    {
+      "text": "מספרת",
+      "site_count": 1
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "דיזנגוף 237, תל אביב",
+      "site_count": 1
+    },
+    {
+      "text": "יצחק אלחנן 3, חיפה",
+      "site_count": 1
+    }
+  ],
+  "color_palette_descriptions": [
+    "Monochrome and clean white palette with black branding elements and subtle gray backgrounds.",
+    "Clean white background with soft grey card container, accented by light blue interactive icon button…"
+  ],
+  "layout_bug_texts": [],
+  "rating_differences": [
+    {
+      "trait": "booking_widget",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 456.0,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": 4.9,
+      "mean_review_count_with": 756.0,
+      "mean_review_count_without": 156.0
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": null,
+      "mean_review_count_with": 456.0,
+      "mean_review_count_without": null
+    }
+  ]
+}

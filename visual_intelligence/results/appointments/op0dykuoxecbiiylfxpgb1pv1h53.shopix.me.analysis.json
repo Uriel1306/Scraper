@@ -1,0 +1,109 @@
+{
+  "business_target": {
+    "place_id": "ChIJw7jGfXlLHRUR04L5RjjYnVA",
+    "business_name": "עמית ביוטי סידור גבות מקצועי",
+    "vertical_category": "appointments",
+    "sub_niche": "brow-artists",
+    "website_uri": "http://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/",
+    "normalized_domain": "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+    "rating": 5.0,
+    "review_count": 123,
+    "formatted_address": "בן גוריון 259 רמת גן, גבעתיים, 52313",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean modern aesthetic featuring warm brownish/beige photo overlay tones, white typography, and dark charcoal or black footer elements with accent green WhatsApp buttons.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 9
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "מעבר ל-WhatsApp",
+        "button_color_description": "Transparent button with white border and text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "מעבר לקישור",
+        "button_color_description": "Transparent button with greyish border and white text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "עמית מזרחי מומחית בעיצוב גבות",
+      "h1_clarity_score_1_to_10": 10,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "דירוג גוגל 5.0",
+        "123 ביקורות"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop layout features a top horizontal navigation menu and a spacious header, while mobile collapses navigation into a hamburger menu and stacks elements vertically in a clear single-column flow."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "PRICING",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "BLOG",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The landing page is beautifully styled with authentic imagery showcasing the brow artist's actual work environment and process, building strong personal trust. However, conversion could be improved by integrating visible pricing and a direct booking widget rather than relying entirely on WhatsApp redirection."
+  }
+}

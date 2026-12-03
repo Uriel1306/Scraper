@@ -1,0 +1,129 @@
+{
+  "business_target": {
+    "place_id": "ChIJ-TyGbNJYFCwRu2szD5xfAeE",
+    "business_name": "כפיר ברכה חשמלאי מוסמך בתל אביב",
+    "vertical_category": "emergency",
+    "sub_niche": "electricians",
+    "website_uri": "http://kfir.ux8.co.il/",
+    "normalized_domain": "kfir.ux8.co.il",
+    "rating": 5.0,
+    "review_count": 45,
+    "formatted_address": "הרב יצחק ידידיה פרנקל 19, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white and light grey background with warm gold/yellow and vibrant green accents, dark text",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 9,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "OWNER_PORTRAIT",
+      "aesthetics_score_1_to_10": 9
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "חייגו עכשיו 055-507-8177",
+        "button_color_description": "yellow button, black text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שלחו וואטסאפ",
+        "button_color_description": "green button, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "חייגו עכשיו 055-507-8177",
+        "button_color_description": "yellow button, black text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "STICKY_BOTTOM_BAR",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "דברו איתנו",
+        "button_color_description": "yellow button, black text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "כתבו לנו ביקורת בגוגל",
+        "button_color_description": "orange button, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "כפיר ברכה חשמלאי מוסמך",
+      "h1_clarity_score_1_to_10": 10,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "אחריות מלאה בכתב",
+        "דירוג גוגל 5.0",
+        "מוסמך ומבוטח"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 9,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "The desktop view centers the mobile landing container inside a dark textured background framing, preserving the core mobile layout perfectly."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "CHAT_WIDGET",
+      "EMBEDDED_MAP"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "Very clean, high converting mobile-first landing page with strong trust signals and prominent CTA buttons."
+  }
+}

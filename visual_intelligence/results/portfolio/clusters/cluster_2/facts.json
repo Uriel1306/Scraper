@@ -1,0 +1,310 @@
+{
+  "cluster_index": 2,
+  "vertical_category": "portfolio",
+  "member_domains": [
+    "snirgo.co.il",
+    "moving-mipo-lesham.co.il",
+    "paiclean.com",
+    "xn--5dbgbjhbac7arx5b3aqze.co.il",
+    "meitavmoving.co.il",
+    "hagaigroup.co.il",
+    "cln.co.il",
+    "stb.co.il",
+    "gotlieb.co.il",
+    "clean-man.co.il",
+    "skyroof.co.il",
+    "cleaningservice.co.il"
+  ],
+  "member_count": 12,
+  "mean_google_rating": 4.88,
+  "mean_review_count": 264.92,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 2,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 7.5,
+  "mean_mobile_readability_score": 8.42,
+  "responsive_site_count": 11,
+  "cluttered_site_count": 1,
+  "accessibility_overlap_site_count": 4,
+  "observed_traits": {
+    "member_count": 12,
+    "responsive_site_count": 11,
+    "non_responsive_site_count": 1,
+    "cluttered_site_count": 1,
+    "accessibility_overlap_site_count": 4,
+    "mean_mobile_readability_score": 8.42,
+    "observed_layout_bugs": [
+      "Floating WhatsApp button overlaps with bottom section content elements on mobile",
+      "Floating accessibility icon and live simulation widget overlay slightly on top of content…"
+    ]
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "TRUST_BAR",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.417,
+      "mean_relative_position": 0.22
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.75,
+      "mean_relative_position": 0.293
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.917,
+      "mean_relative_position": 0.398
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.583,
+      "mean_relative_position": 0.412
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "carousel",
+      "frequency_ratio": 0.917,
+      "mean_relative_position": 0.51
+    },
+    {
+      "section_type": "PRICING",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.558
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.75,
+      "mean_relative_position": 0.573
+    },
+    {
+      "section_type": "FAQ",
+      "dominant_layout_pattern": "accordion",
+      "frequency_ratio": 0.417,
+      "mean_relative_position": 0.759
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.917,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "HERO_CENTER",
+  "primary_cta_placement_counts": {
+    "HERO_CENTER": 6,
+    "IN_SECTION": 3,
+    "FLOATING_CORNER": 2,
+    "STICKY_BOTTOM_BAR": 1
+  },
+  "secondary_cta_placements": [
+    "IN_SECTION",
+    "HEADER"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 10,
+    "MEDIUM": 2
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "צור קשר",
+      "site_count": 2
+    },
+    {
+      "text": "קרא עוד",
+      "site_count": 2
+    },
+    {
+      "text": "שליחה",
+      "site_count": 2
+    }
+  ],
+  "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+  "framing_counts": {
+    "EXPERTISE_CERTIFICATION": 7,
+    "LUXURY_CRAFTSMANSHIP": 3,
+    "PERSONAL_TRUST": 2
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 6,
+    "STARTING_FROM_PRICES": 5,
+    "TRANSPARENT_PRICES": 1
+  },
+  "widget_counts": {
+    "QUOTE_FORM": 10,
+    "GALLERY_LIGHTBOX": 8,
+    "CHAT_WIDGET": 5,
+    "BEFORE_AFTER_SLIDER": 1,
+    "EMBEDDED_MAP": 1,
+    "VIDEO_PLAYER": 1
+  },
+  "required_widgets": [
+    "QUOTE_FORM",
+    "GALLERY_LIGHTBOX"
+  ],
+  "h1_texts": [
+    "חברת הובלות מקצועית לדירות ומשרדים",
+    "הובלות מגדרה עד חדרה",
+    "חברה מובילה לאחזקה וניקיון בישראל",
+    "{business_name} - מתמחים בתריסים וחלונות",
+    "עוברים דירה בראש שקט. אנחנו דואגים לכל השאר.",
+    "סורגים שקופים",
+    "חברת ניקיון בתים — ניקיון ופוליש ביום עבודה אחד",
+    "פרגולות אלומיניום וסוככים - סוככי תבל בע\"מ",
+    "ניקוי ספות מקצועי עד הבית",
+    "פתרונות הצללה בהתאמה אישית"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "גוגל",
+      "site_count": 9
+    },
+    {
+      "text": "דירוג",
+      "site_count": 9
+    },
+    {
+      "text": "ביקורות",
+      "site_count": 8
+    },
+    {
+      "text": "ניסיון",
+      "site_count": 5
+    },
+    {
+      "text": "לכל",
+      "site_count": 4
+    },
+    {
+      "text": "מחיר",
+      "site_count": 4
+    },
+    {
+      "text": "אחריות",
+      "site_count": 3
+    },
+    {
+      "text": "הצעת",
+      "site_count": 3
+    },
+    {
+      "text": "חברת",
+      "site_count": 3
+    },
+    {
+      "text": "בגוגל",
+      "site_count": 2
+    },
+    {
+      "text": "ביטוח",
+      "site_count": 2
+    },
+    {
+      "text": "בישראל",
+      "site_count": 2
+    },
+    {
+      "text": "הובלות",
+      "site_count": 2
+    },
+    {
+      "text": "להצעת",
+      "site_count": 2
+    },
+    {
+      "text": "מהיר",
+      "site_count": 2
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 8
+    },
+    {
+      "text": "{review_count} ביקורות",
+      "site_count": 6
+    },
+    {
+      "text": "{years} שנות ניסיון",
+      "site_count": 3
+    },
+    {
+      "text": "אחריות",
+      "site_count": 2
+    }
+  ],
+  "color_palette_descriptions": [
+    "Clean white and light beige background with navy blue text and vibrant orange and green accents.",
+    "Light blue header, white background with orange and grey service blocks",
+    "Professional clean palette featuring deep navy blue, crisp white, and subtle corporate blue accents…",
+    "Clean white and light blue background, dark grey text, with vibrant green and blue accents",
+    "Dark blue, white, gold and bright green accents",
+    "White background, dark grey text, warm yellow CTA button, gold and dark gold accent colors for icons…"
+  ],
+  "layout_bug_texts": [
+    {
+      "text": "Floating WhatsApp button overlaps with bottom section content elements on mobile",
+      "site_count": 1
+    },
+    {
+      "text": "Floating accessibility icon and live simulation widget overlay slightly on top of content…",
+      "site_count": 1
+    }
+  ],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 2,
+      "mean_rating_with": 5.0,
+      "mean_rating_without": 4.86,
+      "mean_review_count_with": 194.5,
+      "mean_review_count_without": 279.0
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 5,
+      "mean_rating_with": 4.84,
+      "mean_rating_without": 4.91,
+      "mean_review_count_with": 342.6,
+      "mean_review_count_without": 209.43
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 11,
+      "mean_rating_with": 4.87,
+      "mean_rating_without": 5.0,
+      "mean_review_count_with": 262.09,
+      "mean_review_count_without": 296.0
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 12,
+      "mean_rating_with": 4.88,
+      "mean_rating_without": null,
+      "mean_review_count_with": 264.92,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "sticky_bottom_cta_bar",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.85,
+      "mean_rating_without": 4.89,
+      "mean_review_count_with": 253.5,
+      "mean_review_count_without": 267.2
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "cluster_index": 3,
+  "vertical_category": "appointments",
+  "member_domains": [
+    "adisplace.co.il",
+    "femme-clinic.co.il"
+  ],
+  "member_count": 2,
+  "mean_google_rating": 4.8,
+  "mean_review_count": 190.5,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 0,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 8.0,
+  "mean_mobile_readability_score": 8.0,
+  "responsive_site_count": 2,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 1,
+  "observed_traits": {
+    "member_count": 2,
+    "responsive_site_count": 2,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 1,
+    "mean_mobile_readability_score": 8.0,
+    "observed_layout_bugs": [
+      "WhatsApp floating widget overlaps bottom content"
+    ]
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.092
+    },
+    {
+      "section_type": "CTA_BANNER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 0.3
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "carousel",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 0.4
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.558
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "other",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 0.6
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.825
+    },
+    {
+      "section_type": "MAP",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 0.833
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "IN_SECTION",
+  "primary_cta_placement_counts": {
+    "IN_SECTION": 2
+  },
+  "secondary_cta_placements": [
+    "HEADER",
+    "HERO_CENTER"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 1,
+    "MEDIUM": 1
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "ארלוזרוב 62, תל אביב",
+      "site_count": 1
+    },
+    {
+      "text": "השירותים שלנו",
+      "site_count": 1
+    },
+    {
+      "text": "למידע נוסף",
+      "site_count": 1
+    },
+    {
+      "text": "למידע נוסף ויצירת קשר",
+      "site_count": 1
+    },
+    {
+      "text": "נשמע מעולה, בואי נדבר",
+      "site_count": 1
+    },
+    {
+      "text": "קרא עוד",
+      "site_count": 1
+    },
+    {
+      "text": "שליחה",
+      "site_count": 1
+    }
+  ],
+  "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+  "framing_counts": {
+    "LUXURY_CRAFTSMANSHIP": 1,
+    "EXPERTISE_CERTIFICATION": 1
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 2
+  },
+  "widget_counts": {
+    "VIDEO_PLAYER": 2,
+    "CHAT_WIDGET": 1,
+    "GALLERY_LIGHTBOX": 1,
+    "QUOTE_FORM": 1
+  },
+  "required_widgets": [
+    "VIDEO_PLAYER",
+    "CHAT_WIDGET",
+    "GALLERY_LIGHTBOX",
+    "QUOTE_FORM"
+  ],
+  "h1_texts": [
+    "בוטיק קוסמטיקה ואסתטיקה בתל אביב"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "אביב",
+      "site_count": 1
+    },
+    {
+      "text": "ארלוזרוב",
+      "site_count": 1
+    },
+    {
+      "text": "בואי",
+      "site_count": 1
+    },
+    {
+      "text": "בוטיק",
+      "site_count": 1
+    },
+    {
+      "text": "ביקורות",
+      "site_count": 1
+    },
+    {
+      "text": "בתחום",
+      "site_count": 1
+    },
+    {
+      "text": "בתל",
+      "site_count": 1
+    },
+    {
+      "text": "גוגל",
+      "site_count": 1
+    },
+    {
+      "text": "דירוג",
+      "site_count": 1
+    },
+    {
+      "text": "השירותים",
+      "site_count": 1
+    },
+    {
+      "text": "ואסתטיקה",
+      "site_count": 1
+    },
+    {
+      "text": "ויצירת",
+      "site_count": 1
+    },
+    {
+      "text": "למידע",
+      "site_count": 1
+    },
+    {
+      "text": "מעולה",
+      "site_count": 1
+    },
+    {
+      "text": "נדבר",
+      "site_count": 1
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "{review_count} ביקורות",
+      "site_count": 1
+    },
+    {
+      "text": "{years} שנה בתחום",
+      "site_count": 1
+    },
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 1
+    }
+  ],
+  "color_palette_descriptions": [
+    "Soft pastel pinks, white marble background, muted gold/brown typography and icons, dark text.",
+    "Warm beige, taupe, white and dark brown/gray tones"
+  ],
+  "layout_bug_texts": [
+    {
+      "text": "WhatsApp floating widget overlaps bottom content",
+      "site_count": 1
+    }
+  ],
+  "rating_differences": [
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.8,
+      "mean_rating_without": null,
+      "mean_review_count_with": 190.5,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.8,
+      "mean_rating_without": null,
+      "mean_review_count_with": 190.5,
+      "mean_review_count_without": null
+    }
+  ]
+}

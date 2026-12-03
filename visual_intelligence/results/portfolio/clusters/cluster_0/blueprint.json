@@ -1,0 +1,135 @@
+{
+  "cluster_index": 0,
+  "archetype_slug": "craft_workshop_light",
+  "archetype_title_he": "אומנות ונגרות בוטיק",
+  "member_domains": [
+    "pergulandshop.co.il",
+    "screenmesh.co.il",
+    "gabay-roni.com",
+    "harahit.co.il",
+    "viladi.co.il",
+    "a-lior.co.il"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#2E4D34",
+      "primaryText": "#FFFFFF",
+      "background": "#F8F9FA",
+      "surface": "#FFFFFF",
+      "text": "#212529",
+      "mutedText": "#6C757D"
+    },
+    "fontFamily": "assistant",
+    "borderRadius": "8px"
+  },
+  "features_preset": {
+    "enableBooking": false,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_lead_modal",
+    "primaryLabelTemplates": [
+      "לקבלת הצעת מחיר",
+      "שוחחו איתנו בוואטסאפ",
+      "לתאום פגישת ייעוץ",
+      "השאירו פרטים ונחזור אליכם"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "split_light",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הדגשת מומחיות מסורתית ועבודה מדויקת בהתאמה אישית."
+    },
+    {
+      "type": "pricing",
+      "variant": "cards",
+      "frequency_ratio": 0.333,
+      "default_heading_he": "מחירון שירותים ומוצרים",
+      "copy_angle_he": "שקיפות מלאה והצעות מחיר הוגנות לכל פרויקט."
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 0.5,
+      "default_heading_he": "השירותים המקצועיים שלנו",
+      "copy_angle_he": "פתרונות מגוונים בעץ ובעבודות יד ברמה הגבוהה ביותר."
+    },
+    {
+      "type": "trust_bar",
+      "variant": "cards_strip",
+      "frequency_ratio": 0.333,
+      "default_heading_he": "למה לבחור בנו",
+      "copy_angle_he": "אמינות, ניסיון רב ושביעות רצון לקוחות מוכחת."
+    },
+    {
+      "type": "reviews",
+      "variant": "grid",
+      "frequency_ratio": 0.333,
+      "default_heading_he": "המלצות חמות מלקוחות מרוצים",
+      "copy_angle_he": "הלקוחות שלנו מספרים על איכות השירות והיחס האישי."
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.667,
+      "default_heading_he": "גלריית עבודות נבחרות",
+      "copy_angle_he": "התרשמו ממגוון פרויקטים ייחודיים שביצענו בשטח."
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 0.333,
+      "default_heading_he": "הסיפור מאחורי המומחיות",
+      "copy_angle_he": "מסע של יצירה, הקפדה על הפרטים הקטנים ואהבה למקצוע."
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 0.5,
+      "default_heading_he": "קבלו הצעת מחיר מהירה",
+      "copy_angle_he": "השאירו פרטים ונחזור אליכם בהקדם עם מענה מותאם אישית."
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "יצירת קשר",
+      "copy_angle_he": ""
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+    "badge_templates_he": [
+      "דירוג {rating} ★ בגוגל",
+      "מעל {years} שנות ניסיון",
+      "שירות מקצועי ואמין ב{city}"
+    ],
+    "headline_templates_he": [
+      "{service} ב{city} - איכות ללא פשרות",
+      "מומחים עשיית {service} עם {years} שנות ניסיון",
+      "הפרויקט הבא שלך ב{city} מתחיל כאן"
+    ],
+    "subheadline_templates_he": [
+      "אנחנו מתמחים במתן פתרונות מתקדמים בתחום ה{service} ב{city} והסביבה, עם דגש על שירות אישי ומקצועיות.",
+      "הצטרפו למאות לקוחות מרוצים שכבר נהנים מתוצאה מושלמת."
+    ],
+    "domain_keywords_he": [
+      "גוגל",
+      "דירוג",
+      "אחריות",
+      "מחיר"
+    ],
+    "empirical_rationale_he": "אשכול זה מותאם במיוחד לעסקי מלאכה ונגרות המציגים תיק עבודות בשטח. סדר הבלוקים שם דגש חזק על ויזואליות וגלריות, לצד הנעה לפעולה מהירה ונוחה."
+  },
+  "synthesis_warnings": [
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

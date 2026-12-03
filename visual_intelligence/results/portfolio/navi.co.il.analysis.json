@@ -1,0 +1,126 @@
+{
+  "business_target": {
+    "place_id": "ChIJgRj3gKBKHRUR0gpWLRSzVcw",
+    "business_name": "נגריית אבי",
+    "vertical_category": "portfolio",
+    "sub_niche": "carpenters",
+    "website_uri": "http://navi.co.il/",
+    "normalized_domain": "navi.co.il",
+    "rating": 5.0,
+    "review_count": 83,
+    "formatted_address": "מעלה החומה 10, אור יהודה",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Earthy tones, warm wood browns, creamy off-white background, and vibrant green call-to-action highlights.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 9,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 9
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "צור קשר עכשיו",
+        "button_color_description": "Dark brown button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "ווטסאפ",
+        "button_color_description": "Bright green button with white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שלח הודעה בוואטסאפ",
+        "button_color_description": "Light grey/white button with dark text inside green section",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "050-7250066",
+        "button_color_description": "Beige button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "יצירת רהיטי עץ איכותיים ועיצובים מותאמים אישית עם 55 שנות ניסיון, שירות מקצועי, אמין ומהיר",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "5.0",
+        "55 שנות ניסיון",
+        "מעל 60 ביקורות בגוגל",
+        "אחריות"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 9,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "The desktop layout cleanly adapts into a single-column stack on mobile with appropriately scaled cards, centered typography, and sticky floating action buttons."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICE_AREAS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "CHAT_WIDGET",
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The website presents an exceptionally clean, highly professional portfolio layout for a carpenter with strong trust signals and high-converting floating WhatsApp elements."
+  }
+}

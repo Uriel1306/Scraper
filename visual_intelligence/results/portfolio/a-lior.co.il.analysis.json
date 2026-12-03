@@ -1,0 +1,125 @@
+{
+  "business_target": {
+    "place_id": "ChIJoU2OByFKHRURp866CUBd9zQ",
+    "business_name": "נגריית אחוות ליאור",
+    "vertical_category": "portfolio",
+    "sub_niche": "carpenters",
+    "website_uri": "http://www.a-lior.co.il/",
+    "normalized_domain": "a-lior.co.il",
+    "rating": 4.8,
+    "review_count": 38,
+    "formatted_address": "הירקון 41, בני ברק, 5136210",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Beige background with warm brown accents, white card containers, and dark typography.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 6,
+      "typography_hierarchy_score_1_to_10": 6,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "GENERIC_STOCK",
+      "aesthetics_score_1_to_10": 5
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "התקשרו",
+        "button_color_description": "White circular icon with grey border in header",
+        "contrast_prominence_score_1_to_10": 6,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "צרו קשר",
+        "button_color_description": "White circular icon with grey border in header",
+        "contrast_prominence_score_1_to_10": 6,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "חיפוש",
+        "button_color_description": "White circular icon with grey border in header",
+        "contrast_prominence_score_1_to_10": 5,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "נווטו",
+        "button_color_description": "White circular icon with grey border in header",
+        "contrast_prominence_score_1_to_10": 5,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שלח/ה",
+        "button_color_description": "Brown button with white text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "נגריית אחוות ליאור – המומחים לעבודות ולרהיטי עץ",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "מעל 45 שנה",
+        "4.73 מדורג",
+        "30 חות דעת"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 7,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop shows a horizontal navigation bar and full contact sidebar form, whereas mobile collapses navigation into top circular action icons and stacks elements vertically."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "TRUST_BAR",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM",
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The mobile layout organizes contact and navigation actions cleanly into circular icon buttons at the top, ensuring fast accessibility. Imagery appears generic or template-based in certain spots, but the branding elements and trust text provide clear context about experience and heritage."
+  }
+}

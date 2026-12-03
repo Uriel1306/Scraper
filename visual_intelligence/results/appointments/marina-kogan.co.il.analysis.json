@@ -1,0 +1,113 @@
+{
+  "business_target": {
+    "place_id": "ChIJs7XMTA2wHRURES0G6M5Yrr0",
+    "business_name": "מרינה קוגן",
+    "vertical_category": "appointments",
+    "sub_niche": "nail-technicians",
+    "website_uri": "https://marina-kogan.co.il/",
+    "normalized_domain": "marina-kogan.co.il",
+    "rating": 4.8,
+    "review_count": 154,
+    "formatted_address": "חניתה 10, קריית ביאליק",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white and cream background with deep teal/petrol accents and dark magenta/burgundy CTA buttons and pink floral imagery.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 8
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "הרשמה אונליין",
+        "button_color_description": "Burgundy button with white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "STICKY_BOTTOM_BAR",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "קביעת תור",
+        "button_color_description": "Burgundy button with white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "לפרטים",
+        "button_color_description": "Dark teal/petrol button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "מכון יופי בחיפה והקריות",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "4.9",
+        "על סמך 395 ביקורות",
+        "מטפלות שעובדות במקצוע בין חמש לחמש עשרה שנה",
+        "דירוג כללי"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop features a top navigation menu and side floating buttons, whereas mobile utilizes a hamburger menu overlay and a fixed bottom bar with WhatsApp, online booking, and phone icons."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "SERVICE_AREAS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": true,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site has a very well-structured mobile adaptation with a sticky bottom bar ensuring easy conversions. Visuals look authentic, and trust is effectively built using Google reviews and professional longevity claims."
+  }
+}

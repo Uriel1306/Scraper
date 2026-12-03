@@ -1,0 +1,137 @@
+{
+  "cluster_index": 1,
+  "archetype_slug": "corporate_services_light",
+  "archetype_title_he": "שירותים מקצועיים מתקדמים",
+  "member_domains": [
+    "hovalotnet.co.il",
+    "cleansofa.co.il",
+    "5starhovalot.co.il",
+    "shaked-awnings.co.il",
+    "cleanew.co.il",
+    "extra-clean.co.il",
+    "navi.co.il",
+    "dekor-etz.co.il",
+    "wood-fantasy.co.il"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#1D3557",
+      "primaryText": "#FFFFFF",
+      "background": "#F1FAEE",
+      "surface": "#FFFFFF",
+      "text": "#1D3557",
+      "mutedText": "#457B9D"
+    },
+    "fontFamily": "heebo",
+    "borderRadius": "4px"
+  },
+  "features_preset": {
+    "enableBooking": false,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_lead_modal",
+    "primaryLabelTemplates": [
+      "לקבלת ייעוץ ראשוני",
+      "שליחת פנייה מהירה",
+      "לתיאום פגישה",
+      "דברו איתנו עכשיו"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "split_light",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הבלטת הובלת השוק, אמינות גבוהה ופתרונות מקיפים."
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "תחומי הפעילות והשירותים",
+      "copy_angle_he": "סקירת מעטפת השירותים המלאה ללקוחות פרטיים ועסקיים."
+    },
+    {
+      "type": "reviews",
+      "variant": "cards_slider",
+      "frequency_ratio": 0.556,
+      "default_heading_he": "מה שהלקוחות שלנו אומרים עלינו",
+      "copy_angle_he": "עדויות אמיתיות על סטנדרט עבודה גבוה ועמידה ביעדים."
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "החזון והמומחיות שלנו",
+      "copy_angle_he": "שנים של צמיחה, חדשנות ושירות ללא פשרות."
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.444,
+      "default_heading_he": "מבחר פרויקטים מובילים",
+      "copy_angle_he": "הוכחה בשטח ליכולות הביצוע והאיקונים המקצועיים."
+    },
+    {
+      "type": "faq",
+      "variant": "accordion",
+      "frequency_ratio": 0.556,
+      "default_heading_he": "שאלות נפוצות על השירות",
+      "copy_angle_he": "מענה לשאלות מרכזיות להסרת חששות ודיוק הציפיות."
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 0.667,
+      "default_heading_he": "צור קשר מהיר",
+      "copy_angle_he": "פנייה מהירה וישירה לקבלת מענה מקצועי בזמן קצר."
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "יצירת קשר",
+      "copy_angle_he": ""
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+    "badge_templates_he": [
+      "מובילים ב{city} והסביבה",
+      "דירוג {rating} בגוגל",
+      "אחריות מלאה על כל עבודה"
+    ],
+    "headline_templates_he": [
+      "מומחים ב{service} ב{city} - שירות בסטנדרט אחר",
+      "שירותי {service} מתקדמים עם {years} שנות ניסיון",
+      "הבחירה הנכונה ל{service} מושלם ב{city}"
+    ],
+    "subheadline_templates_he": [
+      "חברה מובילה המעניקה פתרונות מקיפים ב{service} ללקוחות ב{city} והסביבה ברמה הגבוהה ביותר.",
+      "הצוות המקצועי שלנו זמין עבורך לכל שאלה והתאמה אישית."
+    ],
+    "domain_keywords_he": [
+      "בגוגל",
+      "דירוג",
+      "ניסיון",
+      "גוגל",
+      "חברת",
+      "מאז",
+      "מחיר",
+      "ביטוח",
+      "ביקורות",
+      "הובלות"
+    ],
+    "empirical_rationale_he": "האשכול מתאים לחברות שירות גדולות המבקשות להציג סמכות מקצועית, אמינות תאגידית ופריסה ארצית רחבה, תוך שמירה על ממשק משתמש נקי וממוקד."
+  },
+  "synthesis_warnings": [
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "business_target": {
+    "place_id": "ChIJGXikFqXXAhURD2zqYHspLT0",
+    "business_name": "א.חשמל חשמלאי מוסמך בירושלים והסביבה",
+    "vertical_category": "emergency",
+    "sub_niche": "electricians",
+    "website_uri": "https://broadcust.co.il/business/A.hashmal",
+    "normalized_domain": "broadcust.co.il",
+    "rating": 5.0,
+    "review_count": 95,
+    "formatted_address": "הגיא 23, ירושלים",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Monochrome and dark background sections mixed with gold-brown accent containers and white text.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 6,
+      "typography_hierarchy_score_1_to_10": 5,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "PRODUCT_SHOTS",
+      "aesthetics_score_1_to_10": 5
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "לחצו כאן ליצירת קשר",
+        "button_color_description": "blue text, transparent background on popup banner",
+        "contrast_prominence_score_1_to_10": 6,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "השאירו פרטים ואחזור אליכם!",
+        "button_color_description": "gold-brown background, dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "חייגו עכשיו",
+        "button_color_description": "gold-brown gradient background, dark text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "א. חשמל - הנדסת חשמל ומעליות",
+      "h1_clarity_score_1_to_10": 7,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "חשמלאי מוסמך",
+        "הנדסת חשמל"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 7,
+      "navigation_ergonomics_score_1_to_10": 6,
+      "layout_bugs": [
+        "Popup banner covering content immediately on load"
+      ],
+      "desktop_to_mobile_delta_summary": "Layout follows standard mobile stacking behavior typical of landing page builders."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "BLOG",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site suffers from an intrusive default template popup warning that the business site is currently under construction, which severely degrades initial user trust and usability."
+  }
+}

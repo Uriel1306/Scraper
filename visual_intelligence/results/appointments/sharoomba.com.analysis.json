@@ -1,0 +1,151 @@
+{
+  "business_target": {
+    "place_id": "ChIJvdVZ6WJLHRURMwkV-keffBc",
+    "business_name": "שרומבה קוסמטיקה",
+    "vertical_category": "appointments",
+    "sub_niche": "cosmeticians",
+    "website_uri": "http://sharoomba.com/",
+    "normalized_domain": "sharoomba.com",
+    "rating": 4.8,
+    "review_count": 205,
+    "formatted_address": "החשמל 12, תל אביב-יפו, 6618906",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Warm beige, soft pastels, pink, and green brush stroke accents on a clean white background",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "OWNER_PORTRAIT",
+      "aesthetics_score_1_to_10": 8
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "מחירונים",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "לקביעת תורים",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "קופה בשירות עצמי",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שרומבה ברשת",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "יעוץ לשדרוג העור",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "הסרת שיער בלייזר",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "מוצרים",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "כרטיסיית 1000",
+        "button_color_description": "Soft pink rounded pill button with dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "חוות דעת בגוגל",
+        "button_color_description": "Yellow button with dark text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "החלטתי שכןאן יהיה משהו אחר, בלי שיפוטיות. מי שמגיעה למכון יופי צריכה להרגיש בנוח, בלי שיגידו לה איך היא תראה יותר טוב",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "TRANSPARENT_PRICES",
+      "trust_signals": [
+        "דירוג גוגל 4.8",
+        "159 חוות דעת"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 9,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop places navigation links horizontally at the top and arranges the action pill buttons on both sides of the central quote, while mobile stacks the pill buttons centrally below the logo."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": true,
+    "has_visible_pricing": true,
+    "analyst_notes": "The site has a very personal and welcoming vibe with authentic photos of the owner/creator. Navigation via pill-shaped quick links is prominent and straightforward on mobile."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "business_target": {
+    "place_id": "ChIJJcbOjhSzAhUR4tFU_xxdvl8",
+    "business_name": "יאיר המהיר- שירותי אינסטלציה",
+    "vertical_category": "emergency",
+    "sub_niche": "plumbers",
+    "website_uri": "https://fast-yair.co.il/",
+    "normalized_domain": "fast-yair.co.il",
+    "rating": 4.8,
+    "review_count": 184,
+    "formatted_address": "בר אילן 3, 2, בת ים, 5958103",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white and soft light purple background with deep purple branding accents and vibrant orange and green CTAs",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 9,
+      "typography_hierarchy_score_1_to_10": 9,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "OWNER_PORTRAIT",
+      "aesthetics_score_1_to_10": 9
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "וואטסאפ",
+        "button_color_description": "Green button with black text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "חייגו ליאיר",
+        "button_color_description": "Orange button with dark text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שלחו ליאיר תמונה",
+        "button_color_description": "Green button with dark text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "חייגו 054-930-3568",
+        "button_color_description": "Orange button with dark text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "וואטסאפ ליאיר",
+        "button_color_description": "Green button with dark text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "שליחת הפרטים ליאיר",
+        "button_color_description": "Dark purple button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "תקלה באינסטלציה? יאיר כבר בדרך.",
+      "h1_clarity_score_1_to_10": 10,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "4.8 דירוג גוגל",
+        "26 שנות ניסיון",
+        "אחריות על העבודה"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 10,
+      "navigation_ergonomics_score_1_to_10": 9,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop features a balanced two-column hero section with the plumber's portrait on the left and headline/CTAs on the right. Mobile stacks these elements vertically for an optimal thumb-driven experience."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "BEFORE_AFTER",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICE_AREAS",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "other"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "Very clean, high converting local service site featuring real trust signals, clear personal branding with the owner's photo, and extremely accessible prominent CTA buttons."
+  }
+}

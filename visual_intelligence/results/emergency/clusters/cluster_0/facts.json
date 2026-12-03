@@ -1,0 +1,362 @@
+{
+  "cluster_index": 0,
+  "vertical_category": "emergency",
+  "member_domains": [
+    "cobra1.co.il",
+    "erezshaul.co.il",
+    "gurhadbarot.com",
+    "24locks.co.il",
+    "msrbatteries.com",
+    "perfect-hadbarot.co.il",
+    "gili-hadbarot.co.il",
+    "hadbarot.net",
+    "maor-sos.co.il",
+    "2all.co.il",
+    "topmanulan.co.il",
+    "car-vip.co.il",
+    "sh100.co.il",
+    "matanolive.co.il",
+    "car-keys.org",
+    "herolocksmith.co.il",
+    "one-shop.co.il",
+    "termo.co.il",
+    "yadhakor.co.il",
+    "fast-yair.co.il",
+    "ronikor.co.il",
+    "mizugavir.com",
+    "edenmazganim.co.il",
+    "kfir.ux8.co.il"
+  ],
+  "member_count": 24,
+  "mean_google_rating": 4.91,
+  "mean_review_count": 357.42,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 4,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 6.92,
+  "mean_mobile_readability_score": 7.96,
+  "responsive_site_count": 23,
+  "cluttered_site_count": 2,
+  "accessibility_overlap_site_count": 11,
+  "observed_traits": {
+    "member_count": 24,
+    "responsive_site_count": 23,
+    "non_responsive_site_count": 1,
+    "cluttered_site_count": 2,
+    "accessibility_overlap_site_count": 11,
+    "mean_mobile_readability_score": 7.96,
+    "observed_layout_bugs": [
+      "Accessibility floating widget overlaps the bottom left area of the lead form on mobile fol…",
+      "Accessibility icon overlaps WhatsApp floating button on mobile bottom corner",
+      "Accessibility icon overlaps top left content on mobile",
+      "Accessibility icon overlaps with chat/form bubble elements on mobile view",
+      "Accessibility widget overlaps bottom-left WhatsApp button"
+    ]
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.301
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.792,
+      "mean_relative_position": 0.322
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "carousel",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 0.412
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.542,
+      "mean_relative_position": 0.52
+    },
+    {
+      "section_type": "FAQ",
+      "dominant_layout_pattern": "accordion",
+      "frequency_ratio": 0.458,
+      "mean_relative_position": 0.662
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 0.748
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.917,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "HERO_CENTER",
+  "primary_cta_placement_counts": {
+    "HERO_CENTER": 10,
+    "IN_SECTION": 7,
+    "STICKY_BOTTOM_BAR": 4,
+    "HEADER": 2,
+    "FLOATING_CORNER": 1
+  },
+  "secondary_cta_placements": [
+    "IN_SECTION"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 22,
+    "MEDIUM": 2
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "שליחה",
+      "site_count": 6
+    },
+    {
+      "text": "וואטסאפ",
+      "site_count": 4
+    },
+    {
+      "text": "שלחו וואטסאפ",
+      "site_count": 3
+    },
+    {
+      "text": "דברו איתנו",
+      "site_count": 2
+    },
+    {
+      "text": "התקשרו עכשיו",
+      "site_count": 2
+    },
+    {
+      "text": "חייג עכשיו",
+      "site_count": 2
+    },
+    {
+      "text": "חייגו עכשיו",
+      "site_count": 2
+    },
+    {
+      "text": "לפרטים נוספים",
+      "site_count": 2
+    }
+  ],
+  "value_proposition_framing": "PERSONAL_TRUST",
+  "framing_counts": {
+    "PERSONAL_TRUST": 9,
+    "EXPERTISE_CERTIFICATION": 8,
+    "URGENCY_SPEED": 5,
+    "PRICE_VALUE": 2
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 13,
+    "STARTING_FROM_PRICES": 7,
+    "TRANSPARENT_PRICES": 4
+  },
+  "widget_counts": {
+    "QUOTE_FORM": 13,
+    "CHAT_WIDGET": 12,
+    "GALLERY_LIGHTBOX": 10,
+    "VIDEO_PLAYER": 5,
+    "EMBEDDED_MAP": 2,
+    "PRICE_CALCULATOR": 2
+  },
+  "required_widgets": [
+    "QUOTE_FORM",
+    "CHAT_WIDGET"
+  ],
+  "h1_texts": [
+    "חברת הדברה מקצועית - מענה אנושי תוך 60 שניות",
+    "איתור נזילות",
+    "מנעולנות רכב - פתרונות חכמים לרכב",
+    "פרפקט הדברות - לכידת עכברים, חולדות ומכרסמים",
+    "חברת הדברה מקצועית {business_name} צוות מדבירים מוסמכים בפריסה ארצית",
+    "אילנית חברת הדברות",
+    "חייבים מים חמים הרגע?",
+    "שכפול מפתח רכב",
+    "מנעולן - {business_name}",
+    "ברוכים הבאים למרכז הרכב הנייד"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "דירוג",
+      "site_count": 12
+    },
+    {
+      "text": "גוגל",
+      "site_count": 11
+    },
+    {
+      "text": "אחריות",
+      "site_count": 10
+    },
+    {
+      "text": "ניסיון",
+      "site_count": 9
+    },
+    {
+      "text": "בגוגל",
+      "site_count": 4
+    },
+    {
+      "text": "ביקורות",
+      "site_count": 4
+    },
+    {
+      "text": "בכתב",
+      "site_count": 4
+    },
+    {
+      "text": "מוסמך",
+      "site_count": 4
+    },
+    {
+      "text": "שליחת",
+      "site_count": 4
+    },
+    {
+      "text": "דברו",
+      "site_count": 3
+    },
+    {
+      "text": "הדברה",
+      "site_count": 3
+    },
+    {
+      "text": "ותק",
+      "site_count": 3
+    },
+    {
+      "text": "חברת",
+      "site_count": 3
+    },
+    {
+      "text": "כתבו",
+      "site_count": 3
+    },
+    {
+      "text": "להזמנת",
+      "site_count": 3
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 10
+    },
+    {
+      "text": "{years} שנות ניסיון",
+      "site_count": 4
+    },
+    {
+      "text": "אחריות בכתב",
+      "site_count": 3
+    },
+    {
+      "text": "24 שעות ביממה",
+      "site_count": 2
+    },
+    {
+      "text": "{years} שנות ותק",
+      "site_count": 2
+    },
+    {
+      "text": "אחריות",
+      "site_count": 2
+    },
+    {
+      "text": "אחריות מלאה",
+      "site_count": 2
+    },
+    {
+      "text": "יצאת צדיק",
+      "site_count": 2
+    }
+  ],
+  "color_palette_descriptions": [
+    "Dark navy background with vibrant emerald green branding accents, crisp white text, and yellow star…",
+    "Dark blue, white, and red accent colors typical of technical service websites",
+    "Clean white and dark gray background with lime green and forest green accents, complemented by black…",
+    "Dark gray and black background accents, bright yellow/orange call-to-action buttons, white backgroun…",
+    "Orange, white, dark grey, and bright red accents",
+    "Clean white and light green background with dark green accents and dark gray text, professional pest…"
+  ],
+  "layout_bug_texts": [
+    {
+      "text": "Accessibility floating widget overlaps the bottom left area of the lead form on mobile fol…",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility icon overlaps WhatsApp floating button on mobile bottom corner",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility icon overlaps top left content on mobile",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility icon overlaps with chat/form bubble elements on mobile view",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility widget overlaps bottom-left WhatsApp button",
+      "site_count": 1
+    }
+  ],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 4,
+      "mean_rating_with": 4.95,
+      "mean_rating_without": 4.9,
+      "mean_review_count_with": 478.0,
+      "mean_review_count_without": 333.3
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 11,
+      "mean_rating_with": 4.95,
+      "mean_rating_without": 4.88,
+      "mean_review_count_with": 395.18,
+      "mean_review_count_without": 325.46
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 23,
+      "mean_rating_with": 4.92,
+      "mean_rating_without": 4.8,
+      "mean_review_count_with": 356.83,
+      "mean_review_count_without": 371.0
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 23,
+      "mean_rating_with": 4.91,
+      "mean_rating_without": 4.9,
+      "mean_review_count_with": 360.78,
+      "mean_review_count_without": 280.0
+    },
+    {
+      "trait": "sticky_bottom_cta_bar",
+      "sites_with_trait": 7,
+      "mean_rating_with": 4.93,
+      "mean_rating_without": 4.91,
+      "mean_review_count_with": 399.43,
+      "mean_review_count_without": 340.12
+    }
+  ]
+}

@@ -5,10 +5,10 @@ node_modules/
 
 # Python module (visual_intelligence/)
 visual_intelligence/.venv/
-visual_intelligence/results/
+# visual_intelligence/results/
 __pycache__/
 .pytest_cache/
 
 # cluster insights stage
-cluster_insights_he/
+# cluster_insights_he/
 .cache/

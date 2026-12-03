@@ -1,0 +1,610 @@
+{
+  "vertical_category": "portfolio",
+  "cluster_index": 0,
+  "cluster_label_he": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס",
+  "member_count": 6,
+  "members": [
+    {
+      "normalized_domain": "pergulandshop.co.il",
+      "business_target": {
+        "place_id": "ChIJR3k0u4G6HRUR3TykRXDxPFY",
+        "business_name": "פרגולנד",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "http://www.pergulandshop.co.il/",
+        "normalized_domain": "pergulandshop.co.il",
+        "rating": 4.8,
+        "review_count": 489,
+        "formatted_address": "מתחם ידידיה, התעשייה 41, קרית אתא",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9432,
+      "analysis_cache_file": "../../pergulandshop.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and dark gray background with olive green, red, and neutral gray accents.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 6,
+          "typography_hierarchy_score_1_to_10": 5,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 5
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "צור קשר",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לפרטים נוספים",
+            "button_color_description": "Olive green button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "Olive green button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "הנה אנחנו",
+          "h1_clarity_score_1_to_10": 4,
+          "value_proposition_framing": "PRICE_VALUE",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "אחריות 1-10 שנים",
+            "דירוג גוגל 4.8",
+            "מאז 2012"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": false,
+          "mobile_readability_score_1_to_10": 5,
+          "navigation_ergonomics_score_1_to_10": 4,
+          "layout_bugs": [
+            "Overlapping floating social and accessibility icons on the left side of the screen",
+            "Crowded grid and low spacing on mobile view"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop layout has a traditional multi-column layout with a top horizontal menu, while mobile crams multiple side-floating buttons and stacks elements awkwardly with small paddings."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site suffers from cluttered side floating elements overlapping each other on mobile. The hero headline 'הנה אנחנו' is vague and uninformative. However, it provides transparent starting prices and several clear trust signals."
+      }
+    },
+    {
+      "normalized_domain": "screenmesh.co.il",
+      "business_target": {
+        "place_id": "ChIJwcIMNmO1AhUROso3nkMHNwk",
+        "business_name": "סקרינמש - ייצור, תיקון והתקנת כל סוגי תריסים, רשתות לחלונות, וחלונות אלומיניום",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "https://www.screenmesh.co.il/",
+        "normalized_domain": "screenmesh.co.il",
+        "rating": 5.0,
+        "review_count": 197,
+        "formatted_address": "אהוד קינמון 3, בת ים",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8388,
+      "analysis_cache_file": "../../screenmesh.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with forest green headings and accents, grey neutral text, and dark green/green buttons.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "0532310433 -אנדריי",
+            "button_color_description": "white box with dark green border and green phone icon, dark green text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קבלת הצעת מחיר",
+            "button_color_description": "dark green button with white text and icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "רשתות נגד יתושים",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 5.0",
+            "197 ביקורות",
+            "אחריות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal navigation bar with links, while mobile collapses into a hamburger menu and rearranges content vertically into single-column cards."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site is clean, informative, and rich with real field-work photos. The accessibility widget overlaps slightly with the top-left area on mobile, but overall usability is good."
+      }
+    },
+    {
+      "normalized_domain": "gabay-roni.com",
+      "business_target": {
+        "place_id": "ChIJn43o52FLHRUR122u8MVlRys",
+        "business_name": "גבאי רוני ריהוט משרדי ( ג'י אר אופיס )",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "https://www.gabay-roni.com/app/main",
+        "normalized_domain": "gabay-roni.com",
+        "rating": 4.9,
+        "review_count": 218,
+        "formatted_address": "צ'לנוב 29, תל אביב-יפו, 66048",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8377,
+      "analysis_cache_file": "../../gabay-roni.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Warm yellow, white, and black with red star badge accents for prices",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 5,
+          "typography_hierarchy_score_1_to_10": 4,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "PRODUCT_SHOTS",
+          "aesthetics_score_1_to_10": 4
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "להצעת מחיר במייל",
+            "button_color_description": "red button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "FLOATING_CORNER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "התקשר עכשיו",
+            "button_color_description": "green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "FLOATING_CORNER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "דף הבית-מבצעים",
+          "h1_clarity_score_1_to_10": 4,
+          "value_proposition_framing": "PRICE_VALUE",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "050-5280243",
+            "המחיר לפני מע\"מ",
+            "ייצור ושיווק"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": false,
+          "mobile_readability_score_1_to_10": 4,
+          "navigation_ergonomics_score_1_to_10": 3,
+          "layout_bugs": [
+            "Floating action buttons overlap product images and content at the bottom of the screen",
+            "Overcrowded floating items"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop displays a multi-column grid with a side navigation menu, whereas mobile compresses items into a vertical carousel/list stack with floating buttons overlapping the view."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The website suffers from poor layout hierarchy and heavy clutter due to overlapping floating action buttons directly on top of the product imagery. Typography lacks clear differentiation."
+      }
+    },
+    {
+      "normalized_domain": "harahit.co.il",
+      "business_target": {
+        "place_id": "ChIJt2YzqMQpAxURjlNwkTuRhLY",
+        "business_name": "הרהיט מבית קן דרור",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "http://www.harahit.co.il/",
+        "normalized_domain": "harahit.co.il",
+        "rating": 4.9,
+        "review_count": 204,
+        "formatted_address": "שבטי ישראל 45, ירושלים",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8274,
+      "analysis_cache_file": "../../harahit.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Burgundy red, white, gold borders and accents, with classic cream patterned background",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 4,
+          "typography_hierarchy_score_1_to_10": 4,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 3
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "050-761-6364",
+            "button_color_description": "Dark red button with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "02-5820739 050-761-6364 להזמנות חייגו עכשיו",
+            "button_color_description": "Red phone icon with black text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "Message us",
+            "button_color_description": "Green floating WhatsApp widget with white logo",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "FLOATING_CORNER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "ברוכים הבאים לאתר הרהיט - מבית קן דרור",
+          "h1_clarity_score_1_to_10": 5,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.9",
+            "מבית קן דרור"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": false,
+          "mobile_readability_score_1_to_10": 3,
+          "navigation_ergonomics_score_1_to_10": 4,
+          "layout_bugs": [
+            "Desktop layout is squished onto mobile screen without proper fluid scaling",
+            "Floating accessibility widget overlaps the WhatsApp floating button"
+          ],
+          "desktop_to_mobile_delta_summary": "The mobile view is a direct miniature zoom-out of the desktop site with fixed framing, resulting in extremely tiny text and heavy side-scrolling or squishing."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The website relies heavily on an outdated 2000s design aesthetic with a classic ornate gold frame container, making it completely non-responsive on mobile devices. Text is hard to read without zooming, and floating UI elements collide at the bottom corners."
+      }
+    },
+    {
+      "normalized_domain": "viladi.co.il",
+      "business_target": {
+        "place_id": "ChIJwea9V181HRURdIcbB_AynOw",
+        "business_name": "נגרית וילדי - המרכז לנגר החובב",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "http://viladi.co.il/",
+        "normalized_domain": "viladi.co.il",
+        "rating": 4.9,
+        "review_count": 59,
+        "formatted_address": "אזור התעשיה החדש, מעלה החומה 1, אור יהודה",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6364,
+      "analysis_cache_file": "../../viladi.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Retro workshop brown and beige color palette with aged paper textures, dark brown background, and parchment tones",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 3,
+          "typography_hierarchy_score_1_to_10": 3,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 2
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "viladi1@012.net.il",
+            "button_color_description": "blue text link on white background",
+            "contrast_prominence_score_1_to_10": 4,
+            "placement": "IN_SECTION",
+            "click_friction": "HIGH",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "נגרית וילדי - 100 שנים של נגרות",
+          "h1_clarity_score_1_to_10": 6,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "100 שנים של נגרות",
+            "עסק משפחתי",
+            "מעל 60 שנה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": false,
+          "mobile_readability_score_1_to_10": 2,
+          "navigation_ergonomics_score_1_to_10": 2,
+          "layout_bugs": [
+            "Desktop site rendered at fixed desktop width on mobile without responsive scaling",
+            "Extremely tiny fonts on mobile requiring heavy pinch-to-zoom",
+            "Awkward sidebar placement pushing main content"
+          ],
+          "desktop_to_mobile_delta_summary": "The mobile view is simply a scaled-down screenshot of the desktop version, making it entirely unreadable without zooming in."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "This website is a legacy 1990s/2000s desktop site that has not been modernized for mobile usage. It lacks proper CTAs, modern responsive layout, and offers poor usability."
+      }
+    },
+    {
+      "normalized_domain": "a-lior.co.il",
+      "business_target": {
+        "place_id": "ChIJoU2OByFKHRURp866CUBd9zQ",
+        "business_name": "נגריית אחוות ליאור",
+        "vertical_category": "portfolio",
+        "sub_niche": "carpenters",
+        "website_uri": "http://www.a-lior.co.il/",
+        "normalized_domain": "a-lior.co.il",
+        "rating": 4.8,
+        "review_count": 38,
+        "formatted_address": "הירקון 41, בני ברק, 5136210",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.5579,
+      "analysis_cache_file": "../../a-lior.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Beige background with warm brown accents, white card containers, and dark typography.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 6,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "GENERIC_STOCK",
+          "aesthetics_score_1_to_10": 5
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "התקשרו",
+            "button_color_description": "White circular icon with grey border in header",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "צרו קשר",
+            "button_color_description": "White circular icon with grey border in header",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חיפוש",
+            "button_color_description": "White circular icon with grey border in header",
+            "contrast_prominence_score_1_to_10": 5,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "נווטו",
+            "button_color_description": "White circular icon with grey border in header",
+            "contrast_prominence_score_1_to_10": 5,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלח/ה",
+            "button_color_description": "Brown button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "נגריית אחוות ליאור – המומחים לעבודות ולרהיטי עץ",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "מעל 45 שנה",
+            "4.73 מדורג",
+            "30 חות דעת"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows a horizontal navigation bar and full contact sidebar form, whereas mobile collapses navigation into top circular action icons and stacks elements vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The mobile layout organizes contact and navigation actions cleanly into circular icon buttons at the top, ensuring fast accessibility. Imagery appears generic or template-based in certain spots, but the branding elements and trust text provide clear context about experience and heritage."
+      }
+    }
+  ]
+}

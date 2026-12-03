@@ -1,0 +1,144 @@
+{
+  "business_target": {
+    "place_id": "ChIJSVZzBnhMHRURedWpWIPZU7Y",
+    "business_name": "מנעולן בתל אביב ,שכפול מפתחות מפתח העיר תל אביב, תיקון והחלפת מנעולים ומנעולים חכמים",
+    "vertical_category": "emergency",
+    "sub_niche": "locksmiths",
+    "website_uri": "https://www.24locks.co.il/",
+    "normalized_domain": "24locks.co.il",
+    "rating": 4.9,
+    "review_count": 530,
+    "formatted_address": "דיזנגוף 147, פינת ג'אן ז'ורס 20, תל אביב-יפו, 6346146",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.6-flash",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Dark gray and black background accents, bright yellow/orange call-to-action buttons, white background for main text content, and clean high-contrast text.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 7,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "OWNER_PORTRAIT",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "050-7946111",
+        "button_color_description": "Yellow button with black text and phone icon",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "0507946111",
+        "button_color_description": "Yellow pill button with white text and left arrow icon",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שליחה ←",
+        "button_color_description": "Yellow button with white text and left arrow icon",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "צלצלו אלינו",
+        "button_color_description": "White button with red text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "מנעולן בתל אביב",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "חבר ארגון המנעולנים בישראל",
+        "מעל ל-20 שנות ניסיון",
+        "מפתח העיר הקיימת משנת 2011",
+        "זמין 24/7",
+        "מנעולן מוסמך",
+        "מעל 330 ביקורות בממוצע של 4.9 בגוגל!"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop displays a horizontal header bar with address and multi-column service links alongside side-by-side service cards, which collapse into single-column vertical cards and hamburger navigation on mobile."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "TRUST_BAR",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "CTA_BANNER",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "TRUST_BAR",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM",
+      "VIDEO_PLAYER"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The website presents strong local authority for an emergency and shop locksmith in Tel Aviv, highlighting 20+ years experience, physical store presence, and 4.9 Google rating. Mobile CTA friction is minimal with top phone buttons."
+  }
+}

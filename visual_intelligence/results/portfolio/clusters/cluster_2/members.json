@@ -1,0 +1,1531 @@
+{
+  "vertical_category": "portfolio",
+  "cluster_index": 2,
+  "cluster_label_he": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)",
+  "member_count": 12,
+  "members": [
+    {
+      "normalized_domain": "snirgo.co.il",
+      "business_target": {
+        "place_id": "ChIJHX8Smw1LHRURThuyfHhuYlo",
+        "business_name": "שניר הובלות קטנות וגדולות",
+        "vertical_category": "portfolio",
+        "sub_niche": "moving-companies",
+        "website_uri": "https://snirgo.co.il/",
+        "normalized_domain": "snirgo.co.il",
+        "rating": 5.0,
+        "review_count": 546,
+        "formatted_address": "הגיבור האלמוני 20, תל אביב-יפו, 67420",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 1.0,
+      "analysis_cache_file": "../../snirgo.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light beige background with navy blue text and vibrant orange and green accents.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 9,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "וואטסאפ מיידי",
+            "button_color_description": "Green button with dark text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "077-230-8046",
+            "button_color_description": "White button with dark border and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "הצעת מחיר תוך 2 דקות",
+            "button_color_description": "Orange button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "חברת הובלות מקצועית לדירות ומשרדים",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "5.0 דירוג גוגל",
+            "543 ביקורות",
+            "15+ שנות ניסיון",
+            "3,500+ הובלות מוצלחות",
+            "ביטוח תכולה מלא"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 10,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop and mobile versions share the same high-quality layout and design principles, smoothly adapting the hero section, grid elements, and typography to smaller screen sizes without losing context or visual appeal."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "BOOKING",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET",
+          "EMBEDDED_MAP",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The website is exceptionally well-designed for a local service business, emphasizing personal trust through the owner's portrait right in the hero section, transparent pricing right away, and abundant real field photos."
+      }
+    },
+    {
+      "normalized_domain": "moving-mipo-lesham.co.il",
+      "business_target": {
+        "place_id": "ChIJB6rsGxpLHRURrJ8XLB8ooaI",
+        "business_name": "מפה לשם הובלות",
+        "vertical_category": "portfolio",
+        "sub_niche": "moving-companies",
+        "website_uri": "https://moving-mipo-lesham.co.il/",
+        "normalized_domain": "moving-mipo-lesham.co.il",
+        "rating": 4.9,
+        "review_count": 426,
+        "formatted_address": "אבולעפיה 17, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9415,
+      "analysis_cache_file": "../../moving-mipo-lesham.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Light blue header, white background with orange and grey service blocks",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 6,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "072-3341157",
+            "button_color_description": "Orange text in header",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "זמין בוואטסאפ",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "FLOATING_CORNER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "יצירת קשר",
+            "button_color_description": "Dark container with white text and border",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "הובלות מגדרה עד חדרה",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 4.9",
+            "426 ביקורות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal reviews carousel under header, whereas mobile stacks elements vertically with full width sections."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "TEAM",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Clean mobile layout with prominent phone numbers and strong Google rating trust signals."
+      }
+    },
+    {
+      "normalized_domain": "paiclean.com",
+      "business_target": {
+        "place_id": "ChIJkVE74Pm7HRURSusaT7WyYUI",
+        "business_name": "פאי קלין",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "https://paiclean.com/",
+        "normalized_domain": "paiclean.com",
+        "rating": 5.0,
+        "review_count": 323,
+        "formatted_address": "מקלף מרדכי 22, חיפה",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9169,
+      "analysis_cache_file": "../../paiclean.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Professional clean palette featuring deep navy blue, crisp white, and subtle corporate blue accents against clean imagery backgrounds.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "ליצירת קשר",
+            "button_color_description": "Dark navy blue button with white text and arrow icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קרא עוד",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "צרו קשר",
+            "button_color_description": "Vibrant blue button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכל השירותים",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכל המאמרים",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "חברה מובילה לאחזקה וניקיון בישראל",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 5.0",
+            "323 ביקורות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Clean and well-adapted mobile layout that stacks grid items vertically and retains strong visual hierarchy."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "other"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Well-structured local business landing page with strong social proof, clear service categorization, and prominent lead capture forms."
+      }
+    },
+    {
+      "normalized_domain": "xn--5dbgbjhbac7arx5b3aqze.co.il",
+      "business_target": {
+        "place_id": "ChIJY6OeV6sTHRURPTl4kIxdiD0",
+        "business_name": "תריסי ליאל - תיקון תריסים בחיפה",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "https://תיקוןתריסיםבחיפה.co.il/",
+        "normalized_domain": "xn--5dbgbjhbac7arx5b3aqze.co.il",
+        "rating": 5.0,
+        "review_count": 296,
+        "formatted_address": "התעשייה 42, נשר",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9031,
+      "analysis_cache_file": "../../xn--5dbgbjhbac7arx5b3aqze.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light blue background, dark grey text, with vibrant green and blue accents",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 6,
+          "typography_hierarchy_score_1_to_10": 5,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 5
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לחיוג מהיר לחצו כאן: 052-297-8855",
+            "button_color_description": "Green background with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "הוסף תגובה",
+            "button_color_description": "Blue background with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "Black background with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "תריסי ליאל - מתמחים בתריסים וחלונות",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "15 שנות ניסיון",
+            "דירוג גוגל 5.0",
+            "אחריות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": false,
+          "mobile_readability_score_1_to_10": 6,
+          "navigation_ergonomics_score_1_to_10": 5,
+          "layout_bugs": [
+            "Floating WhatsApp button overlaps with bottom section content elements on mobile."
+          ],
+          "desktop_to_mobile_delta_summary": "The desktop layout features a top navigation bar and header phone number, while mobile relies on a hamburger menu and top sticky call banner, but retains the cluttered vertical structure."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX",
+          "QUOTE_FORM"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site is extremely heavy on user reviews, displaying dozens of testimonials sequentially which elongates the page significantly. Visual hierarchy can be improved, and buttons could be consolidated to reduce clutter."
+      }
+    },
+    {
+      "normalized_domain": "meitavmoving.co.il",
+      "business_target": {
+        "place_id": "ChIJETQYvsVLHRURvRsP2DMVVnI",
+        "business_name": "מיטב הובלות",
+        "vertical_category": "portfolio",
+        "sub_niche": "moving-companies",
+        "website_uri": "https://meitavmoving.co.il/",
+        "normalized_domain": "meitavmoving.co.il",
+        "rating": 5.0,
+        "review_count": 244,
+        "formatted_address": "יחזקאל שטרייכמן 6, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8726,
+      "analysis_cache_file": "../../meitavmoving.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark blue, white, gold and bright green accents",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "052-8525454",
+            "button_color_description": "dark blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "הצעת מחיר בוואטסאפ",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "דברו איתי בוואטסאפ",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "בדקו זמינות לתאריך שלכם",
+            "button_color_description": "dark blue button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לוואטסאפ של מאיר",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לוואטסאפ של שי",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לוואטסאפ של ארן",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לוואטסאפ - הצעה מחיר",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "עוברים דירה בראש שקט. אנחנו דואגים לכל השאר.",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 5.0",
+            "14 שנות ניסיון בהובלות",
+            "ביטוח ואחריות מלאה על הריהוט",
+            "מגיעים בשעה שנקבעה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop features a clean top navigation bar and well-aligned hero elements, while mobile rearranges elements into a single column with a sticky bottom action bar and an accessibility widget overlapping bottom elements."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "other"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site offers an exceptional level of personal branding and trust signals, combining real field photography with direct access to specific team members via WhatsApp."
+      }
+    },
+    {
+      "normalized_domain": "hagaigroup.co.il",
+      "business_target": {
+        "place_id": "ChIJ9Vv3EG2xAhURt11UGbeqrb0",
+        "business_name": "קבוצת חגי בע\"מ",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "https://hagaigroup.co.il/",
+        "normalized_domain": "hagaigroup.co.il",
+        "rating": 4.9,
+        "review_count": 258,
+        "formatted_address": "גונן 23, פתח תקווה",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8638,
+      "analysis_cache_file": "../../hagaigroup.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "White background, dark grey text, warm yellow CTA button, gold and dark gold accent colors for icons and branding",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "צור קשר",
+            "button_color_description": "Yellow button with dark grey/black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "1700-700-825",
+            "button_color_description": "Gold phone icon and text in header",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "סורגים שקופים",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.9",
+            "258 ביקורות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop features a top horizontal navigation menu which transforms into a hamburger menu on mobile, while keeping the central hero and header elements consistent."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Clean and professional landing area with strong visuals and clear call to action, though the page slice provided only covers the hero section."
+      }
+    },
+    {
+      "normalized_domain": "cln.co.il",
+      "business_target": {
+        "place_id": "ChIJA8LaS3JLHRURM_gQK-mUUQA",
+        "business_name": "דוקטור פוליש - חברת ניקיון בתים מספר 1 בישראל",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "https://www.cln.co.il/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+        "normalized_domain": "cln.co.il",
+        "rating": 4.7,
+        "review_count": 263,
+        "formatted_address": "וינגייט 23, תל אביב-יפו, 6706914",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8314,
+      "analysis_cache_file": "../../cln.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Deep blue primary tone combined with crisp white cards, accented by vibrant gold-orange and emerald green for calls to action.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "חייגו עכשיו",
+            "button_color_description": "Green button with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "וואטסאפ",
+            "button_color_description": "Green button with white text and WhatsApp icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "052-4883550",
+            "button_color_description": "Dark blue outline button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קבלו הצעת מחיר",
+            "button_color_description": "Orange button with white text and arrow icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "להצעת מחיר מהירה",
+            "button_color_description": "Orange button with white text and flash icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "חברת ניקיון בתים — ניקיון ופוליש ביום עבודה אחד",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "4.7 בגוגל, 263 ביקורות",
+            "25+ שנות ניסיון",
+            "1,000+ בתים מרוצים",
+            "משלמים בסוף"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop cleanly incorporates side-by-side elements like trust badges and horizontal header navigation, while mobile stacks elements vertically with a sticky conversion bar at the bottom."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Well-structured landing page for a service business with strong trust signals, clear value propositions, and excellent immediate conversion options via sticky mobile CTA buttons."
+      }
+    },
+    {
+      "normalized_domain": "stb.co.il",
+      "business_target": {
+        "place_id": "ChIJ17IhjUhIHRUR4CtDww18y-I",
+        "business_name": "סוככים למרפסת - סוכך זרועות, מסך,מסילות, זיפטראק, מרקיזות ועוד | פרגולות אלומיניום - סוככי תבל",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "https://stb.co.il/",
+        "normalized_domain": "stb.co.il",
+        "rating": 4.8,
+        "review_count": 201,
+        "formatted_address": "י.ל. פרץ 4, רמת השרון",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8083,
+      "analysis_cache_file": "../../stb.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light gray background with dark charcoal typography and burgundy-to-black gradient accents.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לחץ כאן",
+            "button_color_description": "Transparent outline box with white text",
+            "contrast_prominence_score_1_to_10": 5,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Black button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "פרגולות אלומיניום וסוככים - סוככי תבל בע\"מ",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.8",
+            "כבר שלושה עשורים",
+            "עסק של מילואימניק למען!"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [
+            "Floating accessibility icon and live simulation widget overlay slightly on top of content near the fold"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal multi-column gallery grids and wider header elements, while mobile compresses into single-column vertical carousels and sticky action buttons."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX",
+          "QUOTE_FORM"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site provides strong trust signals including decades of experience and Google reviews, but could benefit from clearer direct action buttons instead of generic 'לחץ כאן' text."
+      }
+    },
+    {
+      "normalized_domain": "gotlieb.co.il",
+      "business_target": {
+        "place_id": "ChIJrVsM2uc5HRUR2GZDURj5RiQ",
+        "business_name": "גוטליב אלומיניום",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "http://www.gotlieb.co.il/",
+        "normalized_domain": "gotlieb.co.il",
+        "rating": 4.8,
+        "review_count": 198,
+        "formatted_address": "רחבעם זאבי 8, ברקן, 44820",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.806,
+      "analysis_cache_file": "../../gotlieb.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light gray background with dark charcoal text and photography accents, maintaining a modern and professional aesthetic.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Dark charcoal button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קראו עוד",
+            "button_color_description": "White button with dark border and text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכל הפרוייקטים",
+            "button_color_description": "Dark charcoal button with white text and arrow",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "ייעוץ ללא עלות",
+            "button_color_description": "Dark vertical floating tab with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "FLOATING_CORNER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "גוטליב",
+          "h1_clarity_score_1_to_10": 4,
+          "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.8",
+            "198 ביקורות",
+            "אחריות",
+            "מותגים מובילים"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal layout with side imagery and header menu, whereas mobile collapses navigation into stacked vertical sections with full-width cards and prominent form entry."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site has a very clean, portfolio-driven layout with authentic imagery showcasing high-end aluminum works. The floating consultation CTA and clear lead capture forms improve conversion potential, although pricing is hidden requiring quote requests."
+      }
+    },
+    {
+      "normalized_domain": "clean-man.co.il",
+      "business_target": {
+        "place_id": "ChIJVWu0rg67HRURhcu6SX7ebXo",
+        "business_name": "קלין מן - ניקוי ספות מקצועי בחיפה והצפון",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "http://www.clean-man.co.il/",
+        "normalized_domain": "clean-man.co.il",
+        "rating": 5.0,
+        "review_count": 145,
+        "formatted_address": "ניסנבוים 12, חיפה",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7905,
+      "analysis_cache_file": "../../clean-man.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark blue background overlay with deep navy sections, white text, and vibrant green accent buttons and highlights.",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 9,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלחו תמונה - להצעת מחיר",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 10,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "התקשרו עכשיו",
+            "button_color_description": "Dark blue button with green border and white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלחו תמונה בוואטסאפ",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלחו תמונה לאחוטאסאפ",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח ונחזור אליך",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "ניקוי ספות מקצועי עד הבית",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "5.0",
+            "138 ביקורות בגוגל",
+            "אחריות מלאה",
+            "יבוש מהיר",
+            "5,000+ ספות נוקו",
+            "זמינים כעת"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 10,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout spreads content nicely with top header links, while mobile collapses navigation into a hamburger menu and stacks elements vertically with excellent spacing."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "BEFORE_AFTER",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BOOKING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "BEFORE_AFTER_SLIDER",
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Extremely well-optimized landing page for local services in Israel. Prominent trust signals right below the headline, low-friction WhatsApp photo submission flow, clear high-quality real imagery, and excellent dark aesthetic matching cleaning credibility."
+      }
+    },
+    {
+      "normalized_domain": "skyroof.co.il",
+      "business_target": {
+        "place_id": "ChIJQa6SMcS0AhURDsc0Q_Oyads",
+        "business_name": "סקיירוף - פרגולות אלומיניום - סקיילייט - פתרונות הצללה מתקדמים",
+        "vertical_category": "portfolio",
+        "sub_niche": "aluminum-pergolas",
+        "website_uri": "https://www.skyroof.co.il/",
+        "normalized_domain": "skyroof.co.il",
+        "rating": 4.9,
+        "review_count": 124,
+        "formatted_address": "הלהב 15, חולון, 5885707",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7505,
+      "analysis_cache_file": "../../skyroof.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light gray background with strong blue branding headers and dark charcoal text.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלחי",
+            "button_color_description": "Dark grey button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "גלריות נוספות",
+            "button_color_description": "Blue button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכל ההמלצות",
+            "button_color_description": "Dark blue/grey button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכל הלקוחות",
+            "button_color_description": "Dark blue/grey button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "קראו עוד על סקיילייט",
+            "button_color_description": "Dark blue/grey button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "מאמרים נוספים",
+            "button_color_description": "Dark blue/grey button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "פתרונות הצללה בהתאמה אישית",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.9",
+            "124 ביקורות",
+            "מלון ממילא",
+            "הילטון תל אביב"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout features a full horizontal menu and side-by-side hero text overlay banners, whereas mobile shifts these to a vertical stack with a hamburger menu."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Very clean, professional portfolio website showcasing high-end shading solutions. Effective use of social proof via prominent Israeli luxury clients (Hilton, Mamilla)."
+      }
+    },
+    {
+      "normalized_domain": "cleaningservice.co.il",
+      "business_target": {
+        "place_id": "ChIJS5JXyXRLHRURcIxQA5S01MI",
+        "business_name": "קלינינג סרוויס - חברת ניקיון בתים מקצועית",
+        "vertical_category": "portfolio",
+        "sub_niche": "cleaning-companies",
+        "website_uri": "https://www.cleaningservice.co.il/",
+        "normalized_domain": "cleaningservice.co.il",
+        "rating": 4.6,
+        "review_count": 155,
+        "formatted_address": "לוחמי גליפולי 60, תל אביב-יפו, 6706800",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7369,
+      "analysis_cache_file": "../../cleaningservice.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with deep navy blue primary headers, blue accents, and dark text.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "GENERIC_STOCK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "קרא עוד",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "היכנסו למאמר למבצעים",
+            "button_color_description": "Dark navy blue button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "חייגו : 050-8092617",
+            "button_color_description": "Bright blue button with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "צור קשר",
+            "button_color_description": "Bright blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "חברת ניקיון CLEANING SERVICES",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "מאז 1986",
+            "חברת ניקיון המובילה בישראל",
+            "ניסיון רב"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop view wraps the main hero area inside narrow content bounds with massive horizontal padding, while the mobile view fills the screen width properly."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site suffers from a floating accessibility widget overlapping the floating WhatsApp button on mobile. The structure relies heavily on text blocks interspersed with generic stock imagery."
+      }
+    }
+  ]
+}

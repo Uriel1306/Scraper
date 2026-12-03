@@ -1,0 +1,248 @@
+{
+  "cluster_index": 0,
+  "vertical_category": "portfolio",
+  "member_domains": [
+    "pergulandshop.co.il",
+    "screenmesh.co.il",
+    "gabay-roni.com",
+    "harahit.co.il",
+    "viladi.co.il",
+    "a-lior.co.il"
+  ],
+  "member_count": 6,
+  "mean_google_rating": 4.88,
+  "mean_review_count": 200.83,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 1,
+  "whitespace_density": "COMPACT",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 4.33,
+  "mean_mobile_readability_score": 4.83,
+  "responsive_site_count": 2,
+  "cluttered_site_count": 4,
+  "accessibility_overlap_site_count": 4,
+  "observed_traits": {
+    "member_count": 6,
+    "responsive_site_count": 2,
+    "non_responsive_site_count": 4,
+    "cluttered_site_count": 4,
+    "accessibility_overlap_site_count": 4,
+    "mean_mobile_readability_score": 4.83,
+    "observed_layout_bugs": [
+      "Awkward sidebar placement pushing main content",
+      "Crowded grid and low spacing on mobile view",
+      "Desktop layout is squished onto mobile screen without proper fluid scaling",
+      "Desktop site rendered at fixed desktop width on mobile without responsive scaling",
+      "Extremely tiny fonts on mobile requiring heavy pinch-to-zoom"
+    ]
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "PRICING",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.214
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.5,
+      "mean_relative_position": 0.257
+    },
+    {
+      "section_type": "TRUST_BAR",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.414
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.543
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 0.662
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 0.333,
+      "mean_relative_position": 0.762
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "IN_SECTION",
+  "primary_cta_placement_counts": {
+    "IN_SECTION": 3,
+    "STICKY_BOTTOM_BAR": 1,
+    "FLOATING_CORNER": 1,
+    "HERO_CENTER": 1
+  },
+  "secondary_cta_placements": [
+    "FLOATING_CORNER",
+    "HEADER",
+    "HERO_CENTER"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 3,
+    "MEDIUM": 2,
+    "HIGH": 1
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "{phone} להזמנות חייגו עכשיו",
+      "site_count": 1
+    },
+    {
+      "text": "התקשר עכשיו",
+      "site_count": 1
+    },
+    {
+      "text": "התקשרו",
+      "site_count": 1
+    }
+  ],
+  "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+  "framing_counts": {
+    "EXPERTISE_CERTIFICATION": 3,
+    "PRICE_VALUE": 2,
+    "PERSONAL_TRUST": 1
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 3,
+    "STARTING_FROM_PRICES": 2,
+    "TRANSPARENT_PRICES": 1
+  },
+  "widget_counts": {
+    "GALLERY_LIGHTBOX": 5,
+    "CHAT_WIDGET": 3,
+    "QUOTE_FORM": 3
+  },
+  "required_widgets": [
+    "GALLERY_LIGHTBOX",
+    "CHAT_WIDGET",
+    "QUOTE_FORM"
+  ],
+  "h1_texts": [
+    "רשתות נגד יתושים",
+    "{business_name} - {years} שנים של נגרות",
+    "{business_name} – המומחים לעבודות ולרהיטי עץ"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "גוגל",
+      "site_count": 3
+    },
+    {
+      "text": "דירוג",
+      "site_count": 3
+    },
+    {
+      "text": "אחריות",
+      "site_count": 2
+    },
+    {
+      "text": "מחיר",
+      "site_count": 2
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 3
+    },
+    {
+      "text": "מעל {years} שנה",
+      "site_count": 2
+    }
+  ],
+  "color_palette_descriptions": [
+    "Clean white and dark gray background with olive green, red, and neutral gray accents.",
+    "Clean white background with forest green headings and accents, grey neutral text, and dark green/gre…",
+    "Warm yellow, white, and black with red star badge accents for prices",
+    "Burgundy red, white, gold borders and accents, with classic cream patterned background",
+    "Retro workshop brown and beige color palette with aged paper textures, dark brown background, and pa…",
+    "Beige background with warm brown accents, white card containers, and dark typography."
+  ],
+  "layout_bug_texts": [
+    {
+      "text": "Awkward sidebar placement pushing main content",
+      "site_count": 1
+    },
+    {
+      "text": "Crowded grid and low spacing on mobile view",
+      "site_count": 1
+    },
+    {
+      "text": "Desktop layout is squished onto mobile screen without proper fluid scaling",
+      "site_count": 1
+    },
+    {
+      "text": "Desktop site rendered at fixed desktop width on mobile without responsive scaling",
+      "site_count": 1
+    },
+    {
+      "text": "Extremely tiny fonts on mobile requiring heavy pinch-to-zoom",
+      "site_count": 1
+    }
+  ],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": 4.88,
+      "mean_review_count_with": 59.0,
+      "mean_review_count_without": 229.2
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 3,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": 4.87,
+      "mean_review_count_with": 301.33,
+      "mean_review_count_without": 100.33
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.9,
+      "mean_rating_without": 4.88,
+      "mean_review_count_with": 117.5,
+      "mean_review_count_without": 242.5
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 5,
+      "mean_rating_with": 4.88,
+      "mean_rating_without": 4.9,
+      "mean_review_count_with": 229.2,
+      "mean_review_count_without": 59.0
+    },
+    {
+      "trait": "sticky_bottom_cta_bar",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.8,
+      "mean_rating_without": 4.9,
+      "mean_review_count_with": 489.0,
+      "mean_review_count_without": 143.2
+    }
+  ]
+}

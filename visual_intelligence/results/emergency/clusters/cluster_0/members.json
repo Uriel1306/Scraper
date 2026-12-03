@@ -1,0 +1,2917 @@
+{
+  "vertical_category": "emergency",
+  "cluster_index": 0,
+  "cluster_label_he": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן",
+  "member_count": 24,
+  "members": [
+    {
+      "normalized_domain": "cobra1.co.il",
+      "business_target": {
+        "place_id": "ChIJkQHk73tLHRURIiZWr1cC_gE",
+        "business_name": "קוברה - הדברה ירוקה",
+        "vertical_category": "emergency",
+        "sub_niche": "pest-control",
+        "website_uri": "https://cobra1.co.il/",
+        "normalized_domain": "cobra1.co.il",
+        "rating": 5.0,
+        "review_count": 1195,
+        "formatted_address": "שדרות המעפילים 31, תל אביב-יפו, 6706914",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 1.0,
+      "analysis_cache_file": "../../cobra1.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark navy background with vibrant emerald green branding accents, crisp white text, and yellow star ratings.",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "מצא מדביר",
+            "button_color_description": "Emerald green button with white text and WhatsApp icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "התקשרו עכשיו",
+            "button_color_description": "Emerald green button with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 10,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "וואטסאפ",
+            "button_color_description": "White outline button with green text and chat icon",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "חברת הדברה מקצועית - מענה אנושי תוך 60 שניות",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "URGENCY_SPEED",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "5.0",
+            "1,194 ביקורות בגוגל",
+            "רישיון המשרד להגנת הסביבה",
+            "אחריות בכתב"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout features a full header menu and horizontally aligned metric badges, whereas mobile collapses the menu into a hamburger icon and stacks key performance cards vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Extremely clean and high-converting emergency pest control landing page with strong local proof, rapid response framing, clear pricing structures, and exceptional mobile accessibility."
+      }
+    },
+    {
+      "normalized_domain": "erezshaul.co.il",
+      "business_target": {
+        "place_id": "ChIJMa8gD1FLHRURiYxRTIc2dys",
+        "business_name": "ארז שאול איתור נזילות אינסטלטור בתל אביב|כל שרותי האינסטלציה",
+        "vertical_category": "emergency",
+        "sub_niche": "plumbers",
+        "website_uri": "https://erezshaul.co.il/",
+        "normalized_domain": "erezshaul.co.il",
+        "rating": 5.0,
+        "review_count": 776,
+        "formatted_address": "הרצל 5, אזור",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9391,
+      "analysis_cache_file": "../../erezshaul.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark blue, white, and red accent colors typical of technical service websites",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "1-700-550-905",
+            "button_color_description": "Dark blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "להזמנת תיקונים 24/6!",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "צרו קשר",
+            "button_color_description": "White button, dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לפרטים נוספים",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכתבה המלאה בערוץ 13 כנסו",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "איתור נזילות",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "24/6",
+            "14 שנות ניסיון",
+            "דירוג גוגל 5.0",
+            "כתבו עלי בערוץ 13"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [
+            "Accessibility icon overlaps WhatsApp floating button on mobile bottom corner"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a multi-column header navigation and side-by-side hero layout, while mobile stacks elements vertically with a hamburger menu and floating contact widgets."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "TEAM",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site provides strong trust signals including certification documents, professional ID, and TV feature mentions. However, the floating accessibility widget overlaps the WhatsApp icon on mobile screens, creating a slight click friction."
+      }
+    },
+    {
+      "normalized_domain": "gurhadbarot.com",
+      "business_target": {
+        "place_id": "ChIJv6Z3mLO1AhURC3kxHvwexis",
+        "business_name": "גור הדברות",
+        "vertical_category": "emergency",
+        "sub_niche": "pest-control",
+        "website_uri": "https://www.gurhadbarot.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+        "normalized_domain": "gurhadbarot.com",
+        "rating": 5.0,
+        "review_count": 768,
+        "formatted_address": "שמואל שרירא 15, ראשון לציון",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.9377,
+      "analysis_cache_file": "../../gurhadbarot.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and dark gray background with lime green and forest green accents, complemented by black text.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "054-3964646 חייגו",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלחו וואטסאפ",
+            "button_color_description": "White button with green border and green text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חייג עכשיו..",
+            "button_color_description": "Green sticky bar with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 10,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Dark grey button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לקבלת מחיר - שלח",
+            "button_color_description": "Lime green button with dark grey text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "גור הדברות",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 5.0",
+            "מעל 760 ביקורות בגוגל",
+            "אחריות בכתב",
+            "רישיון 2031 מהמשרד להגנת הסביבה",
+            "מאז 2007"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [
+            "Accessibility icon overlaps top left content on mobile",
+            "Sticky bottom bar overlaps the whatsapp/call buttons right above it on mobile"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop shows a nice side-by-side hero with an owner portrait photo on the left, whereas mobile stacks elements vertically with full-width sections and prominent sticky CTA elements."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site exhibits high trustworthiness backed by hundreds of Google reviews, certifications, and clear starting prices. However, minor layout overlap issues occur at the mobile bottom fold."
+      }
+    },
+    {
+      "normalized_domain": "24locks.co.il",
+      "business_target": {
+        "place_id": "ChIJSVZzBnhMHRURedWpWIPZU7Y",
+        "business_name": "מנעולן בתל אביב ,שכפול מפתחות מפתח העיר תל אביב, תיקון והחלפת מנעולים ומנעולים חכמים",
+        "vertical_category": "emergency",
+        "sub_niche": "locksmiths",
+        "website_uri": "https://www.24locks.co.il/",
+        "normalized_domain": "24locks.co.il",
+        "rating": 4.9,
+        "review_count": 530,
+        "formatted_address": "דיזנגוף 147, פינת ג'אן ז'ורס 20, תל אביב-יפו, 6346146",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8677,
+      "analysis_cache_file": "../../24locks.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark gray and black background accents, bright yellow/orange call-to-action buttons, white background for main text content, and clean high-contrast text.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "OWNER_PORTRAIT",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "050-7946111",
+            "button_color_description": "Yellow button with black text and phone icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "0507946111",
+            "button_color_description": "Yellow pill button with white text and left arrow icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שליחה ←",
+            "button_color_description": "Yellow button with white text and left arrow icon",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "צלצלו אלינו",
+            "button_color_description": "White button with red text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מנעולן בתל אביב",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "חבר ארגון המנעולנים בישראל",
+            "מעל ל-20 שנות ניסיון",
+            "מפתח העיר הקיימת משנת 2011",
+            "זמין 24/7",
+            "מנעולן מוסמך",
+            "מעל 330 ביקורות בממוצע של 4.9 בגוגל!"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop displays a horizontal header bar with address and multi-column service links alongside side-by-side service cards, which collapse into single-column vertical cards and hamburger navigation on mobile."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The website presents strong local authority for an emergency and shop locksmith in Tel Aviv, highlighting 20+ years experience, physical store presence, and 4.9 Google rating. Mobile CTA friction is minimal with top phone buttons."
+      }
+    },
+    {
+      "normalized_domain": "msrbatteries.com",
+      "business_target": {
+        "place_id": "ChIJpUPABJK7HRUR9x84720d5jo",
+        "business_name": "מרכז המצברים - חיפה. מצבר עד הבית",
+        "vertical_category": "emergency",
+        "sub_niche": "electricians",
+        "website_uri": "https://www.msrbatteries.com/",
+        "normalized_domain": "msrbatteries.com",
+        "rating": 4.8,
+        "review_count": 563,
+        "formatted_address": "יד לבנים 23, חיפה",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8582,
+      "analysis_cache_file": "../../msrbatteries.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Orange, white, dark grey, and bright red accents",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 6,
+          "typography_hierarchy_score_1_to_10": 5,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "PRODUCT_SHOTS",
+          "aesthetics_score_1_to_10": 5
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "צור קשר בווטסאפ",
+            "button_color_description": "Green button with white icon, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "טל' מרכז המצברים",
+            "button_color_description": "Red background, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לחנות אביזר וחלק",
+            "button_color_description": "Red background, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מנעולנות רכב - פתרונות חכמים לרכב",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "URGENCY_SPEED",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "שירות עד הבית",
+            "אחריות מלאה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 6,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal navigation header with logo and multiple page links, whereas mobile uses a compact hamburger menu layout and stacks elements vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site is functional for emergency mobile searches with direct WhatsApp and call buttons, but suffers from text-heavy sections and cluttered layout design."
+      }
+    },
+    {
+      "normalized_domain": "perfect-hadbarot.co.il",
+      "business_target": {
+        "place_id": "ChIJ7zk-VUFLHRUR4IdVcrsa8-k",
+        "business_name": "לוכד עכברים בידיים 24 שעות",
+        "vertical_category": "emergency",
+        "sub_niche": "pest-control",
+        "website_uri": "http://www.perfect-hadbarot.co.il/",
+        "normalized_domain": "perfect-hadbarot.co.il",
+        "rating": 5.0,
+        "review_count": 350,
+        "formatted_address": "נגבה 24, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.827,
+      "analysis_cache_file": "../../perfect-hadbarot.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light green background with dark green accents and dark gray text, professional pest control branding",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחת תמונה בוואטסאפ",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "מדוע חשוב להזמין מדביר מקצועי?",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "כיצד אבי לוכד חולדות היכנסו ותגלו",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "להזמנת מדביר בוואטסאפ",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לכל השירותים",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "072-391-0297",
+            "button_color_description": "Green button with phone icon, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "פרפקט הדברות - לכידת עכברים, חולדות ומכרסמים",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "זמינות 24/7",
+            "מדביר מורשה",
+            "הדברה מקצועית",
+            "הגעת מהירה ללקוח!"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [
+            "Accessibility widget popup overlays the top hero section on initial mobile load"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a dual-column hero layout with contact form and license badge next to the main headline, whereas mobile stacks everything vertically and wraps forms further down."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "OTHER",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site establishes strong personal authority using real photos of the licensed exterminator handling rodents directly, excellent trust signals, and clear pricing tables. However, the accessibility widget automatically opens upon mobile entry, covering critical fold space."
+      }
+    },
+    {
+      "normalized_domain": "gili-hadbarot.co.il",
+      "business_target": {
+        "place_id": "ChIJ3YTraxtLHRURDb41AE-kW1c",
+        "business_name": "גילי הדברות | חברת הדברות 10+ שנות ניסיון צוות מדבירים מוסמכים ומקצועיים בפריסה ארצית",
+        "vertical_category": "emergency",
+        "sub_niche": "pest-control",
+        "website_uri": "http://www.gili-hadbarot.co.il/",
+        "normalized_domain": "gili-hadbarot.co.il",
+        "rating": 5.0,
+        "review_count": 324,
+        "formatted_address": "מסילת ישרים 55, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8161,
+      "analysis_cache_file": "../../gili-hadbarot.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark green background combined with white text, vibrant green buttons, and yellow accent highlights.",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לקבלת מחיר זול והוגן",
+            "button_color_description": "Vibrant green button with black text and WhatsApp icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "055-2114747",
+            "button_color_description": "Dark grey outline button with white text and phone icon",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חזרו אליי עכשיו",
+            "button_color_description": "Yellow button with black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "חברת הדברה מקצועית גילי הדברות צוות מדבירים מוסמכים בפריסה ארצית",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "15 שנות ניסיון",
+            "רישיון מוסמך",
+            "אחריות בכתב",
+            "דירוג גוגל 4.9",
+            "מידרג 9.7"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout positions the lead capture form directly alongside the H1 and background imagery, whereas mobile stacks the form vertically below the main hero callouts."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "PRICE_CALCULATOR",
+          "GALLERY_LIGHTBOX",
+          "EMBEDDED_MAP",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site exhibits exceptional trust building layout patterns with verified ratings right under the hero, clear license proof images, and direct quick access contact buttons."
+      }
+    },
+    {
+      "normalized_domain": "hadbarot.net",
+      "business_target": {
+        "place_id": "ChIJB0duJTq1AhURd6tdwhyxsiI",
+        "business_name": "אילנית הדברות | הדברה בתל אביב הדברת פשפשים טרמיטים נמלים ג'וקים לוכד חולדות ועכברים",
+        "vertical_category": "emergency",
+        "sub_niche": "pest-control",
+        "website_uri": "http://www.hadbarot.net/",
+        "normalized_domain": "hadbarot.net",
+        "rating": 4.9,
+        "review_count": 364,
+        "formatted_address": "הארבעה 24, תל אביב-יפו, 6195001",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8159,
+      "analysis_cache_file": "../../hadbarot.net.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Gray, white, and red with green WhatsApp accents",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "072-3974856",
+            "button_color_description": "Red pill with white text and icon",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "דברו איתנו",
+            "button_color_description": "Red background, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קבלו הצעת מחיר עכשיו!",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחת תמונה ב-",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "אילנית חברת הדברות",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "מאז 1992",
+            "3 דורות",
+            "דירוג 9.9",
+            "מקום ראשון בוואלה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [
+            "Accessibility widget overlaps bottom-left WhatsApp button"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a top horizontal navigation bar with dropdown menus, while mobile collapses this into a hamburger menu and rearranges multi-column grids into single-column vertical flows."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "PRICE_CALCULATOR",
+          "GALLERY_LIGHTBOX",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site builds strong trust using historical credibility (since 1992, 3 generations) and press mentions. However, minor UI overlapping issues between the accessibility widget and contact buttons on mobile require attention."
+      }
+    },
+    {
+      "normalized_domain": "maor-sos.co.il",
+      "business_target": {
+        "place_id": "ChIJfVzBj1Y3HRURVuVi1X8GXow",
+        "business_name": "מאור - אינסטלטור בתל אביב",
+        "vertical_category": "emergency",
+        "sub_niche": "plumbers",
+        "website_uri": "https://maor-sos.co.il/",
+        "normalized_domain": "maor-sos.co.il",
+        "rating": 5.0,
+        "review_count": 315,
+        "formatted_address": "ויצמן‬ 7, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8122,
+      "analysis_cache_file": "../../maor-sos.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Light blue, white, dark blue, and red accents (SOS branding)",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "התקשרו עכשיו ואני בדרך",
+            "button_color_description": "White background, dark red border and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "או שלחו לי בוצאפ",
+            "button_color_description": "White background, dark red border and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חיוג מהיר",
+            "button_color_description": "Blue background, white text and icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "וואטסאפ",
+            "button_color_description": "Blue background, white text and icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "חייבים מים חמים הרגע?",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "URGENCY_SPEED",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "24 שעות ביממה",
+            "דירוג גוגל 5.0",
+            "40 שנות ניסיון"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [
+            "Accessibility icon overlaps with chat/form bubble elements on mobile view"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a standard top navigation bar with full links, while mobile collapses the navigation and relies heavily on sticky bottom CTA bars and vertical stacking."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site is well-tailored for emergency plumbing services with strong high-contrast hero CTAs, immediate phone/WhatsApp availability, and trustworthy social proof upfront."
+      }
+    },
+    {
+      "normalized_domain": "2all.co.il",
+      "business_target": {
+        "place_id": "ChIJXRt6o5izAhURrd18ByF2mOY",
+        "business_name": "חשמל רם לרכב",
+        "vertical_category": "emergency",
+        "sub_niche": "electricians",
+        "website_uri": "http://www.2all.co.il/web/Sites19/Sunny72/DEFAULT.asp",
+        "normalized_domain": "2all.co.il",
+        "rating": 4.8,
+        "review_count": 387,
+        "formatted_address": "משה שרת 14, ראשון לציון",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8075,
+      "analysis_cache_file": "../../2all.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Bright orange accent section, stark black CTA buttons and dark footer, set against light gray and white background with black text.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 4,
+          "typography_hierarchy_score_1_to_10": 4,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 4
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "התקשרו עכשיו : 0504471253",
+            "button_color_description": "black button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "050-4471253",
+            "button_color_description": "black button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "שכפול מפתח רכב",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PRICE_VALUE",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "24/7 בכל גוש דן",
+            "אלפי לקוחות מרוצים",
+            "מענה 24/7",
+            "שירות מהלב"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 6,
+          "navigation_ergonomics_score_1_to_10": 4,
+          "layout_bugs": [
+            "Floating 2all badge partially obscures content text on the right side on mobile screens."
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a 3-column horizontal grid layout below a top header image, which reflows into a single vertical stack on mobile."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "cards_grid"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site uses a basic website builder setup (2all.co.il) with raw inline content text and high contrast call buttons. It lacks primary navigation and sticky quick-action bars for emergency calls."
+      }
+    },
+    {
+      "normalized_domain": "topmanulan.co.il",
+      "business_target": {
+        "place_id": "ChIJWSyxOCOzAhURKsvUcSwa1cE",
+        "business_name": "ארטיום - מנעולן בבת ים והמרכז",
+        "vertical_category": "emergency",
+        "sub_niche": "locksmiths",
+        "website_uri": "https://topmanulan.co.il/",
+        "normalized_domain": "topmanulan.co.il",
+        "rating": 5.0,
+        "review_count": 297,
+        "formatted_address": "רוטשילד 58, בת ים, 5938259",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8039,
+      "analysis_cache_file": "../../topmanulan.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with blue and green primary actions, dark slate grey headings, and subtle grey cards.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "חייגו עכשיו",
+            "button_color_description": "Bright cyan blue button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלחו וואטסאפ",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Blue button with white text in form section",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מנעולן - ארטיום",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 5.0",
+            "מידרג 9.97",
+            "אחריות מלאה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop header features a full navigation menu with links, whereas mobile uses a standard hamburger menu, while preserving the clean vertical flow of conversion components."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Well-designed emergency locksmith site with high-contrast clear CTAs above the fold, robust social proof (high rating badges and certificates), and transparent upfront pricing."
+      }
+    },
+    {
+      "normalized_domain": "car-vip.co.il",
+      "business_target": {
+        "place_id": "ChIJaelghY5LHRURgmAlXOgTuKA",
+        "business_name": "מרכז הרכב הנייד-שירות חשמלאי רכב נייד",
+        "vertical_category": "emergency",
+        "sub_niche": "electricians",
+        "website_uri": "https://www.car-vip.co.il/",
+        "normalized_domain": "car-vip.co.il",
+        "rating": 4.8,
+        "review_count": 371,
+        "formatted_address": "דיזנגוף 134, תל אביב-יפו, 6346104",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8018,
+      "analysis_cache_file": "../../car-vip.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with black text and a prominent green floating call button, standard dark header bar on desktop.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 5,
+          "typography_hierarchy_score_1_to_10": 4,
+          "whitespace_density": "CLUTTERED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 4
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "050-5248722",
+            "button_color_description": "Green button with white phone icon",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "FLOATING_CORNER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "ברוכים הבאים למרכז הרכב הנייד",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "הוקם בשנת 1995",
+            "30 שנות ותק",
+            "24 שעות ביממה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": false,
+          "mobile_readability_score_1_to_10": 5,
+          "navigation_ergonomics_score_1_to_10": 4,
+          "layout_bugs": [
+            "Text heavy paragraphs without proper UI card containers",
+            "Massive block of footer SEO keyword links crowding the bottom"
+          ],
+          "desktop_to_mobile_delta_summary": "The desktop site simply shrinks down to mobile view with a hamburger menu added, featuring heavy text walls and traditional web layout rather than a mobile-optimized experience."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site relies heavily on walls of text which is bad for emergency mobile conversions. However, the floating phone button provides low friction for users in distress."
+      }
+    },
+    {
+      "normalized_domain": "sh100.co.il",
+      "business_target": {
+        "place_id": "ChIJifYvP7iwHRURbgzlumYY2mE",
+        "business_name": "שרות הוגן תכנון וביצוע מיזוג אוויר בע\"מ",
+        "vertical_category": "emergency",
+        "sub_niche": "ac-technicians",
+        "website_uri": "http://www.sh100.co.il/",
+        "normalized_domain": "sh100.co.il",
+        "rating": 4.7,
+        "review_count": 406,
+        "formatted_address": "חוצות המפרץ, העמלים 34, חיפה, 2624409",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.797,
+      "analysis_cache_file": "../../sh100.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Corporate dark blue brand logo combined with white backgrounds, dark grey typography, and natural photo imagery.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לפרטים נוספים",
+            "button_color_description": "dark grey button, white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לתיק עבודות",
+            "button_color_description": "white button, dark text, thin border",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "white button, dark text, thin border",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "אודות שרות הוגן",
+          "h1_clarity_score_1_to_10": 6,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "40 שנות פעילות",
+            "ניסיון רב",
+            "צוות מומחים"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [
+            "Accessibility widget overlay opens automatically on load covering the mobile fold."
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a horizontal top navigation bar, whereas mobile collapses navigation into a hamburger menu and stacks all content vertically with full accessibility overlay popup blocking the fold."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The website opens with an invasive accessibility menu overlay directly on the mobile fold, creating immediate friction and obscuring the primary branding and hero message."
+      }
+    },
+    {
+      "normalized_domain": "matanolive.co.il",
+      "business_target": {
+        "place_id": "ChIJJzukQUxKHRURnjNaKrywtts",
+        "business_name": "מתן המנעולן",
+        "vertical_category": "emergency",
+        "sub_niche": "locksmiths",
+        "website_uri": "https://matanolive.co.il/?utm_source=google-business&utm_medium=referral&utm_campaign=profile",
+        "normalized_domain": "matanolive.co.il",
+        "rating": 5.0,
+        "review_count": 261,
+        "formatted_address": "יהונתן 4, תל אביב-יפו, 6908172",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7857,
+      "analysis_cache_file": "../../matanolive.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Deep trust blue background with prominent yellow-orange CTA buttons and white text",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "OWNER_PORTRAIT",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלחו הודעת וואטסאפ ונדבר!",
+            "button_color_description": "Yellow button, dark text",
+            "contrast_prominence_score_1_to_10": 10,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "052-400-6566",
+            "button_color_description": "Yellow text on blue background",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלחו הודעת וואטסאפ ונדבר!",
+            "button_color_description": "Yellow button, dark text",
+            "contrast_prominence_score_1_to_10": 10,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "052-400-6566",
+            "button_color_description": "Yellow text on blue background",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "נתקעתם? אני זמין עכשיו!",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "URGENCY_SPEED",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "24/7",
+            "5.0 Google",
+            "מעל ל-250 ביקורות",
+            "עם ניסיון של מעל 25 שנים",
+            "תעודת יושר ממשטרת ישראל"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Clean adaptation featuring a top navigation menu on desktop that collapses into a hamburger menu on mobile, keeping core conversion elements prominent across screen sizes."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "OTHER",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Very strong emergency landing page with immediate trust signals, clear personal branding, and extremely prominent WhatsApp and phone CTAs."
+      }
+    },
+    {
+      "normalized_domain": "car-keys.org",
+      "business_target": {
+        "place_id": "ChIJkbRfc7W0AhURRMhh9-rayRM",
+        "business_name": "גבי מנעולים",
+        "vertical_category": "emergency",
+        "sub_niche": "locksmiths",
+        "website_uri": "http://www.car-keys.org/",
+        "normalized_domain": "car-keys.org",
+        "rating": 4.9,
+        "review_count": 280,
+        "formatted_address": "הפלד 6, חולון",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7797,
+      "analysis_cache_file": "../../car-keys.org.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with dark grey text, red brand accents, and a vibrant green WhatsApp floating button",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "GENERIC_STOCK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לחצו עלי למעבר לטופס יצירת קשר",
+            "button_color_description": "Black button with white border and white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "שכפול מפתח לרכב",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "מנעולן מוסמך באישור משטרת ישראל",
+            "30 שנות ניסיון כמנעולן רכב",
+            "דירוג גוגל 4.9"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout features a standard top navigation header with logo and links, while mobile collapses the header into a hamburger menu and stacks the content vertically with a floating WhatsApp action button."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site provides extensive coverage of car brands and keys supported, backed by clear certification and trust signals. However, lack of transparent pricing and reliance on a form fill creates minor click friction."
+      }
+    },
+    {
+      "normalized_domain": "herolocksmith.co.il",
+      "business_target": {
+        "place_id": "ChIJs8k_aWw1HRUR3fE-OKXH98o",
+        "business_name": "מנעולן בתל אביב | המנעולן הגיבור | פורץ מנעולים",
+        "vertical_category": "emergency",
+        "sub_niche": "locksmiths",
+        "website_uri": "https://herolocksmith.co.il/",
+        "normalized_domain": "herolocksmith.co.il",
+        "rating": 5.0,
+        "review_count": 203,
+        "formatted_address": "ארלוזורוב 180, תל אביב-יפו, 6492306",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7504,
+      "analysis_cache_file": "../../herolocksmith.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Yellow, orange, black and white comic book superhero theme",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "MINIMAL_OR_NONE",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "התקשרו",
+            "button_color_description": "Black button with white border and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "התקשרו עכשיו",
+            "button_color_description": "Dark brown button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "052-4406822",
+            "button_color_description": "Black button with white outline and text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "המנעולן הכי מקצועי בדרך אליכם",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "URGENCY_SPEED",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "24/7",
+            "מהיר",
+            "מקצועי",
+            "אחריות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows the hero section cleanly, while mobile stacks the comic-style blocks sequentially with appropriate scaling."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "OTHER",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Unique superhero theme with strong emergency messaging, clear headings, and prominent call buttons."
+      }
+    },
+    {
+      "normalized_domain": "one-shop.co.il",
+      "business_target": {
+        "place_id": "ChIJBwjuRjm0AhURg6S2bYRMiZs",
+        "business_name": "חשמל בן זיקרי",
+        "vertical_category": "emergency",
+        "sub_niche": "electricians",
+        "website_uri": "http://www.one-shop.co.il/",
+        "normalized_domain": "one-shop.co.il",
+        "rating": 5.0,
+        "review_count": 195,
+        "formatted_address": "יעקב פריימן 20, ראשון לציון",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7448,
+      "analysis_cache_file": "../../one-shop.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light gray background with dark blue branding, black typography, and yellow/blue accents on badges.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "PRODUCT_SHOTS",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "עדכנו גם אותי!",
+            "button_color_description": "Yellow button with black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "shop now",
+            "button_color_description": "Blue text link",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "ONE SHOP אספקת החשמל שלך",
+          "h1_clarity_score_1_to_10": 7,
+          "value_proposition_framing": "PRICE_VALUE",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "ותק מעל 20 שנה",
+            "יבואן רשמי",
+            "מהדרין לשבת"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal brand carousel and top navigation menu, while mobile compresses these into hamburger navigation and vertically stacked grids."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site functions as an ecommerce/retail shop for electrical appliances despite the electrician business name. Floating accessibility icon overlaps the WhatsApp button slightly on mobile screens."
+      }
+    },
+    {
+      "normalized_domain": "termo.co.il",
+      "business_target": {
+        "place_id": "ChIJV8d_Qb2dAhUR0gGVO9eJw6I",
+        "business_name": "איתור נזילות במצלמה טרמית ️ איתור נזילות מים ️",
+        "vertical_category": "emergency",
+        "sub_niche": "plumbers",
+        "website_uri": "https://termo.co.il/liquidity-detection-in-a-thermal-camera/",
+        "normalized_domain": "termo.co.il",
+        "rating": 5.0,
+        "review_count": 159,
+        "formatted_address": "שרשים 46, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7162,
+      "analysis_cache_file": "../../termo.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with dark charcoal/navy header and footer, cyan blue accent blocks, and yellow highlight details.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "PRODUCT_SHOTS",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "052-5137790",
+            "button_color_description": "Cyan blue pill button with white phone icon and text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלח",
+            "button_color_description": "Bright cyan blue button with dark text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "איתור נזילות במצלמה תרמית",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "יצאת צדיק",
+            "אחריות",
+            "דירוג גוגל 5.0",
+            "24/7"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows standard multi-column layout with sidebar; mobile collapses cleanly into a vertical stream with centered cards and full-width banners."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX",
+          "VIDEO_PLAYER"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site provides strong trust signals and clear pricing tables, though mobile has a minor accessibility button overlap issue on the left side near the fold."
+      }
+    },
+    {
+      "normalized_domain": "yadhakor.co.il",
+      "business_target": {
+        "place_id": "ChIJ691AvJ5LHRUReGgRwQdKTvY",
+        "business_name": "יד הקור טכנאי מזגנים מוסמך",
+        "vertical_category": "emergency",
+        "sub_niche": "ac-technicians",
+        "website_uri": "https://www.yadhakor.co.il/",
+        "normalized_domain": "yadhakor.co.il",
+        "rating": 4.9,
+        "review_count": 174,
+        "formatted_address": "מאירבר 12, דירה1, תל אביב-יפו, 6683369",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7142,
+      "analysis_cache_file": "../../yadhakor.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light blue header area, fading into dark navy blue and yellow accent color sections with a professional corporate look.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "דברו איתי",
+            "button_color_description": "yellow button, black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חייגו אלי: 054-7360560",
+            "button_color_description": "yellow button, black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחת וואטסאפ",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "dark blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "כתבו לנו בוואטסאפ",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "צריכים תיקון או התקנה? חייגו: 054-7360560",
+            "button_color_description": "green bar, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "יד הקור תיקון והתקנת מזגנים במרכז",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "STARTING_FROM_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 4.9",
+            "25 שנות ותק",
+            "טכנאי מורשה",
+            "מידרג 9.83"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [
+            "Accessibility floating widget overlaps the bottom left area of the lead form on mobile fold."
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal brand logos and navigation menu clearly in header; mobile collapses navigation into a hamburger menu and stacks elements vertically."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "TRUST_BAR",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "other"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site presents a very professional and trustworthy experience with prominent review badges (Google & Midrag), clear contact methods, and transparent starting prices for cleaning services."
+      }
+    },
+    {
+      "normalized_domain": "fast-yair.co.il",
+      "business_target": {
+        "place_id": "ChIJJcbOjhSzAhUR4tFU_xxdvl8",
+        "business_name": "יאיר המהיר- שירותי אינסטלציה",
+        "vertical_category": "emergency",
+        "sub_niche": "plumbers",
+        "website_uri": "https://fast-yair.co.il/",
+        "normalized_domain": "fast-yair.co.il",
+        "rating": 4.8,
+        "review_count": 184,
+        "formatted_address": "בר אילן 3, 2, בת ים, 5958103",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7072,
+      "analysis_cache_file": "../../fast-yair.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and soft light purple background with deep purple branding accents and vibrant orange and green CTAs",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 9,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "OWNER_PORTRAIT",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "וואטסאפ",
+            "button_color_description": "Green button with black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חייגו ליאיר",
+            "button_color_description": "Orange button with dark text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלחו ליאיר תמונה",
+            "button_color_description": "Green button with dark text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "חייגו 054-930-3568",
+            "button_color_description": "Orange button with dark text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "וואטסאפ ליאיר",
+            "button_color_description": "Green button with dark text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחת הפרטים ליאיר",
+            "button_color_description": "Dark purple button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "תקלה באינסטלציה? יאיר כבר בדרך.",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "4.8 דירוג גוגל",
+            "26 שנות ניסיון",
+            "אחריות על העבודה"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 10,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop features a balanced two-column hero section with the plumber's portrait on the left and headline/CTAs on the right. Mobile stacks these elements vertically for an optimal thumb-driven experience."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "BEFORE_AFTER",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "other"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Very clean, high converting local service site featuring real trust signals, clear personal branding with the owner's photo, and extremely accessible prominent CTA buttons."
+      }
+    },
+    {
+      "normalized_domain": "ronikor.co.il",
+      "business_target": {
+        "place_id": "ChIJB8LkWrpMHRURJGewM7GaO6M",
+        "business_name": "רוניקור",
+        "vertical_category": "emergency",
+        "sub_niche": "ac-technicians",
+        "website_uri": "http://ronikor.co.il/",
+        "normalized_domain": "ronikor.co.il",
+        "rating": 4.8,
+        "review_count": 165,
+        "formatted_address": "יהודה הימית 1, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6925,
+      "analysis_cache_file": "../../ronikor.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean corporate blue, white, and red accent colors typical of Israeli service websites.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לשירותי החברה >>",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "השאירו פרטים",
+            "button_color_description": "Black button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חייגו עכשיו",
+            "button_color_description": "Dark blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "וואטסאפ",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "רוניקור - מתקין מזגנים",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "מעל 20 שנות ניסיון",
+            "מתקינים מורשים",
+            "5 שנות אחריות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop layout cleanly reorganizes navigation into a top menu bar, while mobile utilizes a hamburger menu and a sticky bottom conversion bar for quick actions."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site is well-structured for mobile conversions with a persistent bottom navigation bar containing direct call, WhatsApp, and form options. Trust signals and service areas are thoroughly detailed."
+      }
+    },
+    {
+      "normalized_domain": "mizugavir.com",
+      "business_target": {
+        "place_id": "ChIJSYEESbNMHRURoo0GF1erTkA",
+        "business_name": "אולימפוס מיזוג אוויר",
+        "vertical_category": "emergency",
+        "sub_niche": "ac-technicians",
+        "website_uri": "https://mizugavir.com/",
+        "normalized_domain": "mizugavir.com",
+        "rating": 4.8,
+        "review_count": 134,
+        "formatted_address": "נחל עוז 3, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6645,
+      "analysis_cache_file": "../../mizugavir.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Deep blue primary background with white text and light blue accent buttons, paired with neutral sections below.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 6
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לחץ להזמנת טכנאי",
+            "button_color_description": "Light blue button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "מחירון תיקונים",
+            "button_color_description": "Dark outline button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "איזורי שירות",
+            "button_color_description": "Dark outline button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לחץ להזמנת טכנאי",
+            "button_color_description": "Light blue button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "טכנאי מזגנים יצאת צדיק",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "24/7",
+            "דירוג גוגל 4.8",
+            "יצאת צדיק",
+            "שירות מהיר"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows an owner/technician portrait in the hero section alongside the headline, whereas mobile uses a solid blue background with centered text due to width constraints."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site effectively uses trust signals such as the 'יצאת צדיק' badge and Google reviews right at the top. Transparent pricing tables are included further down on the page, lowering user friction."
+      }
+    },
+    {
+      "normalized_domain": "edenmazganim.co.il",
+      "business_target": {
+        "place_id": "ChIJxUqbSF5LHRUR6nUHY3cxXPc",
+        "business_name": "עדן מזגנים וחשמל",
+        "vertical_category": "emergency",
+        "sub_niche": "electricians",
+        "website_uri": "https://edenmazganim.co.il/",
+        "normalized_domain": "edenmazganim.co.il",
+        "rating": 4.8,
+        "review_count": 132,
+        "formatted_address": "שינקין, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6625,
+      "analysis_cache_file": "../../edenmazganim.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark navy blue background cards, dark overlay on hero image, royal blue accent buttons, white text",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "WhatsApp - 0538767188",
+            "button_color_description": "royal blue button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חייג עכשיו",
+            "button_color_description": "royal blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "royal blue button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "עדן מיזוג אוויר וחשמל",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "מתקין מורשה",
+            "מקצועיות ואמינות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop shows standard centered banner layout while mobile stacks full-width cards vertically with proper touch targets."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Clean emergency contractor site featuring genuine photos of the technician working, clear WhatsApp CTA in the hero, and a straightforward lead generation form at the bottom."
+      }
+    },
+    {
+      "normalized_domain": "kfir.ux8.co.il",
+      "business_target": {
+        "place_id": "ChIJ-TyGbNJYFCwRu2szD5xfAeE",
+        "business_name": "כפיר ברכה חשמלאי מוסמך בתל אביב",
+        "vertical_category": "emergency",
+        "sub_niche": "electricians",
+        "website_uri": "http://kfir.ux8.co.il/",
+        "normalized_domain": "kfir.ux8.co.il",
+        "rating": 5.0,
+        "review_count": 45,
+        "formatted_address": "הרב יצחק ידידיה פרנקל 19, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.5403,
+      "analysis_cache_file": "../../kfir.ux8.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and light grey background with warm gold/yellow and vibrant green accents, dark text",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "OWNER_PORTRAIT",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "חייגו עכשיו 055-507-8177",
+            "button_color_description": "yellow button, black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שלחו וואטסאפ",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "חייגו עכשיו 055-507-8177",
+            "button_color_description": "yellow button, black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "דברו איתנו",
+            "button_color_description": "yellow button, black text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "כתבו לנו ביקורת בגוגל",
+            "button_color_description": "orange button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "כפיר ברכה חשמלאי מוסמך",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "אחריות מלאה בכתב",
+            "דירוג גוגל 5.0",
+            "מוסמך ומבוטח"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop view centers the mobile landing container inside a dark textured background framing, preserving the core mobile layout perfectly."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FAQ",
+            "layout_pattern": "accordion"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET",
+          "EMBEDDED_MAP"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Very clean, high converting mobile-first landing page with strong trust signals and prominent CTA buttons."
+      }
+    }
+  ]
+}

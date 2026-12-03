@@ -1,0 +1,119 @@
+{
+  "business_target": {
+    "place_id": "ChIJfVzBj1Y3HRURVuVi1X8GXow",
+    "business_name": "מאור - אינסטלטור בתל אביב",
+    "vertical_category": "emergency",
+    "sub_niche": "plumbers",
+    "website_uri": "https://maor-sos.co.il/",
+    "normalized_domain": "maor-sos.co.il",
+    "rating": 5.0,
+    "review_count": 315,
+    "formatted_address": "ויצמן‬ 7, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Light blue, white, dark blue, and red accents (SOS branding)",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 7,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "התקשרו עכשיו ואני בדרך",
+        "button_color_description": "White background, dark red border and text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "או שלחו לי בוצאפ",
+        "button_color_description": "White background, dark red border and text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "חיוג מהיר",
+        "button_color_description": "Blue background, white text and icon",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "STICKY_BOTTOM_BAR",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "וואטסאפ",
+        "button_color_description": "Blue background, white text and icon",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "STICKY_BOTTOM_BAR",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "חייבים מים חמים הרגע?",
+      "h1_clarity_score_1_to_10": 10,
+      "value_proposition_framing": "URGENCY_SPEED",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "24 שעות ביממה",
+        "דירוג גוגל 5.0",
+        "40 שנות ניסיון"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [
+        "Accessibility icon overlaps with chat/form bubble elements on mobile view"
+      ],
+      "desktop_to_mobile_delta_summary": "Desktop features a standard top navigation bar with full links, while mobile collapses the navigation and relies heavily on sticky bottom CTA bars and vertical stacking."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "CHAT_WIDGET",
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site is well-tailored for emergency plumbing services with strong high-contrast hero CTAs, immediate phone/WhatsApp availability, and trustworthy social proof upfront."
+  }
+}

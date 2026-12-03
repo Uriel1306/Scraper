@@ -1,0 +1,128 @@
+{
+  "business_target": {
+    "place_id": "ChIJWSyxOCOzAhURKsvUcSwa1cE",
+    "business_name": "ארטיום - מנעולן בבת ים והמרכז",
+    "vertical_category": "emergency",
+    "sub_niche": "locksmiths",
+    "website_uri": "https://topmanulan.co.il/",
+    "normalized_domain": "topmanulan.co.il",
+    "rating": 5.0,
+    "review_count": 297,
+    "formatted_address": "רוטשילד 58, בת ים, 5938259",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white background with blue and green primary actions, dark slate grey headings, and subtle grey cards.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 8
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "חייגו עכשיו",
+        "button_color_description": "Bright cyan blue button with white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שלחו וואטסאפ",
+        "button_color_description": "Green button with white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "שליחה",
+        "button_color_description": "Blue button with white text in form section",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "מנעולן - ארטיום",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "TRANSPARENT_PRICES",
+      "trust_signals": [
+        "דירוג גוגל 5.0",
+        "מידרג 9.97",
+        "אחריות מלאה"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop header features a full navigation menu with links, whereas mobile uses a standard hamburger menu, while preserving the clean vertical flow of conversion components."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "CTA_BANNER",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "PRICING",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": true,
+    "analyst_notes": "Well-designed emergency locksmith site with high-contrast clear CTAs above the fold, robust social proof (high rating badges and certificates), and transparent upfront pricing."
+  }
+}

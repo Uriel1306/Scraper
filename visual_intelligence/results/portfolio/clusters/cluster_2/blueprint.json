@@ -1,0 +1,154 @@
+{
+  "cluster_index": 2,
+  "archetype_slug": "expert_solutions_light",
+  "archetype_title_he": "מומחים לפתרונות מתקדמים",
+  "member_domains": [
+    "snirgo.co.il",
+    "moving-mipo-lesham.co.il",
+    "paiclean.com",
+    "xn--5dbgbjhbac7arx5b3aqze.co.il",
+    "meitavmoving.co.il",
+    "hagaigroup.co.il",
+    "cln.co.il",
+    "stb.co.il",
+    "gotlieb.co.il",
+    "clean-man.co.il",
+    "skyroof.co.il",
+    "cleaningservice.co.il"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#0F4C81",
+      "primaryText": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F8F9FA",
+      "text": "#212529",
+      "mutedText": "#6C757D"
+    },
+    "fontFamily": "rubik",
+    "borderRadius": "12px"
+  },
+  "features_preset": {
+    "enableBooking": false,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_lead_modal",
+    "primaryLabelTemplates": [
+      "תיאום שירות אונליין",
+      "קבלת הצעת מחיר מהירה",
+      "שוחחו איתנו עכשיו",
+      "לייעוץ חינם חייגו"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "יצירת רושם ראשוני מרשים והבטחה לפתרון מהיר ומקצועי."
+    },
+    {
+      "type": "trust_bar",
+      "variant": "cards_strip",
+      "frequency_ratio": 0.417,
+      "default_heading_he": "המספרים מדברים בעד עצמם",
+      "copy_angle_he": "הצגת מדדי איכות, ביקורות חיוביות ושנות פעילות."
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 0.75,
+      "default_heading_he": "השירותים המקצועיים שלנו",
+      "copy_angle_he": "פירוט מדויק של ססגונית השירותים המוצעים ללקוח."
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 0.917,
+      "default_heading_he": "הדרך שלנו להצלחה שלך",
+      "copy_angle_he": "הסיפור שמאחורי השירות והמחויבות הבלתי מתפשרת לאיכות."
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.583,
+      "default_heading_he": "העבודות שלנו בשטח",
+      "copy_angle_he": "הצגה חזותית של תוצאות אמיתיות ואיכות ביצוע ללא פשרות."
+    },
+    {
+      "type": "reviews",
+      "variant": "cards_slider",
+      "frequency_ratio": 0.917,
+      "default_heading_he": "לקוחות משתפים בחוויה",
+      "copy_angle_he": "ביקורות אותנטיות הממחישות את טיב השירות."
+    },
+    {
+      "type": "pricing",
+      "variant": "clean_list",
+      "frequency_ratio": 0.333,
+      "default_heading_he": "מסגרת מחירים ושקיפות",
+      "copy_angle_he": "פירוט עלויות הוגן וברור ללא הפתעות."
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 0.75,
+      "default_heading_he": "תיאום שירות מהיר",
+      "copy_angle_he": "טופס קל ומהיר להשארת פרטים ויצירת קשר מיידי."
+    },
+    {
+      "type": "faq",
+      "variant": "accordion",
+      "frequency_ratio": 0.417,
+      "default_heading_he": "שאלות ותשובות נפוצות",
+      "copy_angle_he": "מענה מקצועי לשאלות חשובות לפני הזמנת השירות."
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "יצירת קשר",
+      "copy_angle_he": ""
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+    "badge_templates_he": [
+      "דירוג {rating} ★ בגוגל",
+      "מעל {years} שנות מצוינות",
+      "שירות מהיר ב{city}"
+    ],
+    "headline_templates_he": [
+      "מומחים מובילים ב{service} ב{city}",
+      "שירותי {service} מקצועיים ב{city} והסביבה",
+      "הפתרון המלא ל{service} במקום אחד"
+    ],
+    "subheadline_templates_he": [
+      "מחפשים את הטוב ביותר בתחום ה{service}? אנחנו כאן כדי להעניק לכם שירות אמין, מהיר ומקצועי ב{city}.",
+      "אלפי לקוחות כבר בחרו בנו ויודעים למה. הצטרפו אליהם היום."
+    ],
+    "domain_keywords_he": [
+      "גוגל",
+      "דירוג",
+      "ביקורות",
+      "ניסיון",
+      "לכל",
+      "מחיר",
+      "אחריות",
+      "הצעת",
+      "חברת",
+      "בגוגל"
+    ],
+    "empirical_rationale_he": "מבנה זה מיועד לאשכול בעל נפח פעילות גבוה, המשלב חוות דעת רבות ונתוני אמון חזקים. שילוב הבלוקים מעודד מעורבות עמוקה של הגולש ומפחית חיכוך עד להשארת פרטים."
+  },
+  "synthesis_warnings": [
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

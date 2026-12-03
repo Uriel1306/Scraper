@@ -1,0 +1,251 @@
+{
+  "report_iso_date": "2026-12-02",
+  "vertical_category": "portfolio",
+  "embedder_name": "sentence-transformers:clip-ViT-B-32",
+  "clustering": {
+    "algorithm_name": "agglomerative_ward",
+    "parameter_description": "k=3",
+    "cluster_count": 3,
+    "composite_score": 0.758943,
+    "is_fallback": false,
+    "fallback_reason": null
+  },
+  "evaluated_candidates": [
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=2",
+      "cluster_count": 2,
+      "silhouette_score": 0.045125,
+      "calinski_harabasz_score": 2.513858,
+      "cluster_balance_score": 0.991076,
+      "composite_score": 0.518453
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=2",
+      "cluster_count": 2,
+      "silhouette_score": 0.125245,
+      "calinski_harabasz_score": 3.086925,
+      "cluster_balance_score": 0.764205,
+      "composite_score": 0.734152
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=3",
+      "cluster_count": 3,
+      "silhouette_score": 0.049253,
+      "calinski_harabasz_score": 2.531037,
+      "cluster_balance_score": 0.965634,
+      "composite_score": 0.521623
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=3",
+      "cluster_count": 3,
+      "silhouette_score": 0.071955,
+      "calinski_harabasz_score": 3.08176,
+      "cluster_balance_score": 0.965634,
+      "composite_score": 0.758943
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=4",
+      "cluster_count": 4,
+      "silhouette_score": 0.070254,
+      "calinski_harabasz_score": 2.920682,
+      "cluster_balance_score": 0.954686,
+      "composite_score": 0.688576
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=4",
+      "cluster_count": 4,
+      "silhouette_score": 0.078492,
+      "calinski_harabasz_score": 2.894401,
+      "cluster_balance_score": 0.628103,
+      "composite_score": 0.614264
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=5",
+      "cluster_count": 5,
+      "silhouette_score": 0.061089,
+      "calinski_harabasz_score": 2.39609,
+      "cluster_balance_score": 0.691649,
+      "composite_score": 0.413023
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=5",
+      "cluster_count": 5,
+      "silhouette_score": 0.093323,
+      "calinski_harabasz_score": 2.821565,
+      "cluster_balance_score": 0.639037,
+      "composite_score": 0.589523
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=6",
+      "cluster_count": 6,
+      "silhouette_score": 0.081672,
+      "calinski_harabasz_score": 2.490329,
+      "cluster_balance_score": 0.491232,
+      "composite_score": 0.417724
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=6",
+      "cluster_count": 6,
+      "silhouette_score": 0.106701,
+      "calinski_harabasz_score": 2.839434,
+      "cluster_balance_score": 0.68005,
+      "composite_score": 0.608586
+    },
+    {
+      "algorithm_name": "hdbscan",
+      "parameter_description": "min_cluster_size=2, noise_reassigned=6",
+      "cluster_count": 4,
+      "silhouette_score": 0.09008,
+      "calinski_harabasz_score": 2.373692,
+      "cluster_balance_score": 0.614602,
+      "composite_score": 0.39544
+    }
+  ],
+  "assignments": [
+    {
+      "normalized_domain": "5starhovalot.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "a-lior.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס"
+    },
+    {
+      "normalized_domain": "clean-man.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "cleanew.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "cleaningservice.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "cleansofa.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "cln.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "dekor-etz.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "extra-clean.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "gabay-roni.com",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס"
+    },
+    {
+      "normalized_domain": "gotlieb.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "hagaigroup.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "harahit.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס"
+    },
+    {
+      "normalized_domain": "hovalotnet.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "meitavmoving.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "moving-mipo-lesham.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "navi.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "paiclean.com",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "pergulandshop.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס"
+    },
+    {
+      "normalized_domain": "screenmesh.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס"
+    },
+    {
+      "normalized_domain": "shaked-awnings.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "skyroof.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "snirgo.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "stb.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "viladi.co.il",
+      "cluster_index": 0,
+      "cluster_label": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס"
+    },
+    {
+      "normalized_domain": "wood-fantasy.co.il",
+      "cluster_index": 1,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "xn--5dbgbjhbac7arx5b3aqze.co.il",
+      "cluster_index": 2,
+      "cluster_label": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)"
+    }
+  ]
+}

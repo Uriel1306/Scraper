@@ -1,0 +1,141 @@
+{
+  "business_target": {
+    "place_id": "ChIJMa8gD1FLHRURiYxRTIc2dys",
+    "business_name": "ארז שאול איתור נזילות אינסטלטור בתל אביב|כל שרותי האינסטלציה",
+    "vertical_category": "emergency",
+    "sub_niche": "plumbers",
+    "website_uri": "https://erezshaul.co.il/",
+    "normalized_domain": "erezshaul.co.il",
+    "rating": 5.0,
+    "review_count": 776,
+    "formatted_address": "הרצל 5, אזור",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Dark blue, white, and red accent colors typical of technical service websites",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 7,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "1-700-550-905",
+        "button_color_description": "Dark blue button, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "להזמנת תיקונים 24/6!",
+        "button_color_description": "Red button, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "צרו קשר",
+        "button_color_description": "White button, dark text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "לפרטים נוספים",
+        "button_color_description": "Red button, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "לכתבה המלאה בערוץ 13 כנסו",
+        "button_color_description": "Red button, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "איתור נזילות",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "24/6",
+        "14 שנות ניסיון",
+        "דירוג גוגל 5.0",
+        "כתבו עלי בערוץ 13"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [
+        "Accessibility icon overlaps WhatsApp floating button on mobile bottom corner"
+      ],
+      "desktop_to_mobile_delta_summary": "Desktop features a multi-column header navigation and side-by-side hero layout, while mobile stacks elements vertically with a hamburger menu and floating contact widgets."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "TEAM",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "BLOG",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "CHAT_WIDGET",
+      "GALLERY_LIGHTBOX",
+      "VIDEO_PLAYER"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site provides strong trust signals including certification documents, professional ID, and TV feature mentions. However, the floating accessibility widget overlaps the WhatsApp icon on mobile screens, creating a slight click friction."
+  }
+}

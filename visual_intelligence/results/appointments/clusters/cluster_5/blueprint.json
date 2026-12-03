@@ -1,0 +1,117 @@
+{
+  "cluster_index": 5,
+  "archetype_slug": "elite_dark_studio",
+  "archetype_title_he": "סטודיו עילית כהה",
+  "member_domains": [
+    "mentortlv.com"
+  ],
+  "theme_preset": {
+    "mode": "dark",
+    "colors": {
+      "primary": "#A38555",
+      "primaryText": "#000000",
+      "background": "#0C1B18",
+      "surface": "#132924",
+      "text": "#F1F1F1",
+      "mutedText": "#B0B0B0"
+    },
+    "fontFamily": "rubik",
+    "borderRadius": "4px"
+  },
+  "features_preset": {
+    "enableBooking": true,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_booking_modal",
+    "primaryLabelTemplates": [
+      "להזמנת תור",
+      "הצטרפו למנטור",
+      "קביעת פגישת ייעוץ",
+      "לתיאום מהיר"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הדגשת חוויית פרימיום בלעדית ועיצוב ברמה הגבוהה ביותר בעולם"
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "הסיפור המקצועי שלנו",
+      "copy_angle_he": "הצגת המסע האמנותי והסטנדרט הבינלאומי של המכון"
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "גלריית יצירות",
+      "copy_angle_he": "הצגה ויזואלית עוצמתית של תוצאות ברמת אמן"
+    },
+    {
+      "type": "pricing",
+      "variant": "clean_list",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "מחירון הטיפולים",
+      "copy_angle_he": "שקיפות מלאה במחירי השירותים היוקרתיים שלנו"
+    },
+    {
+      "type": "reviews",
+      "variant": "cards_slider",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "חוות דעת מובילות",
+      "copy_angle_he": "המלצות מלקוחות שהתנסו בשירותי הפሪמיום ונותרו משותפים לפסגה"
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "הצטרפות ותיאום אישי",
+      "copy_angle_he": "יצירת קשר ישירה עם צוות המומחים לפתיחת תור"
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "מידע וסניפים",
+      "copy_angle_he": "פרטים על מיקום הסניף המרכזי ושעות הפעילות"
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+    "badge_templates_he": [
+      "מומחיות ב{city}"
+    ],
+    "headline_templates_he": [
+      "חוויית {service} אולטימטיבית ב{city}",
+      "אמנות אמיתית ב{service} ב{city}",
+      "{service} ברמה הגבוהה ביותר בעולם ב{city}"
+    ],
+    "subheadline_templates_he": [
+      "גלו את הפסגה של {service} ב{city} עם שירות ללא פשרות, תוצאות מדהימות ואמנות בכל פרט ופרט.",
+      "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+    ],
+    "domain_keywords_he": [
+      "הצטרפו",
+      "להזמנת",
+      "למנטור"
+    ],
+    "empirical_rationale_he": "עיצוב כהה ועמוק המשדר בלעדיות ויוקרה קיצונית, מתאים לעסקים בולטים עם נפח ביקורות עצום ודרישה לסטנדרט בינלאומי. שילוב המחירון והגלריה מבטיח שקיפות מוחלטת ויצירת ביטחון מלא אצל הלקוח."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.badge_templates_he: dropped 'Rated {rating}/5 בגוגל' (too long, a disallowed placeholder, contact details or a raw number)",
+    "copywriting_templates.badge_templates_he: dropped 'ESTD 2017' (too long, a disallowed placeholder, contact details or a raw number)",
+    "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+    "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000",
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

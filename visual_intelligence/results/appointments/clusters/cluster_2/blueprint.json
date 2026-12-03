@@ -1,0 +1,133 @@
+{
+  "cluster_index": 2,
+  "archetype_slug": "luxury_craft_dark",
+  "archetype_title_he": "יוקרה ומלאכת יד מקצועית",
+  "member_domains": [
+    "royalbarberstudiotlv.tilda.ws",
+    "masperanyc.co.il",
+    "shirnakache.com",
+    "mayleebeauty.co.il",
+    "eclatshop.co.il"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#C5A059",
+      "primaryText": "#000000",
+      "background": "#FFFFFF",
+      "surface": "#F5F7FA",
+      "text": "#111827",
+      "mutedText": "#4B5563"
+    },
+    "fontFamily": "rubik",
+    "borderRadius": "4px"
+  },
+  "features_preset": {
+    "enableBooking": true,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_booking_modal",
+    "primaryLabelTemplates": [
+      "אני רוצה לקבוע תור",
+      "איזה טיפול מתאים לי?",
+      "בוא נדבר בוואטסאפ",
+      "לקבלת הצעת מחיר"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "split_light",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "שידור יוקרה, מקצועיות בלתי מתפשרת ואמנות בכל חיתוך וטיפול"
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 0.8,
+      "default_heading_he": "השירותים והתעריפים",
+      "copy_angle_he": "הצגת מחירון שקוף ומפורט לכל סוגי הטיפולים והשירותים"
+    },
+    {
+      "type": "pricing",
+      "variant": "clean_list",
+      "frequency_ratio": 0.6,
+      "default_heading_he": "מחירון",
+      "copy_angle_he": "פירוט מחירים ברור ונגיש ללקוחות המעוניינים בסטנדרט גבוה"
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "הפילוסופיה שלנו",
+      "copy_angle_he": "הצגת הסטנדרט הבינלאומי והדגש על דיוק ופרטים קטנים"
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.8,
+      "default_heading_he": "קולקציית עבודות",
+      "copy_angle_he": "הצגת רמת גימור גבוהה ביותר ועיצובים ייחודיים"
+    },
+    {
+      "type": "reviews",
+      "variant": "cards_slider",
+      "frequency_ratio": 0.6,
+      "default_heading_he": "לקוחות מספרים",
+      "copy_angle_he": "המלצות חמות מלקוחות מעריכים שמחפשים את הטוב ביותר"
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 0.8,
+      "default_heading_he": "ייעוץ והתאמה אישית",
+      "copy_angle_he": "שאלון מהיר למציאת הטיפול המדויק ביותר עבורך"
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "יצירת קשר",
+      "copy_angle_he": "דרכי הגעה נוחות למרכז היוקרה שלנו ב{city}"
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+    "badge_templates_he": [
+      "דירוג גוגל {rating}",
+      "{years} שנות מוניטין ב{city}",
+      "אלפי לקוחות מרוצים"
+    ],
+    "headline_templates_he": [
+      "חוויית {service} אקסלוסיבית ב{city}",
+      "{service} ברמה הגבוהה ביותר ב{city} ללא פשרות",
+      "המקום המוביל בישראל ל{service} איכותי"
+    ],
+    "subheadline_templates_he": [
+      "גלו את עולם ה{service} ב{city} עם דגש על איכות ללא פשרות, שירות אישי ומומחיות מוכחת.",
+      "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+    ],
+    "domain_keywords_he": [
+      "לכל",
+      "ביקורות",
+      "גוגל",
+      "דירוג",
+      "טיפול",
+      "לסל",
+      "תור"
+    ],
+    "empirical_rationale_he": "העיצוב הכהה והיוקרתי בשילוב מחירון שקוף מתאים לעסקים ברמת מחירים גבוהה. המבנה מייצר תחושת בלעדיות ומכוון את הלקוח לפעולה מדויקת וממוקדת."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+    "theme_preset: the proposed background #121212 does not fit the light mode; surface colors replaced",
+    "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000",
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "cluster_index": 1,
+  "archetype_slug": "expertise_certification_emergency_light",
+  "archetype_title_he": "מומחיות והסמכה מקצועית",
+  "member_domains": [
+    "frieman.com",
+    "amkoron.co.il",
+    "broadcust.co.il"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#00838F",
+      "primaryText": "#FFFFFF",
+      "background": "#FFFFFF",
+      "surface": "#F7F9FA",
+      "text": "#212121",
+      "mutedText": "#616161"
+    },
+    "fontFamily": "assistant",
+    "borderRadius": "4px"
+  },
+  "features_preset": {
+    "enableBooking": false,
+    "enableWhatsappLeadForm": false,
+    "showExactAddress": true,
+    "enableEmergencyBadge": true,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "call_now",
+    "primaryLabelTemplates": [
+      "חייגו לייעוץ מיידי",
+      "התקשרו עכשיו למומחה",
+      "שיחה ישירה לתיאום שירות"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הדגשת מומחיות הנדסית, הסמכות רשמיות ושירות חירום מיידי."
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 0.667,
+      "default_heading_he": "תחומי המומחיות שלנו",
+      "copy_angle_he": "פירוט שירותים טכניים מתקדמים המבוצעים על ידי אנשי מקצוע מוסמכים."
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 0.667,
+      "default_heading_he": "הסטנדרט המקצועי שלנו",
+      "copy_angle_he": "הצגת המחויבות לאיכות, אחריות מלאה ועמידה בסטנדרטים הגבוהים ביותר."
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.333,
+      "default_heading_he": "תיעוד עבודות מורכבות",
+      "copy_angle_he": "הצגת יכולות טכניות ועבודות שבוצעו ברמת דיוק גבוהה."
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "יצירת קשר ומוקדי שירות",
+      "copy_angle_he": "דרכי התקשרות ישירות לתיאום שירות מהיר בפריסה רחבה."
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+    "badge_templates_he": [
+      "מומחים מוסמכים ב{city}",
+      "אחריות מקצועית מלאה",
+      "שירות מהיר ומדויק"
+    ],
+    "headline_templates_he": [
+      "שירותי {service} מתקדמים ב{city}",
+      "מומחיות הנדסית ב{service} ב{city}",
+      "{service} ב{city} - שירות מקצועי ואמין"
+    ],
+    "subheadline_templates_he": [
+      "פתרונות {service} מקצועיים ב{city} על ידי צוות מומחים מוסמך. שירות אמין וזמין לכל קריאה.",
+      "ניסיון מקצועי רב שנים ב{city} מעניק לכם ביטחון מלא ומענה טכני מדויק."
+    ],
+    "domain_keywords_he": [],
+    "empirical_rationale_he": "אשכול זה שם דגש על מקצועיות טכמה והסמכות, עם הנעה לפעולה ישירה בשיחת טלפון. המבנה המינימליסטי והממוקד משדר סמכותיות ומאפשר למשתמש להגיע מיד לפרטי ההתקשרות."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.headline_templates_he: 1 generic default(s) added (the model gave fewer than 3 valid ones)",
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

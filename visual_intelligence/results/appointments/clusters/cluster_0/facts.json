@@ -1,0 +1,277 @@
+{
+  "cluster_index": 0,
+  "vertical_category": "appointments",
+  "member_domains": [
+    "cut-shave.com",
+    "nataliecosmetics.com",
+    "4man.co.il",
+    "yullia.com",
+    "sharoomba.com",
+    "yossef-gabot.co.il",
+    "marina-kogan.co.il",
+    "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+    "anotherplanet.co.il",
+    "reutsasson.co.il",
+    "emi-lee-beauty-salon.com"
+  ],
+  "member_count": 11,
+  "mean_google_rating": 4.83,
+  "mean_review_count": 274.18,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 4,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 7.91,
+  "mean_mobile_readability_score": 8.09,
+  "responsive_site_count": 11,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 5,
+  "observed_traits": {
+    "member_count": 11,
+    "responsive_site_count": 11,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 5,
+    "mean_mobile_readability_score": 8.09,
+    "observed_layout_bugs": [
+      "Accessibility floating widget overlaps content and text elements on mobile view",
+      "Accessibility icon overlaps with the floating gift card element on mobile view",
+      "Accessibility menu overlay overlaps interactive areas and content on mobile slice view",
+      "Accessibility overlay popup overlaps the initial screen significantly"
+    ]
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 0.818,
+      "mean_relative_position": 0.325
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.909,
+      "mean_relative_position": 0.326
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.545,
+      "mean_relative_position": 0.544
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.545,
+      "mean_relative_position": 0.763
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "full_width_banner",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "IN_SECTION",
+  "primary_cta_placement_counts": {
+    "IN_SECTION": 5,
+    "HERO_CENTER": 4,
+    "STICKY_BOTTOM_BAR": 2
+  },
+  "secondary_cta_placements": [
+    "HERO_CENTER"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 10,
+    "MEDIUM": 1
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "קביעת תור",
+      "site_count": 2
+    }
+  ],
+  "value_proposition_framing": "PERSONAL_TRUST",
+  "framing_counts": {
+    "PERSONAL_TRUST": 8,
+    "EXPERTISE_CERTIFICATION": 2,
+    "LUXURY_CRAFTSMANSHIP": 1
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 8,
+    "TRANSPARENT_PRICES": 3
+  },
+  "widget_counts": {
+    "CHAT_WIDGET": 6,
+    "GALLERY_LIGHTBOX": 5,
+    "QUOTE_FORM": 2,
+    "EMBEDDED_MAP": 1
+  },
+  "required_widgets": [
+    "CHAT_WIDGET"
+  ],
+  "h1_texts": [
+    "ברוכים הבאים לקאט & שייב",
+    "נתלי טיפולי אסתטיקה מתקדמים",
+    "אסתטיקה פרטית לגברים בלבד בתל אביב",
+    "סניף {business_name} ירמיהו, תל אביב",
+    "החלטתי שכןאן יהיה משהו אחר, בלי שיפוטיות. מי שמגיעה למכון יופי צריכה להרגיש בנוח, בלי שיגי…",
+    "YOSSEF GABOT - Aesthetics Specialist",
+    "מכון יופי בחיפה והקריות",
+    "עמית מזרחי מומחית בעיצוב גבות",
+    "ANOTHER PLANET",
+    "קורס מדידת גבות לפי תווי פנים ראשון מסוגו!"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "דירוג",
+      "site_count": 8
+    },
+    {
+      "text": "גוגל",
+      "site_count": 7
+    },
+    {
+      "text": "ביקורות",
+      "site_count": 5
+    },
+    {
+      "text": "תור",
+      "site_count": 4
+    },
+    {
+      "text": "אביב",
+      "site_count": 3
+    },
+    {
+      "text": "לקביעת",
+      "site_count": 3
+    },
+    {
+      "text": "אסתטיקה",
+      "site_count": 2
+    },
+    {
+      "text": "בגוגל",
+      "site_count": 2
+    },
+    {
+      "text": "בלבד",
+      "site_count": 2
+    },
+    {
+      "text": "בתל",
+      "site_count": 2
+    },
+    {
+      "text": "גבות",
+      "site_count": 2
+    },
+    {
+      "text": "יופי",
+      "site_count": 2
+    },
+    {
+      "text": "מקצועי",
+      "site_count": 2
+    },
+    {
+      "text": "קביעת",
+      "site_count": 2
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 7
+    },
+    {
+      "text": "{review_count} ביקורות",
+      "site_count": 4
+    }
+  ],
+  "color_palette_descriptions": [
+    "Dark charcoal black background combined with warm beige/cream paper-textured content cards and woode…",
+    "Clean white background with black typography, minimalist branding, and yellow announcement highlight…",
+    "Dark theme with black and dark grey background, accented with prominent gold/yellow highlights and w…",
+    "Clean white background with striking red brand accents, black typography, and vibrant green WhatsApp…",
+    "Warm beige, soft pastels, pink, and green brush stroke accents on a clean white background",
+    "Clean white and dark slate/black background with gold accents and teal CTA buttons"
+  ],
+  "layout_bug_texts": [
+    {
+      "text": "Accessibility floating widget overlaps content and text elements on mobile view",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility icon overlaps with the floating gift card element on mobile view",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility menu overlay overlaps interactive areas and content on mobile slice view",
+      "site_count": 1
+    },
+    {
+      "text": "Accessibility overlay popup overlaps the initial screen significantly",
+      "site_count": 1
+    }
+  ],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 4,
+      "mean_rating_with": 4.75,
+      "mean_rating_without": 4.87,
+      "mean_review_count_with": 432.75,
+      "mean_review_count_without": 183.57
+    },
+    {
+      "trait": "booking_widget",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.8,
+      "mean_rating_without": 4.83,
+      "mean_review_count_with": 179.5,
+      "mean_review_count_without": 295.22
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 3,
+      "mean_rating_with": 4.87,
+      "mean_rating_without": 4.81,
+      "mean_review_count_with": 488.0,
+      "mean_review_count_without": 194.0
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 11,
+      "mean_rating_with": 4.83,
+      "mean_rating_without": null,
+      "mean_review_count_with": 274.18,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 11,
+      "mean_rating_with": 4.83,
+      "mean_rating_without": null,
+      "mean_review_count_with": 274.18,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "sticky_bottom_cta_bar",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.8,
+      "mean_rating_without": 4.83,
+      "mean_review_count_with": 197.5,
+      "mean_review_count_without": 291.22
+    }
+  ]
+}

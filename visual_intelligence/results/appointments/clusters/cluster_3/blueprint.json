@@ -1,0 +1,124 @@
+{
+  "cluster_index": 3,
+  "archetype_slug": "certified_boutique_light",
+  "archetype_title_he": "בוטיק מומחיות והסמכה",
+  "member_domains": [
+    "adisplace.co.il",
+    "femme-clinic.co.il"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#B89773",
+      "primaryText": "#000000",
+      "background": "#FCFBFA",
+      "surface": "#F4F1EA",
+      "text": "#333333",
+      "mutedText": "#777777"
+    },
+    "fontFamily": "heebo",
+    "borderRadius": "8px"
+  },
+  "features_preset": {
+    "enableBooking": true,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_booking_modal",
+    "primaryLabelTemplates": [
+      "נשמע מעולה, בואי נדבר",
+      "למידע נוסף",
+      "קביעת תור אונליין",
+      "שליחת הודעה בוואטסאפ"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הדגשת ותק, ניסיון מקצועי והסמכות מתקדמות בתחום האסתטיקה"
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "השירותים המקצועיים",
+      "copy_angle_he": "פירוט סל השירותים הרחב המותאם לצרכים האישיים של כל לקוחה"
+    },
+    {
+      "type": "reviews",
+      "variant": "cards_slider",
+      "frequency_ratio": 0.5,
+      "default_heading_he": "המלצות גוגל",
+      "copy_angle_he": "הצגת ביקורות אמיתיות המעידות על אמינות ושירות מעולה"
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "אודות המכון",
+      "copy_angle_he": "סיפור ההצלחה והמחויבות למצוינות לאורך שנות פעילות רבות"
+    },
+    {
+      "type": "gallery",
+      "variant": "masonry_full",
+      "frequency_ratio": 0.5,
+      "default_heading_he": "גלריית תמונות",
+      "copy_angle_he": "הצגת עבודות נבחרות הממחישות את איכות השירות והתוצאות"
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 1.0,
+      "default_heading_he": "תיאור פנייה מהיר",
+      "copy_angle_he": "יצירת קשר קלה וישירה להתייעצות ותיאום תור"
+    },
+    {
+      "type": "contact",
+      "variant": "map_and_hours",
+      "frequency_ratio": 0.5,
+      "default_heading_he": "מפה ושעות פעילות",
+      "copy_angle_he": "מידע מפורט על מיקום הבוטיק ושעות קבלת הקהל"
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+    "badge_templates_he": [
+      "{years} שנות ותק בתחום",
+      "דירוג גוגל {rating}",
+      "אמינות ומקצועיות ב{city}"
+    ],
+    "headline_templates_he": [
+      "המומחים ל{service} ב{city} עם ותק של שנים",
+      "בוטיק מוביל ל{service} ב{city}",
+      "מקצועיות ואמינות ב{service} ב{city}"
+    ],
+    "subheadline_templates_he": [
+      "בואי ליהנות משירות מקצועי מבוסס ניסיון רב ב{service} ב{city}, עם ליווי אישי מהרגע הראשון.",
+      "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+    ],
+    "domain_keywords_he": [
+      "אביב",
+      "ארלוזרוב",
+      "בואי",
+      "בוטיק",
+      "ביקורות",
+      "בתחום",
+      "בתל",
+      "גוגל",
+      "דירוג",
+      "השירותים"
+    ],
+    "empirical_rationale_he": "שילוב של שקיפות מלאה, הצגת ותק וסקירת שירותים מסודרת בונה סמכות מידית. הארכיטקטורה מותאמת לעסקים מבוססים שבהם הלקוחות מחפשים ביטחון ומקצוענות מוכחת."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+    "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000"
+  ]
+}

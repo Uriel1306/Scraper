@@ -1,0 +1,117 @@
+{
+  "business_target": {
+    "place_id": "ChIJ7Z7L2WpJHRURJuFL0PimY74",
+    "business_name": "טכנאי מקררים בתל אביב",
+    "vertical_category": "emergency",
+    "sub_niche": "ac-technicians",
+    "website_uri": "http://www.amkoron.co.il/",
+    "normalized_domain": "amkoron.co.il",
+    "rating": 5.0,
+    "review_count": 197,
+    "formatted_address": "אבא אחימאיר 4, תל אביב-יפו, 6912604",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.6-flash",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Cyan teal header and banners, bright green CTA elements, dark blue text on white background",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 4,
+      "typography_hierarchy_score_1_to_10": 4,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "OWNER_PORTRAIT",
+      "aesthetics_score_1_to_10": 3
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "052-2509404",
+        "button_color_description": "White text on blue icy header background",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "ביקור חינם בבית הלקוח 24 שעות ביממה (לא בשבת) חייגו עכשיו 052-2509404",
+        "button_color_description": "Cyan background banner with white bold text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "052-2509404",
+        "button_color_description": "Cyan bottom banner with green phone icon and white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "אור-קור שירותי קירור",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "ביקור חינם בבית הלקוח",
+        "24 שעות ביממה (לא בשבת)",
+        "בעל ניסיון של למעלה מ 17 שנה",
+        "אחריות לשנתיים",
+        "נבחרתי כמומחה על ידי כלבוטק",
+        "יצא צדיק!"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 6,
+      "navigation_ergonomics_score_1_to_10": 5,
+      "layout_bugs": [
+        "Couldn't load plugin error on desktop view"
+      ],
+      "desktop_to_mobile_delta_summary": "Desktop relies on a narrow boxed layout with broken legacy plugins, whereas mobile stacks the video, technician photo, value points, and contact banners vertically."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "CTA_BANNER",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "CTA_BANNER",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "VIDEO_PLAYER"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": null
+  }
+}

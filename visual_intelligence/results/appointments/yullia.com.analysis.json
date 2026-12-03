@@ -1,0 +1,99 @@
+{
+  "business_target": {
+    "place_id": "ChIJbbdcbfVLHRURUZGcYhwQ08k",
+    "business_name": "yullia Yirmeyahu - מומחים בהסרת שיער בלייזר | הזרקות | טיפול פנים | מניקור | פדיקור רפואי",
+    "vertical_category": "appointments",
+    "sub_niche": "cosmeticians",
+    "website_uri": "https://yullia.com/branches/yermiyahu-branch/",
+    "normalized_domain": "yullia.com",
+    "rating": 4.8,
+    "review_count": 241,
+    "formatted_address": "ירמיהו 24 פינת, בן יהודה, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white background with striking red brand accents, black typography, and vibrant green WhatsApp buttons.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 8
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "סניפים",
+        "button_color_description": "Red button, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "אנחנו כאן בשבילך ב-WhatsApp",
+        "button_color_description": "Green button, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "STICKY_BOTTOM_BAR",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "סניף yullia ירמיהו, תל אביב",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "דירוג גוגל 4.8",
+        "241 ביקורות",
+        "נוסד בשנת 2000"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [
+        "Accessibility icon overlaps with the floating gift card element on mobile view"
+      ],
+      "desktop_to_mobile_delta_summary": "Desktop features a sidebar with quick forms and multiple location listings, while mobile collapses content into a linear single-column flow with a sticky bottom WhatsApp bar."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "MAP",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICE_AREAS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "EMBEDDED_MAP",
+      "CHAT_WIDGET"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site is clean and professional, emphasizing brand history and multiple treatment categories. However, conversion could be streamlined by integrating direct online booking rather than relying solely on WhatsApp inquiries."
+  }
+}

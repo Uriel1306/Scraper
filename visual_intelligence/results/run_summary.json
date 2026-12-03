@@ -1,0 +1,95 @@
+{
+  "report_iso_date": "2026-12-02",
+  "discovered_site_count": 83,
+  "embedder_name": "sentence-transformers:clip-ViT-B-32",
+  "reused_from_cache_count": 80,
+  "newly_analyzed_count": 0,
+  "failed_count": 3,
+  "was_stopped_by_rate_limit": false,
+  "stop_error_code": null,
+  "pending_domains": [],
+  "excluded_site_count": 6,
+  "excluded_sites": [
+    {
+      "vertical_category": "emergency",
+      "normalized_domain": "keren-kor.com",
+      "exclusion_reason": "DOMAIN_EXCLUDED_BY_SCRAPER_BLACKLIST"
+    },
+    {
+      "vertical_category": "appointments",
+      "normalized_domain": "manicure-shop.co.il",
+      "exclusion_reason": "DOMAIN_EXCLUDED_BY_SCRAPER_BLACKLIST"
+    },
+    {
+      "vertical_category": "appointments",
+      "normalized_domain": "nco.co.il",
+      "exclusion_reason": "DOMAIN_EXCLUDED_BY_SCRAPER_BLACKLIST"
+    },
+    {
+      "vertical_category": "portfolio",
+      "normalized_domain": "azgerbi.com",
+      "exclusion_reason": "DOMAIN_EXCLUDED_BY_SCRAPER_BLACKLIST"
+    },
+    {
+      "vertical_category": "portfolio",
+      "normalized_domain": "kolhovala.com",
+      "exclusion_reason": "DOMAIN_EXCLUDED_BY_SCRAPER_BLACKLIST"
+    },
+    {
+      "vertical_category": "portfolio",
+      "normalized_domain": "zurdiy.com",
+      "exclusion_reason": "DOMAIN_EXCLUDED_BY_SCRAPER_BLACKLIST"
+    }
+  ],
+  "failed_sites": [
+    {
+      "vertical_category": "emergency",
+      "normalized_domain": "aquaplumber.co.il",
+      "error_code": "MISSING_SCREENSHOT_ERROR",
+      "error_message": "missing screenshots: desktop_fold.png"
+    },
+    {
+      "vertical_category": "portfolio",
+      "normalized_domain": "novok.co.il",
+      "error_code": "MISSING_SCREENSHOT_ERROR",
+      "error_message": "missing screenshots: desktop_fold.png"
+    },
+    {
+      "vertical_category": "portfolio",
+      "normalized_domain": "shiplus.co.il",
+      "error_code": "MISSING_SCREENSHOT_ERROR",
+      "error_message": "missing screenshots: desktop_fold.png"
+    }
+  ],
+  "blueprints": {
+    "emergency": {
+      "status": "COMPLETE",
+      "was_cache_hit": true,
+      "api_call_count": 0,
+      "blueprint_count": 2,
+      "error_code": null,
+      "error_message": null
+    },
+    "appointments": {
+      "status": "COMPLETE",
+      "was_cache_hit": true,
+      "api_call_count": 0,
+      "blueprint_count": 6,
+      "error_code": null,
+      "error_message": null
+    },
+    "portfolio": {
+      "status": "COMPLETE",
+      "was_cache_hit": true,
+      "api_call_count": 0,
+      "blueprint_count": 3,
+      "error_code": null,
+      "error_message": null
+    }
+  },
+  "clustered_site_count_per_category": {
+    "emergency": 27,
+    "appointments": 26,
+    "portfolio": 27
+  }
+}

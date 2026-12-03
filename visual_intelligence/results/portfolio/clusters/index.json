@@ -1,0 +1,65 @@
+{
+  "vertical_category": "portfolio",
+  "blueprint_status": "COMPLETE",
+  "blueprint_cache_key": "e1681d24ee10676057e900f1c657b6f9dfb8118ca70ed5369bebb4799116a68d",
+  "blueprint_was_cache_hit": true,
+  "blueprint_model_name": "gemini-3.5-flash-lite",
+  "blueprint_error_code": null,
+  "blueprint_error_message": null,
+  "clusters": [
+    {
+      "cluster_index": 0,
+      "directory": "cluster_0",
+      "cluster_label_he": "מומחיות והסמכה · כפתורים בתוך הסקציות · עיצוב בהיר ועמוס",
+      "member_domains": [
+        "pergulandshop.co.il",
+        "screenmesh.co.il",
+        "gabay-roni.com",
+        "harahit.co.il",
+        "viladi.co.il",
+        "a-lior.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "craft_workshop_light"
+    },
+    {
+      "cluster_index": 1,
+      "directory": "cluster_1",
+      "cluster_label_he": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט א)",
+      "member_domains": [
+        "hovalotnet.co.il",
+        "cleansofa.co.il",
+        "5starhovalot.co.il",
+        "shaked-awnings.co.il",
+        "cleanew.co.il",
+        "extra-clean.co.il",
+        "navi.co.il",
+        "dekor-etz.co.il",
+        "wood-fantasy.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "corporate_services_light"
+    },
+    {
+      "cluster_index": 2,
+      "directory": "cluster_2",
+      "cluster_label_he": "מומחיות והסמכה · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן (וריאנט ב)",
+      "member_domains": [
+        "snirgo.co.il",
+        "moving-mipo-lesham.co.il",
+        "paiclean.com",
+        "xn--5dbgbjhbac7arx5b3aqze.co.il",
+        "meitavmoving.co.il",
+        "hagaigroup.co.il",
+        "cln.co.il",
+        "stb.co.il",
+        "gotlieb.co.il",
+        "clean-man.co.il",
+        "skyroof.co.il",
+        "cleaningservice.co.il"
+      ],
+      "has_blueprint": true,
+      "archetype_slug": "expert_solutions_light"
+    }
+  ]
+}

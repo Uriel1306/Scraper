@@ -1,0 +1,126 @@
+{
+  "business_target": {
+    "place_id": "ChIJSYEESbNMHRURoo0GF1erTkA",
+    "business_name": "אולימפוס מיזוג אוויר",
+    "vertical_category": "emergency",
+    "sub_niche": "ac-technicians",
+    "website_uri": "https://mizugavir.com/",
+    "normalized_domain": "mizugavir.com",
+    "rating": 4.8,
+    "review_count": 134,
+    "formatted_address": "נחל עוז 3, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Deep blue primary background with white text and light blue accent buttons, paired with neutral sections below.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 7,
+      "typography_hierarchy_score_1_to_10": 6,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 6
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "לחץ להזמנת טכנאי",
+        "button_color_description": "Light blue button, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "מחירון תיקונים",
+        "button_color_description": "Dark outline button with white text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "איזורי שירות",
+        "button_color_description": "Dark outline button with white text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "לחץ להזמנת טכנאי",
+        "button_color_description": "Light blue button, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "STICKY_BOTTOM_BAR",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "טכנאי מזגנים יצאת צדיק",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "TRANSPARENT_PRICES",
+      "trust_signals": [
+        "24/7",
+        "דירוג גוגל 4.8",
+        "יצאת צדיק",
+        "שירות מהיר"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 7,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop shows an owner/technician portrait in the hero section alongside the headline, whereas mobile uses a solid blue background with centered text due to width constraints."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "PRICING",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "SERVICE_AREAS",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM",
+      "CHAT_WIDGET"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": true,
+    "analyst_notes": "The site effectively uses trust signals such as the 'יצאת צדיק' badge and Google reviews right at the top. Transparent pricing tables are included further down on the page, lowering user friction."
+  }
+}

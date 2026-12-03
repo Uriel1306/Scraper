@@ -1,0 +1,292 @@
+{
+  "cache_key": "4fd80982acd0fa9a8d4aadc80aea5d9594945d295e36ecceff11e15e5fe83a2e",
+  "prompt_version": "2026-12-02.blueprint.v4",
+  "status": "COMPLETE",
+  "model_name": "gemini-3.5-flash-lite",
+  "canonical_partition": [
+    [
+      "24locks.co.il",
+      "2all.co.il",
+      "car-keys.org",
+      "car-vip.co.il",
+      "cobra1.co.il",
+      "edenmazganim.co.il",
+      "erezshaul.co.il",
+      "fast-yair.co.il",
+      "gili-hadbarot.co.il",
+      "gurhadbarot.com",
+      "hadbarot.net",
+      "herolocksmith.co.il",
+      "kfir.ux8.co.il",
+      "maor-sos.co.il",
+      "matanolive.co.il",
+      "mizugavir.com",
+      "msrbatteries.com",
+      "one-shop.co.il",
+      "perfect-hadbarot.co.il",
+      "ronikor.co.il",
+      "sh100.co.il",
+      "termo.co.il",
+      "topmanulan.co.il",
+      "yadhakor.co.il"
+    ],
+    [
+      "amkoron.co.il",
+      "broadcust.co.il",
+      "frieman.com"
+    ]
+  ],
+  "blueprints": [
+    {
+      "cluster_index": 0,
+      "archetype_slug": "personal_trust_emergency_light",
+      "archetype_title_he": "אמון אישי ושירות מהיר",
+      "member_domains": [
+        "cobra1.co.il",
+        "erezshaul.co.il",
+        "gurhadbarot.com",
+        "24locks.co.il",
+        "msrbatteries.com",
+        "perfect-hadbarot.co.il",
+        "gili-hadbarot.co.il",
+        "hadbarot.net",
+        "maor-sos.co.il",
+        "2all.co.il",
+        "topmanulan.co.il",
+        "car-vip.co.il",
+        "sh100.co.il",
+        "matanolive.co.il",
+        "car-keys.org",
+        "herolocksmith.co.il",
+        "one-shop.co.il",
+        "termo.co.il",
+        "yadhakor.co.il",
+        "fast-yair.co.il",
+        "ronikor.co.il",
+        "mizugavir.com",
+        "edenmazganim.co.il",
+        "kfir.ux8.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#2E7D32",
+          "primaryText": "#FFFFFF",
+          "background": "#F4F6F8",
+          "surface": "#FFFFFF",
+          "text": "#1A1A1A",
+          "mutedText": "#555555"
+        },
+        "fontFamily": "heebo",
+        "borderRadius": "8px"
+      },
+      "features_preset": {
+        "enableBooking": false,
+        "enableWhatsappLeadForm": true,
+        "showExactAddress": true,
+        "enableEmergencyBadge": true,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "open_lead_modal",
+        "primaryLabelTemplates": [
+          "לקבלת מענה מהיר",
+          "שליחת פנייה למומחה",
+          "דברו איתנו בוואטסאפ",
+          "השאירו פרטים ונחזור"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "split_light",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "דגש מיידי על זמינות גבוהה, אמינות אישית ומענה אנושי מהיר בכל שעה."
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 1.0,
+          "default_heading_he": "השירותים המקצועיים שלנו",
+          "copy_angle_he": "הצגת פתרונות ממוקדים לכל תקלה דחופה ברמה הגבוהה ביותר."
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 0.792,
+          "default_heading_he": "למה לבחור בנו ברגע האמת",
+          "copy_angle_he": "הדגשת הניסיון הרב, המקצועיות ללא פשרות והשירות האישי לכל לקוח."
+        },
+        {
+          "type": "reviews",
+          "variant": "cards_slider",
+          "frequency_ratio": 0.667,
+          "default_heading_he": "מה הלקוחות שלנו אומרים",
+          "copy_angle_he": "הצגת חוות דעת אמיתיות מלקוחות מרוצים שקיבלו מענה מהיר ומקצועי."
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.542,
+          "default_heading_he": "מתוך העבודה בשטח",
+          "copy_angle_he": "המחשת רמת הביצוע הגבוהה והפתרונות האמיתיים בשטח."
+        },
+        {
+          "type": "faq",
+          "variant": "accordion",
+          "frequency_ratio": 0.458,
+          "default_heading_he": "שאלות נפוצות",
+          "copy_angle_he": "מתן מענה ברור ומהיר לשאלות נפוצות סביב השירות והזמינות."
+        },
+        {
+          "type": "dynamic_form",
+          "variant": "whatsapp_wizard",
+          "frequency_ratio": 0.667,
+          "default_heading_he": "פנייה מהירה לצוות המומחים",
+          "copy_angle_he": "טופס פנייה נוח המאפשר קבלת מענה מהיר בווטסאפ או באתר."
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "אזורי שירות ופריסה ארצית",
+          "copy_angle_he": "פירוט אזורי הפעילות להבטחת הגעה מהירה לכל קריאה."
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "PERSONAL_TRUST",
+        "badge_templates_he": [
+          "דירוג {rating} בגוגל",
+          "מעל {years} שנות ניסיון",
+          "זמינות מסביב שעון"
+        ],
+        "headline_templates_he": [
+          "שירותי {service} ב{city} - מענה מהיר",
+          "מומחים ל{service} מקצועי ב{city}",
+          "פתרונות {service} מתקדמים ב{city}"
+        ],
+        "subheadline_templates_he": [
+          "זקוקים ל{service} ב{city}? צוות מוסמך זמין עבורכם עם מענה אנושי מהיר ושירות מקצועי ללא פשרות.",
+          "ניסיון עשיר של {years} שנות פעילות ב{city} מבטיח לכם שקט נפשי ופתרון מדויק לכל תקלה."
+        ],
+        "domain_keywords_he": [
+          "דירוג",
+          "גוגל",
+          "אחריות",
+          "ניסיון",
+          "בגוגל",
+          "ביקורות",
+          "בכתב",
+          "מוסמך",
+          "שליחת",
+          "דברו"
+        ],
+        "empirical_rationale_he": "אשכול זה מתמקד באמון אישי עם רקע בהיר ועיצוב נקי המעודד פנייה מהירה דרך טפסים ווואטסאפ. סדר הרכיבים תוכנן להציג את השירותים מיד לאחר ההירו, לחזק את האמינות בעזרת ביקורות וסיפור אישי, ולהקל על יצירת קשר מיידי."
+      },
+      "synthesis_warnings": [
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    },
+    {
+      "cluster_index": 1,
+      "archetype_slug": "expertise_certification_emergency_light",
+      "archetype_title_he": "מומחיות והסמכה מקצועית",
+      "member_domains": [
+        "frieman.com",
+        "amkoron.co.il",
+        "broadcust.co.il"
+      ],
+      "theme_preset": {
+        "mode": "light",
+        "colors": {
+          "primary": "#00838F",
+          "primaryText": "#FFFFFF",
+          "background": "#FFFFFF",
+          "surface": "#F7F9FA",
+          "text": "#212121",
+          "mutedText": "#616161"
+        },
+        "fontFamily": "assistant",
+        "borderRadius": "4px"
+      },
+      "features_preset": {
+        "enableBooking": false,
+        "enableWhatsappLeadForm": false,
+        "showExactAddress": true,
+        "enableEmergencyBadge": true,
+        "showBottomStickyBar": true,
+        "enableAccessibilityWidget": true
+      },
+      "cta_preset": {
+        "primaryAction": "call_now",
+        "primaryLabelTemplates": [
+          "חייגו לייעוץ מיידי",
+          "התקשרו עכשיו למומחה",
+          "שיחה ישירה לתיאום שירות"
+        ]
+      },
+      "block_sequence": [
+        {
+          "type": "hero",
+          "variant": "centered",
+          "frequency_ratio": 1.0,
+          "default_heading_he": null,
+          "copy_angle_he": "הדגשת מומחיות הנדסית, הסמכות רשמיות ושירות חירום מיידי."
+        },
+        {
+          "type": "services",
+          "variant": "cards_grid",
+          "frequency_ratio": 0.667,
+          "default_heading_he": "תחומי המומחיות שלנו",
+          "copy_angle_he": "פירוט שירותים טכניים מתקדמים המבוצעים על ידי אנשי מקצוע מוסמכים."
+        },
+        {
+          "type": "story",
+          "variant": "image_left",
+          "frequency_ratio": 0.667,
+          "default_heading_he": "הסטנדרט המקצועי שלנו",
+          "copy_angle_he": "הצגת המחויבות לאיכות, אחריות מלאה ועמידה בסטנדרטים הגבוהים ביותר."
+        },
+        {
+          "type": "gallery",
+          "variant": "grid_3_cols",
+          "frequency_ratio": 0.333,
+          "default_heading_he": "תיעוד עבודות מורכבות",
+          "copy_angle_he": "הצגת יכולות טכניות ועבודות שבוצעו ברמת דיוק גבוהה."
+        },
+        {
+          "type": "contact",
+          "variant": "service_areas_only",
+          "frequency_ratio": 0.0,
+          "default_heading_he": "יצירת קשר ומוקדי שירות",
+          "copy_angle_he": "דרכי התקשרות ישירות לתיאום שירות מהיר בפריסה רחבה."
+        }
+      ],
+      "copywriting_templates": {
+        "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+        "badge_templates_he": [
+          "מומחים מוסמכים ב{city}",
+          "אחריות מקצועית מלאה",
+          "שירות מהיר ומדויק"
+        ],
+        "headline_templates_he": [
+          "שירותי {service} מתקדמים ב{city}",
+          "מומחיות הנדסית ב{service} ב{city}",
+          "{service} ב{city} - שירות מקצועי ואמין"
+        ],
+        "subheadline_templates_he": [
+          "פתרונות {service} מקצועיים ב{city} על ידי צוות מומחים מוסמך. שירות אמין וזמין לכל קריאה.",
+          "ניסיון מקצועי רב שנים ב{city} מעניק לכם ביטחון מלא ומענה טכני מדויק."
+        ],
+        "domain_keywords_he": [],
+        "empirical_rationale_he": "אשכול זה שם דגש על מקצועיות טכמה והסמכות, עם הנעה לפעולה ישירה בשיחת טלפון. המבנה המינימליסטי והממוקד משדר סמכותיות ומאפשר למשתמש להגיע מיד לפרטי ההתקשרות."
+      },
+      "synthesis_warnings": [
+        "copywriting_templates.headline_templates_he: 1 generic default(s) added (the model gave fewer than 3 valid ones)",
+        "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+      ]
+    }
+  ]
+}

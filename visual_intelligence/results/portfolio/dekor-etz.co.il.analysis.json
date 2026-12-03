@@ -1,0 +1,153 @@
+{
+  "business_target": {
+    "place_id": "ChIJaarxJqBMHRURsVq3g89MrRQ",
+    "business_name": "דקור עץ",
+    "vertical_category": "portfolio",
+    "sub_niche": "carpenters",
+    "website_uri": "https://www.dekor-etz.co.il/",
+    "normalized_domain": "dekor-etz.co.il",
+    "rating": 4.7,
+    "review_count": 105,
+    "formatted_address": "שוקן 9, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Natural wood tones, warm beige background, dark brown typography, and black/peach accent buttons with bright green for WhatsApp.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "לשירותים שלנו",
+        "button_color_description": "black background, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "למחשבון הפלטות",
+        "button_color_description": "peach background, dark brown text",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "קרא עוד",
+        "button_color_description": "dark brown background, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "קראו עוד",
+        "button_color_description": "dark brown background, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "להזמנות צרו קשר >>",
+        "button_color_description": "dark brown background, white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "שליחה",
+        "button_color_description": "peach background, dark brown text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "להצעות מחיר והזמנות >>",
+        "button_color_description": "green background, white text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HEADER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "דקור עץ מדינה - מאז 1932 -",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "מאז 1932",
+        "דירוג גוגל 4.7"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop features a top horizontal navigation bar and side-by-side elements, while mobile collapses everything into a hamburger menu and vertical stacking with centered alignment."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "BLOG",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "PRICE_CALCULATOR",
+      "QUOTE_FORM",
+      "CHAT_WIDGET"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": true,
+    "analyst_notes": "Very comprehensive long-form content site providing exceptional details on wood types, custom cutting, and pricing factors. Trust is well-established through longevity (since 1932)."
+  }
+}

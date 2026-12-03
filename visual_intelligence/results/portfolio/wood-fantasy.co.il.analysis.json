@@ -1,0 +1,88 @@
+{
+  "business_target": {
+    "place_id": "ChIJ92XmanZLHRURS4IqGs7qt4M",
+    "business_name": "פנטזיות בעץ",
+    "vertical_category": "portfolio",
+    "sub_niche": "carpenters",
+    "website_uri": "http://www.wood-fantasy.co.il/",
+    "normalized_domain": "wood-fantasy.co.il",
+    "rating": 4.8,
+    "review_count": 55,
+    "formatted_address": "Ben Avigdor St، Ben Avigdor St 16, Tel Aviv-Yafo, 6721840",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Warm wood tones, earthy brown overlay, white background boxes, and cyan/light blue accents.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 7,
+      "typography_hierarchy_score_1_to_10": 6,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "שלח",
+        "button_color_description": "Light blue border and text, white background",
+        "contrast_prominence_score_1_to_10": 7,
+        "placement": "HERO_CENTER",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": true
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "כל אחד יכול לעשות ולהגשים פנטזיות בעץ",
+      "h1_clarity_score_1_to_10": 8,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "28 שנים בתחום"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 6,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop places the form over the right side of the hero image and header navigation at the top; mobile places the form right below the hero headline text in a single vertical flow."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM",
+      "CHAT_WIDGET",
+      "VIDEO_PLAYER"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site uses a lead-capture form directly in the hero section to drive course inquiries. Imagery shows authentic workshops and real students working with wood."
+  }
+}

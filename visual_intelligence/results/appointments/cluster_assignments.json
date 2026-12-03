@@ -1,0 +1,255 @@
+{
+  "report_iso_date": "2026-12-02",
+  "vertical_category": "appointments",
+  "embedder_name": "sentence-transformers:clip-ViT-B-32",
+  "clustering": {
+    "algorithm_name": "agglomerative_ward",
+    "parameter_description": "k=6",
+    "cluster_count": 6,
+    "composite_score": 0.729671,
+    "is_fallback": false,
+    "fallback_reason": null
+  },
+  "evaluated_candidates": [
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=2",
+      "cluster_count": 2,
+      "silhouette_score": 0.101912,
+      "calinski_harabasz_score": 3.120555,
+      "cluster_balance_score": 0.890492,
+      "composite_score": 0.599552
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=2",
+      "cluster_count": 2,
+      "silhouette_score": 0.096198,
+      "calinski_harabasz_score": 3.222733,
+      "cluster_balance_score": 0.961237,
+      "composite_score": 0.667125
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=3",
+      "cluster_count": 3,
+      "silhouette_score": 0.093494,
+      "calinski_harabasz_score": 2.932208,
+      "cluster_balance_score": 0.911849,
+      "composite_score": 0.500608
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=3",
+      "cluster_count": 3,
+      "silhouette_score": 0.09341,
+      "calinski_harabasz_score": 3.177392,
+      "cluster_balance_score": 0.954373,
+      "composite_score": 0.640715
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=4",
+      "cluster_count": 4,
+      "silhouette_score": 0.109036,
+      "calinski_harabasz_score": 3.170916,
+      "cluster_balance_score": 0.889675,
+      "composite_score": 0.628205
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=4",
+      "cluster_count": 4,
+      "silhouette_score": 0.11499,
+      "calinski_harabasz_score": 3.197108,
+      "cluster_balance_score": 0.925801,
+      "composite_score": 0.65098
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=5",
+      "cluster_count": 5,
+      "silhouette_score": 0.10158,
+      "calinski_harabasz_score": 2.848635,
+      "cluster_balance_score": 0.890027,
+      "composite_score": 0.4534
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=5",
+      "cluster_count": 5,
+      "silhouette_score": 0.133847,
+      "calinski_harabasz_score": 3.281529,
+      "cluster_balance_score": 0.897522,
+      "composite_score": 0.695358
+    },
+    {
+      "algorithm_name": "kmeans",
+      "parameter_description": "k=6",
+      "cluster_count": 6,
+      "silhouette_score": 0.09873,
+      "calinski_harabasz_score": 2.905374,
+      "cluster_balance_score": 0.72817,
+      "composite_score": 0.450776
+    },
+    {
+      "algorithm_name": "agglomerative_ward",
+      "parameter_description": "k=6",
+      "cluster_count": 6,
+      "silhouette_score": 0.153896,
+      "calinski_harabasz_score": 3.407467,
+      "cluster_balance_score": 0.705987,
+      "composite_score": 0.729671
+    },
+    {
+      "algorithm_name": "hdbscan",
+      "parameter_description": "min_cluster_size=2, noise_reassigned=6",
+      "cluster_count": 4,
+      "silhouette_score": 0.127028,
+      "calinski_harabasz_score": 2.859869,
+      "cluster_balance_score": 0.713749,
+      "composite_score": 0.430538
+    },
+    {
+      "algorithm_name": "hdbscan",
+      "parameter_description": "min_cluster_size=3, noise_reassigned=12",
+      "cluster_count": 2,
+      "silhouette_score": 0.102972,
+      "calinski_harabasz_score": 2.890117,
+      "cluster_balance_score": 0.706274,
+      "composite_score": 0.439267
+    }
+  ],
+  "assignments": [
+    {
+      "normalized_domain": "4man.co.il",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "adisplace.co.il",
+      "cluster_index": 3,
+      "cluster_label": "יוקרה ואומנות · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "anotherplanet.co.il",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "calmark.co.il",
+      "cluster_index": 4,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "calmark.io",
+      "cluster_index": 4,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט ב)"
+    },
+    {
+      "normalized_domain": "cosmetologytelaviv.com",
+      "cluster_index": 1,
+      "cluster_label": "אמון אישי · כפתור מרכזי בהירו · עיצוב בהיר ומרווח"
+    },
+    {
+      "normalized_domain": "cut-shave.com",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "eclatshop.co.il",
+      "cluster_index": 2,
+      "cluster_label": "יוקרה ואומנות · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "emi-lee-beauty-salon.com",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "ezbz.me",
+      "cluster_index": 1,
+      "cluster_label": "אמון אישי · כפתור מרכזי בהירו · עיצוב בהיר ומרווח"
+    },
+    {
+      "normalized_domain": "femme-clinic.co.il",
+      "cluster_index": 3,
+      "cluster_label": "יוקרה ואומנות · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "hopa.tech",
+      "cluster_index": 1,
+      "cluster_label": "אמון אישי · כפתור מרכזי בהירו · עיצוב בהיר ומרווח"
+    },
+    {
+      "normalized_domain": "marina-kogan.co.il",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "masperanyc.co.il",
+      "cluster_index": 2,
+      "cluster_label": "יוקרה ואומנות · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "mayleebeauty.co.il",
+      "cluster_index": 2,
+      "cluster_label": "יוקרה ואומנות · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "mentortlv.com",
+      "cluster_index": 5,
+      "cluster_label": "יוקרה ואומנות · כפתור בכותרת העליונה · עיצוב כהה ומאוזן"
+    },
+    {
+      "normalized_domain": "nataliecosmetics.com",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "reutsasson.co.il",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "royalbarberstudiotlv.tilda.ws",
+      "cluster_index": 2,
+      "cluster_label": "יוקרה ואומנות · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "salontlv.co.il",
+      "cluster_index": 1,
+      "cluster_label": "אמון אישי · כפתור מרכזי בהירו · עיצוב בהיר ומרווח"
+    },
+    {
+      "normalized_domain": "shaniyosef.com",
+      "cluster_index": 1,
+      "cluster_label": "אמון אישי · כפתור מרכזי בהירו · עיצוב בהיר ומרווח"
+    },
+    {
+      "normalized_domain": "sharoomba.com",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "shirnakache.com",
+      "cluster_index": 2,
+      "cluster_label": "יוקרה ואומנות · כפתור מרכזי בהירו · עיצוב בהיר ומאוזן"
+    },
+    {
+      "normalized_domain": "yossef-gabot.co.il",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    },
+    {
+      "normalized_domain": "yullia.com",
+      "cluster_index": 0,
+      "cluster_label": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)"
+    }
+  ]
+}

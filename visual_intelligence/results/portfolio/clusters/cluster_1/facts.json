@@ -1,0 +1,281 @@
+{
+  "cluster_index": 1,
+  "vertical_category": "portfolio",
+  "member_domains": [
+    "hovalotnet.co.il",
+    "cleansofa.co.il",
+    "5starhovalot.co.il",
+    "shaked-awnings.co.il",
+    "cleanew.co.il",
+    "extra-clean.co.il",
+    "navi.co.il",
+    "dekor-etz.co.il",
+    "wood-fantasy.co.il"
+  ],
+  "member_count": 9,
+  "mean_google_rating": 4.82,
+  "mean_review_count": 187.11,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 1,
+  "whitespace_density": "BALANCED",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 7.22,
+  "mean_mobile_readability_score": 8.0,
+  "responsive_site_count": 9,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 4,
+  "observed_traits": {
+    "member_count": 9,
+    "responsive_site_count": 9,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 4,
+    "mean_mobile_readability_score": 8.0,
+    "observed_layout_bugs": []
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.248
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "carousel",
+      "frequency_ratio": 0.556,
+      "mean_relative_position": 0.388
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.407
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.444,
+      "mean_relative_position": 0.56
+    },
+    {
+      "section_type": "FAQ",
+      "dominant_layout_pattern": "accordion",
+      "frequency_ratio": 0.556,
+      "mean_relative_position": 0.679
+    },
+    {
+      "section_type": "CONTACT_FORM",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.667,
+      "mean_relative_position": 0.719
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.889,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "HERO_CENTER",
+  "primary_cta_placement_counts": {
+    "HERO_CENTER": 6,
+    "STICKY_BOTTOM_BAR": 1,
+    "IN_SECTION": 1,
+    "HEADER": 1
+  },
+  "secondary_cta_placements": [
+    "IN_SECTION"
+  ],
+  "click_friction": "MEDIUM",
+  "click_friction_counts": {
+    "LOW": 4,
+    "MEDIUM": 5
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "שלח",
+      "site_count": 3
+    },
+    {
+      "text": "שליחה",
+      "site_count": 3
+    },
+    {
+      "text": "קרא עוד",
+      "site_count": 2
+    }
+  ],
+  "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+  "framing_counts": {
+    "EXPERTISE_CERTIFICATION": 7,
+    "PERSONAL_TRUST": 2
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 7,
+    "TRANSPARENT_PRICES": 1,
+    "STARTING_FROM_PRICES": 1
+  },
+  "widget_counts": {
+    "QUOTE_FORM": 7,
+    "CHAT_WIDGET": 6,
+    "GALLERY_LIGHTBOX": 5,
+    "BEFORE_AFTER_SLIDER": 1,
+    "EMBEDDED_MAP": 1,
+    "PRICE_CALCULATOR": 1,
+    "VIDEO_PLAYER": 1
+  },
+  "required_widgets": [
+    "QUOTE_FORM",
+    "CHAT_WIDGET",
+    "GALLERY_LIGHTBOX"
+  ],
+  "h1_texts": [
+    "מובילים בכל פתרונות ההובלה והאחסנה, במקום אחד",
+    "ניקוי ספות מקצועי",
+    "הובלות 5 כוכבים – חברת הובלות דירות ומשרדים המובילה במרכז!",
+    "חברת ניקיון כמו חדש המובילה בישראל כבר {years} שנים",
+    "נכנסתם לדירה חדשה? הדירה שלכם לאחר שיפוץ? צריכים חברת ניקיון?",
+    "יצירת רהיטי עץ איכותיים ועיצובים מותאמים אישית עם {years} שנות ניסיון, שירות מקצועי, אמין ומהיר",
+    "{business_name} מדינה - מאז 1932 -",
+    "כל אחד יכול לעשות ולהגשים {business_name}"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "בגוגל",
+      "site_count": 4
+    },
+    {
+      "text": "דירוג",
+      "site_count": 4
+    },
+    {
+      "text": "ניסיון",
+      "site_count": 4
+    },
+    {
+      "text": "גוגל",
+      "site_count": 3
+    },
+    {
+      "text": "חברת",
+      "site_count": 3
+    },
+    {
+      "text": "מאז",
+      "site_count": 3
+    },
+    {
+      "text": "מחיר",
+      "site_count": 3
+    },
+    {
+      "text": "ביטוח",
+      "site_count": 2
+    },
+    {
+      "text": "ביקורות",
+      "site_count": 2
+    },
+    {
+      "text": "הובלות",
+      "site_count": 2
+    },
+    {
+      "text": "המובילה",
+      "site_count": 2
+    },
+    {
+      "text": "הצעת",
+      "site_count": 2
+    },
+    {
+      "text": "מגיעים",
+      "site_count": 2
+    },
+    {
+      "text": "מלא",
+      "site_count": 2
+    },
+    {
+      "text": "מקצועי",
+      "site_count": 2
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "{years} שנות ניסיון",
+      "site_count": 4
+    },
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 3
+    },
+    {
+      "text": "{rating} בגוגל",
+      "site_count": 2
+    },
+    {
+      "text": "ביטוח מלא",
+      "site_count": 2
+    }
+  ],
+  "color_palette_descriptions": [
+    "Deep blue corporate palette with white text and light blue accents",
+    "Clean corporate blue and white theme with lime green and cyan accents",
+    "Dark blue header and footer with white, light blue, and grey content sections.",
+    "Clean white background with dark blue/navy typography, blue accent elements, and vibrant imagery sho…",
+    "Various shades of blue and white, featuring bright sky blue, deep blue, and clean white backgrounds.",
+    "Deep navy blue background with white text and clean turquoise and green accent highlights"
+  ],
+  "layout_bug_texts": [],
+  "rating_differences": [
+    {
+      "trait": "dark_mode",
+      "sites_with_trait": 1,
+      "mean_rating_with": 4.6,
+      "mean_rating_without": 4.85,
+      "mean_review_count_with": 188.0,
+      "mean_review_count_without": 187.0
+    },
+    {
+      "trait": "visible_pricing",
+      "sites_with_trait": 3,
+      "mean_rating_with": 4.8,
+      "mean_rating_without": 4.83,
+      "mean_review_count_with": 216.33,
+      "mean_review_count_without": 172.5
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 9,
+      "mean_rating_with": 4.82,
+      "mean_rating_without": null,
+      "mean_review_count_with": 187.11,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 7,
+      "mean_rating_with": 4.83,
+      "mean_rating_without": 4.8,
+      "mean_review_count_with": 204.57,
+      "mean_review_count_without": 126.0
+    },
+    {
+      "trait": "sticky_bottom_cta_bar",
+      "sites_with_trait": 2,
+      "mean_rating_with": 4.85,
+      "mean_rating_without": 4.81,
+      "mean_review_count_with": 272.0,
+      "mean_review_count_without": 162.86
+    }
+  ]
+}

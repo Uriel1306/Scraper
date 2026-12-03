@@ -1,0 +1,110 @@
+{
+  "business_target": {
+    "place_id": "ChIJwcIMNmO1AhUROso3nkMHNwk",
+    "business_name": "סקרינמש - ייצור, תיקון והתקנת כל סוגי תריסים, רשתות לחלונות, וחלונות אלומיניום",
+    "vertical_category": "portfolio",
+    "sub_niche": "aluminum-pergolas",
+    "website_uri": "https://www.screenmesh.co.il/",
+    "normalized_domain": "screenmesh.co.il",
+    "rating": 5.0,
+    "review_count": 197,
+    "formatted_address": "אהוד קינמון 3, בת ים",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Clean white background with forest green headings and accents, grey neutral text, and dark green/green buttons.",
+      "is_dark_mode": false,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 7,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 7
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "0532310433 -אנדריי",
+        "button_color_description": "white box with dark green border and green phone icon, dark green text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "קבלת הצעת מחיר",
+        "button_color_description": "dark green button with white text and icon",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "MEDIUM",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "רשתות נגד יתושים",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+      "pricing_transparency": "STARTING_FROM_PRICES",
+      "trust_signals": [
+        "דירוג גוגל 5.0",
+        "197 ביקורות",
+        "אחריות"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 8,
+      "navigation_ergonomics_score_1_to_10": 7,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Desktop shows horizontal navigation bar with links, while mobile collapses into a hamburger menu and rearranges content vertically into single-column cards."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "PRICING",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "REVIEWS",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FAQ",
+        "layout_pattern": "accordion"
+      },
+      {
+        "section_type": "SERVICE_AREAS",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "BLOG",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "full_width_banner"
+      }
+    ],
+    "interactive_widgets": [
+      "QUOTE_FORM",
+      "CHAT_WIDGET",
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": true,
+    "analyst_notes": "The site is clean, informative, and rich with real field-work photos. The accessibility widget overlaps slightly with the top-left area on mobile, but overall usability is good."
+  }
+}

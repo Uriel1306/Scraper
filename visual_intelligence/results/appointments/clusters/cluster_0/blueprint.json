@@ -1,0 +1,127 @@
+{
+  "cluster_index": 0,
+  "archetype_slug": "personal_beauty_light",
+  "archetype_title_he": "אסתטיקה וטיפוח אישי",
+  "member_domains": [
+    "cut-shave.com",
+    "nataliecosmetics.com",
+    "4man.co.il",
+    "yullia.com",
+    "sharoomba.com",
+    "yossef-gabot.co.il",
+    "marina-kogan.co.il",
+    "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+    "anotherplanet.co.il",
+    "reutsasson.co.il",
+    "emi-lee-beauty-salon.com"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#C59B27",
+      "primaryText": "#000000",
+      "background": "#FFFFFF",
+      "surface": "#F8F9FA",
+      "text": "#212529",
+      "mutedText": "#6C757D"
+    },
+    "fontFamily": "assistant",
+    "borderRadius": "8px"
+  },
+  "features_preset": {
+    "enableBooking": true,
+    "enableWhatsappLeadForm": true,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_booking_modal",
+    "primaryLabelTemplates": [
+      "קביעת תור אונליין",
+      "לקבלת הצעת מחיר",
+      "תיאום בוואטסאפ",
+      "חייגו לייעוץ חינם"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "centered",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הדגשת היחס האישי והמקצועיות חסרת הפשרות בתחום האסתטיקה"
+    },
+    {
+      "type": "story",
+      "variant": "image_right",
+      "frequency_ratio": 0.818,
+      "default_heading_he": "הסיפור שלנו",
+      "copy_angle_he": "הצגת החזון ליצירת סביבה נעימה, מקצועית ומזמינה לכל לקוחה"
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 0.909,
+      "default_heading_he": "הטיפולים שלנו",
+      "copy_angle_he": "סקירת מגוון הטיפולים המתקדמים המותאמים אישית לתוوي הפנים שלך"
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.545,
+      "default_heading_he": "גלריית עבודות",
+      "copy_angle_he": "הצגת תוצאות מדויקות ואסתטיות ברמה הגבוהה ביותר"
+    },
+    {
+      "type": "dynamic_form",
+      "variant": "whatsapp_wizard",
+      "frequency_ratio": 0.545,
+      "default_heading_he": "תיאום מהיר בוואטסאפ",
+      "copy_angle_he": "התאמת תור נוחה ומהירה ללא טרחה מיותרת"
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "אזורי שירות",
+      "copy_angle_he": "פירוט אזורי הפעילות וההגעה לנוחות הלקוחות"
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "PERSONAL_TRUST",
+    "badge_templates_he": [
+      "דירוג {rating} ★ בגוגל",
+      "מעל {years} שנות ניסיון",
+      "שירות אישי ב{city}"
+    ],
+    "headline_templates_he": [
+      "מתקדמים ל{service} מושלם ב{city}",
+      "מומחים ל{service} ב{city} ברמה הגבוהה ביותר",
+      "חוויית {service} ייחודית ב{city}"
+    ],
+    "subheadline_templates_he": [
+      "גלי את השירות המקצועי והיחס האישי ביותר ל{service} ב{city}. תוצאות מדהימות שמדברות בעד עצמן.",
+      "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+    ],
+    "domain_keywords_he": [
+      "דירוג",
+      "גוגל",
+      "ביקורות",
+      "תור",
+      "אביב",
+      "לקביעת",
+      "אסתטיקה",
+      "בגוגל",
+      "בלבד",
+      "בתל"
+    ],
+    "empirical_rationale_he": "השילוב של עיצוב מואר ונקי עם דגש על אמון אישי מתאים במיוחד למכוני אסתטיקה ויופי. סדר הבלוקים בנוי להציג קודם כל את המותג, להמשיך לשירותים ולגלריה, ולאפשר סגירת תור קלה ומהירה."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+    "theme_preset.colors.primaryText: contrast on primary was below 4.5, set to #000000",
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "cluster_index": 1,
+  "archetype_slug": "boutique_studio_light",
+  "archetype_title_he": "סטודיו בוטיק לאסתטיקה",
+  "member_domains": [
+    "shaniyosef.com",
+    "salontlv.co.il",
+    "hopa.tech",
+    "cosmetologytelaviv.com",
+    "ezbz.me"
+  ],
+  "theme_preset": {
+    "mode": "light",
+    "colors": {
+      "primary": "#D4AF37",
+      "primaryText": "#1A1A1A",
+      "background": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "text": "#2C3E50",
+      "mutedText": "#7F8C8D"
+    },
+    "fontFamily": "heebo",
+    "borderRadius": "12px"
+  },
+  "features_preset": {
+    "enableBooking": true,
+    "enableWhatsappLeadForm": false,
+    "showExactAddress": true,
+    "enableEmergencyBadge": false,
+    "showBottomStickyBar": true,
+    "enableAccessibilityWidget": true
+  },
+  "cta_preset": {
+    "primaryAction": "open_booking_modal",
+    "primaryLabelTemplates": [
+      "הזמנת תור אונליין",
+      "הצגת הפרופיל",
+      "בואי נקבע תור",
+      "קביעת פגישת ייעוץ"
+    ]
+  },
+  "block_sequence": [
+    {
+      "type": "hero",
+      "variant": "split_light",
+      "frequency_ratio": 1.0,
+      "default_heading_he": null,
+      "copy_angle_he": "הבלטת חוויית היוקרה והמומחיות בטיפולי טיפוח מתקדמים"
+    },
+    {
+      "type": "services",
+      "variant": "cards_grid",
+      "frequency_ratio": 0.4,
+      "default_heading_he": "תחומי התמחות",
+      "copy_angle_he": "הצגת טיפולים ייחודיים ששומרים על מראה טבעי ומושלם"
+    },
+    {
+      "type": "story",
+      "variant": "image_left",
+      "frequency_ratio": 0.6,
+      "default_heading_he": "הדרך שלי",
+      "copy_angle_he": "סיפור אישי על תשוקה לעיצוב מדויק ושירות ללא פשרות"
+    },
+    {
+      "type": "gallery",
+      "variant": "grid_3_cols",
+      "frequency_ratio": 0.4,
+      "default_heading_he": "העבודות שלנו",
+      "copy_angle_he": "התרשמות ממראה נקי, מוקפד ואלגנטי בכל טיפול"
+    },
+    {
+      "type": "reviews",
+      "variant": "cards_slider",
+      "frequency_ratio": 0.4,
+      "default_heading_he": "מה הלקוחות אומרות",
+      "copy_angle_he": "שיתוף חוויות אמיתיות של לקוחות מרוצות המעידות על איכות"
+    },
+    {
+      "type": "contact",
+      "variant": "service_areas_only",
+      "frequency_ratio": 0.0,
+      "default_heading_he": "הגעה ומידע",
+      "copy_angle_he": "פרטים מלאים על מיקום הסטודיו ואזורי השירות"
+    }
+  ],
+  "copywriting_templates": {
+    "value_proposition_framing": "PERSONAL_TRUST",
+    "badge_templates_he": [
+      "דירוג גוגל {rating}",
+      "{years} שנות מצוינות ב{city}"
+    ],
+    "headline_templates_he": [
+      "מומחיות ב{service} שמשנה את כל המראה ב{city}",
+      "הגיע הזמן להתפנק עם {service} מקצועי ב{city}",
+      "{service} ברמה הגבוהה ביותר ב{city}"
+    ],
+    "subheadline_templates_he": [
+      "בואי ליהנות משירות בוטיק ייחודי ל{service} ב{city} עם תוצאות שמחזיקות מעמד לאורך זמן.",
+      "צוות מנוסה, זמינות גבוהה ואחריות מלאה על כל עבודה."
+    ],
+    "domain_keywords_he": [
+      "תור"
+    ],
+    "empirical_rationale_he": "מבנה הסטודיו הבוטיקי מתאים לעסקים שבהם המוניטין האישי והנראות הוויזואלית הם המפתח. שילוב חוות דעת וגלריית תמונות בולטת מחזק את האמון ומעודד קביעת תור ישירה."
+  },
+  "synthesis_warnings": [
+    "copywriting_templates.badge_templates_he: dropped 'אחריות תיקון תוך 24 שעות' (too long, a disallowed placeholder, contact details or a raw number)",
+    "copywriting_templates.subheadline_templates_he: 1 generic default(s) added (the model gave fewer than 2 valid ones)",
+    "block_sequence: no map or service-area block was observed; the mandatory contact block was added at the end"
+  ]
+}

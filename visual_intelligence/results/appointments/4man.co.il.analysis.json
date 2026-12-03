@@ -1,0 +1,109 @@
+{
+  "business_target": {
+    "place_id": "ChIJP1WkuoFMHRUR-nnb9cIf-jQ",
+    "business_name": "4Man - מכון יופי וטיפוח לגבר בתל אביב",
+    "vertical_category": "appointments",
+    "sub_niche": "cosmeticians",
+    "website_uri": "http://4man.co.il/",
+    "normalized_domain": "4man.co.il",
+    "rating": 4.9,
+    "review_count": 236,
+    "formatted_address": "ריינס 18, תל אביב-יפו",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Dark theme with black and dark grey background, accented with prominent gold/yellow highlights and white text.",
+      "is_dark_mode": true,
+      "color_harmony_score_1_to_10": 9,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 9
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "שלח וואסטאפ",
+        "button_color_description": "Yellow button with black text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      },
+      {
+        "button_copy_hebrew": "שלח וואטסאפ",
+        "button_color_description": "Yellow button with black text",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": true,
+    "messaging": {
+      "h1_text": "אסתטיקה פרטית לגברים בלבד בתל אביב",
+      "h1_clarity_score_1_to_10": 10,
+      "value_proposition_framing": "PERSONAL_TRUST",
+      "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+      "trust_signals": [
+        "דירוג גוגל 4.9",
+        "החזר כספי",
+        "קליניקה פרטית לגברים בלבד"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "Clean adaptation from desktop horizontal layout to vertical single-column mobile flow, keeping the dark and gold branding intact."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "SERVICES",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "carousel"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "MAP",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "CTA_BANNER",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX",
+      "CHAT_WIDGET"
+    ],
+    "has_booking_widget": false,
+    "has_visible_pricing": false,
+    "analyst_notes": "The site has a very sharp masculine aesthetic with clean dark styling, clear value proposition, and a strong trust guarantee."
+  }
+}

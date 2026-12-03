@@ -1,0 +1,98 @@
+{
+  "business_target": {
+    "place_id": "ChIJdZa5yFFLHRURrFe1aY8cE0k",
+    "business_name": "Royal Barber Studio - רויאל מספרה",
+    "vertical_category": "appointments",
+    "sub_niche": "barbers",
+    "website_uri": "http://royalbarberstudiotlv.tilda.ws/",
+    "normalized_domain": "royalbarberstudiotlv.tilda.ws",
+    "rating": 5.0,
+    "review_count": 833,
+    "formatted_address": "שדרות מסריק 21, תל אביב-יפו, 6437516",
+    "has_known_google_rating": true
+  },
+  "analysis_status": "COMPLETED",
+  "analyzed_on_iso_date": "2026-12-02",
+  "prompt_version": "2026-12-02.v1",
+  "model_name": "gemini-3.5-flash-lite",
+  "error_code": null,
+  "error_message": null,
+  "holistic_analysis": {
+    "visual_design": {
+      "color_palette_description": "Dark and clean aesthetic using deep black and dark grey backgrounds paired with crisp white text and muted earthy accents.",
+      "is_dark_mode": true,
+      "color_harmony_score_1_to_10": 8,
+      "typography_hierarchy_score_1_to_10": 8,
+      "whitespace_density": "BALANCED",
+      "imagery_authenticity": "REAL_FIELD_WORK",
+      "aesthetics_score_1_to_10": 8
+    },
+    "cta_buttons": [
+      {
+        "button_copy_hebrew": "Book an appointment",
+        "button_color_description": "Black button with white text and a white border outline",
+        "contrast_prominence_score_1_to_10": 9,
+        "placement": "HERO_CENTER",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": true
+      },
+      {
+        "button_copy_hebrew": "Book an appointment",
+        "button_color_description": "Black button with white text",
+        "contrast_prominence_score_1_to_10": 8,
+        "placement": "IN_SECTION",
+        "click_friction": "LOW",
+        "is_above_the_fold_on_mobile": false
+      }
+    ],
+    "has_accessibility_cta_overlap": false,
+    "messaging": {
+      "h1_text": "Royal Barber Studio",
+      "h1_clarity_score_1_to_10": 9,
+      "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+      "pricing_transparency": "TRANSPARENT_PRICES",
+      "trust_signals": [
+        "Masaryk 21, Tel Aviv"
+      ]
+    },
+    "user_experience": {
+      "is_truly_responsive": true,
+      "mobile_readability_score_1_to_10": 9,
+      "navigation_ergonomics_score_1_to_10": 8,
+      "layout_bugs": [],
+      "desktop_to_mobile_delta_summary": "The desktop version features a clean top header navigation menu, while the mobile layout stacks the navigation items vertically above the hero section for easy thumb access."
+    },
+    "section_flow_items": [
+      {
+        "section_type": "HERO",
+        "layout_pattern": "full_width_banner"
+      },
+      {
+        "section_type": "CONTACT_FORM",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "PRICING",
+        "layout_pattern": "vertical_list"
+      },
+      {
+        "section_type": "GALLERY",
+        "layout_pattern": "cards_grid"
+      },
+      {
+        "section_type": "ABOUT",
+        "layout_pattern": "split_image_text"
+      },
+      {
+        "section_type": "FOOTER",
+        "layout_pattern": "vertical_list"
+      }
+    ],
+    "interactive_widgets": [
+      "GALLERY_LIGHTBOX"
+    ],
+    "has_booking_widget": true,
+    "has_visible_pricing": true,
+    "analyst_notes": "A well-structured and clean landing page for a barber studio. Clear pricing menu directly visible on the page with straightforward booking CTAs."
+  }
+}

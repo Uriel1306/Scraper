@@ -1,0 +1,175 @@
+{
+  "cluster_index": 1,
+  "vertical_category": "appointments",
+  "member_domains": [
+    "shaniyosef.com",
+    "salontlv.co.il",
+    "hopa.tech",
+    "cosmetologytelaviv.com",
+    "ezbz.me"
+  ],
+  "member_count": 5,
+  "mean_google_rating": 4.88,
+  "mean_review_count": 152.2,
+  "theme_mode": "LIGHT",
+  "dark_mode_site_count": 0,
+  "whitespace_density": "SPACIOUS",
+  "imagery_style": "REAL_FIELD_WORK",
+  "mean_aesthetics_score": 7.8,
+  "mean_mobile_readability_score": 8.4,
+  "responsive_site_count": 5,
+  "cluttered_site_count": 0,
+  "accessibility_overlap_site_count": 0,
+  "observed_traits": {
+    "member_count": 5,
+    "responsive_site_count": 5,
+    "non_responsive_site_count": 0,
+    "cluttered_site_count": 0,
+    "accessibility_overlap_site_count": 0,
+    "mean_mobile_readability_score": 8.4,
+    "observed_layout_bugs": []
+  },
+  "section_facts": [
+    {
+      "section_type": "HERO",
+      "dominant_layout_pattern": "split_image_text",
+      "frequency_ratio": 1.0,
+      "mean_relative_position": 0.0
+    },
+    {
+      "section_type": "SERVICES",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.4,
+      "mean_relative_position": 0.134
+    },
+    {
+      "section_type": "ABOUT",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.6,
+      "mean_relative_position": 0.412
+    },
+    {
+      "section_type": "GALLERY",
+      "dominant_layout_pattern": "cards_grid",
+      "frequency_ratio": 0.4,
+      "mean_relative_position": 0.557
+    },
+    {
+      "section_type": "REVIEWS",
+      "dominant_layout_pattern": "carousel",
+      "frequency_ratio": 0.4,
+      "mean_relative_position": 0.586
+    },
+    {
+      "section_type": "FOOTER",
+      "dominant_layout_pattern": "vertical_list",
+      "frequency_ratio": 0.6,
+      "mean_relative_position": 1.0
+    }
+  ],
+  "primary_cta_placement": "HERO_CENTER",
+  "primary_cta_placement_counts": {
+    "HERO_CENTER": 4,
+    "HEADER": 1
+  },
+  "secondary_cta_placements": [
+    "IN_SECTION"
+  ],
+  "click_friction": "LOW",
+  "click_friction_counts": {
+    "LOW": 5
+  },
+  "canonical_cta_copies": [
+    {
+      "text": "הזמינו תור",
+      "site_count": 1
+    },
+    {
+      "text": "הזמנת תור אונליין",
+      "site_count": 1
+    },
+    {
+      "text": "הצגת הפרופיל",
+      "site_count": 1
+    }
+  ],
+  "value_proposition_framing": "PERSONAL_TRUST",
+  "framing_counts": {
+    "PERSONAL_TRUST": 2,
+    "LUXURY_CRAFTSMANSHIP": 1,
+    "OTHER": 1,
+    "EXPERTISE_CERTIFICATION": 1
+  },
+  "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+  "pricing_counts": {
+    "HIDDEN_QUOTE_ONLY": 5
+  },
+  "widget_counts": {
+    "GALLERY_LIGHTBOX": 2,
+    "CHAT_WIDGET": 1,
+    "EMBEDDED_MAP": 1,
+    "QUOTE_FORM": 1
+  },
+  "required_widgets": [],
+  "h1_texts": [
+    "גבות בכוחן לשנות ולדבר בעד עצמן",
+    "ציפורניים שמחזיקות עד התור הבא.",
+    "הפרופיל נעול",
+    "Modern medical approach to cosmetic procedures",
+    "ברוכות הבאות! בואי נקבע"
+  ],
+  "shared_hebrew_terms": [
+    {
+      "text": "תור",
+      "site_count": 2
+    }
+  ],
+  "trust_signals": [
+    {
+      "text": "{review_count} ביקורות",
+      "site_count": 1
+    },
+    {
+      "text": "אחריות תיקון תוך 24 שעות",
+      "site_count": 1
+    },
+    {
+      "text": "דירוג גוגל {rating}",
+      "site_count": 1
+    }
+  ],
+  "color_palette_descriptions": [
+    "Clean white and light gray background with luxurious gold accents and black typography",
+    "Soft pink gradient background with magenta and dark burgundy accents and clean dark text",
+    "Clean white background with vibrant purple primary accents and dark gray text.",
+    "Olive green, soft cream, and white with dark olive text and accents",
+    "Clean light gray and white background with soft blue accent for the CTA button and dark grey text."
+  ],
+  "layout_bug_texts": [],
+  "rating_differences": [
+    {
+      "trait": "booking_widget",
+      "sites_with_trait": 1,
+      "mean_rating_with": 5.0,
+      "mean_rating_without": 4.85,
+      "mean_review_count_with": 110.0,
+      "mean_review_count_without": 162.75
+    },
+    {
+      "trait": "truly_responsive",
+      "sites_with_trait": 5,
+      "mean_rating_with": 4.88,
+      "mean_rating_without": null,
+      "mean_review_count_with": 152.2,
+      "mean_review_count_without": null
+    },
+    {
+      "trait": "low_friction_cta",
+      "sites_with_trait": 5,
+      "mean_rating_with": 4.88,
+      "mean_rating_without": null,
+      "mean_review_count_with": 152.2,
+      "mean_review_count_without": null
+    }
+  ]
+}

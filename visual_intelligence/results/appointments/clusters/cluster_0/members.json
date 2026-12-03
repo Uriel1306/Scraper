@@ -1,0 +1,1218 @@
+{
+  "vertical_category": "appointments",
+  "cluster_index": 0,
+  "cluster_label_he": "אמון אישי · כפתורים בתוך הסקציות · עיצוב בהיר ומאוזן (וריאנט א)",
+  "member_count": 11,
+  "members": [
+    {
+      "normalized_domain": "cut-shave.com",
+      "business_target": {
+        "place_id": "ChIJVc7ZP4pLHRUR7A9taMwawTc",
+        "business_name": "Barber Shop - Cut and Shave",
+        "vertical_category": "appointments",
+        "sub_niche": "barbers",
+        "website_uri": "https://cut-shave.com/",
+        "normalized_domain": "cut-shave.com",
+        "rating": 4.8,
+        "review_count": 1166,
+        "formatted_address": "דיזנגוף 229, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.8795,
+      "analysis_cache_file": "../../cut-shave.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark charcoal black background combined with warm beige/cream paper-textured content cards and wooden-textured buttons, accented with classic barber red/blue stripes and vibrant green WhatsApp elements.",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "הזמן תור",
+            "button_color_description": "Light wooden texture background with black text and mustache graphic",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "הזמן תור",
+            "button_color_description": "Dark grey rounded rectangle with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "קבעו תור בקליק",
+            "button_color_description": "Gold/beige line bordered text with gold lettering",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "ברוכים הבאים לקאט & שייב",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "מאז 2015",
+            "אווירה משפחתית",
+            "צוות מקצועי ושירותי"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [
+            "Accessibility menu overlay overlaps interactive areas and content on mobile slice view"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a top horizontal navigation bar with logo and links, whereas mobile shifts links into a hamburger menu and stacked cards layout, maintaining the core vintage branding and dark/cream aesthetics."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "TEAM",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site successfully creates an authentic, vintage barber shop vibe with cohesive typography and textures. However, floating accessibility widgets and WhatsApp icons overlap critically in the mobile viewport bottom left corner, creating minor user friction."
+      }
+    },
+    {
+      "normalized_domain": "nataliecosmetics.com",
+      "business_target": {
+        "place_id": "ChIJE-0taLTXAhURWVVxiUB8P0U",
+        "business_name": "נטלי טיפולי אסתטיקה מתקדמים",
+        "vertical_category": "appointments",
+        "sub_niche": "brow-artists",
+        "website_uri": "https://nataliecosmetics.com/page/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95",
+        "normalized_domain": "nataliecosmetics.com",
+        "rating": 4.8,
+        "review_count": 364,
+        "formatted_address": "הכפיר 87, ירושלים",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.7347,
+      "analysis_cache_file": "../../nataliecosmetics.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with black typography, minimalist branding, and yellow announcement highlights.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "02-6446926 :לקביעת תור התקשרו עכשיו",
+            "button_color_description": "Black text on light background/plain text link",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לחץ.י כאן",
+            "button_color_description": "Black underline link within text block",
+            "contrast_prominence_score_1_to_10": 5,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "פנייה בוואצאפ",
+            "button_color_description": "Footer text link",
+            "contrast_prominence_score_1_to_10": 4,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "נתלי טיפולי אסתטיקה מתקדמים",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.8",
+            "פרא רפואית מוסמכת",
+            "364 ביקורות",
+            "P.M.E"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [
+            "Accessibility floating widget overlaps content and text elements on mobile view"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop displays an image beside the about text while mobile stacks the elements vertically, resulting in a wall of text."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "other"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site relies heavily on long text blocks without sufficient bullet points or visual breaks, making the mobile reading experience dense. The accessibility floating icon directly blocks content in the lower right area of mobile views."
+      }
+    },
+    {
+      "normalized_domain": "4man.co.il",
+      "business_target": {
+        "place_id": "ChIJP1WkuoFMHRUR-nnb9cIf-jQ",
+        "business_name": "4Man - מכון יופי וטיפוח לגבר בתל אביב",
+        "vertical_category": "appointments",
+        "sub_niche": "cosmeticians",
+        "website_uri": "http://4man.co.il/",
+        "normalized_domain": "4man.co.il",
+        "rating": 4.9,
+        "review_count": 236,
+        "formatted_address": "ריינס 18, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6952,
+      "analysis_cache_file": "../../4man.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark theme with black and dark grey background, accented with prominent gold/yellow highlights and white text.",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 9,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "שלח וואסטאפ",
+            "button_color_description": "Yellow button with black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח וואטסאפ",
+            "button_color_description": "Yellow button with black text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "אסתטיקה פרטית לגברים בלבד בתל אביב",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.9",
+            "החזר כספי",
+            "קליניקה פרטית לגברים בלבד"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Clean adaptation from desktop horizontal layout to vertical single-column mobile flow, keeping the dark and gold branding intact."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "MAP",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site has a very sharp masculine aesthetic with clean dark styling, clear value proposition, and a strong trust guarantee."
+      }
+    },
+    {
+      "normalized_domain": "yullia.com",
+      "business_target": {
+        "place_id": "ChIJbbdcbfVLHRURUZGcYhwQ08k",
+        "business_name": "yullia Yirmeyahu - מומחים בהסרת שיער בלייזר | הזרקות | טיפול פנים | מניקור | פדיקור רפואי",
+        "vertical_category": "appointments",
+        "sub_niche": "cosmeticians",
+        "website_uri": "https://yullia.com/branches/yermiyahu-branch/",
+        "normalized_domain": "yullia.com",
+        "rating": 4.8,
+        "review_count": 241,
+        "formatted_address": "ירמיהו 24 פינת, בן יהודה, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6836,
+      "analysis_cache_file": "../../yullia.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white background with striking red brand accents, black typography, and vibrant green WhatsApp buttons.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "סניפים",
+            "button_color_description": "Red button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HEADER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "אנחנו כאן בשבילך ב-WhatsApp",
+            "button_color_description": "Green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "סניף yullia ירמיהו, תל אביב",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.8",
+            "241 ביקורות",
+            "נוסד בשנת 2000"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [
+            "Accessibility icon overlaps with the floating gift card element on mobile view"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop features a sidebar with quick forms and multiple location listings, while mobile collapses content into a linear single-column flow with a sticky bottom WhatsApp bar."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "MAP",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [
+          "EMBEDDED_MAP",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site is clean and professional, emphasizing brand history and multiple treatment categories. However, conversion could be streamlined by integrating direct online booking rather than relying solely on WhatsApp inquiries."
+      }
+    },
+    {
+      "normalized_domain": "sharoomba.com",
+      "business_target": {
+        "place_id": "ChIJvdVZ6WJLHRURMwkV-keffBc",
+        "business_name": "שרומבה קוסמטיקה",
+        "vertical_category": "appointments",
+        "sub_niche": "cosmeticians",
+        "website_uri": "http://sharoomba.com/",
+        "normalized_domain": "sharoomba.com",
+        "rating": 4.8,
+        "review_count": 205,
+        "formatted_address": "החשמל 12, תל אביב-יפו, 6618906",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6635,
+      "analysis_cache_file": "../../sharoomba.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Warm beige, soft pastels, pink, and green brush stroke accents on a clean white background",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "OWNER_PORTRAIT",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "מחירונים",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לקביעת תורים",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קופה בשירות עצמי",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "שרומבה ברשת",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "יעוץ לשדרוג העור",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "הסרת שיער בלייזר",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "מוצרים",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "כרטיסיית 1000",
+            "button_color_description": "Soft pink rounded pill button with dark text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "חוות דעת בגוגל",
+            "button_color_description": "Yellow button with dark text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "החלטתי שכןאן יהיה משהו אחר, בלי שיפוטיות. מי שמגיעה למכון יופי צריכה להרגיש בנוח, בלי שיגידו לה איך היא תראה יותר טוב",
+          "h1_clarity_score_1_to_10": 8,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "דירוג גוגל 4.8",
+            "159 חוות דעת"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 9,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop places navigation links horizontally at the top and arranges the action pill buttons on both sides of the central quote, while mobile stacks the pill buttons centrally below the logo."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": true,
+        "has_visible_pricing": true,
+        "analyst_notes": "The site has a very personal and welcoming vibe with authentic photos of the owner/creator. Navigation via pill-shaped quick links is prominent and straightforward on mobile."
+      }
+    },
+    {
+      "normalized_domain": "yossef-gabot.co.il",
+      "business_target": {
+        "place_id": "ChIJKfWSNWo2HRURAoZwClMcw6s",
+        "business_name": "יוסף קליניק - קליניקה לאסתטיקה מבית יוסף גבות",
+        "vertical_category": "appointments",
+        "sub_niche": "brow-artists",
+        "website_uri": "https://www.yossef-gabot.co.il/",
+        "normalized_domain": "yossef-gabot.co.il",
+        "rating": 4.7,
+        "review_count": 204,
+        "formatted_address": "נעמי שמר 5, קרית אונו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6491,
+      "analysis_cache_file": "../../yossef-gabot.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and dark slate/black background with gold accents and teal CTA buttons",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 6,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "נשמח לארח אתכם : )",
+            "button_color_description": "Teal button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שלח/י",
+            "button_color_description": "Teal button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": true,
+        "messaging": {
+          "h1_text": "YOSSEF GABOT - Aesthetics Specialist",
+          "h1_clarity_score_1_to_10": 6,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "ערוץ 10",
+            "מותגים בינלאומיים",
+            "ניסיון מקצועי של שני עשורים",
+            "03-5252-622"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 7,
+          "navigation_ergonomics_score_1_to_10": 6,
+          "layout_bugs": [
+            "Accessibility overlay popup overlaps the initial screen significantly"
+          ],
+          "desktop_to_mobile_delta_summary": "Desktop shows horizontal layout with top navigation bar; mobile collapses into a hamburger menu and vertical stacking with persistent floating WhatsApp and accessibility triggers."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site has a strong focus on personal branding (Yossef Gabot), featuring real media credentials and high-end aesthetic imagery. However, accessibility widgets overlapping crucial conversion/contact areas on mobile create friction."
+      }
+    },
+    {
+      "normalized_domain": "marina-kogan.co.il",
+      "business_target": {
+        "place_id": "ChIJs7XMTA2wHRURES0G6M5Yrr0",
+        "business_name": "מרינה קוגן",
+        "vertical_category": "appointments",
+        "sub_niche": "nail-technicians",
+        "website_uri": "https://marina-kogan.co.il/",
+        "normalized_domain": "marina-kogan.co.il",
+        "rating": 4.8,
+        "review_count": 154,
+        "formatted_address": "חניתה 10, קריית ביאליק",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6281,
+      "analysis_cache_file": "../../marina-kogan.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean white and cream background with deep teal/petrol accents and dark magenta/burgundy CTA buttons and pink floral imagery.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "הרשמה אונליין",
+            "button_color_description": "Burgundy button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "STICKY_BOTTOM_BAR",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קביעת תור",
+            "button_color_description": "Burgundy button with white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לפרטים",
+            "button_color_description": "Dark teal/petrol button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מכון יופי בחיפה והקריות",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "4.9",
+            "על סמך 395 ביקורות",
+            "מטפלות שעובדות במקצוע בין חמש לחמש עשרה שנה",
+            "דירוג כללי"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop features a top navigation menu and side floating buttons, whereas mobile utilizes a hamburger menu overlay and a fixed bottom bar with WhatsApp, online booking, and phone icons."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "SERVICE_AREAS",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": true,
+        "has_visible_pricing": false,
+        "analyst_notes": "The site has a very well-structured mobile adaptation with a sticky bottom bar ensuring easy conversions. Visuals look authentic, and trust is effectively built using Google reviews and professional longevity claims."
+      }
+    },
+    {
+      "normalized_domain": "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+      "business_target": {
+        "place_id": "ChIJw7jGfXlLHRUR04L5RjjYnVA",
+        "business_name": "עמית ביוטי סידור גבות מקצועי",
+        "vertical_category": "appointments",
+        "sub_niche": "brow-artists",
+        "website_uri": "http://op0dykuoxecbiiylfxpgb1pv1h53.shopix.me/",
+        "normalized_domain": "op0dykuoxecbiiylfxpgb1pv1h53.shopix.me",
+        "rating": 5.0,
+        "review_count": 123,
+        "formatted_address": "בן גוריון 259 רמת גן, גבעתיים, 52313",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.6253,
+      "analysis_cache_file": "../../op0dykuoxecbiiylfxpgb1pv1h53.shopix.me.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Clean modern aesthetic featuring warm brownish/beige photo overlay tones, white typography, and dark charcoal or black footer elements with accent green WhatsApp buttons.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 8,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 9
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "מעבר ל-WhatsApp",
+            "button_color_description": "Transparent button with white border and text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "מעבר לקישור",
+            "button_color_description": "Transparent button with greyish border and white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "עמית מזרחי מומחית בעיצוב גבות",
+          "h1_clarity_score_1_to_10": 10,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 5.0",
+            "123 ביקורות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 9,
+          "navigation_ergonomics_score_1_to_10": 8,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop layout features a top horizontal navigation menu and a spacious header, while mobile collapses navigation into a hamburger menu and stacks elements vertically in a clear single-column flow."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "split_image_text"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "BLOG",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "The landing page is beautifully styled with authentic imagery showcasing the brow artist's actual work environment and process, building strong personal trust. However, conversion could be improved by integrating visible pricing and a direct booking widget rather than relying entirely on WhatsApp redirection."
+      }
+    },
+    {
+      "normalized_domain": "anotherplanet.co.il",
+      "business_target": {
+        "place_id": "ChIJ3yiI9llNHRURJefDv5iFyo8",
+        "business_name": "אנדר פלאנט Another planet",
+        "vertical_category": "appointments",
+        "sub_niche": "nail-technicians",
+        "website_uri": "https://anotherplanet.co.il/",
+        "normalized_domain": "anotherplanet.co.il",
+        "rating": 4.9,
+        "review_count": 105,
+        "formatted_address": "הרבי מבכרך 8, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.5929,
+      "analysis_cache_file": "../../anotherplanet.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Earthy tones including warm browns, beige, off-white, and dark muted accents suitable for a luxury beauty clinic.",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "GENERIC_STOCK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "קביעת תור",
+            "button_color_description": "Brown button with white text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "לקביעת תור",
+            "button_color_description": "Muted green-beige button with dark text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לקריאה נוספת",
+            "button_color_description": "Muted green-beige button with dark text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "שליחה",
+            "button_color_description": "Beige button with dark text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "ANOTHER PLANET",
+          "h1_clarity_score_1_to_10": 6,
+          "value_proposition_framing": "LUXURY_CRAFTSMANSHIP",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "הרבי מבכרך 8 ת\"א"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "The desktop and mobile versions share the same aesthetic and image-heavy structure, with the grid columns collapsing gracefully into single-column layouts on mobile."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CTA_BANNER",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "vertical_list"
+          }
+        ],
+        "interactive_widgets": [],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Clean luxury aesthetic with smooth responsiveness, though pricing and booking are handled externally or require inquiries."
+      }
+    },
+    {
+      "normalized_domain": "reutsasson.co.il",
+      "business_target": {
+        "place_id": "ChIJLftgFDpJHRURN5WiHd7Xu2U",
+        "business_name": "רעות ששון – עיצוב גבות ואיפור קבוע בצפון תל אביב",
+        "vertical_category": "appointments",
+        "sub_niche": "brow-artists",
+        "website_uri": "https://www.reutsasson.co.il/",
+        "normalized_domain": "reutsasson.co.il",
+        "rating": 5.0,
+        "review_count": 93,
+        "formatted_address": "רפידים 83, תל אביב-יפו",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.5894,
+      "analysis_cache_file": "../../reutsasson.co.il.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Black, white, and gold/sand accents",
+          "is_dark_mode": false,
+          "color_harmony_score_1_to_10": 8,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 8
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "לרכישה ב ₪129 בלבד!",
+            "button_color_description": "Gold button with black text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לרכישה",
+            "button_color_description": "Gold button with black text",
+            "contrast_prominence_score_1_to_10": 7,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "לרכישה מאובטחת",
+            "button_color_description": "Green button with white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "חזרי אליי!",
+            "button_color_description": "White button with dark text",
+            "contrast_prominence_score_1_to_10": 6,
+            "placement": "IN_SECTION",
+            "click_friction": "MEDIUM",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "קורס מדידת גבות לפי תווי פנים ראשון מסוגו!",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "EXPERTISE_CERTIFICATION",
+          "pricing_transparency": "TRANSPARENT_PRICES",
+          "trust_signals": [
+            "ראשון מסוגו",
+            "2003",
+            "דירוג גוגל 5.0"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Clean adaptation of text and images to a single column flow on mobile."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "ABOUT",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "PRICING",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "REVIEWS",
+            "layout_pattern": "carousel"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "QUOTE_FORM",
+          "GALLERY_LIGHTBOX"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": true,
+        "analyst_notes": "Well-structured landing page for a digital course with clear hierarchy and consistent branding."
+      }
+    },
+    {
+      "normalized_domain": "emi-lee-beauty-salon.com",
+      "business_target": {
+        "place_id": "ChIJDW4zkgNLHRURcOxAZ1L0Ams",
+        "business_name": "מכון יופי וטיפוח במרכז תל אביב | סלון מניקור פדיקור לציפורניים | לק ג'ל",
+        "vertical_category": "appointments",
+        "sub_niche": "nail-technicians",
+        "website_uri": "https://emi-lee-beauty-salon.com/",
+        "normalized_domain": "emi-lee-beauty-salon.com",
+        "rating": 4.6,
+        "review_count": 125,
+        "formatted_address": "פינת, Frug St 18, Tel Aviv-Yafo, 6341718",
+        "has_known_google_rating": true
+      },
+      "performance_weight": 0.5772,
+      "analysis_cache_file": "../../emi-lee-beauty-salon.com.analysis.json",
+      "holistic_analysis": {
+        "visual_design": {
+          "color_palette_description": "Dark overlay on background photo with white text, blue buttons, green whatsapp button, and yellow accent chat icon",
+          "is_dark_mode": true,
+          "color_harmony_score_1_to_10": 7,
+          "typography_hierarchy_score_1_to_10": 7,
+          "whitespace_density": "BALANCED",
+          "imagery_authenticity": "REAL_FIELD_WORK",
+          "aesthetics_score_1_to_10": 7
+        },
+        "cta_buttons": [
+          {
+            "button_copy_hebrew": "להתקשר עכשיו",
+            "button_color_description": "blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "HERO_CENTER",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": true
+          },
+          {
+            "button_copy_hebrew": "קראו ביקורות של לקוחות בגוגל",
+            "button_color_description": "blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "דברי איתי בוואטסאפ",
+            "button_color_description": "green button, white text",
+            "contrast_prominence_score_1_to_10": 9,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          },
+          {
+            "button_copy_hebrew": "להתקשר",
+            "button_color_description": "blue button, white text",
+            "contrast_prominence_score_1_to_10": 8,
+            "placement": "IN_SECTION",
+            "click_friction": "LOW",
+            "is_above_the_fold_on_mobile": false
+          }
+        ],
+        "has_accessibility_cta_overlap": false,
+        "messaging": {
+          "h1_text": "מניקור, פדיקור ולק ג׳ל בתל אביב | EMI LEE BEAUTY SALON",
+          "h1_clarity_score_1_to_10": 9,
+          "value_proposition_framing": "PERSONAL_TRUST",
+          "pricing_transparency": "HIDDEN_QUOTE_ONLY",
+          "trust_signals": [
+            "דירוג גוגל 4.6",
+            "125 ביקורות"
+          ]
+        },
+        "user_experience": {
+          "is_truly_responsive": true,
+          "mobile_readability_score_1_to_10": 8,
+          "navigation_ergonomics_score_1_to_10": 7,
+          "layout_bugs": [],
+          "desktop_to_mobile_delta_summary": "Desktop features top header navigation links and phone/whatsapp buttons in header, while mobile hides them inside a hamburger menu and uses a floating chat widget."
+        },
+        "section_flow_items": [
+          {
+            "section_type": "HERO",
+            "layout_pattern": "full_width_banner"
+          },
+          {
+            "section_type": "SERVICES",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "GALLERY",
+            "layout_pattern": "cards_grid"
+          },
+          {
+            "section_type": "CONTACT_FORM",
+            "layout_pattern": "vertical_list"
+          },
+          {
+            "section_type": "FOOTER",
+            "layout_pattern": "full_width_banner"
+          }
+        ],
+        "interactive_widgets": [
+          "CHAT_WIDGET"
+        ],
+        "has_booking_widget": false,
+        "has_visible_pricing": false,
+        "analyst_notes": "Clean, conversion-focused single page site utilizing strong trust signals and quick contact triggers."
+      }
+    }
+  ]
+}
